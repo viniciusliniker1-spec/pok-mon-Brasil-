@@ -61,7 +61,9 @@ BR_Lenda_Sinha4::
 	goto BR_Lenda_Sinha5
 
 BR_Lenda_Sinha5::
-	goto_if_ge VAR_BR_LENDA_6, 2, BR_Lenda_SinhaFim
+	goto_if_ge VAR_BR_LENDA_6, 4, BR_Lenda_SinhaFim
+	goto_if_eq VAR_BR_LENDA_6, 3, BR_Lenda_SinhaTres
+	goto_if_eq VAR_BR_LENDA_6, 2, BR_Lenda_SinhaMedo
 	goto_if_lt VAR_BR_LENDA_2, 4, BR_Lenda_SDica2
 	goto_if_lt VAR_BR_LENDA_3, 4, BR_Lenda_SDica3
 	goto_if_lt VAR_BR_LENDA_4, 4, BR_Lenda_SDica4
@@ -773,6 +775,658 @@ BR_Lenda_ConNao::
 	release
 	end
 
+BR_Lenda_Tiao::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_7, 5, BR_Lenda_Tiao5
+	goto_if_ge VAR_BR_LENDA_7, 3, BR_Lenda_Tiao3
+	goto_if_ge VAR_BR_LENDA_7, 1, BR_Lenda_Tiao1
+	msgbox BR_Lenda_Texto146, MSGBOX_DEFAULT
+	msgbox BR_Lenda_Texto147, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_TiaoNao
+	setvar VAR_BR_LENDA_7, 1
+	msgbox BR_Lenda_Texto148, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_TiaoNao::
+	msgbox BR_Lenda_Texto149, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Tiao1::
+	msgbox BR_Lenda_Texto150, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Tiao3::
+	msgbox BR_Lenda_Texto151, MSGBOX_DEFAULT
+	giveitem ITEM_SPELL_TAG
+	goto_if_eq VAR_RESULT, FALSE, BR_Lenda_Cheia
+	playfanfare MUS_OBTAIN_ITEM
+	message BR_Lenda_Texto152
+	waitfanfare
+	waitmessage
+	goto_if_eq VAR_BR_LENDA_7, 4, BR_Lenda_Tiao4b
+	setvar VAR_BR_LENDA_7, 5
+	msgbox BR_Lenda_Texto153, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Tiao4b::
+	setvar VAR_BR_LENDA_7, 6
+	msgbox BR_Lenda_Texto154, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Tiao5::
+	msgbox BR_Lenda_Texto155, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Chico::
+	lock
+	faceplayer
+	goto_if_eq VAR_BR_LENDA_7, 1, BR_Lenda_Chico1
+	msgbox BR_Lenda_Texto156, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Chico1::
+	message BR_Lenda_Texto157
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, BR_Lenda_Opcao158, BR_Lenda_Opcao159, BR_Lenda_Opcao160
+	closemessage
+	goto_if_ne VAR_RESULT, 1, BR_Lenda_ChicoNao
+	playse SE_SUCCESS
+	waitse
+	setvar VAR_BR_LENDA_7, 2
+	msgbox BR_Lenda_Texto161, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_ChicoNao::
+	playse SE_FAILURE
+	waitse
+	msgbox BR_Lenda_Texto162, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Mula::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_7, 3, BR_Lenda_MulaDe
+	msgbox BR_Lenda_Texto163, MSGBOX_DEFAULT
+	goto BR_Lenda_MulaLuta
+
+BR_Lenda_MulaDe::
+	msgbox BR_Lenda_Texto164, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_MulaSai
+
+BR_Lenda_MulaLuta::
+	closemessage
+	waitse
+	playmoncry SPECIES_MULACEFA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 0, 1
+	setwildbattle SPECIES_MULACEFA, 48, ITEM_CHARCOAL
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BR_Lenda_MulaPegou
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BR_Lenda_MulaVenceu
+	goto BR_Lenda_MulaSai
+
+BR_Lenda_MulaVenceu::
+	goto_if_ge VAR_BR_LENDA_7, 3, BR_Lenda_MulaSai
+	setvar VAR_BR_LENDA_7, 3
+	msgbox BR_Lenda_Texto165, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_MulaPegou::
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_TEMP_1B
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	goto_if_eq VAR_BR_LENDA_7, 5, BR_Lenda_MulaPegou2
+	setvar VAR_BR_LENDA_7, 4
+	msgbox BR_Lenda_Texto166, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_MulaPegou2::
+	setvar VAR_BR_LENDA_7, 6
+	msgbox BR_Lenda_Texto167, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_MulaErrou::
+	release
+	end
+
+BR_Lenda_MulaSai::
+	release
+	end
+
+BR_Lenda_Cida::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_8, 5, BR_Lenda_Cida5
+	goto_if_ge VAR_BR_LENDA_8, 3, BR_Lenda_Cida3
+	goto_if_ge VAR_BR_LENDA_8, 1, BR_Lenda_Cida1
+	msgbox BR_Lenda_Texto168, MSGBOX_DEFAULT
+	msgbox BR_Lenda_Texto169, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_CidaNao
+	setvar VAR_BR_LENDA_8, 1
+	msgbox BR_Lenda_Texto170, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_CidaNao::
+	msgbox BR_Lenda_Texto171, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Cida1::
+	msgbox BR_Lenda_Texto172, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Cida3::
+	msgbox BR_Lenda_Texto173, MSGBOX_DEFAULT
+	giveitem ITEM_BLACK_SLUDGE
+	goto_if_eq VAR_RESULT, FALSE, BR_Lenda_Cheia
+	playfanfare MUS_OBTAIN_ITEM
+	message BR_Lenda_Texto174
+	waitfanfare
+	waitmessage
+	goto_if_eq VAR_BR_LENDA_8, 4, BR_Lenda_Cida4b
+	setvar VAR_BR_LENDA_8, 5
+	msgbox BR_Lenda_Texto175, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Cida4b::
+	setvar VAR_BR_LENDA_8, 6
+	msgbox BR_Lenda_Texto176, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Cida5::
+	msgbox BR_Lenda_Texto177, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Nestor::
+	lock
+	faceplayer
+	goto_if_eq VAR_BR_LENDA_8, 1, BR_Lenda_Nestor1
+	msgbox BR_Lenda_Texto178, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Nestor1::
+	message BR_Lenda_Texto179
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, BR_Lenda_Opcao180, BR_Lenda_Opcao181, BR_Lenda_Opcao182
+	closemessage
+	goto_if_ne VAR_RESULT, 2, BR_Lenda_NestorNao
+	playse SE_SUCCESS
+	waitse
+	setvar VAR_BR_LENDA_8, 2
+	msgbox BR_Lenda_Texto183, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_NestorNao::
+	playse SE_FAILURE
+	waitse
+	msgbox BR_Lenda_Texto184, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Cuca::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_8, 3, BR_Lenda_CucaDe
+	msgbox BR_Lenda_Texto185, MSGBOX_DEFAULT
+	message BR_Lenda_Texto186
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, BR_Lenda_Opcao187, BR_Lenda_Opcao188, BR_Lenda_Opcao189
+	closemessage
+	goto_if_ne VAR_RESULT, 0, BR_Lenda_CucaErrou
+	playse SE_SUCCESS
+	waitse
+	goto BR_Lenda_CucaLuta
+
+BR_Lenda_CucaDe::
+	msgbox BR_Lenda_Texto190, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_CucaSai
+
+BR_Lenda_CucaLuta::
+	closemessage
+	waitse
+	playmoncry SPECIES_CUCABRA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 0, 1
+	setwildbattle SPECIES_CUCABRA, 50, ITEM_BLACK_SLUDGE
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BR_Lenda_CucaPegou
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BR_Lenda_CucaVenceu
+	goto BR_Lenda_CucaSai
+
+BR_Lenda_CucaVenceu::
+	goto_if_ge VAR_BR_LENDA_8, 3, BR_Lenda_CucaSai
+	setvar VAR_BR_LENDA_8, 3
+	msgbox BR_Lenda_Texto191, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_CucaPegou::
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_TEMP_1B
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	goto_if_eq VAR_BR_LENDA_8, 5, BR_Lenda_CucaPegou2
+	setvar VAR_BR_LENDA_8, 4
+	msgbox BR_Lenda_Texto192, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_CucaPegou2::
+	setvar VAR_BR_LENDA_8, 6
+	msgbox BR_Lenda_Texto193, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_CucaErrou::
+	playse SE_FAILURE
+	waitse
+	msgbox BR_Lenda_Texto194, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_CucaSai::
+	release
+	end
+
+BR_Lenda_Socorro::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_9, 5, BR_Lenda_Socorro5
+	goto_if_ge VAR_BR_LENDA_9, 3, BR_Lenda_Socorro3
+	goto_if_ge VAR_BR_LENDA_9, 1, BR_Lenda_Socorro1
+	msgbox BR_Lenda_Texto195, MSGBOX_DEFAULT
+	msgbox BR_Lenda_Texto196, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_SocorroNao
+	setvar VAR_BR_LENDA_9, 1
+	msgbox BR_Lenda_Texto197, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SocorroNao::
+	msgbox BR_Lenda_Texto198, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Socorro1::
+	msgbox BR_Lenda_Texto199, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Socorro3::
+	msgbox BR_Lenda_Texto200, MSGBOX_DEFAULT
+	giveitem ITEM_LEFTOVERS
+	goto_if_eq VAR_RESULT, FALSE, BR_Lenda_Cheia
+	playfanfare MUS_OBTAIN_ITEM
+	message BR_Lenda_Texto201
+	waitfanfare
+	waitmessage
+	goto_if_eq VAR_BR_LENDA_9, 4, BR_Lenda_Socorro4b
+	setvar VAR_BR_LENDA_9, 5
+	msgbox BR_Lenda_Texto202, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Socorro4b::
+	setvar VAR_BR_LENDA_9, 6
+	msgbox BR_Lenda_Texto203, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Socorro5::
+	msgbox BR_Lenda_Texto204, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Josue::
+	lock
+	faceplayer
+	goto_if_eq VAR_BR_LENDA_9, 1, BR_Lenda_Josue1
+	msgbox BR_Lenda_Texto205, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Josue1::
+	message BR_Lenda_Texto206
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, BR_Lenda_Opcao207, BR_Lenda_Opcao208, BR_Lenda_Opcao209
+	closemessage
+	goto_if_ne VAR_RESULT, 0, BR_Lenda_JosueNao
+	playse SE_SUCCESS
+	waitse
+	setvar VAR_BR_LENDA_9, 2
+	msgbox BR_Lenda_Texto210, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_JosueNao::
+	playse SE_FAILURE
+	waitse
+	msgbox BR_Lenda_Texto211, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Buiuna::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_9, 3, BR_Lenda_BuiunaDe
+	msgbox BR_Lenda_Texto212, MSGBOX_DEFAULT
+	goto BR_Lenda_BuiunaLuta
+
+BR_Lenda_BuiunaDe::
+	msgbox BR_Lenda_Texto213, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_BuiunaSai
+
+BR_Lenda_BuiunaLuta::
+	closemessage
+	waitse
+	playmoncry SPECIES_BUIUNA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 0, 1
+	setwildbattle SPECIES_BUIUNA, 52, ITEM_MYSTIC_WATER
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BR_Lenda_BuiunaPegou
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BR_Lenda_BuiunaVenceu
+	goto BR_Lenda_BuiunaSai
+
+BR_Lenda_BuiunaVenceu::
+	goto_if_ge VAR_BR_LENDA_9, 3, BR_Lenda_BuiunaSai
+	setvar VAR_BR_LENDA_9, 3
+	msgbox BR_Lenda_Texto214, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_BuiunaPegou::
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_TEMP_1B
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	goto_if_eq VAR_BR_LENDA_9, 5, BR_Lenda_BuiunaPegou2
+	setvar VAR_BR_LENDA_9, 4
+	msgbox BR_Lenda_Texto215, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_BuiunaPegou2::
+	setvar VAR_BR_LENDA_9, 6
+	msgbox BR_Lenda_Texto216, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_BuiunaErrou::
+	release
+	end
+
+BR_Lenda_BuiunaSai::
+	release
+	end
+
+BR_Lenda_SinhaMedo::
+	goto_if_lt VAR_BR_LENDA_7, 5, BR_Lenda_SDica7
+	goto_if_lt VAR_BR_LENDA_8, 5, BR_Lenda_SDica8
+	goto_if_lt VAR_BR_LENDA_9, 5, BR_Lenda_SDica9
+	setvar VAR_BR_LENDA_10, 2
+	setvar VAR_BR_LENDA_11, 2
+	setvar VAR_BR_LENDA_12, 2
+	setvar VAR_BR_LENDA_6, 3
+	msgbox BR_Lenda_Texto217, MSGBOX_DEFAULT
+	goto BR_Lenda_SinhaTres
+
+BR_Lenda_SDica7::
+	msgbox BR_Lenda_Texto218, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SDica8::
+	msgbox BR_Lenda_Texto219, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SDica9::
+	msgbox BR_Lenda_Texto220, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SinhaTres::
+	goto_if_lt VAR_BR_LENDA_10, 3, BR_Lenda_SinhaTresNao
+	goto_if_lt VAR_BR_LENDA_11, 3, BR_Lenda_SinhaTresNao
+	goto_if_lt VAR_BR_LENDA_12, 3, BR_Lenda_SinhaTresNao
+	msgbox BR_Lenda_Texto221, MSGBOX_DEFAULT
+	giveitem ITEM_ABILITY_PATCH
+	goto_if_eq VAR_RESULT, FALSE, BR_Lenda_Cheia
+	playfanfare MUS_OBTAIN_ITEM
+	message BR_Lenda_Texto222
+	waitfanfare
+	waitmessage
+	setvar VAR_BR_LENDA_6, 4
+	goto BR_Lenda_SinhaFim
+
+BR_Lenda_SinhaTresNao::
+	msgbox BR_Lenda_Texto223, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_Sol::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_10, 3, BR_Lenda_SolDe
+	msgbox BR_Lenda_Texto224, MSGBOX_DEFAULT
+	message BR_Lenda_Texto225
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, BR_Lenda_Opcao226, BR_Lenda_Opcao227, BR_Lenda_Opcao228
+	closemessage
+	goto_if_ne VAR_RESULT, 0, BR_Lenda_SolErrou
+	playse SE_SUCCESS
+	waitse
+	goto BR_Lenda_SolLuta
+
+BR_Lenda_SolDe::
+	msgbox BR_Lenda_Texto229, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_SolSai
+
+BR_Lenda_SolLuta::
+	closemessage
+	waitse
+	playmoncry SPECIES_GUARACOL, CRY_MODE_ENCOUNTER
+	waitmoncry
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 1, 1, 1
+	setwildbattle SPECIES_GUARACOL, 65, ITEM_CHARCOAL
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BR_Lenda_SolPegou
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BR_Lenda_SolVenceu
+	goto BR_Lenda_SolSai
+
+BR_Lenda_SolVenceu::
+	goto_if_ge VAR_BR_LENDA_10, 3, BR_Lenda_SolSai
+	setvar VAR_BR_LENDA_10, 3
+	msgbox BR_Lenda_Texto230, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SolPegou::
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_TEMP_1B
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	goto_if_eq VAR_BR_LENDA_10, 5, BR_Lenda_SolPegou2
+	setvar VAR_BR_LENDA_10, 4
+	msgbox BR_Lenda_Texto231, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SolPegou2::
+	setvar VAR_BR_LENDA_10, 6
+	msgbox BR_Lenda_Texto232, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SolErrou::
+	playse SE_FAILURE
+	waitse
+	msgbox BR_Lenda_Texto233, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_SolSai::
+	release
+	end
+
+BR_Lenda_Lua::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_11, 3, BR_Lenda_LuaDe
+	msgbox BR_Lenda_Texto234, MSGBOX_DEFAULT
+	message BR_Lenda_Texto235
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, BR_Lenda_Opcao236, BR_Lenda_Opcao237, BR_Lenda_Opcao238
+	closemessage
+	goto_if_ne VAR_RESULT, 1, BR_Lenda_LuaErrou
+	playse SE_SUCCESS
+	waitse
+	goto BR_Lenda_LuaLuta
+
+BR_Lenda_LuaDe::
+	msgbox BR_Lenda_Texto239, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_LuaSai
+
+BR_Lenda_LuaLuta::
+	closemessage
+	waitse
+	playmoncry SPECIES_JACILUNA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 1, 1, 1
+	setwildbattle SPECIES_JACILUNA, 65, ITEM_MOON_STONE
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BR_Lenda_LuaPegou
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BR_Lenda_LuaVenceu
+	goto BR_Lenda_LuaSai
+
+BR_Lenda_LuaVenceu::
+	goto_if_ge VAR_BR_LENDA_11, 3, BR_Lenda_LuaSai
+	setvar VAR_BR_LENDA_11, 3
+	msgbox BR_Lenda_Texto240, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_LuaPegou::
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_TEMP_1B
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	goto_if_eq VAR_BR_LENDA_11, 5, BR_Lenda_LuaPegou2
+	setvar VAR_BR_LENDA_11, 4
+	msgbox BR_Lenda_Texto241, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_LuaPegou2::
+	setvar VAR_BR_LENDA_11, 6
+	msgbox BR_Lenda_Texto242, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_LuaErrou::
+	playse SE_FAILURE
+	waitse
+	msgbox BR_Lenda_Texto243, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_LuaSai::
+	release
+	end
+
+BR_Lenda_Trovao::
+	lock
+	faceplayer
+	goto_if_ge VAR_BR_LENDA_12, 3, BR_Lenda_TrovaoDe
+	msgbox BR_Lenda_Texto244, MSGBOX_DEFAULT
+	message BR_Lenda_Texto245
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, BR_Lenda_Opcao246, BR_Lenda_Opcao247, BR_Lenda_Opcao248
+	closemessage
+	goto_if_ne VAR_RESULT, 2, BR_Lenda_TrovaoErrou
+	playse SE_SUCCESS
+	waitse
+	goto BR_Lenda_TrovaoLuta
+
+BR_Lenda_TrovaoDe::
+	msgbox BR_Lenda_Texto249, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BR_Lenda_TrovaoSai
+
+BR_Lenda_TrovaoLuta::
+	closemessage
+	waitse
+	playmoncry SPECIES_TUPANA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 1, 1, 1
+	setwildbattle SPECIES_TUPANA, 65, ITEM_MAGNET
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BR_Lenda_TrovaoPegou
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BR_Lenda_TrovaoVenceu
+	goto BR_Lenda_TrovaoSai
+
+BR_Lenda_TrovaoVenceu::
+	goto_if_ge VAR_BR_LENDA_12, 3, BR_Lenda_TrovaoSai
+	setvar VAR_BR_LENDA_12, 3
+	msgbox BR_Lenda_Texto250, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_TrovaoPegou::
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_TEMP_1B
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	goto_if_eq VAR_BR_LENDA_12, 5, BR_Lenda_TrovaoPegou2
+	setvar VAR_BR_LENDA_12, 4
+	msgbox BR_Lenda_Texto251, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_TrovaoPegou2::
+	setvar VAR_BR_LENDA_12, 6
+	msgbox BR_Lenda_Texto252, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_TrovaoErrou::
+	playse SE_FAILURE
+	waitse
+	msgbox BR_Lenda_Texto253, MSGBOX_DEFAULT
+	release
+	end
+
+BR_Lenda_TrovaoSai::
+	release
+	end
+
 BR_Lenda_Transicao_Route101::
 	setflag FLAG_TEMP_1A
 	call_if_eq VAR_BR_LENDA_1, 3, BR_Lenda_Mostra_1A
@@ -810,6 +1464,48 @@ BR_Lenda_Transicao_Route120::
 
 BR_Lenda_Transicao_LilycoveCity::
 	setflag FLAG_TEMP_1A
+	return
+
+BR_Lenda_Transicao_Route112::
+	setflag FLAG_TEMP_1B
+	call_if_eq VAR_BR_LENDA_7, 2, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_7, 3, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_7, 5, BR_Lenda_Mostra_1B
+	return
+
+BR_Lenda_Transicao_RusturfTunnel::
+	setflag FLAG_TEMP_1B
+	call_if_eq VAR_BR_LENDA_8, 2, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_8, 3, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_8, 5, BR_Lenda_Mostra_1B
+	return
+
+BR_Lenda_Transicao_Route119::
+	setflag FLAG_TEMP_1B
+	call_if_eq VAR_BR_LENDA_9, 2, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_9, 3, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_9, 5, BR_Lenda_Mostra_1B
+	return
+
+BR_Lenda_Transicao_Route111::
+	setflag FLAG_TEMP_1B
+	call_if_eq VAR_BR_LENDA_10, 2, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_10, 3, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_10, 5, BR_Lenda_Mostra_1B
+	return
+
+BR_Lenda_Transicao_MtPyre_Exterior::
+	setflag FLAG_TEMP_1B
+	call_if_eq VAR_BR_LENDA_11, 2, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_11, 3, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_11, 5, BR_Lenda_Mostra_1B
+	return
+
+BR_Lenda_Transicao_JaggedPass::
+	setflag FLAG_TEMP_1B
+	call_if_eq VAR_BR_LENDA_12, 2, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_12, 3, BR_Lenda_Mostra_1B
+	call_if_eq VAR_BR_LENDA_12, 5, BR_Lenda_Mostra_1B
 	return
 
 BR_Lenda_Mostra_1A::
@@ -1507,3 +2203,500 @@ BR_Lenda_Texto144:
 BR_Lenda_Texto145:
 	.string "Vozes: Estaremos aqui até o galo\n"
 	.string "cantar.$"
+
+BR_Lenda_Texto146:
+	.string "Uai, sô, cê ouviu? Toda quinta de noite\n"
+	.string "passa um galope aqui na rua, com fogo e\l"
+	.string "relincho.\p"
+	.string "E o trem não tem cabeça! É a Mulacefa,\n"
+	.string "sô!$"
+
+BR_Lenda_Texto147:
+	.string "Cê tem coragem de ajudar a coitada?$"
+
+BR_Lenda_Texto148:
+	.string "Ela sofre por causa do freio de ferro.\n"
+	.string "Quem tirar o freio, apaga a dor dela.\p"
+	.string "O Chico Ferreiro, na Rota 112, sabe como\n"
+	.string "chegar perto sem levar coice!$"
+
+BR_Lenda_Texto149:
+	.string "Tá certo. Dorme de janela fechada, viu?$"
+
+BR_Lenda_Texto150:
+	.string "O Chico Ferreiro tá na Rota 112. Ele que\n"
+	.string "entende de ferro, uai!$"
+
+BR_Lenda_Texto151:
+	.string "Cê tirou o freio da Mulacefa? Nó, que\n"
+	.string "coragem!\p"
+	.string "Na quinta passada não teve galope.\n"
+	.string "Teve só uma moça cantarolando na\l"
+	.string "estrada, de longe.$"
+
+BR_Lenda_Texto152:
+	.string "Lenda registrada no Caderno da Vó\n"
+	.string "Sinhá!$"
+
+BR_Lenda_Texto153:
+	.string "Agora eu durmo que é uma beleza, sô. Mas\n"
+	.string "ainda deixo um balde d'água na porta,\l"
+	.string "por via das dúvida.$"
+
+BR_Lenda_Texto154:
+	.string "Agora eu durmo que é uma beleza, sô. Mas\n"
+	.string "ainda deixo um balde d'água na porta,\l"
+	.string "por via das dúvida.$"
+
+BR_Lenda_Texto155:
+	.string "Agora eu durmo que é uma beleza, sô. Mas\n"
+	.string "ainda deixo um balde d'água na porta,\l"
+	.string "por via das dúvida.$"
+
+BR_Lenda_Texto156:
+	.string "Eu faço ferradura, uai. Só não faço\n"
+	.string "freio. Freio prende demais.$"
+
+BR_Lenda_Texto157:
+	.string "Quer chegar perto da Mulacefa? Então\n"
+	.string "responde: o que é que a gente esconde\l"
+	.string "pra ela não atacar?$"
+
+BR_Lenda_Opcao158:
+	.string "O dinheiro e o chapéu$"
+
+BR_Lenda_Opcao159:
+	.string "As unhas e os dentes$"
+
+BR_Lenda_Opcao160:
+	.string "O pão de queijo$"
+
+BR_Lenda_Texto161:
+	.string "Isso! Tudo que brilha: unha, dente e\n"
+	.string "olho. Deita de bruço e deixa ela passar.\p"
+	.string "Ela anda aqui pertinho, na Rota 112. Vai\n"
+	.string "com Deus, sô!$"
+
+BR_Lenda_Texto162:
+	.string "Nó! Assim ela te acerta no primeiro\n"
+	.string "galope. Pensa: o que é que brilha no\l"
+	.string "escuro?$"
+
+BR_Lenda_Texto163:
+	.string "Um galope sacode o chão. No lugar da\n"
+	.string "cabeça, um fogaréu!\p"
+	.string "Você se deita, esconde as unhas e\n"
+	.string "fecha a boca. A Mulacefa para bem ao\l"
+	.string "seu lado… e o freio de ferro brilha.$"
+
+BR_Lenda_Texto164:
+	.string "A Mulacefa espera na estrada, sem\n"
+	.string "freio. Quer correr com ela?$"
+
+BR_Lenda_Texto165:
+	.string "Você puxa o freio de ferro e o fogo vira\n"
+	.string "um sopro morno.\p"
+	.string "Por um segundo, alguém diz “obrigada”.\n"
+	.string "Conte isso ao Seu Tião!$"
+
+BR_Lenda_Texto166:
+	.string "Sem o freio, a Mulacefa encosta o fogo\n"
+	.string "na sua mão. Ele não queima.\p"
+	.string "Conte isso ao Seu Tião!$"
+
+BR_Lenda_Texto167:
+	.string "Sem o freio, a Mulacefa encosta o fogo\n"
+	.string "na sua mão. Ele não queima.\p"
+	.string "Conte isso ao Seu Tião!$"
+
+BR_Lenda_Texto168:
+	.string "Meu, olha a minha olheira! Faz sete\n"
+	.string "noites que nenhuma criança dorme aqui\l"
+	.string "em Nova Faísca.\p"
+	.string "Alguém sumiu com a cantiga de ninar.\n"
+	.string "Ninguém lembra mais como é, tá ligado?$"
+
+BR_Lenda_Texto169:
+	.string "Cê ajuda a gente a achar a cantiga?$"
+
+BR_Lenda_Texto170:
+	.string "Valeu, mano! Tem um seresteiro na Rota\n"
+	.string "117, o Seu Nestor. Se alguém lembra de\l"
+	.string "música velha, é ele!$"
+
+BR_Lenda_Texto171:
+	.string "Suave. Vou passar mais um café, então.$"
+
+BR_Lenda_Texto172:
+	.string "O Seu Nestor fica na Rota 117, com o\n"
+	.string "violão dele. Vai lá, meu!$"
+
+BR_Lenda_Texto173:
+	.string "Shhh! Fala baixo! Eles dormiram!\n"
+	.string "Dormiram, meu!\p"
+	.string "A cantiga voltou inteirinha. E sabe\n"
+	.string "quem ficou cantando na janela até o\l"
+	.string "fim? Uma velha de cabelo loiro…$"
+
+BR_Lenda_Texto174:
+	.string "Lenda registrada no Caderno da Vó\n"
+	.string "Sinhá!$"
+
+BR_Lenda_Texto175:
+	.string "A Cuca só dorme uma noite a cada sete\n"
+	.string "anos, sabia? Vai ver, ela só queria que\l"
+	.string "alguém cantasse pra ela.$"
+
+BR_Lenda_Texto176:
+	.string "A Cuca só dorme uma noite a cada sete\n"
+	.string "anos, sabia? Vai ver, ela só queria que\l"
+	.string "alguém cantasse pra ela.$"
+
+BR_Lenda_Texto177:
+	.string "A Cuca só dorme uma noite a cada sete\n"
+	.string "anos, sabia? Vai ver, ela só queria que\l"
+	.string "alguém cantasse pra ela.$"
+
+BR_Lenda_Texto178:
+	.string "Ô noite, ô lua… Meu, hoje ninguém mais\n"
+	.string "faz serenata. É tudo caixinha de som!$"
+
+BR_Lenda_Texto179:
+	.string "Cantiga de ninar? Eu lembro só do\n"
+	.string "começo: “Nana, neném, que a Cuca vem…”\l"
+	.string "O que é que vem depois, mesmo?$"
+
+BR_Lenda_Opcao180:
+	.string "Jantar$"
+
+BR_Lenda_Opcao181:
+	.string "Dançar$"
+
+BR_Lenda_Opcao182:
+	.string "Pegar$"
+
+BR_Lenda_Texto183:
+	.string "“…pegar!” É isso! Meu, me arrepiei todo!\p"
+	.string "Quem roubou a cantiga foi a própria\n"
+	.string "Cucabra. A toca dela é no Túnel\l"
+	.string "Esperança. Canta pra ela e fica\l"
+	.string "esperto!$"
+
+BR_Lenda_Texto184:
+	.string "Hmm, não rimou. Pensa bem, mano: o que é\n"
+	.string "que a Cuca faz com quem não dorme?$"
+
+BR_Lenda_Texto185:
+	.string "O caldeirão borbulha no escuro. Dentro\n"
+	.string "dele gira uma cantiga, presa numa bolha\l"
+	.string "verde.\p"
+	.string "Cucabra: Quem é que ainda está\n"
+	.string "acordado?$"
+
+BR_Lenda_Texto186:
+	.string "Cucabra: Se sabe cantar, cante. Se não\n"
+	.string "sabe, durma! O que você faz?$"
+
+BR_Lenda_Opcao187:
+	.string "Canta “Nana, neném”$"
+
+BR_Lenda_Opcao188:
+	.string "Sai correndo$"
+
+BR_Lenda_Opcao189:
+	.string "Prova a sopa$"
+
+BR_Lenda_Texto190:
+	.string "Cucabra: Veio cantar de novo? Então\n"
+	.string "cante lutando!$"
+
+BR_Lenda_Texto191:
+	.string "A bolha estoura e a cantiga voa para\n"
+	.string "Nova Faísca!\p"
+	.string "Cucabra boceja. Faz sete anos que ela\n"
+	.string "não fazia isso. Conte à Dona Cida!$"
+
+BR_Lenda_Texto192:
+	.string "Cucabra solta a cantiga, deita no fundo\n"
+	.string "da bola e ronca.\p"
+	.string "Conte à Dona Cida!$"
+
+BR_Lenda_Texto193:
+	.string "Cucabra solta a cantiga, deita no fundo\n"
+	.string "da bola e ronca.\p"
+	.string "Conte à Dona Cida!$"
+
+BR_Lenda_Texto194:
+	.string "Seus olhos pesam… Quando você acorda,\n"
+	.string "está de babador. A Cucabra ri baixinho.$"
+
+BR_Lenda_Texto195:
+	.string "Maninho, três barcos sumiram no igarapé\n"
+	.string "este mês. Quem voltou jura que viu um\l"
+	.string "navio todo aceso, sem ninguém dentro.\p"
+	.string "Navio nada! É a Buiúna, a Cobra Grande!$"
+
+BR_Lenda_Texto196:
+	.string "Tu tem coragem de ir atrás dela?$"
+
+BR_Lenda_Texto197:
+	.string "Égua, tu é valente! O Mestre Josué, na\n"
+	.string "Rota 119, conhece cada curva desse rio.\l"
+	.string "Fala com ele primeiro!$"
+
+BR_Lenda_Texto198:
+	.string "Tá bom, mano. Mas de noite, na água, não\n"
+	.string "te mete!$"
+
+BR_Lenda_Texto199:
+	.string "O Mestre Josué fica na beira do rio, na\n"
+	.string "Rota 119.$"
+
+BR_Lenda_Texto200:
+	.string "Os três barcos voltaram, maninho!\n"
+	.string "Cheios de peixe, e com as luzes acesas!\p"
+	.string "Ela não engolia ninguém. Ela tava era\n"
+	.string "tirando os barcos do caminho da\l"
+	.string "represa de El Progresso, que ia\l"
+	.string "estourar!$"
+
+BR_Lenda_Texto201:
+	.string "Lenda registrada no Caderno da Vó\n"
+	.string "Sinhá!$"
+
+BR_Lenda_Texto202:
+	.string "Quando vejo luz grande no rio, eu aceno.\n"
+	.string "E não é que ela pisca de volta?$"
+
+BR_Lenda_Texto203:
+	.string "Quando vejo luz grande no rio, eu aceno.\n"
+	.string "E não é que ela pisca de volta?$"
+
+BR_Lenda_Texto204:
+	.string "Quando vejo luz grande no rio, eu aceno.\n"
+	.string "E não é que ela pisca de volta?$"
+
+BR_Lenda_Texto205:
+	.string "O rio é uma rua, mano. Só que a rua se\n"
+	.string "mexe.$"
+
+BR_Lenda_Texto206:
+	.string "Tu procura a Buiúna? Então me diz: a luz\n"
+	.string "vem vindo no rio, de noite. Como tu sabe\l"
+	.string "que não é barco?$"
+
+BR_Lenda_Opcao207:
+	.string "Não tem barulho de motor$"
+
+BR_Lenda_Opcao208:
+	.string "A luz é cor-de-rosa$"
+
+BR_Lenda_Opcao209:
+	.string "Toca brega bem alto$"
+
+BR_Lenda_Texto210:
+	.string "Isso, maninho! Barco faz zoada. A\n"
+	.string "Buiúna só faz banzeiro, e no silêncio.\p"
+	.string "Ela tá encostada na beira, aqui mesmo\n"
+	.string "na Rota 119. Vai devagar!$"
+
+BR_Lenda_Texto211:
+	.string "Se fosse isso, era a festa da minha\n"
+	.string "prima! Escuta o rio e pensa de novo.$"
+
+BR_Lenda_Texto212:
+	.string "Duas lanternas amarelas se acendem na\n"
+	.string "margem. Não há motor. Não há vento. Só o\l"
+	.string "banzeiro batendo nos seus pés.\p"
+	.string "As lanternas piscam. São olhos.$"
+
+BR_Lenda_Texto213:
+	.string "As lanternas ainda estão acesas na\n"
+	.string "margem. Quer encarar a Buiúna de novo?$"
+
+BR_Lenda_Texto214:
+	.string "A Buiúna baixa a cabeça e afunda sem\n"
+	.string "fazer barulho. Atrás dela, três barcos\l"
+	.string "soltos descem o rio.\p"
+	.string "Conte isso à Dona Socorro!$"
+
+BR_Lenda_Texto215:
+	.string "As lanternas se apagam, uma por uma, e o\n"
+	.string "rio volta a correr. Três barcos soltos\l"
+	.string "aparecem na curva.\p"
+	.string "Conte isso à Dona Socorro!$"
+
+BR_Lenda_Texto216:
+	.string "As lanternas se apagam, uma por uma, e o\n"
+	.string "rio volta a correr. Três barcos soltos\l"
+	.string "aparecem na curva.\p"
+	.string "Conte isso à Dona Socorro!$"
+
+BR_Lenda_Texto217:
+	.string "Nossa Senhora, fio! A Sem Cabeça, a\n"
+	.string "Cuca e a Cobra Grande! Isso era tudo\l"
+	.string "medo, e ocê foi lá e escutou.\p"
+	.string "Agora óia o Caderno: apareceu página\n"
+	.string "nova sozinha! São os nome dos três mais\l"
+	.string "antigo.$"
+
+BR_Lenda_Texto218:
+	.string "Inda farta três causo de medo no\n"
+	.string "Caderno. Em Águas Quentes tem um fogo\l"
+	.string "que galopa toda quinta. Procure o Seu\l"
+	.string "Tião!$"
+
+BR_Lenda_Texto219:
+	.string "Em Nova Faísca as criança num dorme\n"
+	.string "mais. Procure a Dona Cida, que isso tem\l"
+	.string "dedo da Cuca!$"
+
+BR_Lenda_Texto220:
+	.string "Lá no Seringal tem barco sumino no rio.\n"
+	.string "A Dona Socorro sabe do que se trata!$"
+
+BR_Lenda_Texto221:
+	.string "O Sol, a Lua e o Trovão! Ocê chamou os\n"
+	.string "três pelo nome, e eles acordaro sorrino!\p"
+	.string "Fio… eu tenho oitenta e nove ano. Achei\n"
+	.string "que ia levar essas história comigo.\p"
+	.string "Agora elas vão com ocê. Toma, é a coisa\n"
+	.string "mais preciosa que eu guardei.$"
+
+BR_Lenda_Texto222:
+	.string "Lenda registrada no Caderno da Vó\n"
+	.string "Sinhá!$"
+
+BR_Lenda_Texto223:
+	.string "O Sol, no nome antigo, é Guaraci. Ele\n"
+	.string "drome na areia quente da Rota 111.\p"
+	.string "A Lua é Jaci. Ela drome no Monte das\n"
+	.string "Almas, onde a noite é mais comprida.\p"
+	.string "E o Trovão é Tupã. Esse drome na Trilha\n"
+	.string "de Pedras, em riba da pedra.\p"
+	.string "Chama cada um pelo nome certo, fio.\n"
+	.string "Nome errado eles num escuta!$"
+
+BR_Lenda_Texto224:
+	.string "A areia aqui está morna mesmo na\n"
+	.string "sombra. Uma juba dourada sobe e desce,\l"
+	.string "devagar, como quem respira a manhã.$"
+
+BR_Lenda_Texto225:
+	.string "Ele espera ouvir um nome. Como você\n"
+	.string "chama aquele que acende o dia?$"
+
+BR_Lenda_Opcao226:
+	.string "Guaraci$"
+
+BR_Lenda_Opcao227:
+	.string "Jaci$"
+
+BR_Lenda_Opcao228:
+	.string "Tupã$"
+
+BR_Lenda_Texto229:
+	.string "Guaraçol olha para você como quem olha\n"
+	.string "o horizonte. Quer enfrentar o Sol de\l"
+	.string "novo?$"
+
+BR_Lenda_Texto230:
+	.string "Guaraçol ruge e, por um instante, não há\n"
+	.string "nenhuma sombra no mundo.\p"
+	.string "Ele se deita de novo, agora de olhos\n"
+	.string "abertos.$"
+
+BR_Lenda_Texto231:
+	.string "O Sol aceitou andar ao seu lado. Está um\n"
+	.string "dia lindo.$"
+
+BR_Lenda_Texto232:
+	.string "O Sol aceitou andar ao seu lado. Está um\n"
+	.string "dia lindo.$"
+
+BR_Lenda_Texto233:
+	.string "A juba nem se mexe. Esse nome não é o\n"
+	.string "dele.$"
+
+BR_Lenda_Texto234:
+	.string "Um luar que não vem do céu cobre as\n"
+	.string "pedras. Uma corça azul dorme em pé, e os\l"
+	.string "chifres dela são a própria Lua.$"
+
+BR_Lenda_Texto235:
+	.string "Ela espera ouvir um nome. Como você\n"
+	.string "chama aquela que conta as noites?$"
+
+BR_Lenda_Opcao236:
+	.string "Guaraci$"
+
+BR_Lenda_Opcao237:
+	.string "Jaci$"
+
+BR_Lenda_Opcao238:
+	.string "Tupã$"
+
+BR_Lenda_Texto239:
+	.string "Jaciluna conta: uma noite, duas noites…\n"
+	.string "Quer enfrentar a Lua de novo?$"
+
+BR_Lenda_Texto240:
+	.string "Jaciluna encosta os chifres no chão e,\n"
+	.string "lá longe, a maré sobe.\p"
+	.string "Ela fica ali, acordada, contando as\n"
+	.string "noites.$"
+
+BR_Lenda_Texto241:
+	.string "A Lua aceitou andar ao seu lado. Nunca\n"
+	.string "mais vai ficar escuro demais.$"
+
+BR_Lenda_Texto242:
+	.string "A Lua aceitou andar ao seu lado. Nunca\n"
+	.string "mais vai ficar escuro demais.$"
+
+BR_Lenda_Texto243:
+	.string "O luar tremula, triste. Esse nome não é\n"
+	.string "o dela.$"
+
+BR_Lenda_Texto244:
+	.string "Uma nuvem dorme encostada na pedra. A\n"
+	.string "cada ronco dela, o chão responde: tum…\l"
+	.string "tum… tum…$"
+
+BR_Lenda_Texto245:
+	.string "Ele espera ouvir um nome. Como você\n"
+	.string "chama aquele que fala com o trovão?$"
+
+BR_Lenda_Opcao246:
+	.string "Guaraci$"
+
+BR_Lenda_Opcao247:
+	.string "Jaci$"
+
+BR_Lenda_Opcao248:
+	.string "Tupã$"
+
+BR_Lenda_Texto249:
+	.string "Tupanã batuca no peito, chamando. Quer\n"
+	.string "enfrentar o Trovão de novo?$"
+
+BR_Lenda_Texto250:
+	.string "Tupanã bate uma vez no tambor do\n"
+	.string "peito. Em toda Pindorama, chove ao\l"
+	.string "mesmo tempo.\p"
+	.string "Depois ele se senta e fica ouvindo o\n"
+	.string "eco.$"
+
+BR_Lenda_Texto251:
+	.string "O Trovão aceitou andar ao seu lado.\n"
+	.string "Quando ele ri, melhor recolher a roupa\l"
+	.string "do varal.$"
+
+BR_Lenda_Texto252:
+	.string "O Trovão aceitou andar ao seu lado.\n"
+	.string "Quando ele ri, melhor recolher a roupa\l"
+	.string "do varal.$"
+
+BR_Lenda_Texto253:
+	.string "Tum. A nuvem se vira para o outro lado.\n"
+	.string "Esse nome não é o dele.$"

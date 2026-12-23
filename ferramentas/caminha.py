@@ -5,7 +5,7 @@ G=(sys.argv[1] if len(sys.argv)>1 else os.environ.get('JOGO','/home/user/pokemon
 D={'':set()}
 # já olham para a esquerda na arte de frente = não espelhar; os daqui olham para a direita
 DIREITA=set(os.environ.get('DIREITA','').split()) or set(''.split())
-FLUTUA=set('PASTELVENTO FRANCALEIA COADORZAO GRALPINHA GRALHUCA PICHOMBO BOTINHO BOTOLABIA BOITACHA BONDIM EQUADIM MANDALOURO JANGADIM IARAPEMA SACIROL AEROARA GRALHUCA_MEGA BOITACHA_MEGA BOTOLABIA_MEGA'.split())
+FLUTUA=set('BOLETREVAS PIPACEROL PIRARUBI FORROBLETA CORDELIRIO PASTELVENTO FRANCALEIA COADORZAO GRALPINHA GRALHUCA PICHOMBO BOTINHO BOTOLABIA BOITACHA BONDIM EQUADIM MANDALOURO JANGADIM IARAPEMA SACIROL AEROARA GRALHUCA_MEGA BOITACHA_MEGA BOTOLABIA_MEGA'.split())
 def pal(p): return np.array([list(map(int,l.split())) for l in open(p).read().split('\n')[3:19]],float)
 def pasta(s):
     for d in (s.lower().replace('_','/'),s.lower()):
@@ -73,7 +73,7 @@ def faz(s):
     I=Image.fromarray(im,'P'); I.putpalette([int(v) for v in n.ravel()]); I.save(d+'overworld.png',bits=4); jasc(d+'overworld_normal.pal',n); jasc(d+'overworld_shiny.pal',z); return I
 if __name__=='__main__':
     sp=[]
-    for f in ('','2','3','4','5'): sp+=re.findall(r'\[SPECIES_(\w+)\] *=',open(G+f'src/data/pokemon/species_info/brasil{f}.h').read())
+    for f in ('','2','3','4','5','6','7'): sp+=re.findall(r'\[SPECIES_(\w+)\] *=',open(G+f'src/data/pokemon/species_info/brasil{f}.h').read())
     from multiprocessing import Pool
     with Pool(4) as p: ims=p.map(faz,sp)
     if os.environ.get('PREVIA'):
@@ -90,7 +90,7 @@ if __name__=='__main__':
     rel=lambda s:pasta(s)[len(G):]
     add('src/data/graphics/pokemon_brasil2.h',None,''.join(f'const u32 gObjectEventPic_Br{nm(s)}[] = INCGFX_COMP("{rel(s)}overworld.png", ".4bpp", "-mwidth 4 -mheight 4");\nconst u16 gOverworldPalette_{nm(s)}[] = INCGFX_U16("{rel(s)}overworld_normal.pal", ".gbapal");\nconst u16 gShinyOverworldPalette_{nm(s)}[] = INCGFX_U16("{rel(s)}overworld_shiny.pal", ".gbapal");\n' for s in sp))
     add('src/data/object_events/object_event_pic_tables_followers.h','static const struct SpriteFrameImage sPicTable_Bulbasaur[]',''.join(f'static const struct SpriteFrameImage sPicTable_{nm(s)}[] = {{\n    overworld_ascending_frames(gObjectEventPic_Br{nm(s)}, 4, 4),\n}};\n' for s in sp))
-    for f in ('','2','3','4','5'):
+    for f in ('','2','3','4','5','6','7'):
         p=G+f'src/data/pokemon/species_info/brasil{f}.h'; t=open(p).read()
         def r(m):
             s=m[1]; c=re.sub(r'    OVERWORLD\([^\n]*\n','',m[0])

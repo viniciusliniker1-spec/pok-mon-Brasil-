@@ -68,9 +68,89 @@ Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 | SE | Guaiazul | Água/Terra | Guaiamum | Caranguejo azul do mangue de Aracaju. Guarda a toca e só sai para batucar com as pinças. |
 | MS | Tuiuvento | Água/Voador | Tuiuiú | Ave símbolo do Pantanal. Abre as asas na vazante e o vento leva a chuva para onde falta. |
 | lenda | Lobisério | Sombrio/Fogo | Lobisomem | Sétimo filho de sete irmãos. Na lua cheia, corre sete cemitérios antes de o galo cantar. |
+| BR | Caramelim | Normal | Vira-Lata | Mora na rua, mas tem nome em cada esquina. Ganhou o colar de linguiça e jura que não roubou. |
+| BR | Caramelord | Normal/Lutador | Rei da Rua | Patrimônio nacional. Sua coroa é de tampinhas e o reino vai da padaria até o ponto de ônibus. |
+| RJ | Gatonet | Elétrico/Sombrio | Gato de Luz | Puxa energia do poste do vizinho e finge que não viu. O relógio em suas costas anda para trás. |
+| BR | Boletrevas | Fantasma/Voador | Cobrança | Sempre aparece no dia do pagamento. Quem o ignora acaba vendo outro igual, só que com juros. |
+| SP | Orelhudo | Elétrico/Psíquico | Orelhão | Fazia fila na praça. Hoje quase ninguém liga, mas ele ainda atende todo mundo com saudade. |
+| SP | Fuscaravelho | Inseto/Aço | Besouro | Pega no tranco, mas nunca larga ninguém na estrada. Quem o avista ganha um soquinho no braço. |
+| PB | Mandacabra | Planta/Terra | Bode Cacto | Atravessa a seca de cabeça erguida. Quando os chifres florescem, o sertanejo sabe: vem chuva. |
+| PE | Calangaço | Terra/Sombrio | Cangaceiro | Anda de costas para confundir quem o segue. Seu chapéu tem uma estrela para cada fuga. |
+| PE | Sanfolagarta | Inseto | Sanfoninha | Quando estica o corpo, sai um lá menor. Só dorme se alguém bater palma no compasso. |
+| PE | Forrobleta | Inseto/Fada | Forró | Nasceu numa festa de São João. Quando abre as asas, até quem tem pé duro arrasta a sandália. |
+| PB | Fogueirim | Fogo/Planta | Fogueira | Só apaga quando o último convidado vai embora. Divide o milho com quem contar uma boa história. |
+| RJ | Pipacerol | Voador/Aço | Pipa | Dona do céu nas férias de julho. A linha brilhante corta as outras, então nunca chegue perto. |
+| AM | Pirarubi | Água/Dragão | Pirarucu | Foi um guerreiro vaidoso, conta a lenda. As escamas viraram rubis no fundo do Solimões. |
+| AM | Vitorégia | Planta/Água | Flor da Lua | Quis tocar a Lua e virou estrela das águas. Sua flor nasce branca e amanhece cor-de-rosa. |
+| AM | Guaranolho | Planta/Psíquico | Guaraná | Nunca pisca e nunca dorme. Um golinho do suco dele e você passa a noite inteira arrumando a casa. |
+| PA | Tacacão | Água/Fogo | Cuia Quente | Mora na cuia de tacacá. No fim da tarde em Belém, faz fila atrás dele, mesmo com calor. |
+| PA | Marajoar | Terra/Normal | Marajoara | Moldado no barro da ilha do Marajó. Os desenhos em seu couro contam histórias de mil anos. |
+| lenda | Buiúna | Água/Sombrio | Cobra Grande | De longe parece um barco de luzes acesas. Os ribeirinhos não chegam perto para conferir. |
+| RS | Queroquente | Fogo/Voador | Quero-Quero | Guarda do campo no pampa. Grita antes, ataca depois e nunca pede desculpa por nenhum dos dois. |
+| lenda | Cucabra | Venenoso/Sombrio | Cuca | Dorme uma vez a cada sete anos. Quando acorda, sai atrás de quem ainda está sem dormir. |
+| RS | Vinhedor | Planta/Aço | Barril | Envelhece na serra gaúcha e fica melhor a cada ano. Na vindima, dança em cima da própria uva. |
+| lenda | Mulacefa | Fogo/Fantasma | Sem Cabeça | Galopa de quinta para sexta e relincha sem ter boca. Só sossega se tirarem seu freio de ferro. |
+| MG | Corpisseco | Fantasma/Planta | Alma Penada | Foi tão ruim em vida que nem a terra o quis. Virou árvore seca e assombra quem corta caminho. |
+| lenda | Caiporco | Normal/Planta | Caipora | Montaria e guarda da Caipora. Caçador que não deixa fumo no toco se perde e anda em círculos. |
+| PA | Matintuba | Sombrio/Voador | Mau Agouro | Assobia no telhado até alguém prometer café e fumo. De manhã, vem cobrar com cara de vizinha. |
+| AM | Uirapuro | Fada/Voador | Uirapuru | Canta só alguns dias por ano. Nessa hora, a floresta inteira se cala para escutar. |
+| PE | Frevolim | Lutador/Fada | Frevo | Não para quieto do sábado ao fim da quarta-feira. Sua sombrinha gira tanto que já levantou voo. |
+| ancestral | Guaraçol | Fogo/Aço | Pai do Sol | No primeiro dia, abriu a juba e fez a manhã. Dizem que o Sol é só a lembrança desse rugido. |
+| ancestral | Jaciluna | Fada/Psíquico | Mãe da Lua | Seus chifres são a Lua crescente. Quando ela caminha, os rios lembram para que lado correr. |
+| ancestral | Tupanã | Elétrico/Pedra | Trovão | Bateu no tambor de pedra e nasceu o primeiro trovão. A chuva é o eco da sua voz na serra. |
+| DF | Candangolem | Pedra/Terra | Concreto | Erguido em mil dias no meio do Cerrado. Tem curvas de palácio e pó vermelho nas juntas. |
+| GO | Pequizouro | Planta | Pequi | O cheiro anuncia a chegada de longe. É para roer com cuidado: quem morde encontra os espinhos. |
+| MT | Sucuriaço | Aço/Água | Sucuri | Dorme no fundo do rio Araguaia. O aço de suas placas veio das pontes que ela abraçou demais. |
+| BA | Carrancudo | Planta/Sombrio | Carranca | Ia na proa dos barcos do São Francisco. A careta é tão feia que espanta até azar. |
+| BA | Trioeltro | Elétrico/Aço | Carnaval | Anda a três quilômetros por hora com um milhão de pessoas atrás. Só para na Quarta de Cinzas. |
+| PE | Cordelírio | Psíquico/Voador | Cordel | Cada pena é um folheto rimado. Quando bate as asas, um causo do Nordeste cai do barbante. |
+| AP | Pororocaço | Água/Terra | Pororoca | Nasce do encontro do rio com o mar. Vem rugindo mata adentro, e os surfistas vão atrás. |
+
+## Onde achar os 37 mais novos
+Tabela gerada de `wild_encounters.json`.
+
+| Pokémon | Lugar |
+|---|---|
+| Caramelim | Rota 101 (mato/chão), Rota 103 (mato/chão), Rota 110 (mato/chão) |
+| Caramelord | Rota 121 (mato/chão), Rota 123 (mato/chão) |
+| Gatonet | Rota 118 (mato/chão), Faísca Velha (mato/chão) |
+| Boletrevas | Monte Das Almas (mato/chão) |
+| Orelhudo | Rota 110 (mato/chão), Faísca Velha (mato/chão) |
+| Fuscaravelho | Rota 117 (mato/chão), Trilha De Pedras (mato/chão) |
+| Mandacabra | Rota 111 (mato/chão), Torre Miragem (mato/chão) |
+| Calangaço | Rota 111 (mato/chão), Túnel Da Areia (mato/chão) |
+| Sanfolagarta | Rota 102 (mato/chão), Rota 104 (mato/chão), Rota 116 (mato/chão) |
+| Forrobleta | Rota 113 (mato/chão), Rota 115 (mato/chão) |
+| Fogueirim | Rota 113 (mato/chão), Trilha Do Fogo (mato/chão), Base Da Coivara (mato/chão) |
+| Pipacerol | Rota 114 (mato/chão), Rota 118 (mato/chão) |
+| Pirarubi | Rota 119 (pesca), Rota 120 (pesca), Rota 123 (pesca) |
+| Vitorégia | Rota 114 (pesca), Rota 117 (pesca), Rota 120 (pesca), Ouro Velho (pesca) |
+| Guaranolho | Rota 119 (mato/chão), Rota 120 (mato/chão) |
+| Tacacão | Rota 118 (pesca), Rota 109 (pesca), Baía Bela (pesca), Porto Maré (pesca) |
+| Marajoar | Rota 120 (mato/chão), Zona Safári (mato/chão) |
+| Buiúna | trama da Cobra Grande, Rota 119 |
+| Queroquente | Rota 114 (mato/chão), Rota 115 (mato/chão) |
+| Cucabra | trama da Cuca, Túnel Esperança |
+| Vinhedor | Zona Safári (mato/chão), Rota 115 (mato/chão) |
+| Mulacefa | trama da Mula sem Cabeça, Rota 112 |
+| Corpisseco | Monte Das Almas (mato/chão) |
+| Caiporco | Rota 119 (mato/chão), Zona Safári (mato/chão) |
+| Matintuba | Rota 121 (mato/chão), Monte Das Almas (mato/chão) |
+| Uirapuro | Zona Safári (mato/chão) |
+| Frevolim | Rota 116 (mato/chão) |
+| Guaraçol | trama dos ancestrais, Rota 111 |
+| Jaciluna | trama dos ancestrais, Monte Das Almas |
+| Tupanã | trama dos ancestrais, Trilha De Pedras |
+| Candangolem | Estr. Da Vitória (mato/chão), Cach. Meteoros (mato/chão) |
+| Pequizouro | Rota 112 (mato/chão), Rota 117 (mato/chão), Trilha De Pedras (mato/chão) |
+| Sucuriaço | Rota 119 (pesca), Rota 120 (pesca), Cach. Meteoros (pesca) |
+| Carrancudo | Rota 118 (mato/chão), Rota 123 (mato/chão) |
+| Trioeltro | Estr. Da Vitória (mato/chão), Faísca Velha (mato/chão) |
+| Cordelírio | Rota 116 (mato/chão), Torre Miragem (mato/chão) |
+| Pororocaço | Rota 121 (pesca), Rota 122 (água), Rota 122 (pesca), Rota 129 (água), Rota 130 (água), Planalto (água) |
 
 ## Mega Evoluções
-São 30 no jogo: 19 oficiais e estas 11 nossas.
+São 36 no jogo: 19 oficiais e estas 17 nossas.
 
 | Pokémon | Pedra |
 |---|---|
@@ -85,8 +165,14 @@ São 30 no jogo: 19 oficiais e estas 11 nossas.
 | Mega Redengo | Redenguita |
 | Mega Sousauro | Sousaurita |
 | Mega Manguebit | Manguebita |
+| Mega Caramelord | Caramelita |
+| Mega Trioeltro | Trioeltrita |
+| Mega Mulacefa | Mulacefita |
+| Mega Cucabra | Cucabrita |
+| Mega Buiúna | Buiunita |
+| Mega Candangolem | Candanguita |
 
-Os Pokémon oficiais mantêm os nomes deles. Os 63 nossos e as 11 megas têm grito próprio, sintetizado do zero por `ferramentas/gritos.py`, e golpes que combinam com o desenho.
+Os Pokémon oficiais mantêm os nomes deles. Os 100 nossos e as 17 megas têm grito próprio, sintetizado do zero por `ferramentas/gritos.py`, e golpes que combinam com o desenho.
 
 ## Desafio do coordenador
 Antes de lutar com o líder, é preciso passar na tarefa do coordenador, que fica na entrada do Ginásio. Quem já venceu o líder não precisa fazer.

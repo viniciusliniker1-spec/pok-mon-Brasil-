@@ -1,8 +1,8 @@
-# lendas.py: seis tramas de lendas brasileiras, com pistas, enigmas do folclore e encontros (estado em VAR_BR_LENDA_1..6)
+# lendas.py: doze tramas de lendas brasileiras, com pistas, enigmas do folclore e encontros (estado em VAR_BR_LENDA_1..12)
 import json,re,sys,collections
 import desafios as d
 from desafios import L,e,diz,pergunta,sim,fim,som,G,S,X,obj
-d.PRE='BR_Lenda'; V=[None]+[f'VAR_BR_LENDA_{i}' for i in range(1,7)]; O=collections.defaultdict(list); TR=collections.defaultdict(list)
+d.PRE='BR_Lenda'; V=[None]+[f'VAR_BR_LENDA_{i}' for i in range(1,13)]; O=collections.defaultdict(list); TR=collections.defaultdict(list)
 GX='OBJ_EVENT_GFX_'
 def bloco(m): 
     J=json.load(open(G+f'data/maps/{m}/map.json')); LY=next(l for l in json.load(open(G+'data/layouts/layouts.json'))['layouts'] if l.get('id')==J['layout'])
@@ -54,7 +54,7 @@ sub('Sinha2'); diz("Peneira boa! Agora farta a garrafa da Dona Zica, em Ouro Vel
 sub('Sinha3'); diz("Já tem tudo! O redemoinho dele tá rodano na Rota 101. / Joga a peneira em riba e não pisca!"); fim()
 sub('Sinha4'); diz("Meus óculos! Tavam na minha cabeça o tempo todo… Mas o resto foi ele, viu?"); premio('ITEM_LUCKY_EGG','Sinha'); fecha(); anda(1,5)
 diz("Arteiro também é gente boa. Sem o Sacirol, quem é que ia lembrar a gente de rir? / Agora eu vô lhe contar onde tem mais lenda precisano docê."); e('goto BR_Lenda_Sinha5')
-sub('Sinha5'); se(6,'ge',2,'BR_Lenda_SinhaFim')
+sub('Sinha5'); se(6,'ge',4,'BR_Lenda_SinhaFim'); se(6,'eq',3,'BR_Lenda_SinhaTres'); se(6,'eq',2,'BR_Lenda_SinhaMedo')
 for q,n,l in ((2,4,'SDica2'),(3,4,'SDica3'),(4,4,'SDica4'),(5,4,'SDica5')): se(q,'lt',n,'BR_Lenda_'+l)
 anda(6,1); diz("Fio do céu… O Caderno tá cheinho! O Arteiro, a Cobra de Fogo, o Sétimo Filho, o Guardião e a Mãe do Rio! / Hoje de noite as lendas tão se juntano na Rota 101. É o Conselho! / Vai lá, que é ocê que elas tão esperano."); fim()
 for k,t in ((2,"Em Cinzal tem brigadista pedino socorro. O cerrado tá queimano e tem cobra de fogo no meio!"),(3,"Em Brejo Verde tem mãe chorano: o sétimo filho some toda lua cheia. Vá ver, fio."),(4,"Lá no Seringal tão ouvino grito na mata e árvore caino. Procure o Seu Raimundo."),(5,"Em Baía Bela tem pescador que largou tudo pra ficar olhano o mar. Isso é canto da Iara!")): sub(f'SDica{k}'); diz(t); fim()
@@ -137,6 +137,55 @@ luta('SACIROL',55,'Con','ITEM_SITRUS_BERRY',boost='1, 1, 1, 1, 1'); e('goto_if_n
 for q in 'ABCD': e(f'removeobject LOCALID_BR_LENDA_CON{q}')
 e(*[f'setflag FLAG_TEMP_1{q}' for q in 'BCDE'],'fadescreen FADE_FROM_BLACK'); diz("A clareira está vazia. No chão ficaram uma pegada virada, um tufo de pelo, uma brasa e… o seu boné, de novo."); fim(); sub('ConNao'); diz("Vozes: Estaremos aqui até o galo cantar."); fim()
 
+
+# ===== depois do Conselho: três causos de medo e os três mais antigos =====
+# estados: 0 nada, 1 pediram ajuda, 2 a lenda aparece, 3 venceu, 4 pegou, 5 venceu e já contou, 6 pegou e já contou
+def lendaria(q,m,sp,lv,x,y,sc,fl,chega,prova,venceu,pegou,volta,item='ITEM_SITRUS_BERRY',chao=(0,),boost='1, 1, 0, 1'):
+    bicho(m,sp,x,y,sc,fl,(q,'eq',(2,3,5)),chao=chao); inicio(sc); se(q,'ge',3,f'BR_Lenda_{sc}De'); diz(chega)
+    if prova: t,o,k,errou=prova; pergunta(t,o); e(f'goto_if_ne VAR_RESULT, {k}, BR_Lenda_{sc}Errou'); som('SE_SUCCESS')
+    e(f'goto BR_Lenda_{sc}Luta'); sub(sc+'De'); sim(volta,f'BR_Lenda_{sc}Sai'); sub(sc+'Luta'); luta(sp,lv,sc,item,False,boost)
+    e(f'goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BR_Lenda_{sc}Pegou',f'goto_if_eq VAR_RESULT, B_OUTCOME_WON, BR_Lenda_{sc}Venceu',f'goto BR_Lenda_{sc}Sai')
+    sub(sc+'Venceu'); se(q,'ge',3,f'BR_Lenda_{sc}Sai'); anda(q,3); diz(venceu); fim()
+    sub(sc+'Pegou'); some(fl); se(q,'eq',5,f'BR_Lenda_{sc}Pegou2'); anda(q,4); diz(pegou); fim(); sub(sc+'Pegou2'); anda(q,6); diz(pegou); fim()
+    if prova: sub(sc+'Errou'); som('SE_FAILURE'); diz(errou)
+    else: sub(sc+'Errou')
+    fim(); sub(sc+'Sai'); fim()
+def entrega(q,sc,fala,item,depois):   # quem pediu ajuda ouve o fim da história
+    sub(sc+'3'); diz(fala); premio(item,sc); fecha(); se(q,'eq',4,f'BR_Lenda_{sc}4b'); anda(q,5); diz(depois); fim(); sub(sc+'4b'); anda(q,6); diz(depois); fim()
+def pede(q,sc,m,g,x,y,abre,quer,nao,vai,lembra,fala,item,depois,**k):
+    npc(m,g,x,y,sc,**k); inicio(sc); se(q,'ge',5,f'BR_Lenda_{sc}5'); se(q,'ge',3,f'BR_Lenda_{sc}3'); se(q,'ge',1,f'BR_Lenda_{sc}1'); diz(abre); sim(quer,f'BR_Lenda_{sc}Nao'); anda(q,1); diz(vai); fim(); sub(sc+'Nao'); diz(nao); fim(); sub(sc+'1'); diz(lembra); fim(); entrega(q,sc,fala,item,depois); sub(sc+'5'); diz(depois); fim()
+def sabe(q,sc,m,g,x,y,papo,enigma,certo,errou,**k):
+    npc(m,g,x,y,sc,**k); t,o,c=enigma; inicio(sc); se(q,'eq',1,f'BR_Lenda_{sc}1'); diz(papo); fim(); sub(sc+'1'); pergunta(t,o); e(f'goto_if_ne VAR_RESULT, {c}, BR_Lenda_{sc}Nao'); som('SE_SUCCESS'); anda(q,2); diz(certo); fim(); sub(sc+'Nao'); som('SE_FAILURE'); diz(errou); fim()
+
+# ===== 7. A Mula sem Cabeça (mineiro) =====
+pede(7,'Tiao','LavaridgeTown','OLD_MAN',9,9,"Uai, sô, cê ouviu? Toda quinta de noite passa um galope aqui na rua, com fogo e relincho. / E o trem não tem cabeça! É a Mulacefa, sô!","Cê tem coragem de ajudar a coitada?","Tá certo. Dorme de janela fechada, viu?","Ela sofre por causa do freio de ferro. Quem tirar o freio, apaga a dor dela. / O Chico Ferreiro, na Rota 112, sabe como chegar perto sem levar coice!","O Chico Ferreiro tá na Rota 112. Ele que entende de ferro, uai!","Cê tirou o freio da Mulacefa? Nó, que coragem! / Na quinta passada não teve galope. Teve só uma moça cantarolando na estrada, de longe.",'ITEM_SPELL_TAG',"Agora eu durmo que é uma beleza, sô. Mas ainda deixo um balde d'água na porta, por via das dúvida.")
+sabe(7,'Chico','Route112','BLACK_BELT',20,30,"Eu faço ferradura, uai. Só não faço freio. Freio prende demais.",("Quer chegar perto da Mulacefa? Então responde: o que é que a gente esconde pra ela não atacar?",("O dinheiro e o chapéu","As unhas e os dentes","O pão de queijo"),1),"Isso! Tudo que brilha: unha, dente e olho. Deita de bruço e deixa ela passar. / Ela anda aqui pertinho, na Rota 112. Vai com Deus, sô!","Nó! Assim ela te acerta no primeiro galope. Pensa: o que é que brilha no escuro?")
+lendaria(7,'Route112','MULACEFA',48,26,34,'Mula','FLAG_TEMP_1B',"Um galope sacode o chão. No lugar da cabeça, um fogaréu! / Você se deita, esconde as unhas e fecha a boca. A Mulacefa para bem ao seu lado… e o freio de ferro brilha.",None,"Você puxa o freio de ferro e o fogo vira um sopro morno. / Por um segundo, alguém diz “obrigada”. Conte isso ao Seu Tião!","Sem o freio, a Mulacefa encosta o fogo na sua mão. Ele não queima. / Conte isso ao Seu Tião!","A Mulacefa espera na estrada, sem freio. Quer correr com ela?",'ITEM_CHARCOAL')
+
+# ===== 8. A Cuca vem pegar (paulistano) =====
+pede(8,'Cida','MauvilleCity','WOMAN_2',24,11,"Meu, olha a minha olheira! Faz sete noites que nenhuma criança dorme aqui em Nova Faísca. / Alguém sumiu com a cantiga de ninar. Ninguém lembra mais como é, tá ligado?","Cê ajuda a gente a achar a cantiga?","Suave. Vou passar mais um café, então.","Valeu, mano! Tem um seresteiro na Rota 117, o Seu Nestor. Se alguém lembra de música velha, é ele!","O Seu Nestor fica na Rota 117, com o violão dele. Vai lá, meu!","Shhh! Fala baixo! Eles dormiram! Dormiram, meu! / A cantiga voltou inteirinha. E sabe quem ficou cantando na janela até o fim? Uma velha de cabelo loiro…",'ITEM_BLACK_SLUDGE',"A Cuca só dorme uma noite a cada sete anos, sabia? Vai ver, ela só queria que alguém cantasse pra ela.")
+sabe(8,'Nestor','Route117','GENTLEMAN',30,9,"Ô noite, ô lua… Meu, hoje ninguém mais faz serenata. É tudo caixinha de som!",("Cantiga de ninar? Eu lembro só do começo: “Nana, neném, que a Cuca vem…” O que é que vem depois, mesmo?",("Jantar","Dançar","Pegar"),2),"“…pegar!” É isso! Meu, me arrepiei todo! / Quem roubou a cantiga foi a própria Cucabra. A toca dela é no Túnel Esperança. Canta pra ela e fica esperto!","Hmm, não rimou. Pensa bem, mano: o que é que a Cuca faz com quem não dorme?")
+lendaria(8,'RusturfTunnel','CUCABRA',50,16,8,'Cuca','FLAG_TEMP_1B',"O caldeirão borbulha no escuro. Dentro dele gira uma cantiga, presa numa bolha verde. / Cucabra: Quem é que ainda está acordado?",("Cucabra: Se sabe cantar, cante. Se não sabe, durma! O que você faz?",("Canta “Nana, neném”","Sai correndo","Prova a sopa"),0,"Seus olhos pesam… Quando você acorda, está de babador. A Cucabra ri baixinho."),"A bolha estoura e a cantiga voa para Nova Faísca! / Cucabra boceja. Faz sete anos que ela não fazia isso. Conte à Dona Cida!","Cucabra solta a cantiga, deita no fundo da bola e ronca. / Conte à Dona Cida!","Cucabra: Veio cantar de novo? Então cante lutando!",'ITEM_BLACK_SLUDGE',chao=(8,0))
+
+# ===== 9. A Cobra Grande (amazonense) =====
+pede(9,'Socorro','FortreeCity','EXPERT_F',22,8,"Maninho, três barcos sumiram no igarapé este mês. Quem voltou jura que viu um navio todo aceso, sem ninguém dentro. / Navio nada! É a Buiúna, a Cobra Grande!","Tu tem coragem de ir atrás dela?","Tá bom, mano. Mas de noite, na água, não te mete!","Égua, tu é valente! O Mestre Josué, na Rota 119, conhece cada curva desse rio. Fala com ele primeiro!","O Mestre Josué fica na beira do rio, na Rota 119.","Os três barcos voltaram, maninho! Cheios de peixe, e com as luzes acesas! / Ela não engolia ninguém. Ela tava era tirando os barcos do caminho da represa de El Progresso, que ia estourar!",'ITEM_LEFTOVERS',"Quando vejo luz grande no rio, eu aceno. E não é que ela pisca de volta?")
+sabe(9,'Josue','Route119','SAILOR',16,30,"O rio é uma rua, mano. Só que a rua se mexe.",("Tu procura a Buiúna? Então me diz: a luz vem vindo no rio, de noite. Como tu sabe que não é barco?",("Não tem barulho de motor","A luz é cor-de-rosa","Toca brega bem alto"),0),"Isso, maninho! Barco faz zoada. A Buiúna só faz banzeiro, e no silêncio. / Ela tá encostada na beira, aqui mesmo na Rota 119. Vai devagar!","Se fosse isso, era a festa da minha prima! Escuta o rio e pensa de novo.")
+lendaria(9,'Route119','BUIUNA',52,18,36,'Buiuna','FLAG_TEMP_1B',"Duas lanternas amarelas se acendem na margem. Não há motor. Não há vento. Só o banzeiro batendo nos seus pés. / As lanternas piscam. São olhos.",None,"A Buiúna baixa a cabeça e afunda sem fazer barulho. Atrás dela, três barcos soltos descem o rio. / Conte isso à Dona Socorro!","As lanternas se apagam, uma por uma, e o rio volta a correr. Três barcos soltos aparecem na curva. / Conte isso à Dona Socorro!","As lanternas ainda estão acesas na margem. Quer encarar a Buiúna de novo?",'ITEM_MYSTIC_WATER',chao=(0,2,3))
+
+# ===== 10 a 12. Os três mais antigos =====
+sub('SinhaMedo')
+for q,l in ((7,'SDica7'),(8,'SDica8'),(9,'SDica9')): se(q,'lt',5,'BR_Lenda_'+l)
+for q in (10,11,12): anda(q,2)
+anda(6,3); diz("Nossa Senhora, fio! A Sem Cabeça, a Cuca e a Cobra Grande! Isso era tudo medo, e ocê foi lá e escutou. / Agora óia o Caderno: apareceu página nova sozinha! São os nome dos três mais antigo."); e('goto BR_Lenda_SinhaTres')
+for k,t in ((7,"Inda farta três causo de medo no Caderno. Em Águas Quentes tem um fogo que galopa toda quinta. Procure o Seu Tião!"),(8,"Em Nova Faísca as criança num dorme mais. Procure a Dona Cida, que isso tem dedo da Cuca!"),(9,"Lá no Seringal tem barco sumino no rio. A Dona Socorro sabe do que se trata!")): sub(f'SDica{k}'); diz(t); fim()
+sub('SinhaTres'); se(10,'lt',3,'BR_Lenda_SinhaTresNao'); se(11,'lt',3,'BR_Lenda_SinhaTresNao'); se(12,'lt',3,'BR_Lenda_SinhaTresNao')
+diz("O Sol, a Lua e o Trovão! Ocê chamou os três pelo nome, e eles acordaro sorrino! / Fio… eu tenho oitenta e nove ano. Achei que ia levar essas história comigo. / Agora elas vão com ocê. Toma, é a coisa mais preciosa que eu guardei."); premio('ITEM_ABILITY_PATCH','SinhaTres'); fecha(); anda(6,4); e('goto BR_Lenda_SinhaFim')
+sub('SinhaTresNao'); diz("O Sol, no nome antigo, é Guaraci. Ele drome na areia quente da Rota 111. / A Lua é Jaci. Ela drome no Monte das Almas, onde a noite é mais comprida. / E o Trovão é Tupã. Esse drome na Trilha de Pedras, em riba da pedra. / Chama cada um pelo nome certo, fio. Nome errado eles num escuta!"); fim()
+NOME=("Guaraci","Jaci","Tupã")
+lendaria(10,'Route111','GUARACOL',65,20,66,'Sol','FLAG_TEMP_1B',"A areia aqui está morna mesmo na sombra. Uma juba dourada sobe e desce, devagar, como quem respira a manhã.",("Ele espera ouvir um nome. Como você chama aquele que acende o dia?",NOME,0,"A juba nem se mexe. Esse nome não é o dele."),"Guaraçol ruge e, por um instante, não há nenhuma sombra no mundo. / Ele se deita de novo, agora de olhos abertos.","O Sol aceitou andar ao seu lado. Está um dia lindo.","Guaraçol olha para você como quem olha o horizonte. Quer enfrentar o Sol de novo?",'ITEM_CHARCOAL',chao=(0,6,0x21),boost='1, 1, 1, 1, 1')
+lendaria(11,'MtPyre_Exterior','JACILUNA',65,20,30,'Lua','FLAG_TEMP_1B',"Um luar que não vem do céu cobre as pedras. Uma corça azul dorme em pé, e os chifres dela são a própria Lua.",("Ela espera ouvir um nome. Como você chama aquela que conta as noites?",NOME,1,"O luar tremula, triste. Esse nome não é o dela."),"Jaciluna encosta os chifres no chão e, lá longe, a maré sobe. / Ela fica ali, acordada, contando as noites.","A Lua aceitou andar ao seu lado. Nunca mais vai ficar escuro demais.","Jaciluna conta: uma noite, duas noites… Quer enfrentar a Lua de novo?",'ITEM_MOON_STONE',chao=(0,8),boost='1, 1, 1, 1, 1')
+lendaria(12,'JaggedPass','TUPANA',65,18,20,'Trovao','FLAG_TEMP_1B',"Uma nuvem dorme encostada na pedra. A cada ronco dela, o chão responde: tum… tum… tum…",("Ele espera ouvir um nome. Como você chama aquele que fala com o trovão?",NOME,2,"Tum. A nuvem se vira para o outro lado. Esse nome não é o dele."),"Tupanã bate uma vez no tambor do peito. Em toda Pindorama, chove ao mesmo tempo. / Depois ele se senta e fica ouvindo o eco.","O Trovão aceitou andar ao seu lado. Quando ele ri, melhor recolher a roupa do varal.","Tupanã batuca no peito, chamando. Quer enfrentar o Trovão de novo?",'ITEM_MAGNET',chao=(0,12),boost='1, 1, 1, 1, 1')
+
 # ---------------------------------------------------------------- aplica
 for m in set(O)|set(TR):
     p=G+f'data/maps/{m}/map.json'; J=json.load(open(p)); J['object_events']=[o for o in J['object_events'] if 'BR_Lenda' not in o['script']]+O[m]; assert len(J['object_events'])<=64,m
@@ -146,7 +195,7 @@ for m,v in TR.items():
     L(f'BR_Lenda_Transicao_{m}'); k=0
     for fl,c in v:
         e(f'setflag {fl}')
-        if c: k+=1; q,op,n=c; assert op=='eq'; e(f'call_if_eq {V[q]}, {n}, BR_Lenda_Mostra_{fl[10:]}')
+        if c: k+=1; q,op,n=c; assert op=='eq'; e(*[f'call_if_eq {V[q]}, {z}, BR_Lenda_Mostra_{fl[10:]}' for z in (n if isinstance(n,tuple) else (n,))])
     e('return')
     p=G+f'data/maps/{m}/scripts.inc'; t=open(p).read()
     if 'BR_Lenda_Transicao' in t: continue
@@ -159,4 +208,5 @@ f=G+'data/event_scripts.s'; t=open(f).read()
 if 'brasil_lendas' not in t: a='\t.include "data/scripts/brasil_lendarios.inc"\n'; open(f,'w').write(t.replace(a,a+'\t.include "data/scripts/brasil_lendas.inc"\n'))
 f=G+'include/constants/vars.h'; t=open(f).read()
 for i in range(1,7): t=re.sub(rf'#define VAR_UNUSED_0x40F{7+i:X}\b.*',f'#define VAR_BR_LENDA_{i}                                  0x40F{7+i:X} // trama de lenda (lendas.py)',t)
+for i,h in zip(range(7,13),('40FE','40FF','40F7','40E5','40DC','40DB')): t=re.sub(rf'#define VAR_UNUSED_0x{h}\b.*',f'#define VAR_BR_LENDA_{i:<2}                                 0x{h} // trama de lenda (lendas.py)',t)
 open(f,'w').write(t); print(len(S),'linhas',len(X),'textos',{m:len(v) for m,v in O.items()})

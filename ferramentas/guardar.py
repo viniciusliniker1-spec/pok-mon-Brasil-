@@ -26,7 +26,7 @@ import numpy as np,io
 from PIL import Image
 px={}
 for f in ui:
-    if not f.endswith('.png') or not f.startswith(('graphics/fonts','graphics/party_menu','graphics/pokedex','graphics/pokenav','graphics/summary','graphics/title','graphics/trainer_card','graphics/naming_screen')): continue
+    if not f.endswith('.png') or not f.startswith(('graphics/fonts','graphics/party_menu','graphics/pokedex','graphics/pokenav','graphics/summary','graphics/title','graphics/trainer_card','graphics/naming_screen','graphics/shop')): continue
     a=Image.open(io.BytesIO(g('show',f'{BASE}:{f}').stdout)); b=Image.open(f'{J}/{f}'); A,B_=np.array(a),np.array(b)
     if a.mode!=b.mode or a.getpalette()!=b.getpalette(): print('paleta/modo diferente',f,a.mode,b.mode,a.size,b.size)
     if A.shape!=B_.shape: print('tamanho diferente',f,A.shape,B_.shape); h=np.zeros_like(B_); m=tuple(slice(0,min(p,q)) for p,q in zip(A.shape,B_.shape)); h[m]=A[m]; A=h

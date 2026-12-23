@@ -43,5 +43,9 @@ Com duas Insígnias, a **Vó Sinhá**, em Arraial do Meio, abre o Caderno e vai 
 | 4. O Guardião da Mata | Seringal | Rastros de pés virados levam à motosserra de El Progresso | Mapingor, Rota 120 | Semente Milagrosa |
 | 5. O Canto da Mãe do Rio | Baía Bela | Um pescador enfeitiçado e um pente de ouro roubado, que foi parar na feira de Porto Maré | Iarapema (conversa) | Água Mística |
 | 6. O Conselho das Lendas | Rota 101 | Todas se reúnem para a última prova e falam dos três mais antigos: o Sol, a Lua e o Trovão | Sacirol | Bola Mestra |
+| 7. A Mula sem Cabeça | Águas Quentes | Toda quinta passa um galope em chamas; o Chico Ferreiro (Rota 112) ensina a chegar perto e tirar o freio de ferro | Mulacefa, Rota 112 | Amuleto Fantasma |
+| 8. A Cuca vem pegar | Nova Faísca | A cantiga de ninar sumiu e ninguém dorme; o seresteiro Nestor (Rota 117) lembra só do começo | Cucabra, Túnel Esperança | Lodo Preto |
+| 9. A Cobra Grande | Seringal | Barcos somem no rio; Mestre Josué (Rota 119) sabe diferenciar barco de Buiúna | Buiúna, Rota 119 | Quentinha |
+| 10 a 12. Os três mais antigos | Arraial do Meio | Depois do Conselho e das tramas 7 a 9, a Vó Sinhá lê os nomes de Guaraci, Jaci e Tupã; cada um só acorda com o nome certo | Guaraçol (Rota 111), Jaciluna (Monte das Almas), Tupanã (Trilha de Pedras), nível 65 | Adesivo do Dom |
 
-Quem perde ou sai no meio pode tentar de novo. O estado fica em `VAR_BR_LENDA_1` a `6`, e o roteiro sai de `ferramentas/lendas.py`.
+Quem perde ou sai no meio pode tentar de novo. O estado fica em `VAR_BR_LENDA_1` a `12`, e o roteiro sai de `ferramentas/lendas.py`.
