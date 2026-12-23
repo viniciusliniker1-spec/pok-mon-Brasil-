@@ -1,0 +1,396 @@
+@DewfordTown_Text_TinyIslandCommunity
+A Ilha da Jangada é um ovo. Se uma moda pega aqui, no outro dia todo mundo já aderiu.
+@DewfordTown_Text_TownSign
+Ilha da Jangada / “Um pedacinho de areia no meio do azul.”
+@DewfordTown_Text_GymSign
+Ginásio Pokémon da Ilha da Jangada|Líder: Mestre Dendê / “O berimbau chamou, a roda abriu!”
+@DewfordTown_Text_HallSign
+Barracão da Jangada / “Prosa, moda e notícia para todos!”
+@Route104_Text_LandedInDewfordDeliverLetter
+Seu Dorival: Terra à vista! Chegamos à Ilha da Jangada. / Agora você vai entregar a carta àquele moço… o Ciro, não é?
+@DewfordTown_Text_SetSailBackToPetalburg
+Seu Dorival: Já entregou a carta? / Ou quer voltar para Ouro Velho?
+@DewfordTown_Text_PetalburgWereSettingSail2
+Seu Dorival: Então vamos para Ouro Velho! / Içar a vela! Pipa, minha filha, o mar está para nós!
+@DewfordTown_Text_GoDeliverIllBeWaiting
+Seu Dorival: Então vá lá entregar a carta. Eu espero aqui.
+@DewfordTown_Text_BrineyLandedInDewford
+Seu Dorival: Terra à vista! Chegamos à Ilha da Jangada! / É só me chamar quando quiser navegar de novo!
+@DewfordTown_Text_WhereAreWeBound
+Seu Dorival: Ó de casa! Com você, vou para o mar a qualquer hora! / Então, para onde vamos?
+@Route109_Text_BrineyWhereAreWeBound
+Seu Dorival: Ó de casa! Com você, vou para o mar a qualquer hora! / Então, para onde vamos?
+@DewfordTown_Text_PetalburgWereSettingSail
+Seu Dorival: Ouro Velho, é? / Içar a vela! Pipa, minha filha, o mar está para nós!
+@DewfordTown_Text_SlateportWereSettingSail
+Seu Dorival: Porto Maré, é? / Içar a vela! Pipa, minha filha, o mar está para nós!
+@DewfordTown_Text_JustTellMeWhenYouNeedToSetSail
+Seu Dorival: É só me chamar quando quiser navegar de novo!
+@Route109_Text_BrineyTellMeWhenYouNeedToSail
+Seu Dorival: É só me chamar quando quiser navegar de novo!
+@DewfordTown_Text_GettingItchToFish
+Aqui é ponto famoso de pesca. Não deu uma coceirinha de pescar?
+@DewfordTown_Text_GiveYouOneOfMyRods
+É assim que se fala! / Vou lhe dar uma das minhas varas.
+@DewfordTown_Text_ThrowInFishingAdvice
+E ainda leva de brinde uns conselhos de pescador! / Fique de frente para a água e use a vara. / Concentre-se… Se fisgar, puxe! / Às vezes vem de primeira. Mas peixe grande pede jeito: puxe na hora certa.
+@DewfordTown_Text_ThatsTooBadThen
+Ah, é? Que pena, então.
+@DewfordTown_Text_HowsYourFishing
+E aí! Como vai a pescaria?
+@DewfordTown_Text_GreatHaulInSomeBigOnes
+Olha aí, que beleza! Pegue um dos grandes! E sem história de pescador!
+@DewfordTown_Text_FishingAdvice
+Que é isso, não desanime! Vou lhe dar uns conselhos. / Fique de frente para a água e use a vara. / Concentre-se… Se fisgar, puxe! / Às vezes vem de primeira. Mas peixe grande pede jeito: puxe na hora certa.
+@DewfordTown_Text_XIsTheBiggestHappeningThingRight
+Eu vivo ligado em tudo que está bombando. / Já ouviu falar de “{STR_VAR_1}”? / Claro que já! / Rapaz, “{STR_VAR_1}” é a febre do momento! / Na sua terra também só se fala em “{STR_VAR_1}”, né?
+@DewfordTown_Text_TellMeWhatsNewAndIn
+Hã? Não é mais a moda? / Então me conte: o que é que está bombando?
+@DewfordTown_Text_OfCourseIKnowAboutThat
+Hã? “{STR_VAR_2}”? / … … / …É… Claro! Eu já sabia! Sabia desde o começo! / “{STR_VAR_2}”, né? / É isso mesmo! “{STR_VAR_2}” é massa demais! / Achou que eu não conhecia? / “{STR_VAR_1}” já era, é coisa do tempo da minha avó. / Agora é a vez de “{STR_VAR_2}”!
+@DewfordTown_Text_XHuhIThinkYIsCool
+Hum… “{STR_VAR_2}”, é? / Sei não. Para mim, “{STR_VAR_1}” ainda é o que há.
+@DewfordTown_Text_HearOfAnyTrendsComeShareWithMe
+Bom, se ouvir falar de alguma moda nova, venha me contar, tá?
+@DewfordTown_Text_YeahDefinitionOfInRightNow
+Isso, é isso mesmo! / “{STR_VAR_1}” é o que há!
+@DewfordTown_Gym_Text_GymGuideAdvice
+E aí, {PLAYER}, futuro Campeão! / O Mestre Dendê joga capoeira com Pokémon Lutadores. / Ir de tipo Normal é pedir para levar rasteira. / E tem mais: o Ginásio é escuro que nem fundo de mar. / Mas clareia a cada Treinador que você vence. / Vai com fé!
+@DewfordTown_Gym_Text_GymGuidePostVictory
+Eita! Agora clareou de vez! / E o seu futuro também!
+@DewfordTown_Gym_Text_TakaoIntro
+Quem tem força tem razão! Venha!
+@DewfordTown_Gym_Text_TakaoDefeat
+Faltou força…
+@DewfordTown_Gym_Text_TakaoPostBattle
+Seu jeito venceu a minha força! Que técnica bonita!
+@DewfordTown_Gym_Text_JocelynIntro
+O Mestre Dendê nem precisa se levantar! / Eu mesma acabo com você!
+@DewfordTown_Gym_Text_JocelynDefeat
+Mas… como? Como eu perdi tão fácil?
+@DewfordTown_Gym_Text_JocelynPostBattle
+Não vou desperdiçar esta derrota. Vou treinar mais ainda! / Um dia vou ser Líder… / Não! Vou ser Campeã da Liga!
+@DewfordTown_Gym_Text_LauraIntro
+Não me despreze! Depois não venha chorar!
+@DewfordTown_Gym_Text_LauraDefeat
+Buááááá! Perdi!
+@DewfordTown_Gym_Text_LauraPostBattle
+Luto no escuro para fortalecer o coração. / Só que, de tão escuro, nunca vi a cara do Mestre Dendê…
+@DewfordTown_Gym_Text_LilithIntro
+Hihihi… Está tropeçando no escuro?
+@DewfordTown_Gym_Text_LilithDefeat
+Ah, seu… Não quero nem conversa!
+@DewfordTown_Gym_Text_LilithPostBattle
+Tomara que você se perca e volte lá para a entrada!
+@DewfordTown_Gym_Text_BrendenIntro
+Vou mostrar a garra de um homem do mar!
+@DewfordTown_Gym_Text_BrendenDefeat
+Como pode? Eu não sou de perder assim!
+@DewfordTown_Gym_Text_BrendenPostBattle
+É, você merece conhecer o nosso Líder.
+@DewfordTown_Gym_Text_CristianIntro
+Quer passar? Só por cima de mim!
+@DewfordTown_Gym_Text_CristianDefeat
+Grrrr! Passou o rodo!
+@DewfordTown_Gym_Text_CristianPostBattle
+Você ganhou! Vá buscar a sua Insígnia!
+@DewfordTown_Gym_Text_BrawlyIntro
+Salve! Eu sou o Mestre Dendê, Líder da Ilha da Jangada! / Aprendi capoeira com a minha avó, que aprendeu com a dela. / Dizem que é dança. Dizem que é luta. / É memória de quem nunca abaixou a cabeça! / O berimbau está tocando. Entre na roda!
+@DewfordTown_Gym_Text_BrawlyDefeat
+Iê! Que jogo bonito foi esse! / Você me passou uma rasteira de respeito! / Leve esta Insígnia. Foi merecida!
+@DewfordTown_Gym_Text_ReceivedKnuckleBadge
+{PLAYER} recebeu do Mestre Dendê a Insígnia Berimbau.
+@DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis
+Com a Insígnia Berimbau, os Pokémon até o nível 30 lhe obedecem, mesmo os trocados. / E dá para usar Clarão fora da batalha. / Se quiser, fique com esta MT também.
+@DewfordTown_Gym_Text_ExplainBulkUp
+A MT08 ensina Corpulência. / Ela aumenta o Ataque e a Defesa. / … … … … … …
+@DewfordTown_Gym_Text_RegisteredBrawly
+O Mestre Dendê agora está no PokéNav.
+@DewfordTown_Gym_Text_BrawlyPostBattle
+Seu talento é maré enchendo. Um dia, Pindorama inteira vai ver!
+@DewfordTown_Gym_Text_GymStatue
+Ginásio Pokémon da Ilha da Jangada
+@DewfordTown_Gym_Text_GymStatueCertified
+Ginásio Pokémon da Ilha da Jangada / Treinadores reconhecidos por Dendê:|{PLAYER}
+@DewfordTown_Gym_Text_BrawlyPreRematch
+Dendê: A maré vai, mas sempre volta. / Eu sabia que você ia voltar para a roda! / Mostre o que aprendeu por aí!
+@DewfordTown_Gym_Text_BrawlyRematchDefeat
+Iê! Outra rasteira!
+@DewfordTown_Gym_Text_BrawlyPostRematch
+Dendê: Batalhar é que nem o mar: ninguém nunca viu o fundo.
+@DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons
+Dendê: A maré vai, mas sempre volta. / Eu sabia que você ia voltar para a roda! / Ué? Só tem um Pokémon em pé? / Volte com pelo menos dois, meu camarada.
+@DewfordTown_Hall_Text_CantImagineLifeWithoutTrend
+Qual é a moda? Ora, “{STR_VAR_1}”! / Nem imagino a vida sem “{STR_VAR_1}”!
+@DewfordTown_Hall_Text_GettingBoredOfTrend
+Qual é a moda? Ora, “{STR_VAR_1}”! / Mas já estou enjoando. / Preciso achar a próxima onda.
+@DewfordTown_Hall_Text_TeachingMonAboutTrend
+Estou ensinando “{STR_VAR_1}” ao meu Pokémon, mas ele não aprende. / Acho que é demais para ele.
+@DewfordTown_Hall_Text_DeepLinkBetweenXAndY
+Ando estudando a moda de “{STR_VAR_1}”. / É verdade que “{STR_VAR_1}” tem tudo a ver com “{STR_VAR_2}”?
+@DewfordTown_Hall_Text_MyHunchWasRight
+Ah! Eu sabia! / Estou quase virando um sujeito moderno!
+@DewfordTown_Hall_Text_NotEasyToKeepUp
+Quê?! É mesmo?! / Para um velho como eu, acompanhar moda não é mole, não!
+@DewfordTown_Hall_Text_TVShowAboutTrend
+Essa história de “{STR_VAR_1}”… Não tem um programa de TV sobre isso?
+@DewfordTown_Hall_Text_IsTrendMorePopularAcrossSea
+Será que, do outro lado do mar, “{STR_VAR_1}” faz ainda mais sucesso?
+@DewfordTown_Hall_Text_CollectTrendMerchandise
+Eu coleciono tudo de “{STR_VAR_1}”! / Boneco de “{STR_VAR_1}”… / Camiseta de “{STR_VAR_1}”… / Até álbum de figurinhas de “{STR_VAR_1}”! / Hehe, é tudo meu! Não troco nem repetida!
+@DewfordTown_Hall_Text_BooksAboutTrend
+“{STR_VAR_1}: o bom e o ruim”… / “{STR_VAR_1} e os Pokémon”… / “{STR_VAR_1} no dia a dia”… / A estante está lotada de livros sobre “{STR_VAR_1}”.
+@DewfordTown_Hall_Text_TrendsScream
+O título do quadro é “O Grito de {STR_VAR_1}”.
+@DewfordTown_Hall_Text_TrendsSmile
+O título do quadro é “O Sorriso de {STR_VAR_1}”.
+@DewfordTown_Hall_Text_LastTrend
+O título do quadro é “{STR_VAR_1}: O Fim”.
+@DewfordTown_Hall_Text_BirthOfTrend
+O título do quadro é “{STR_VAR_1}: O Começo”.
+@DewfordTown_Hall_Text_SawTrendCoolestThing
+Eu vi “{STR_VAR_1}” ao vivo! Que massa! / Foi bom demais, rapaz! Era de verdade!
+@DewfordTown_Hall_Text_AllegedTrendNotAuthentic
+Não, não e não. / Esse “{STR_VAR_1}” que você viu era falsificado. / O autêntico é mais… como direi? Tem mais dendê! / Enfim, é um espanto!
+@DewfordTown_Hall_Text_ComposedTrendThemeSong
+Escute só: fiz um samba para “{STR_VAR_1}”. / “{STR_VAR_1}” está na boca do povo. / Lá vai! … … / Ô, {STR_VAR_1}! / Que beleza, {STR_VAR_1}!
+@DewfordTown_Hall_Text_WorkOnYourSinging
+… … / Com todo o respeito, meu amigo, antes de cantar “{STR_VAR_1}”, era bom cantar no tom.
+@DewfordTown_Hall_Text_OrganizeTrendParty
+Então, como eu dizia, a gente devia fazer uma festa de “{STR_VAR_1}” na ilha.
+@DewfordTown_Hall_Text_BrilliantIndeed
+Que ideia boa! / Aí a gente vê quem é o rei de “{STR_VAR_1}”! / De hoje em diante, a nossa vida é “{STR_VAR_1}”!
+@DewfordTown_Hall_Text_TrendHasBecomePartOfLife
+Eu estava pensando… / “{STR_VAR_1}” deixou de ser moda e já faz parte da vida da gente, não acha?
+@DewfordTown_Hall_Text_TrendWeighsHeavilyOnMind
+Como é? Tanto assim? / Se bem que você só pensa em “{STR_VAR_1}”, dormindo ou acordado. / Você é doutor em “{STR_VAR_1}”, meu velho!
+@DewfordTown_Hall_Text_IfWeTeamUpWellBeInvincible
+Se a gente se juntar, ninguém segura a nossa dupla de “{STR_VAR_1}”!
+@DewfordTown_Hall_Text_WellBeTrendDuo
+Falou e disse! / Seremos a dupla “{STR_VAR_1}”! / Já dá até nome de dupla sertaneja! Hahaha!
+@DewfordTown_Hall_Text_GiveYouSludgeBomb
+Para mim, moda mesmo é Bomba de Lodo. / Hã? Você não conhece Bomba de Lodo? / Que tristeza. Tome uma.
+@DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo
+Eu amo Bomba de Lodo. / Mas Pokémon com o golpe “{STR_VAR_1}” também está na moda.
+@GraniteCave_1F_Text_GetsDarkAheadHereYouGo
+Ei, você aí. Lá para dentro é um breu só. / Passou um moço agora há pouco… Ciro, acho. / Ele sabia usar Clarão, então vai ficar bem. Mas você… / Trilheiro ajuda quem encontra no caminho. É lei nossa. / Tome, isto é seu.
+@GraniteCave_1F_Text_ExplainFlash
+Ensine Clarão a um Pokémon e use aqui dentro. / Clareia até caverna funda. / Mas, para usar, você precisa da Insígnia do Ginásio da Ilha da Jangada.
+@GraniteCave_StevensRoom_Text_ImStevenLetterForMe
+Meu nome é Ciro. / Eu viajo por Pindorama atrás de pedras raras. / Hum? Uma carta para mim?
+@GraniteCave_StevensRoom_Text_ThankYouTakeThis
+Ciro: Obrigado, de coração. / Você veio até aqui só para entregar isto. Preciso retribuir. / Deixe eu ver… Fique com esta MT. / É do meu golpe preferido, Asa de Aço.
+@GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister
+Ciro: Seus Pokémon têm futuro. / Nestas paredes há desenhos de milhares de anos. Já reparou? / O fogo, a água… e uma serpente de nuvens entre os dois. / Quem pintou isto sabia de algo que nós esquecemos. / Continue treinando. Vamos trocar contato no PokéNav. / … … … … … …
+@GraniteCave_StevensRoom_Text_RegisteredSteven
+Ciro agora está no PokéNav.
+@GraniteCave_StevensRoom_Text_IveGotToHurryAlong
+Agora preciso ir. Até breve.
+@GraniteCave_StevensRoom_Text_OhBagIsFull
+Ah, sua mochila está cheia… Que pena.
+@Route106_Text_TrainerTips
+Dica para Treinador / Pescando com vara: quando o Pokémon fisgar, aperte o Botão A!
+@DewfordTown_Text_BrineyLandedInSlateportDeliverGoods
+Seu Dorival: Terra à vista! Chegamos a Porto Maré! / Agora você vai levar a encomenda ao Capitão Estrela, não é?
+@Route109_Text_BrineySailToDewfordQuestion
+Seu Dorival: Achei que você ia entregar a encomenda da Mandacaru. / Quer voltar para a Ilha da Jangada?
+@Route109_Text_BrineyDewfordItIs
+Seu Dorival: Rumo à Ilha da Jangada! / Içar a vela! Pipa, minha filha, o mar está para nós!
+@Route109_Text_BrineyDeliverDevonGoods
+Seu Dorival: Então vá lá entregar a encomenda. Eu espero aqui.
+@DewfordTown_Text_BrineyLandedInSlateport
+Seu Dorival: Terra à vista! Chegamos a Porto Maré! / É só me chamar quando quiser navegar de novo!
+@Route109_Text_ChillAtMyPapasSpot
+E aí, Treinador! Está quente? Então encoste no quiosque do meu pai!
+@Route109_Text_LittleKidsDartAround
+Criança na praia some num piscar de olhos… / Os meus estão com o meu Pokémon, então deve estar tudo bem, mas…
+@Route109_Text_SandCastleTakingLongTime
+Nosso castelo de areia está demorando a ficar pronto.
+@Route109_Text_YouCanHaveThis
+Pode ficar com isto!
+@Route109_Text_WereGoingToMakeBigCastle
+A gente vai juntar toda a areia da praia e fazer um castelão! / Aí vamos ser o rei e a rainha. / Você pode ser da nossa corte.
+@Route109_Text_ZigzagoonPicksUpLitter
+A água aqui é limpinha. / Mesmo assim, eu e o meu Zigzagoon catamos lixo na praia. / A água suja vira chuva, a chuva vira rio, e o rio a gente bebe. / Quem suja o mar suja o próprio copo.
+@Route109_Text_ZigzagoonCry
+Zigzagoon: Guguu?
+@Route109_Text_SeashoreHouseSign
+Quiosque da Praia / “Sol quente, batalha quente, água de coco gelada!”
+@Route109_Text_TrainerTipsSign
+Dica para Treinador / Dois Pokémon do mesmo nível podem ter forças diferentes. / Os criados por Treinadores costumam ficar mais fortes do que os selvagens.
+@DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland
+Viver numa ilha pequena, em paz com os Pokémon e a família… Não troco por nada.
+@DewfordTown_House1_Text_LifeGoesSlowlyOnIsland
+Deixei Porto Maré quando me casei com um pescador daqui. / Aqui o tempo passa devagar. Mas acordar com este mar na janela é que é felicidade.
+@DewfordTown_House1_Text_Zigzagoon
+Zigzagoon: Guguuh!
+@DewfordTown_House2_Text_WantYouToHaveSilkScarf
+Olhe só que luxo! / É um Lenço de Seda. É a última moda, viu? / Ah, seus olhos brilharam! Você tem bom gosto! / Que simpatia! Tome, é seu!
+@DewfordTown_House2_Text_NoRoom
+Ih, não tem espaço? / Escute bem: eu venderia a mochila inteira para ter um lenço desses!
+@DewfordTown_House2_Text_ExplainSilkScarf
+O Lenço de Seda fortalece os golpes do tipo Normal. / Combina com quase todo Pokémon!
+@DewfordTown_House2_Text_BrawlySoCool
+Nossa, você atravessou o mar para vir à Ilha da Jangada? / Veio por causa do Mestre Dendê, foi? / Ele é tão gente boa… Todo mundo aqui o adora.
+@DewfordTown_PokemonCenter_1F_Text_StoneCavern
+Tem uma caverna na beira da vila. / Dizem que lá há pedras raras e uns desenhos antigos.
+@DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM
+Mesmo desmaiado, o Pokémon ainda pode usar fora da batalha um golpe de MO.
+@Route109_SeashoreHouse_Text_SeashoreHouseIntro
+Eu sou o dono do quiosque. Pode me chamar de Seu Mar! / O que eu mais amo é batalha quente! / Mostre que o seu coração pega fogo! / Se vencer todos os Treinadores daqui, eu capricho na recompensa.
+@Route109_SeashoreHouse_Text_ShowMeSomeHotMatches
+Quero ver batalha quente! / Foi só para isso que abri este quiosque!
+@Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles
+Você está pegando fogo! Que batalhas! Lavou a minha alma! / Como agradecimento, leve isto. / Meia dúzia de garrafas de refrigerante!
+@Route109_SeashoreHouse_Text_BagFull
+Ih, a sua mochila está lotada. Eu guardo para você.
+@Route109_SeashoreHouse_Text_WantToBuySodaPop
+Vai um refrigerante? Os Pokémon adoram! / Só ¥300 a garrafa!
+@Route109_SeashoreHouse_Text_HereYouGo
+Prontinho!
+@Route109_SeashoreHouse_Text_NotEnoughMoney
+O dinheiro não dá, não.
+@Route109_SeashoreHouse_Text_ThatsTooBad
+Não? Que pena.
+@Route109_SeashoreHouse_Text_DwayneIntro
+Quer batalha no quiosque? Mais quente do que eu, só o sol, camarada!
+@Route109_SeashoreHouse_Text_DwayneDefeated
+Essa foi quente! Perder assim eu aceito, camarada!
+@Route109_SeashoreHouse_Text_DwaynePostBattle
+Em Porto Maré, é batalha quente e refrigerante gelado!
+@Route109_SeashoreHouse_Text_JohannaIntro
+Batalha morna não vale o esforço. / É no calor que Treinador e Pokémon ficam fortes!
+@Route109_SeashoreHouse_Text_JohannaDefeated
+Está quente!
+@Route109_SeashoreHouse_Text_JohannaPostBattle
+Ufa, que sede. Acho que vou tomar um refrigerante.
+@Route109_SeashoreHouse_Text_SimonIntro
+Vou mostrar como os meus Pokémon são demais. Não vale chorar!
+@Route109_SeashoreHouse_Text_SimonDefeated
+…Perdi, mas não vou chorar…
+@Route109_SeashoreHouse_Text_SimonPostBattle
+Se um Pokémon meu soubesse levar a gente na água, eu largava esta boia.
+@RustboroCity_CuttersHouse_Text_YouCanPutThisHMToGoodUse
+Esse olhar decidido… Esse jeito de andar… E esses Pokémon bem cuidados… / Só pode ser um Treinador dos bons! / Não, não diga nada. Eu conheço só de olhar. / Você vai fazer bom uso desta Máquina Oculta. / Deixe de modéstia. Leve!
+@RustboroCity_CuttersHouse_Text_ExplainCut
+Essa Máquina Oculta, ou MO, ensina Cortar. / Golpe de MO pode ser usado fora da batalha. / Com a Insígnia Pedra, o seu Pokémon abre caminho nas arvorezinhas. / Só corte o necessário, hein! A mata agradece.
+@RustboroCity_CuttersHouse_Text_DadHelpedClearLandOfTrees
+Quando Pedra Grande crescia, meu pai trabalhou na obra. / Para cada árvore cortada, ele plantava duas.
+@RustboroCity_PokemonSchool_Text_BlackboardListsStatusChanges
+No quadro estão os problemas que um Pokémon pode sofrer na batalha.
+@RustboroCity_PokemonSchool_Text_ReadWhichTopic
+Qual assunto você quer ler?
+@RustboroCity_PokemonSchool_Text_ExplainPoison
+Pokémon envenenado perde PS aos poucos. / O veneno continua depois da batalha. / Cure com um Antídoto.
+@RustboroCity_PokemonSchool_Text_ExplainParalysis
+Pokémon paralisado fica mais lento. / Às vezes, nem consegue se mexer. / A paralisia continua depois da batalha. Cure com um Antiparalisia.
+@RustboroCity_PokemonSchool_Text_ExplainSleep
+Pokémon dormindo não ataca. / Ele pode acordar sozinho. Mas, se a batalha acabar antes, continua dormindo. / Acorde-o com um Despertar.
+@RustboroCity_PokemonSchool_Text_ExplainBurn
+Queimadura diminui o Ataque e tira PS aos poucos. / Ela continua depois da batalha. Cure com um Antiqueimadura.
+@RustboroCity_PokemonSchool_Text_ExplainFreeze
+Pokémon congelado não consegue fazer nada. / Ele continua congelado depois da batalha. Cure com um Antigelo.
+@RustboroCity_PokemonSchool_Text_StudentsWhoDontStudyGetQuickClaw
+Aluno que não estuda conhece a minha Garra Rápida. / Se você é bom aluno, vou saber pelo jeito que vai usar este item.
+@RustboroCity_PokemonSchool_Text_ExplainQuickClaw
+Com a Garra Rápida, o Pokémon às vezes ataca primeiro. / Há muitos outros itens para Pokémon segurar. / Só isso já dá matéria para o ano inteiro!
+@RustboroCity_PokemonSchool_Text_TradingRightNow
+Estou trocando Pokémon com o meu amigo.
+@RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot
+Eu sempre quis um Seedot, e agora vou ganhar o meu!
+@RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems
+Pokémon segura item, mas não sabe usar coisa de gente, tipo Poção e Antídoto.
+@RustboroCity_PokemonSchool_Text_ConfusedPokemonAttacksItself
+Sabe quando o Pokémon fica confuso? / Às vezes ele machuca a si mesmo sem querer. / Mas, acabou a batalha, passa.
+@RustboroCity_PokemonSchool_Text_PokemonHealItselfWithBerry
+Pokémon com uma fruta se cura sozinho… / Há muitos itens que eles podem segurar… / Ai, como cansa copiar do quadro…
+@RustboroCity_PokemonSchool_Text_StudentsNotes
+É o caderno de um aluno… / Capturamos Pokémon com Poké Bolas. / Cada Treinador leva até seis. / Treinador é quem captura, cria e luta ao lado dos Pokémon. / A missão dele é vencer os Líderes nos Ginásios Pokémon.
+@RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut
+Opa! A gente já não se viu em Ouro Velho? / Prazer, meu nome é Olavo. / Sou olheiro: viajo por aí atrás de Treinador craque de bola. / E você? Também é Treinador? / Primeiro, ensine Cortar a um Pokémon. / Se não me engano, alguém nesta cidade tem.
+@RustboroCity_PokemonSchool_Text_StudentTalentLevelUnknown
+Olavo: Hum… / Esses alunos ainda são uma incógnita. Mas têm potencial.
+@RustboroCity_PokemonSchool_Text_ScottStoneBadge
+Olavo: Ué, o que é isso? / Uma Insígnia Pedra? Olha, impressionante. / Só queria ter visto a batalha. / Insígnia não conta como é o Treinador em campo.
+@RustboroCity_PokemonSchool_Text_ScottMetAlreadyStoneBadge
+Opa! A gente já não se viu em Ouro Velho? / Prazer, meu nome é Olavo. / Sou olheiro: viajo por aí atrás de Treinador craque de bola. / Ué, isso é uma Insígnia Pedra? / Para quem começou agora, impressionante. / Só queria ter visto a batalha. / Insígnia não conta como é o Treinador em campo.
+@RustboroCity_Mart_Text_BuyingHealsInCaseOfShroomish
+Vou levar Antiparalisia e Antídoto. / Vai que aparece um Shroomish na mata de Ouro Velho.
+@RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead
+Meu Pokémon evoluiu e agora tem muito PS. / Vou trocar a Poção pela Super Poção.
+@RustboroCity_Mart_Text_GettingEscapeRopeJustInCase
+Vou levar uma Corda de Fuga, caso eu me perca na caverna. / É só usar que a gente volta para a entrada.
+@RustboroCity_PokemonCenter_1F_Text_PokemonHavePersonalities
+Meu Pokémon é ingênuo, e o do meu amigo é alegre. / Que coisa boa, cada um tem a sua personalidade!
+@RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon
+Assim como gente, há Pokémon macho e fêmea. / Mas ninguém sabe dizer direito a diferença.
+@RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor
+O vizinho aqui do lado me deu uma MO! / Agora o meu Pokémon sabe Cortar.
+@RustboroCity_Flat1_1F_Text_EveryPokemonHasAbility
+Todo Pokémon tem uma habilidade especial.
+@RustboroCity_Flat1_1F_Text_PokemonStrange
+Pokémon é cada bicho esquisito…
+@RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard
+Ai, todo dia é essa luta… / Que luta? Ora! / Decidir o que fazer para o almoço! / Arroz e feijão tem que ter, mas e a mistura?
+@RustboroCity_Flat1_2F_Text_HelloDoYouKnowFunnyPhrase
+Oi! Bem-vindo à casa da família Pimenta. / Uma pergunta: você já cuidou de bebê? / É que sou pai de primeira viagem. / A minha filha, Vandinha, quase não ri. / Acho que ela riria de uma palavra engraçada. / Você sabe alguma?
+@RustboroCity_Flat1_2F_Text_BeenSayingXDoYouKnowBetterPhrase
+Ultimamente eu digo “{STR_VAR_1}” para ela. / Você sabe alguma palavra melhor?
+@RustboroCity_Flat1_2F_Text_WonderfulLetsHearSuggestion
+Que maravilha! Então diga lá.
+@RustboroCity_Flat1_2F_Text_OhIsThatRight
+Ah, é? / Bom, se lembrar de alguma, sou todo ouvidos.
+@RustboroCity_Flat1_2F_Text_LetsGiveItATry2
+Ah, sei. Vamos experimentar, então.
+@RustboroCity_Flat1_2F_Text_LetsGiveItATry
+Ah, sei. Vamos experimentar, então.
+@RustboroCity_Flat1_2F_Text_OhShesLaughing
+{STR_VAR_1}. {STR_VAR_1}. / Olha! Ela está rindo! Que alegria!
+@RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll
+{STR_VAR_1}. {STR_VAR_1}. / Hummm… Nem um sorrisinho. Será que a Vandinha é séria demais?
+@RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll2
+{STR_VAR_1}. {STR_VAR_1}. / Hummm… Nem um sorrisinho. Será que a Vandinha é séria demais?
+@RustboroCity_Flat1_2F_Text_ThinkOfMyOwnPhrase
+Então você não sabe nenhuma. Vou pensar sozinho. / Hum… Que tal “{STR_VAR_1}”? Vamos ver se funciona.
+@RustboroCity_Flat1_2F_Text_OhYouDontKnowAny
+Então você não sabe nenhuma. Vou continuar com a de antes. / Mas, se tiver uma boa ideia, não deixe de me contar, tá?
+@RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper
+Muito obrigado! / Graças a você, a minha Vandinha riu! / Eu não pareço, mas sou um dos maiores pesquisadores da Mandacaru. / Vou retribuir à altura. / Já sei! Vou pôr papéis de parede novos nas Caixas do PC. / Procure em “Amigos”, no menu de papéis de parede.
+@RustboroCity_Flat1_2F_Text_ItsAPokemonPlushDoll
+É um Pokémon de pelúcia!
+@RustboroCity_Flat2_1F_Text_DevonWorkersLiveHere
+Neste prédio moram os funcionários da Mandacaru.
+@RustboroCity_Flat2_1F_Text_Skitty
+Skitty: Miaaaau!
+@RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays
+Antigamente, a Mandacaru era uma portinha de nada.
+@RustboroCity_Flat2_2F_Text_MyDaddyMadeThisYouCanHaveIt
+Meu pai trabalha na Mandacaru. / Foi ele que fez isto! Mas eu não consigo usar, então pode levar.
+@RustboroCity_Flat2_2F_Text_GoingToWorkAtDevonToo
+Meu pai trabalha na Mandacaru. / Quando eu crescer, vou trabalhar lá também.
+@RustboroCity_Flat2_3F_Text_PresidentCollectsRareStones
+O presidente da Mandacaru coleciona pedras raras.
+@RustboroCity_Flat2_3F_Text_PresidentsSonAlsoCollectsRareStones
+Acho que o filho do presidente também coleciona pedras raras.
+@RustboroCity_House1_Text_IllTradeIfYouWant
+Hã? Meu Pokémon é fofo? Eu sei! / Mas, se você quiser muito, eu troco. / Dou o meu {STR_VAR_2} por um {STR_VAR_1}. Topa?
+@RustboroCity_House1_Text_PleaseBeGoodToMyPokemon
+Hehehe… Cuide bem do meu Pokémon, tá?
+@RustboroCity_House1_Text_DoesntLookLikeMonToMe
+Hã? Isso aí não é um {STR_VAR_1}, não.
+@RustboroCity_House1_Text_YouDontWantToThatsOkay
+Ah, se não quer, tudo bem. Mas ele é tão fofo…
+@RustboroCity_House1_Text_AnyPokemonCanBeCute
+Todo Pokémon fica lindo se for criado com carinho.
+@RustboroCity_House1_Text_AllSortsOfPlaces
+Cada lugar tem os seus Pokémon e a sua gente. / É por isso que eu não paro quieta.
+@RustboroCity_House2_Text_TrainerSchoolExcellent
+A Escola de Treinadores é ótima. / Quem estuda lá pode até virar Líder.
+@RustboroCity_House2_Text_RoxanneKnowsALot
+A Aurora sabe tudo de Pokémon. / E ainda por cima é forte!
+@RustboroCity_House3_Text_IGivePerfectlySuitedNicknames
+Eu dou aos meus Pokémon o apelido perfeito! / É a minha… é… originalidade!
+@RustboroCity_House3_Text_NamingPikachuPekachu
+Mas chamar um Pikachu de Pekachu? Não sei para quê. / Pelo menos é fácil de lembrar…
+@RustboroCity_House3_Text_Pekachu
+Pekachu: Peka!

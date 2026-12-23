@@ -1,0 +1,414 @@
+@RustboroCity_Text_WeShortenItToDevon
+Mandacaru Indústria e Comércio… Aqui todo mundo diz só Mandacaru. / Eles fabricam de tudo que é útil.
+@RustboroCity_Text_SneakyLookingManWentAroundCorner
+Hum? Um homem suspeito? / Agora que você falou, passou um sujeito esquisito dobrando a esquina.
+@RustboroCity_Text_HaveYouChallengedGym
+Já desafiou o Ginásio? / Quando pega a primeira Insígnia, o Treinador entende o tamanho da caminhada.
+@RustboroCity_Text_HeyThatsRustborosGymBadge
+Ei, é a Insígnia de Pedra Grande! / Para mim, é a mais bonita de todas.
+@RustboroCity_Text_YoureNewAroundHere
+Opa! Nunca vi você por aqui. / Veio estudar na Escola de Treinadores?
+@RustboroCity_Text_GymLeaderIsntEasyWithFire
+Desafiei a Líder, mas… / Com Pokémon de Fogo não vai ser fácil. / Fogo contra Pedra é dar murro em ponta de faca.
+@RustboroCity_Text_MrBrineyWalksInTheTunnel
+O velho jangadeiro, Seu Dorival, mora numa casinha na praia. / De vez em quando ele passeia lá no túnel.
+@RustboroCity_Text_MrBrineyLovesPeeko
+O velho jangadeiro, Seu Dorival, mora numa casinha na praia. / Disse que ia a Porto Maré comprar um agrado para a Pipa. / Como ele ama aquela ave!
+@RustboroCity_Text_WowYouHavePokemon
+Uau, você tem Pokémon! / Quando eu crescer, também vou viajar com os meus.
+@RustboroCity_Text_CatchRarePokemonIfIGoToSchool
+A Escola de Treinadores! / Se eu estudar ali, vou pegar Pokémon raro fácil, fácil?
+@RustboroCity_Text_PokemonCanChangeLookFromExp
+De tanto lutar, às vezes o Pokémon muda de aparência.
+@RustboroCity_Text_PokemonChangeShape
+O Pokémon muda de forma? Se acontecesse comigo, eu caía para trás!
+@RustboroCity_Text_TradePokemonGrowFast
+Pokémon que veio de troca cresce rápido. / Mas, sem certas Insígnias, ele pode não obedecer.
+@RustboroCity_Text_OutOfTheWay
+Sai! Sai da frente!
+@RustboroCity_Text_WaitDontTakeMyGoods
+Peraí! Por favooor! / Devolva a minha encomenda!
+@RustboroCity_Text_HelpMeIWasRobbed
+Ah, é você! / Foi você quem me salvou na mata de Ouro Velho! / Me ajude de novo! A Progresso S.A. levou a encomenda da Mandacaru! / Se eu não recuperar aquilo… estou no olho da rua.
+@RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel
+O sujeito correu para o lado do túnel, eu acho.
+@RustboroCity_Text_YouGotItThankYou
+E aí? E a encomenda? / Você conseguiu! Recuperou tudo! / Você é fera mesmo! / Já sei! Fique com mais uma Grande Bola!
+@RustboroCity_Text_YoureLoadedWithItems
+Sua mochila está lotada. Não cabe nem esta Grande Bola.
+@RustboroCity_Text_PleaseComeWithMe
+Com licença! Por favor, venha comigo!
+@RustboroCity_Text_MayHiLetsRegister
+{RIVAL}: Oi, {PLAYER}! / Instalaram a Chamada no seu PokéNav! / Vamos trocar contato para se falar a qualquer hora! / … … … … … …
+@RustboroCity_Text_RegisteredMay
+{RIVAL} agora está no PokéNav.
+@RustboroCity_Text_MayPassedBrineyWantToBattle
+{RIVAL}: Ah, cruzei com o Seu Dorival na mata. / Devia estar voltando para a casinha da praia. / E a sua Pokédex, {PLAYER}? A minha está ficando bonita! / Então… que tal uma batalha?
+@RustboroCity_Text_MayOhHaventRaisedPokemonEnough
+{RIVAL}: Ué, o que foi? / Não treinou os seus Pokémon? Assim não dá, hein!
+@RustboroCity_Text_MayWantToBattle
+{RIVAL}: E aí? Vai uma batalha agora?
+@RustboroCity_Text_MayImNotGoingToLose
+{RIVAL}: Você começou agora, {PLAYER}. Eu não posso perder!
+@RustboroCity_Text_MayDefeat
+Vixe! Você está melhor do que eu pensava!
+@RustboroCity_Text_MayMrBrineyHint
+{RIVAL}: Ah, sabe o Seu Dorival, que passou agora há pouco? / Você chegou faz pouco tempo, então não deve saber, mas ele já foi o maior jangadeiro deste litoral.
+@RustboroCity_Text_BrendanHiLetsRegister
+{RIVAL}: Opa, {PLAYER}! / Instalaram a Chamada no seu PokéNav! Que chique! / Vamos trocar contato para não se perder! / … … … … … …
+@RustboroCity_Text_RegisteredBrendan
+{RIVAL} agora está no PokéNav.
+@RustboroCity_Text_BrendanPassedBrineyWantToBattle
+{RIVAL}: Ah, {PLAYER}, passei pelo Seu Dorival na mata. / Devia estar voltando para a casinha da praia. / E a Pokédex? Já encheu alguma página? / A minha vai de vento em popa. / Quer ver o quanto você melhorou? Bora lutar!
+@RustboroCity_Text_BrendanNoConfidenceInPokemon
+{RIVAL}: O que foi? Está sem confiança nos seus Pokémon?
+@RustboroCity_Text_BrendanWantToBattle
+{RIVAL}: E aí? Quer lutar comigo?
+@RustboroCity_Text_BrendanIWontGoEasy
+{RIVAL}: Sei que você começou agora, mas não vou pegar leve!
+@RustboroCity_Text_BrendanDefeat
+Hum… Você manda bem.
+@RustboroCity_Text_BrendanMrBrineyHint
+{RIVAL}: Ah, sabe o Seu Dorival, que passou por mim? / Você chegou faz pouco tempo, então não deve saber, mas ele já foi o maior jangadeiro deste litoral.
+@RustboroCity_Text_TunnelNearingCompletion
+“Túnel quase pronto! Mais rápido para você!” / …É o que diz a placa. Mas pintaram um “X” vermelho bem em cima.
+@RustboroCity_Text_DevonCorpSign
+Mandacaru Indústria e Comércio / “Firme no chão, útil em casa.”
+@RustboroCity_Text_GymSign
+Ginásio Pokémon de Pedra Grande|Líder: Aurora / “Primeira da classe, dura como pedra!”
+@RustboroCity_Text_DevonCorpBranchOfficeSign
+Escritório da Mandacaru / “Entrada só para funcionários.”
+@RustboroCity_Text_CitySign
+Pedra Grande / “Onde a ciência aprende com a natureza.”
+@RustboroCity_Text_TrainersSchoolSign
+Escola de Treinadores / “Ensino público, gratuito e de qualidade sobre Pokémon!”
+@RustboroCity_Text_CuttersHouse
+Casa do Lenhador
+@RustboroCity_Text_DevelopedNewPokenavFeature
+Eu estava criando uma função nova para o PokéNav… / E ficou uma beleza! / {PLAYER}, me empresta o PokéNav que o presidente lhe deu?
+@RustboroCity_Text_AddedMatchCallPleaseCallMrStone
+Prontinho, {PLAYER}! / Coloquei a função Chamada no seu PokéNav. / Com ela, você conversa com todo mundo que estiver registrado. / O nosso presidente já deve estar na sua lista. / Faça um teste: ligue para ele!
+@RustboroCity_Text_PleaseSelectPokenav
+Escolha o PokéNav.
+@RustboroCity_Text_IdBetterGetBackToWork
+Bom, vou voltar ao trabalho. Vá com cuidado, {PLAYER}!
+@RustboroCity_Text_YouCanHave2On2Battle
+Você sabia? / Dá para lutar em dupla mesmo sem companhia. / Se dois Treinadores virem você ao mesmo tempo, e você tiver dois ou mais Pokémon, os dois desafiam juntos. / Já pensou vencer dois de uma vez?
+@RustboroCity_Gym_Text_GymGuideAdvice
+E aí, beleza? / Escute, quer ser Campeão? / Eu não sou Treinador, mas de conselho eu entendo. / Então está combinado! Vamos juntos até a Liga! / Seu trabalho é juntar Insígnias, certo? Só que Líder não é moleza. / É aí que eu entro! / A Aurora usa Pokémon de Pedra. São duros na queda, mas não aguentam Água nem Planta. / Depois da vitória, venha falar comigo. Vai lá!
+@RustboroCity_Gym_Text_GymGuidePostVictory
+Rapaz, que vitória! Minha torcida funcionou! / Olhe o seu Cartão de Treinador. A Insígnia Pedra deve estar lá. / Ou seja: você subiu o primeiro degrau rumo à Liga! / É bom demais, né?
+@RustboroCity_Gym_Text_JoshIntro
+Não subestime a gente do Ginásio! Vou mostrar por quê!
+@RustboroCity_Gym_Text_JoshDefeat
+Você é bom demais para mim…
+@RustboroCity_Gym_Text_JoshPostBattle
+Você ainda não viu nada do poder da Pedra!
+@RustboroCity_Gym_Text_TommyIntro
+Se não passar por mim, nem sonhe com a Aurora!
+@RustboroCity_Gym_Text_TommyDefeat
+Uau! Você leva jeito!
+@RustboroCity_Gym_Text_TommyPostBattle
+A Aurora é muito mais forte do que eu. Fique esperto!
+@RustboroCity_Gym_Text_MarcIntro
+Estamos no meio da cidade, e daí? / Meus Pokémon de Pedra querem é espaço para fazer barulho!
+@RustboroCity_Gym_Text_MarcDefeat
+Rapaz do céu! Que desafiante danado!
+@RustboroCity_Gym_Text_MarcPostBattle
+Tiro o chapéu para a nossa Líder. / Tão nova, e já com tanta sabedoria.
+@RustboroCity_Gym_Text_RoxanneIntro
+Olá. Eu sou a Aurora, Líder do Ginásio de Pedra Grande. / Estudei em escola pública a vida toda e hoje dou aula de geologia para a criançada. / Virei Líder para pôr em prática tudo o que aprendi. / Pode me mostrar como você luta?
+@RustboroCity_Gym_Text_RoxanneDefeat
+Então… eu perdi… / Ainda tenho muito que estudar. / Pelas regras da Liga, quem vence um Líder merece isto. / Aceite a Insígnia Pedra.
+@RustboroCity_Gym_Text_ReceivedStoneBadge
+{PLAYER} recebeu de Aurora a Insígnia Pedra.
+@RustboroCity_Gym_Text_StoneBadgeInfoTakeThis
+A Insígnia Pedra aumenta o Ataque dos seus Pokémon. / Também permite usar Cortar fora da batalha. / Leve isto também.
+@RustboroCity_Gym_Text_ExplainRockTomb
+A MT39 ensina Tumba de Pedras. / Além de causar dano, ela diminui a Velocidade do adversário. / Uma MT ensina o golpe na hora. Escolha bem quem vai aprender.
+@RustboroCity_Gym_Text_RoxannePostBattle
+Com essa força, você deve desafiar os outros Líderes. / Cada batalha é uma aula diferente.
+@RustboroCity_Gym_Text_GymStatue
+Ginásio Pokémon de Pedra Grande
+@RustboroCity_Gym_Text_GymStatueCertified
+Ginásio Pokémon de Pedra Grande / Treinadores reconhecidos por Aurora:|{PLAYER}
+@RustboroCity_Gym_Text_RoxanneRegisterCall
+… … … … … …|… … … … … Bip! / Aurora: Alô, {PLAYER}? É a Aurora, de Pedra Grande. / O Mestre Dendê contou que você está subindo que nem foguete. / Eu não quero acreditar que não posso vencer você. / Vou preparar o meu Ginásio para uma revanche. Pode me esperar! / … … … … … …|… … … … … Clique!
+@RustboroCity_Gym_Text_RegisteredRoxanne
+A Líder Aurora agora está no PokéNav.
+@RustboroCity_Gym_Text_RoxannePreRematch
+Aurora: Que bom ver você de novo! / Nós dois já lutamos muito desde aquele dia. / Vamos ver quem estudou mais!
+@RustboroCity_Gym_Text_RoxanneRematchDefeat
+Ai… Perdi de novo…
+@RustboroCity_Gym_Text_RoxannePostRematch
+Aurora: Ainda tenho muito que aprender. / E é por isso que eu amo batalhar!
+@RustboroCity_Gym_Text_RoxanneRematchNeedTwoMons
+Aurora: Que bom ver você de novo! / Nós dois já lutamos muito desde aquele dia. / Ah, não… Você só trouxe um Pokémon? / Volte com pelo menos mais um.
+@RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp
+Bem-vindo à Mandacaru! / Fazemos itens e remédios para facilitar a sua vida.
+@RustboroCity_DevonCorp_1F_Text_StaffGotRobbed
+Um pesquisador nosso deu bobeira e levaram uma encomenda importante.
+@RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct
+Ei, esse Tênis de Corrida é nosso! / Dá um orgulho ver alguém usando o que a gente faz.
+@RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright
+A encomenda roubada… / É importante, sim, mas não serve para qualquer um. / Esse ladrão não devia bater muito bem.
+@RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered
+Parece que recuperaram a encomenda da Mandacaru.
+@RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter
+Desculpe, só entra quem tem autorização.
+@RustboroCity_DevonCorp_1F_Text_HowCouldWeGetRobbed
+Que vacilo! Como é que deixam roubar a gente assim?
+@RustboroCity_DevonCorp_1F_Text_YoureAlwaysWelcomeHere
+Oi! Você é sempre bem-vindo aqui!
+@RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay
+Amostras de rochas e minérios estão na vitrine. / Há um painel escrito… / “A Mandacaru começou com uma família e uma pedreira. / Depois, vendeu ferro tirado da areia, sem derrubar uma árvore. / Hoje, faz de tudo um pouco.”
+@RustboroCity_DevonCorp_1F_Text_ProductDisplay
+A vitrine está cheia de protótipos. / Há um painel escrito… / “Além de produtos para a indústria, a Mandacaru faz remédios e utilidades. / Agora também faz Poké Bolas e o PokéNav, para os Treinadores.”
+@RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon
+Estamos criando um aparelho para conversar com Pokémon. / Por enquanto, só saiu chiado…
+@RustboroCity_DevonCorp_2F_Text_DevelopingNewBalls
+Estou criando novas Poké Bolas… Mas empacou tudo.
+@RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls
+Enfim, saíram as novas Poké Bolas! / A Bola Repetida captura melhor as espécies que você já tem. / A Bola Relógio melhora conforme a batalha se alonga. / As duas são cria da Mandacaru. Experimente!
+@RustboroCity_DevonCorp_2F_Text_IMadePokenav
+Fui eu que fiz o PokéNav! / Como engenheira, é uma bênção criar algo assim!
+@RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav
+Uau! É um PokéNav! / Nasceu da vontade do nosso presidente de entender os Pokémon. / Quer que eu explique tudinho? / Que nada. Mexendo é que se aprende.
+@RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams
+Tento criar um aparelho que mostra os sonhos dos Pokémon… / Não está saindo nada.
+@RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils
+Eu queria um aparelho que trouxesse fósseis de volta à vida… / E não é que funcionou?!
+@RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife
+Peraí! Isso aí com você… é um fóssil de Pokémon? / Quer trazer esse Pokémon de volta à vida? / A minha Máquina de Fósseis dá conta.
+@RustboroCity_DevonCorp_2F_Text_OhIsThatSo
+Ah, é? / Olhe que a tecnologia da Mandacaru é de primeira.
+@RustboroCity_DevonCorp_2F_Text_TwoFossilsPickOne
+Que surpresa! São dois fósseis? / A máquina só faz um por vez. Qual vai ser?
+@RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher
+Maravilha! Vamos já! / {PLAYER} entregou {STR_VAR_1} ao pesquisador.
+@RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime
+A minha máquina é incrível, mas demora. / Vá tomar um caldo de cana e volte daqui a pouco.
+@RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife
+Obrigado por esperar! / O seu fóssil voltou à vida! / Era um Pokémon antiquíssimo: {STR_VAR_2}!
+@RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher
+{PLAYER} recebeu {STR_VAR_2} do pesquisador.
+@RustboroCity_DevonCorp_2F_Text_TooManyPokemon
+Ih, você está com Pokémon demais. Não cabe este.
+@RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature
+Estou criando uma função para o PokéNav… Mas está difícil.
+@RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext
+E agora, o que eu invento? / Aqui a gente pode tirar qualquer ideia do papel. Que lugar bom de trabalhar!
+@RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor
+Eu sou o Seu Rocha, presidente da Mandacaru. / Acabaram de me falar de você! / Salvou a nossa gente não uma, mas duas vezes! / Tenho um favor a pedir. / Soube que você vai levar um pacote ao estaleiro de Porto Maré. / No caminho, passe na Ilha da Jangada e entregue esta carta ao Ciro, por favor.
+@RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis
+Seu Rocha: Mas eu não peço favor de mão vazia, que a minha mãe me criou direito. / Fique com isto!
+@RustboroCity_DevonCorp_3F_Text_ReceivedPokenav
+{PLAYER} recebeu um PokéNav.
+@RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp
+Seu Rocha: É um Navegador Pokémon, o PokéNav. / Nenhum Treinador viaja sem um. / Ele tem o mapa de Pindorama inteira. Dá para achar a Ilha da Jangada e Porto Maré na hora! / Ah, cuidado com dois bandos por aí. / A Progresso S.A. quer represar tudo que é água. / E a Coivara quer queimar tudo que é mata. / Descanse um pouco antes de seguir viagem.
+@RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare
+Seu Rocha: Então vá, {PLAYER}. Olho aberto e boa viagem!
+@RustboroCity_DevonCorp_3F_Text_CountingOnYou
+Seu Rocha: Conto com você!
+@RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter
+Seu Rocha: Entregou a minha carta? Muito agradecido! / Fique com isto. Vai ser útil na estrada.
+@RustboroCity_DevonCorp_3F_Text_ExplainExpShare
+Seu Rocha: Com o Compartilhador de Experiência, todos aprendem juntos. / Até quem não lutou. É ótimo para criar Pokémon novinho.
+@RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends
+Seu Rocha: Desde moço, só sei trabalhar. / Não entendo nada de moda. / Hoje em dia, todo jovem quer ir para a Liga?
+@RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere
+Este é o terceiro andar da Mandacaru. / A sala do presidente fica aqui. / Nem sei como agradecer o que você fez. / Ah… sobre aquele pacote… / Você poderia levá-lo ao estaleiro de Porto Maré? / Já pensou se roubam de novo? / Então… hehe… posso contar com você? / Ah, é! Espere aqui um segundinho.
+@RustboroCity_DevonCorp_3F_Text_WordWithPresidentComeWithMe
+O nosso presidente quer falar com você. / Venha comigo, por favor.
+@RustboroCity_DevonCorp_3F_Text_PleaseGoAhead
+Pode entrar.
+@RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard
+No estaleiro de Porto Maré, procure o Capitão Estrela.
+@RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular
+A Bola Repetida e a Bola Relógio são um sucesso danado entre os Treinadores.
+@RustboroCity_DevonCorp_3F_Text_RareRocksDisplay
+É a coleção de pedras raras do presidente.
+@RusturfTunnel_Text_ComeAndGetSome
+Ah, veio atrás? Então venha buscar!
+@RusturfTunnel_Text_Peeko
+Pipa: Pii pihiôô!
+@RusturfTunnel_Text_GruntIntro
+Que inferno! Peguei a ave de refém e não serviu para nada! / E ainda fugi para um túnel sem saída! / Ei, você! Quer briga?
+@RusturfTunnel_Text_GruntDefeat
+Aaaargh! Minha carreira acabou em beco sem saída!
+@RusturfTunnel_Text_GruntTakePackage
+Isso não está certo… / O Doutor disse que seria um serviço limpo e rápido. / Era só pegar um pacote da Mandacaru. / Tsc! Quer tanto assim? Tome!
+@RusturfTunnel_Text_PeekoGladToSeeYouSafe
+Pipa! Minha filha, você está bem!
+@RusturfTunnel_Text_ThankYouLetsGoHomePeeko
+Você salvou a vida da Pipa! / Me chamam de Seu Dorival. E você é… / … … … … … … … … / Ah, {PLAYER}! Deus lhe pague! / Se um dia precisar de mim, é só chamar! / Moro na casinha da praia, perto da mata de Ouro Velho. / Venha, Pipa, vamos para casa. / Pipa: Pihiôô!
+@RusturfTunnel_Text_WhyCantTheyKeepDigging
+… … / Por que pararam de cavar? A rocha é dura demais? / Minha amada me espera no Brejo Verde, logo ali do outro lado… / Com este túnel pronto, eu a veria todo dia. / E agora, o que é que eu faço?
+@RusturfTunnel_Text_ToGetToVerdanturf
+De Pedra Grande até o Brejo Verde é uma volta danada: Ilha da Jangada, Porto Maré, Nova Faísca…
+@RusturfTunnel_Text_YouShatteredBoulderTakeHM
+Uau! Você quebrou a pedra que fechava o caminho! / Fique com esta MO como agradecimento.
+@RusturfTunnel_Text_ExplainStrength
+Essa MO ensina Força. / Com ela, um Pokémon musculoso empurra até pedregulho.
+@RusturfTunnel_Text_WandaReunion
+Vanda! Agora posso ver você todo dia! / Vanda: Ai… que bom! / Venha descansar lá em casa.
+@RusturfTunnel_Text_BoyfriendOnOtherSideOfRock
+Do outro lado desta pedra está o meu namorado. / Ele não cava só para me ver, não. / Gasta as mãos para ajudar todo mundo.
+@RusturfTunnel_Text_MikeIntro
+Quem vive na serra é serrano. Então Pokémon da serra é o quê?
+@RusturfTunnel_Text_MikeDefeat
+Meu Pokémon ficou sem gás…
+@RusturfTunnel_Text_MikePostBattle
+Pararam a obra para proteger os Pokémon. Isso, sim, é notícia boa!
+@Route116_Text_ScoundrelMadeOffWithPeeko
+Ai, meu Deus, o que eu faço? / Eu estava passeando com a Pipa quando um capanga pulou na nossa frente… / O sem-vergonha levou a minha menina! / Pipaaaaa!
+@Route116_Text_WantToDigTunnel
+Nnn… Uaaa! Eu quero é cavar aquele túnel!
+@Route116_Text_DiggingTunnelWhenGoonOrderedMeOut
+Nnn… Uaaa! Que palhaçada é essa? / Eu cavava o túnel na mão quando um capanga me botou para fora! / Lá dentro há Pokémon que se assustam com barulho. / Foi por isso que tiraram as máquinas… / Se aquele doido fizer besteira, vai ser um alvoroço.
+@Route116_Text_GoonHightailedItOutOfTunnel
+Nnn… Uaaa! / O capanga saiu correndo do túnel! Posso voltar a cavar!
+@Route116_Text_ThankYouTokenOfAppreciation
+Ah! É você! / Que me salvou na mata, recuperou o pacote e ainda levou tudo a Porto Maré! / O Capitão Estrela avisou que chegou direitinho! / Muito, muito obrigado! / Se eu fosse nuvem, chovia agradecimento! / E tenho uma boa notícia! / A empresa criou uma nova Poké Bola. Esta é presente nosso!
+@Route116_Text_NewBallAvailableAtMart
+Ela já está à venda no PokéMercado de Pedra Grande. / Obrigado e até mais!
+@Route116_Text_BagIsJamPacked
+Sua mochila está entupida. Não cabe a Bola Repetida.
+@Route116_Text_TokenOfAppreciation
+Como agradecimento pela entrega, trouxe uma nova Poké Bola para você!
+@Route116_Text_CanYouHelpMeFindGlasses
+Perdi os meus óculos… Me ajuda a procurar?
+@Route116_Text_MayISeeThoseGlasses
+Esses óculos! Posso dar uma olhada?
+@Route116_Text_NotWhatImLookingForMaybeTheyArentHere
+Hum… São Óculos Escuros. Não são os meus… / Vai ver nem perdi por aqui…
+@Route116_Text_CantFindGlassesNotHere
+Hum… Não acho em lugar nenhum… Vai ver nem perdi por aqui…
+@Route116_Text_NotWhatImLookingFor
+Hum… São Óculos Escuros. Não são os meus…
+@Route116_Text_RouteSignRustboro
+Rota 116|{LEFT_ARROW} Pedra Grande
+@Route116_Text_RusturfTunnelSign
+Túnel da Esperança|“De Pedra Grande ao Brejo Verde” / “Obra suspensa.”
+@Route116_Text_TunnelersRestHouse
+Abrigo dos Cavadores
+@Route116_Text_TrainerTipsBToStopEvolution
+Dica para Treinador / Se não quiser que o Pokémon evolua, aperte o Botão B durante a evolução. Ele leva um susto e para.
+@Route116_Text_TrainerTipsBagHasPockets
+Dica para Treinador / A mochila tem vários bolsos. / Cada item vai sozinho para o bolso certo.
+@Route116_TunnelersRestHouse_Text_WeHadToStopBoring
+O Túnel da Esperança… / Tinha uma equipe enorme e máquina de última geração. Mas tivemos que parar. / A barulheira ia fazer mal aos Pokémon da serra. / Agora a gente joga dominó o dia inteiro.
+@Route116_TunnelersRestHouse_Text_ManDiggingHisWayToVerdanturf
+Tem um rapaz cavando sozinho até o Brejo Verde. / Diz que, devagarinho e sem máquina, não incomoda os Pokémon nem a natureza. / Será que já conseguiu?
+@Route116_TunnelersRestHouse_Text_GetToVerdanturfWithoutTunnel
+Sem o túnel, só dando a volta: Ilha da Jangada, Porto Maré, Nova Faísca e, enfim, Brejo Verde.
+@Route116_TunnelersRestHouse_Text_TunnelHasGoneThrough
+Ficou sabendo? O túnel até o Brejo Verde abriu! / Água mole em pedra dura… Sonho também se cava.
+@gText_WouldYouLikeToRestYourPkmn
+Olá! Bem-vindo ao Centro Pokémon. / Aqui os seus Pokémon recuperam as forças. / Quer que eu cuide deles?
+@gText_IllTakeYourPkmn
+Certo, só um minutinho.
+@gText_RestoredPkmnToFullHealth
+Obrigada por esperar. / Seus Pokémon estão novinhos em folha!
+@gText_WeHopeToSeeYouAgain
+Volte sempre!
+@gText_WelcomeCutShort
+Olá! Bem-vindo ao Centro Pokémon. / Aqui os seus Pokémon recuperam as forças. / Quer que eu…
+@gText_NoticesGoldCard
+E-esse cartão… É o Cartão de Ouro?! / Como brilha! E com quatro estrelas! / Já vi Cartão de Prata, mas de Ouro, {PLAYER}, é a primeira vez! / Me dê a honra de cuidar dos seus Pokémon!
+@gText_YouWantTheUsual
+Que bom ver você, {PLAYER}! O de sempre, né?
+@gText_IllTakeYourPkmn2
+Certo, só um minutinho.
+@gText_ThankYouForWaiting
+Obrigada por esperar.
+@gText_WeHopeToSeeYouAgain2
+Volte sempre!
+@gText_ObtainedTheItem
+Recebeu {STR_VAR_2}!
+@gText_TheBagIsFull
+A mochila está cheia…
+@gText_PutItemInPocket
+{PLAYER} guardou {STR_VAR_2} no bolso {STR_VAR_3}.
+@gText_PlayerFoundOneItem
+{PLAYER} achou {STR_VAR_2}!
+@gText_TooBadBagIsFull
+Que pena! A mochila está cheia…
+@gText_PlayerPutItemInBag
+{PLAYER} guardou {STR_VAR_2} na mochila.
+@gText_ObtainedTheDecor
+Recebeu {STR_VAR_2}!
+@gText_NoRoomLeftForAnother
+Que pena! Não cabe mais nenhum {STR_VAR_2}…
+@gText_TheDecorWasTransferredToThePC
+{STR_VAR_2} foi para o PC.
+@gText_ObtainedTheItems
+Recebeu {STR_VAR_1} {STR_VAR_2}!
+@gText_PlayerFoundItems
+{PLAYER} achou {STR_VAR_1} {STR_VAR_2}!
+@gText_PutCoinsAwayInCoinCase
+{PLAYER} guardou as fichas no Porta-Fichas.
+@gText_FoundXCoins
+{PLAYER} achou {STR_VAR_1} {STR_VAR_2}!
+@gText_FoundXItems
+{PLAYER} achou {STR_VAR_1} {STR_VAR_2}!
+@gText_CoinCaseIsFull
+Que pena! O Porta-Fichas está cheio…
+@gText_NothingToPutThemIn
+Que pena! Não há onde guardar…
+@gText_ConfirmSave
+Quer salvar o jogo?
+@gText_AlreadySavedFile
+Já existe um jogo salvo. Quer gravar por cima?
+@gText_SavingDontTurnOff
+Salvando… Não desligue o aparelho.
+@gText_PlayerSavedGame
+{PLAYER} salvou o jogo.
+@gText_DifferentSaveFile
+Atenção! / Já existe outro jogo salvo. / Se salvar agora, a outra aventura será perdida, com itens e Pokémon. / Quer mesmo salvar por cima?
+@gText_SaveError
+Erro ao salvar. / Troque a memória de backup.
+@gText_SavingDontTurnOffPower
+Salvando… Não desligue o aparelho.
+@Text_WantToCut
+Dá para Cortar esta arvorezinha! / Quer usar Cortar?
+@Text_MonUsedFieldMove
+{STR_VAR_1} usou {STR_VAR_2}!
+@Text_CantCut
+Dá para Cortar esta arvorezinha!
+@Text_WantToSmash
+Esta pedra parece quebradiça. Quer usar Quebra-Pedra?
+@Text_CantSmash
+É uma pedra bruta, mas um Pokémon talvez consiga quebrá-la.
+@Text_WantToStrength
+É um pedregulho, mas um Pokémon talvez consiga empurrá-lo. / Quer usar Força?
+@Text_MonUsedStrength
+{STR_VAR_1} usou Força! / Com a Força de {STR_VAR_1}, dá para empurrar pedregulhos!
+@Text_CantStrength
+É um pedregulho, mas um Pokémon talvez consiga empurrá-lo.
+@Text_StrengthActivated
+Agora dá para empurrar pedregulhos.
+@Text_CantWaterfall
+Uma parede de água despenca com um rugido.
+@Text_WantToWaterfall
+É uma cachoeira enorme. Quer usar Cachoeira?
+@Text_MonUsedWaterfall
+{STR_VAR_1} usou Cachoeira.
+@Text_CantDive
+O mar é fundo aqui. Um Pokémon talvez consiga mergulhar.
+@Text_WantToDive
+O mar é fundo aqui. Quer usar Mergulho?
+@Text_MonUsedDive
+{STR_VAR_1} usou Mergulho.
+@Text_CantSurface
+Entra luz lá de cima. Um Pokémon talvez consiga subir.
+@Text_WantToSurface
+Entra luz lá de cima. Quer usar Mergulho?
+@Text_FailSweetScent
+Parece que não há nada aqui…
+@Text_WantToRockClimb
+O paredão é íngreme. Quer usar Escalada?
+@Text_MonUsedRockClimb
+{STR_VAR_1} usou Escalada!
+@Text_CantRockClimb
+O paredão é íngreme. Um Pokémon talvez consiga escalar.

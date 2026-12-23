@@ -1,44 +1,61 @@
-# Pokémon Brasil (nome provisório): proposta de Pokédex
+# Pokémon Brasil: Pokédex
 
-Uma espécie símbolo por estado, mais o DF. Nomes e tipos são provisórios.
+Todos os estados e o DF têm pelo menos um Pokémon no jogo, cada um com sprite de frente, de costas, ícone, tipos, golpes e texto próprios.
+Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 
-| UF | Pokémon | Tipo | Inspiração |
-|---|---|---|---|
-| AC | Kambolha | Planta/Venenoso | Sapo-kambô |
-| AP | Brilhafogo | Fogo/Voador | Beija-flor-brilho-de-fogo |
-| AM | Botolábia | Água/Fada | Boto-cor-de-rosa e sua lenda |
-| PA | Tucaçaí | Planta/Voador | Tucano e açaí |
-| RO | Mapingor | Sombrio/Planta | Mapinguari |
-| RR | Roraipo | Pedra | Sapinho do Monte Roraima |
-| TO | Emadoura | Planta/Aço | Ema e capim-dourado do Jalapão |
-| AL | Mutumbra | Sombrio/Voador | Mutum-de-alagoas |
-| BA | Berimico | Lutador | Mico-leão-da-cara-dourada e capoeira |
-| CE | Araripim | Lutador/Voador | Soldadinho-do-araripe |
-| MA | Bumbrasa | Fogo/Fada | Bumba meu boi |
-| PB | Sousauro | Pedra/Dragão | Vale dos Dinossauros, em Sousa |
-| PE | Manguebit | Água/Elétrico | Caranguejo e manguebeat |
-| PI | Pintuvara | Pedra/Fantasma | Pinturas da Serra da Capivara |
-| RN | Camarsal | Água/Pedra | Camarão e salinas |
-| SE | Guaiazul | Água/Terra | Guaiamum |
-| DF | Guaraplano | Normal/Psíquico | Lobo-guará e arquitetura de Brasília |
-| GO | Cupiluz | Inseto/Elétrico | Cupinzeiros luminosos do Parque das Emas |
-| MT | Onçalor | Fogo/Lutador | Onça-pintada do Pantanal, lutadora de braços em brasa |
-| MS | Tuiuvento | Água/Voador | Tuiuiú |
-| ES | Panelaro | Terra/Fogo | Panela de barro capixaba |
-| MG | Varginix | Psíquico/Aço | ET de Varginha e minério de ferro |
-| RJ | Micobrasa | Fogo | Mico-leão-dourado |
-| SP | Pichombo | Venenoso/Voador | Pombo urbano e grafite |
-| PR | Gralhuca | Planta/Voador | Gralha-azul e araucária |
-| SC | Francaleia | Água/Gelo | Baleia-franca |
-| RS | Boitacha | Fogo/Fantasma | Boitatá |
+| UF | Pokémon | Tipo | Categoria | Pokédex |
+|---|---|---|---|---|
+| PR | Pinhapio | Planta/Voador | Broto | Usa meia casca de semente de araucária como capacete. Quando fica bravo, ergue as asas e o broto de sua cabeça se agita. |
+| PR | Gralpinha | Planta/Voador | Semeador | Enterra sementes por toda a mata e esquece onde deixou metade delas. Florestas inteiras nasceram dessa sua falta de memória. |
+| PR | Gralhuca | Planta/Voador | Araucária | Guarda as matas frias do Sul. Sua armadura de pinha resiste a golpes de machado, e novas árvores brotam por onde ela caminha. |
+| MT | Filhonça | Fogo | Filhote | Treina socos contra troncos desde que abre os olhos. A faixa em sua testa esquenta quando ele encontra um rival à altura. |
+| MT | Brasonça | Fogo/Lutador | Emboscada | Cobre o rosto para esconder a luz das brasas e caça em silêncio. As manchas de seu pelo acendem um instante antes do ataque. |
+| MT | Onçalor | Fogo/Lutador | Onça Brasa | O rugido de Onçalor aquece o ar do Pantanal. Ele só usa toda a força de suas garras contra quem ameaça os mais fracos. |
+| PE | Mangueco | Água | Mangue | Vive na lama do mangue. A antena em sua cabeça capta ritmos distantes, e ele batuca com as garras para acompanhar. |
+| PE | Parabolejo | Água/Elétrico | Antena | Finca suas antenas na lama para captar sons do mundo inteiro. Os sinais que recebe viram descargas elétricas. |
+| PE | Manguebit | Água/Elétrico | Batuque | O tambor em sua garra ecoa como a tempestade. Quando ele toca, todo o manguezal treme e os raios caem no ritmo da batida. |
+| SP | Pombicho | Venenoso/Voador | Pombo | Vive de migalhas nas praças. As manchas de tinta em suas penas vêm dos muros onde ele dorme. |
+| SP | Pichombo | Venenoso/Voador | Grafite | Pinta muros inteiros com as asas. Cada bando tem o seu traço, e disputa os prédios mais altos. |
+| AM | Botinho | Água/Fada | Botinho | Nada entre as árvores na época da cheia. Adora música e aparece perto das festas de beira de rio. |
+| AM | Botolábia | Água/Fada | Encantado | Nas noites de junho, sua marca em forma de chapéu brilha. Ninguém resiste ao seu olhar. |
+| RO | Mapingor | Sombrio/Planta | Mapinguari | Gigante da mata de Rondônia. Seu urro afasta quem entra na floresta para derrubar árvores. |
+| RS | Boitacha | Fogo/Fantasma | Fogo-Fátuo | Serpente que protege os campos do Sul contra queimadas. Seus muitos olhos guardam a luz dos dias. |
+| MA | Bumbrasa | Fogo/Fada | Bumba Boi | No Maranhão, ele desaparece no fim de cada São João e renasce no ano seguinte ao som das matracas. |
+| RJ | Bondim | Elétrico/Aço | Bondinho | Balança em qualquer fio que encontra. Leva Pokémon pequenos de morro em morro e nunca cobra passagem. |
+| RJ | Bondaçu | Pedra/Elétrico | Morro | Morro que acordou para ver o mar. O bondinho entre seus chifres sobe e desce até na hora da luta. |
+| AP | Equadim | Fogo/Gelo | Equador | Nasceu em cima da linha do Equador. Metade é verão, metade é inverno, e as duas brigam pela hora. |
+| AC | Latexim | Planta/Venenoso | Látex | Gota de leite de seringa que ganhou vida em uma tigelinha. Quica muito e gruda em quem dá carinho. |
+| AC | Seringor | Planta/Venenoso | Seringueira | Seringueira velha do Acre. Anda à noite com sua lamparina e abriga quem defende a floresta. |
+| MS | Guampare | Água/Planta | Tereré | Ninguém passa calor perto dele. Oferece um gole gelado a todos da roda, e recusar é falta de respeito. |
+| PA | Açaíto | Planta/Sombrio | Açaí | Caroço de açaí com capacete de cuia. Rouba farinha das barracas e deixa tudo manchado de roxo. |
+| PA | Tucaçaí | Planta/Sombrio | Açaizeiro | Anda nas pernas compridas acima da várzea do Pará. Usa máscara de tucano e serve açaí na cuia. |
+| TO | Mandalouro | Planta/Aço | Mandala | Tecido por mãos do Jalapão com fio de capim-dourado. Quem encara seu olho esquece a tristeza. |
+| BA | Gingabau | Lutador | Berimbau | Toca o próprio corpo enquanto ginga. Nas rodas da Bahia, é ele quem dá o ritmo e o primeiro golpe. |
+| CE | Jangadim | Água/Lutador | Jangada | Jangada que cansou de esperar pescador e foi sozinha para o mar. Volta sempre ao pôr do sol. |
+| RN | Catassal | Pedra/Voador | Salineiro | Torre de sal grosso do litoral potiguar. Quando gira suas pás, o vento chega temperado. |
+| SC | Bilrenda | Inseto/Gelo | Rendeira | Tece renda de geada batendo bilros nas madrugadas frias de Santa Catarina. Nenhuma se repete. |
+| AL | Guerrespelho | Aço/Fada | Guerreiro | Folguedo que ganhou alma no Natal de Alagoas. Os espelhos do chapéu devolvem todo mau-olhado. |
+| SE | Estanchama | Fogo/Voador | Faísca | Só navega em arame, soltando faíscas pelas ruas de Estância. Em junho, corre a noite inteira. |
+| lenda | Curupyro | Fogo/Planta | Pés Virados | Guardião das matas. Seus pés virados para trás enganam quem segue o rastro para fazer mal à floresta. |
+| lenda | Iarapema | Água/Dragão | Mãe do Rio | Guardiã das águas doces de Pindorama. Seu canto acalma as cheias e chama os peixes de volta. |
+| lenda | Sacirol | Voador/Sombrio | Redemoinho | Guardião dos ventos. Corre dentro de um redemoinho, dá nó em crina e some com as Poké Bolas alheias. |
+| RR | Roraipo | Pedra | Tepui | Vive só no topo do Monte Roraima. Não pula nem nada: caminha devagar, sempre sob uma nuvem. |
+| GO | Cupiluz | Inseto/Elétrico | Cupinzeiro | Nas noites de Goiás, acende as janelas de seu cupinzeiro. De longe, o cerrado parece uma cidade. |
+| PB | Sousinho | Pedra/Dragão | Pegada | Nasceu de uma pegada de Sousa, na Paraíba. Adora pisar na lama só para deixar sua marca. |
+| PB | Sousauro | Pedra/Dragão | Dinossauro | As linhas azuis em seu corpo são rios que já secaram. Onde ele pisa, dizem que a água volta. |
+| PI | Pintuvara | Pedra/Fantasma | Rupestre | As pinturas em sua pele têm milhares de anos. À noite, os bichos desenhados se mexem. |
+| ES | Panelaro | Terra/Fogo | Panela | Moldado à mão com barro capixaba. Sem ele, dizem no Espírito Santo, moqueca vira peixada. |
+| DF | Guarazinho | Normal/Psíquico | Lobinho | Tropeça nas próprias pernas, longas demais para ele. Adivinha onde estão os frutos do cerrado. |
+| DF | Guaraplano | Normal/Psíquico | Planalto | As curvas em seu pelo lembram as colunas da capital. Vê o futuro, mas prefere não se meter. |
+| MG | Varginix | Psíquico/Aço | Visitante | Foi visto em um terreno baldio de Minas. É tímido, come minério e já provou pão de queijo. |
+| BR | Capivaro | Normal/Água | De Boa | Nada tira sua paz. Todos os Pokémon gostam dele, e brigas acabam quando ele se senta no meio. |
+| lendário | Aeroará | Água/Voador | Rio Voador | Os rios voadores são seu corpo. Carrega a chuva da Amazônia para o país inteiro desde o começo. |
 
-## Iniciais (no jogo)
-| Tipo | Nv. 1 | Nv. 16 | Nv. 36 |
-|---|---|---|---|
-| Planta/Voador (PR) | Pinhapio | Gralpinha | Gralhuca |
-| Fogo, depois Fogo/Lutador (MT) | Filhonça | Brasonça | Onçalor |
-| Água, depois Água/Elétrico (PE) | Mangueco | Parabolejo | Manguebit |
+## Mega Evoluções
+| Pokémon | Pedra |
+|---|---|
+| Mega Gralhuca | Gralhucita |
+| Mega Onçalor | Onçalorita |
+| Mega Manguebit | Manguebita |
 
-Micobrasa continua como símbolo do RJ, mas deixou de ser inicial. A arte dele será refeita.
-
-Provisórios: sprites de costas (frente espelhada), gritos e compatibilidade com TMs.
+Os Pokémon oficiais que aparecem no jogo mantêm os nomes deles. Os gritos e a compatibilidade com MTs dos nossos ainda são emprestados de outras espécies.

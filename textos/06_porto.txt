@@ -1,0 +1,620 @@
+@SlateportCity_Text_EnergyGuruSellWhatYouNeed
+Eu sou o Guru da Energia! Tenho tudo de que você precisa!
+@SlateportCity_Text_OhYourPokemon
+Ué? O seu {STR_VAR_1}…
+@SlateportCity_Text_PleaseGiveItThisEffortRibbon
+Se esforçou que foi uma beleza! / Ele merece esta Fita do Esforço.
+@SlateportCity_Text_ReceivedEffortRibbon
+{PLAYER} recebeu a Fita do Esforço.
+@SlateportCity_Text_PutEffortRibbonOnMon
+{PLAYER} pôs a Fita do Esforço em {STR_VAR_1}.
+@SlateportCity_Text_GoForItLittleHarder
+Falta suar um pouco mais a camisa. / Quando chegar lá, dou um presente ao seu Pokémon.
+@SlateportCity_Text_EffortRibbonLooksGoodOnIt
+Olha! A Fita do Esforço ficou linda no seu {STR_VAR_1}!
+@SlateportCity_Text_WonderIfLighthouseStartlesPokemon
+A luz do farol chega a dezenas de quilômetros. / Será que não assusta os Pokémon do mar?
+@SlateportCity_Text_SeaweedFullOfLife
+Olhe só isto, freguês! / A alga daqui é fresquinha e cheia de vida. / É tão viva que parece que vai pular em você!
+@SlateportCity_Text_HowTownIsBornAndGrows
+Onde a água é limpa, há fartura. / Onde há fartura, junta gente. E onde junta gente, nasce uma feira. / É assim que uma cidade começa.
+@SlateportCity_Text_SlateportWonderfulPlace
+Fazer feira sentindo o cheiro do mar… / Porto Maré é bom demais!
+@SlateportCity_Text_BuyBricksSoDecorWontGetDirty
+Boneco e almofada no chão ficam sujos. / Vou comprar uns tijolos para deixar tudo no alto.
+@SlateportCity_Text_GoingToCompeteInBattleTent
+Uaaaa! Eu também vou lutar na Tenda de Batalha! / Só falta eu capturar um Pokémon!
+@SlateportCity_Text_BushedHikingFromMauville
+Ufa… Estou só o pó… / Vim a pé de Nova Faísca. E esta cidade é enorme! / Se eu soubesse, tinha vindo de bicicleta.
+@SlateportCity_Text_EveryoneCallsHimCaptStern
+O Estrela, que fundou o museu, também comanda uma equipe de exploração do fundo do mar. / Por isso todo mundo o chama de Capitão.
+@SlateportCity_Text_WhatsLongLineOverThere
+Que fila comprida é aquela?
+@SlateportCity_Text_VisitedMuseumOften
+Quando criança, eu vivia no museu. / Saía de lá sonhando com os mistérios do mar.
+@SlateportCity_Text_QuitPushing
+Ei, sem empurrar! Não está vendo a fila?
+@SlateportCity_Text_AquaHasPolicy
+A regra da Progresso S.A. é chegar junto e sair junto do local da operação.
+@SlateportCity_Text_BossIsBrilliant
+O Doutor é um gênio. / Mas o que será que ele quer num museu?
+@SlateportCity_Text_WhatsNewSchemeIWonder
+Qual será o plano desta vez? / O Doutor bravo é um perigo. Melhor eu não fazer besteira…
+@SlateportCity_Text_ShouldTakeItAll
+Se tem algo que a gente precisa no museu, é só levar tudo!
+@SlateportCity_Text_DontButtIn
+Ei, você aí! Não fure a fila!
+@SlateportCity_Text_RemindsMeOfLongLineForGames
+Que filão, hein? / Parece fila de show gratuito na praia…
+@SlateportCity_Text_WhyAreWeLiningUp
+Fila e ingresso para quê? Era só entrar e pronto!
+@SlateportCity_Text_WhatDoYouWant
+Quê? O que você quer?
+@SlateportCity_Text_IllReadSignForYou
+Quer ler esta placa? Deixe que eu leio!
+@SlateportCity_Text_SaysSomethingLikeSeaIsEndless
+Deixe eu ver… / É… Diz aqui algo como “a vida no mar não tem fim”. / Isso, tenho quase certeza.
+@SlateportCity_Text_ShouldveBroughtMyGameBoy
+Saco… / Eu devia ter trazido o videogame para esta fila… / Que saco…
+@SlateportCity_Text_HotSpringsAfterOperation
+“Quando a operação acabar, levo vocês às águas termais!” / Foi o que o chefe disse. Mal posso esperar!
+@SlateportCity_Text_SeaIsSoWet
+O mar é tão grande… / Será que foi feito das lágrimas dos Pokémon?
+@SlateportCity_Text_SinkOldBoats
+Sabe o que fazem com navio velho? / Afundam no mar, para virar casa de Pokémon.
+@SlateportCity_Text_BuyTooMuch
+Toda vez que venho aqui, gasto mais do que devia.
+@SlateportCity_Text_GetNameRaterToHelpYou
+Para mudar o apelido do seu Pokémon, procure o Avaliador de Nomes.
+@SlateportCity_Text_CantChangeTradeMonName
+Pokémon de troca não pode mudar de apelido. / Ali está o carinho do primeiro Treinador.
+@SlateportCity_Text_BattleTentBuiltRecently
+Abriram uma Tenda de Batalha em Porto Maré. / Ginásio é bom, mas a Tenda também é massa. / Monte um time forte para lá!
+@SlateportCity_Text_CaptSternBeingInterviewed
+Achei que era gente famosa, para pedir um autógrafo. / Mas quem está dando entrevista é o Capitão Estrela?
+@SlateportCity_Text_InterviewerSoCool
+Que repórter bonita e elegante! / Quando eu crescer, vou ser jornalista internacional!
+@SlateportCity_Text_SternSaysDiscoveredSomething
+O Capitão disse que acharam algo no fundo do mar. / O que será?
+@SlateportCity_Text_CaptainComeBackWithBigFish
+O que está havendo? / O Capitão voltou com um peixão lá do fundo?
+@SlateportCity_Text_AmIOnTV
+Ei! Mãe! Estou na TV?
+@SlateportCity_Text_CaptainsACelebrity
+Entrevista para a TV! O Capitão é uma celebridade!
+@SlateportCity_Text_BigSmileForCamera
+Téo: Capitão Estrela, um sorrisão para a câmera!
+@SlateportCity_Text_MostInvaluableExperience
+Gabi: Sei, sei. Que experiência valiosa…
+@SlateportCity_Text_SternMoveAheadWithExploration
+Capitão Estrela: Pois é. E vamos continuar explorando.
+@SlateportCity_Text_GabbyWonderfulThanksForInterview
+Gabi: Que maravilha, Capitão! Obrigada por nos atender no meio da correria. / Queremos voltar quando houver novas descobertas!
+@SlateportCity_Text_SternWhewFirstInterview
+Capitão Estrela: Ufa… / Foi a minha primeira vez na TV. Suei frio!
+@SlateportCity_Text_OhPlayerWeMadeDiscovery
+Ah! {PLAYER}! Que bom ver você! / Fizemos uma descoberta enorme no fundo do mar! / Há uma caverna submarina na Rota 128. / Os antigos chamavam o lugar de Morada da Iara. / Achamos que lá dorme um Pokémon das lendas.
+@SlateportCity_Text_AquaWillAssumeControlOfSubmarine
+Hehehe… Capitão Estrela, suponho. / A Progresso S.A. acaba de assumir o controle do seu submarino! / Reclamações, só por escrito, em três vias! / Hehehe… Fique olhando o progresso acontecer!
+@SlateportCity_Text_SternWhatWasAllThat
+Capitão Estrela: O que foi isso? / Parecia alguém no megafone… / De onde veio?
+@SlateportCity_Text_FromHarborTryingToTakeSub
+Do cais! / O submarino! Estão levando o submarino!
+@SlateportCity_Text_PleaseComeWithMe
+{PLAYER}! Venha comigo, por favor!
+@SlateportCity_Text_BattleTentSign
+Tenda de Batalha de Porto Maré / “Ache o Pokémon perfeito!”
+@SlateportCity_Text_SternsShipyardWantedSign
+Estaleiro do Estrela / “Procura-se marujo que conheça todas as correntes.”
+@SlateportCity_Text_SternsShipyardNearsCompletion
+Estaleiro do Estrela / “Em breve: navio Pororoca, de Porto Maré à Baía Bela.”
+@SlateportCity_Text_SternsShipyardFerryComplete
+Estaleiro do Estrela / “O embarque no navio Pororoca é feito no cais.”
+@SlateportCity_Text_PokemonFanClubSign
+Fã-Clube de Pokémon / “Fãs de Pokémon, uni-vos!”
+@SlateportCity_Text_OceanicMuseumSign
+“O mar sem fim sustenta toda a vida.”|Museu Oceânico
+@SlateportCity_Text_CitySign
+Porto Maré / “O porto onde gente e Pokémon se encontram.”
+@SlateportCity_Text_MarketSign
+Feira de Porto Maré / “O que não tem aqui não existe!”
+@SlateportCity_Text_HarborFerryUnderConstruction
+Cais de Porto Maré / “O navio Pororoca está em obras no estaleiro. Em breve, a primeira viagem.”
+@SlateportCity_Text_HarborSign
+Cais de Porto Maré / “Faça um belo passeio no navio Pororoca.”
+@SlateportCity_Text_NameRatersHouseSign
+Casa do Avaliador de Nomes / “Avaliam-se apelidos de Pokémon.”
+@SlateportCity_Text_ExplainBerries
+Pokémon selvagem machucado se cura mastigando frutas. Você sabia? / Os povos da mata já conheciam esse remédio há séculos. Você sabia? / Para virar remédio, a fruta tem que ser moída. Você sabia? / Você parece ter interesse em frutas! / Tenho algo bom para você.
+@SlateportCity_Text_ExplainBerryPowder
+Mandei pôr máquinas de moer fruta nos Centros Pokémon. / Elas ficam no andar de cima, no Espaço Direto. Você sabia? / Pode fazer Pó de Fruta para mim? / Com bastante pó, faço todo tipo de remédio.
+@SlateportCity_Text_BroughtMeSomeBerryPowder
+Trouxe Pó de Fruta para mim?
+@SlateportCity_Text_ExchangeWhatWithIt
+Quer trocar por qual?
+@SlateportCity_Text_ExchangeBerryPowderForItem
+Certo. Quer trocar o seu Pó de Fruta por {STR_VAR_1}?
+@SlateportCity_Text_DontHaveEnoughBerryPowder
+Ih… O seu Pó de Fruta não dá.
+@SlateportCity_Text_FineBerryPowderTradeSomethingElse
+Que Pó de Fruta bom! Vai dar um remédio excelente. / Quer trocar por mais alguma coisa?
+@SlateportCity_Text_WhenYouGetMoreBringItToMe
+Certo! Quando tiver mais Pó de Fruta, traga para mim!
+@SlateportCity_Text_ComeBackToTradeBerryPowder
+Volte quando quiser trocar Pó de Fruta por remédio. / A minha banca está sempre aqui. Você sabia?
+@SlateportCity_Text_YouDroveTeamAquaAway
+Olavo: Hã? Eu conheço você de algum lugar. / Já me apresentei? Meu nome é Olavo. / Acabei de ver a turma da Progresso S.A. sair correndo daqui. / Deixe eu adivinhar: foi você?
+@SlateportCity_Text_MaybeThisTrainer
+Olavo: Hum… Será que achei o meu craque?
+@SlateportCity_Text_LetsRegisterEachOther
+Olavo: Fechado! Acho que a gente vai se dar bem. / Vamos trocar contato no PokéNav. / … … … … … …
+@SlateportCity_Text_RegisteredScott
+Um tal de Olavo agora está no PokéNav.
+@SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou
+Olavo: Eu queria ir junto, mas preciso ver outros talentos por aí. / Vou rodar mais um pouco. / A gente se vê, {PLAYER}!
+@SlateportCity_Text_TakingBattleTentChallenge
+Olavo: Ora, se não é {PLAYER}! / Vai encarar a Tenda de Batalha? / Que ideia boa! Boa demais! / Lugar de craque é em campo. Manda ver!
+@SlateportCity_SternsShipyard_1F_Text_CantMakeHeadsOrTails
+Hum… Se isto vai aqui, e aquilo vai ali… / Então onde entra este troço? E aquela geringonça? / Aaai! Não entendo mais nada!
+@SlateportCity_SternsShipyard_1F_Text_MeetDockDeliverToStern
+Hum? Oi, eu sou o Doca. / O Capitão Estrela me pediu para projetar um navio. / Opa! Isso aí é a encomenda da Mandacaru? / Mas, ih… / O Capitão saiu, disse que tinha um serviço a fazer. / Você pode procurá-lo e entregar em mãos?
+@SlateportCity_SternsShipyard_1F_Text_CouldYouFindStern
+Doca: Onde será que o Capitão se meteu? / Pode procurá-lo e entregar o pacote?
+@SlateportCity_SternsShipyard_1F_Text_CouldUseAdviceFromVeteran
+Doca: Fazer navio é uma arte. / Tem coisa que conta nenhuma resolve. / Eu queria era o conselho de quem conhece o mar de verdade…
+@SlateportCity_SternsShipyard_1F_Text_BrineyJoinedUs
+Doca: Oi! O Seu Dorival veio dar uma força. / Com a experiência dele, o navio está tomando forma!
+@SlateportCity_SternsShipyard_1F_Text_FerryIsReady
+Doca: O navio está pronto! / O Pororoca é uma maravilha da engenharia! / Mas acho que dá para fazer um ainda melhor. / A gente nunca para de aprender.
+@SlateportCity_SternsShipyard_1F_Text_DecidedToHelpDock
+Seu Dorival: Ah, {PLAYER}! Quanto tempo! / Depois que conheci você, este velho remoçou! / Resolvi ajudar o Doca com o navio. / Num navio desses cabe muita gente. / E esse Doca é danado de bom. / Com a cabeça dele e a minha experiência, vai sair um barco e tanto!
+@SlateportCity_SternsShipyard_1F_Text_SeaIsLikeLivingThing
+A estação, o tempo, a lua no céu… / Tudo isso muda a cara do mar. / O mar é um bicho vivo!
+@SlateportCity_SternsShipyard_1F_Text_GetSeasickEasily
+Eu enjoo com qualquer balancinho. Por isso trabalho em terra.
+@SlateportCity_SternsShipyard_2F_Text_ShipDesignMoreLikeBuilding
+Projetar um navio é mais parecido com erguer um prédio.
+@SlateportCity_SternsShipyard_2F_Text_FloatsBecauseBuoyancy
+Não é esquisito um navio de ferro boiar? / É por causa do empuxo.
+@SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter
+Bem-vindo ao Museu Oceânico. / A entrada custa ¥50. Quer entrar?
+@SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself
+Aproveite a visita!
+@SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney
+Ih… Desculpe, mas o seu dinheiro não dá.
+@SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup
+Hum? Você é daquele grupo que acabou de entrar? / Só falta você. Corra para alcançar a turma!
+@SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll
+A Progresso S.A. trabalha para o bem de todos! Está no nosso anúncio!
+@SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere
+Mandaram a gente se reunir aqui, mas… / Cadê o Doutor, que é o principal?
+@SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich
+Se eu levar umas coisas daqui, será que fico rico?
+@SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds
+O que eu aprender aqui, vou usar para o mal…
+@SlateportCity_OceanicMuseum_1F_Text_RustboroBungled
+Se não tivessem dado mancada em Pedra Grande, ninguém precisava estar aqui!
+@SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney
+Eu não tinha ¥50. Demorei um tempão para passar pela recepcionista.
+@SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling
+Quero entender o mar e usar isso nas batalhas.
+@SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel
+Eu me derreto toda quando vejo o mar! / Para mim, o Capitão Estrela é o maior exemplo!
+@SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow
+O mar não tem fim nem fundo… / Quanto Pokémon desconhecido deve morar lá!
+@SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon
+Eu quero um Pokémon do mar. / Deve ser geladinho de abraçar.
+@SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis
+Aaaai! O que você está fazendo aqui? / Eu? Sou aquele da Progresso S.A. que apanhou de você no túnel, lembra? / Tome, leve isto e me perdoe!
+@SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain
+Essa MT combina mais com você. / Tomara que a gente nunca mais se veja! Hahaha!
+@SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis
+Ah, qual é! Pegue isto e me deixe ir embora!
+@SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment
+Um líquido azul gira dentro do vidro. / “Experiência: criar um redemoinho com vento.”
+@SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment
+Uma bola vermelha sobe e desce dentro do vidro. / “Experiência: imitar uma cachoeira com o empuxo da bola.”
+@SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay
+É uma amostra do fundo do mar. / “Restos de seres vivos se juntam por milhares de anos e formam camadas. / Quem lê as camadas lê o passado.”
+@SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay
+É uma amostra de areia da praia. / “A pedra da serra desce o rio, se quebra, se gasta e chega ao mar em grãos.”
+@SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1
+“Você sabia? 1: Por que o mar é azul? / A luz é feita de muitas cores. / Na água, quase todas se perdem. / A azul resiste, e é ela que a gente vê.”
+@SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2
+“Você sabia? 2: Por que o mar é salgado? / A água tem sódio e cloro dissolvidos. / A chuva os tira das pedras e os rios os levam até o mar.”
+@SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3
+“Você sabia? 3: O que é maior, o mar ou a terra? / O mar cobre cerca de 70% do planeta. É mais que o dobro da terra.”
+@SlateportCity_OceanicMuseum_1F_Text_FossilDisplay
+É um fóssil cheio de ondinhas. / “A maré desenha ondas na areia do fundo. / Quando a areia vira pedra, o desenho fica para sempre.”
+@SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine
+Uma máquina esquisita gira sob uma redoma. / Talvez meça a profundidade de alguma coisa…
+@SlateportCity_OceanicMuseum_2F_Text_ThankYouForTheParts
+Pois não? Se procura o Estrela, sou eu. / Ah! São as peças que encomendei ao Seu Rocha, da Mandacaru! / Muito obrigado! Agora podemos preparar a expedição.
+@SlateportCity_OceanicMuseum_2F_Text_WellTakeThoseParts
+Hehehe, alto lá! Essas peças são nossas!
+@SlateportCity_OceanicMuseum_2F_Text_SternWhoAreYou
+Capitão Estrela: Q-quê? Quem são vocês?
+@SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua
+Somos da Progresso S.A.! / O Doutor quer essas peças! Fique quietinho e passe para cá!
+@SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat
+Aaaaai! Perdi para uma criança!
+@SlateportCity_OceanicMuseum_2F_Text_BossGoingToBeFurious
+Que desastre… O Doutor vai ficar uma fera…
+@SlateportCity_OceanicMuseum_2F_Text_LetMeTakeCareOfThis
+Hunf, que mole! Deixe comigo!
+@SlateportCity_OceanicMuseum_2F_Text_Grunt2Defeat
+Quê?! Eu também perdi!
+@SlateportCity_OceanicMuseum_2F_Text_MeddlingKid
+E agora? Sem as peças, estamos demitidos! / Ninguém contava com um pirralho enxerido!
+@SlateportCity_OceanicMuseum_2F_Text_CameToSeeWhatsTakingSoLong
+Vim ver por que demoram tanto, e vocês estão sendo barrados por uma criança?
+@SlateportCity_OceanicMuseum_2F_Text_ArchieWarning
+Permita-me. Doutor Valério, presidente da Progresso S.A. / E você, quem é? Não me diga que é da Coivara! / …Não. Eles não têm esse asseio. / … … … … … … / Sabia que há rios no céu? Rios voadores, que levam a chuva da mata para Pindorama toda. / Tanta água, passando de graça! Que desperdício! / Vou represar cada gota. Quem quiser chuva, que pague a conta. / Isso, criança, é o progresso. / Não entendeu? Um dia vai entender. / Mas fica o aviso: não atrapalhe os meus negócios outra vez. / O prejuízo será todo seu!
+@SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs
+Capitão Estrela: Você é… {PLAYER}, não é? / Que sufoco! Obrigado por nos salvar! / Ah, e obrigado por trazer as peças da Mandacaru!
+@SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo
+Capitão Estrela: Ih, olhe a hora! / Precisamos sair logo para o fundo do mar. / Obrigado de novo, mas tenho que ir! / Fique à vontade para conhecer o museu.
+@SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip
+Vi a miniatura de um navio aqui. / Lembrei do Navio Abandonado, perto da Ilha da Jangada…
+@SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum
+Não vá correr dentro do museu, hein!
+@SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine
+Uau, que submarino massa! Quero dar uma volta!
+@SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample1
+A etiqueta diz “Amostra de Água 1”. / O mar é um só, mas a água muda de lugar para lugar.
+@SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample2
+A etiqueta diz “Amostra de Água 2”. / Será que o sal também muda de um lugar para outro?
+@SlateportCity_OceanicMuseum_2F_Text_PressureExperiment
+Uma bola de borracha incha e murcha. / “No mar, a própria água pesa. / No raso, quase nada. / Lá no fundo, a pressão esmaga até aço.”
+@SlateportCity_OceanicMuseum_2F_Text_HoennModel
+“Maquete de Pindorama” / É Pindorama inteira em miniatura. / Cadê a Vila Cafundó?
+@SlateportCity_OceanicMuseum_2F_Text_DeepSeawaterDisplay
+É um painel sobre as correntes. / “No fundo, a água se move pela diferença de temperatura e de sal.”
+@SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay
+É um painel sobre as correntes. / “Na superfície, quem empurra a água é o vento.”
+@SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica
+“Navio Pororoca / Miniatura do navio em obras no Estaleiro do Estrela.”
+@SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica
+“Submarino Explorador 1 / Réplica do submarino que explora o fundo do mar.”
+@SlateportCity_OceanicMuseum_2F_Text_SumbersibleReplica
+“Cápsula Submersível / Réplica da cápsula sem tripulação.”
+@SlateportCity_OceanicMuseum_2F_Text_SSAnneReplica
+“Navio Princesa do Mar / Réplica do transatlântico que dá a volta ao mundo.”
+@SlateportCity_Harbor_Text_FerryServiceUnavailable
+Pois não? Procura um navio? / Desculpe, ainda não há viagens…
+@SlateportCity_Harbor_Text_MayISeeYourTicket
+Olá, vai embarcar? Posso ver a sua passagem?
+@SlateportCity_Harbor_Text_YouMustHaveTicket
+{PLAYER} não tem a passagem… / Sinto muito. / Sem passagem, não posso deixar embarcar.
+@SlateportCity_Harbor_Text_FlashedTicketWhereTo
+{PLAYER} mostrou a passagem. / Perfeito! É só isso! / Para onde deseja ir?
+@SlateportCity_Harbor_Text_SailAnotherTime
+Volte quando quiser navegar!
+@SlateportCity_Harbor_Text_LilycoveItIs
+Baía Bela, então!
+@SlateportCity_Harbor_Text_BattleFrontierItIs
+Fronteira de Batalha, então!
+@SlateportCity_Harbor_Text_PleaseBoardFerry
+Embarque e aguarde a partida, por favor.
+@SlateportCity_Harbor_Text_WhereWouldYouLikeToGo
+Então, para onde deseja ir?
+@SlateportCity_Harbor_Text_LoveToGoDeepUnderwaterSomeday
+Viajar ao fundo do mar… Como será? / Um dia ainda vou.
+@SlateportCity_Harbor_Text_AbnormalWeather
+Para navegar seguro, tem que entender do tempo! / Aliás, um moço do Instituto do Clima disse que o tempo está doido em toda parte! / Chove onde não chovia, seca onde não secava. / Passe no Instituto do Clima e pergunte!
+@SlateportCity_Harbor_Text_SubTooSmallForMe
+Eu queria ir com o Capitão ao fundo do mar. / Mas o submarino é pequeno para mim. / Se eu entro, o Capitão fica de fora…
+@SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum
+Capitão Estrela: Esses bandidos… / São os mesmos que tentaram roubar as peças no museu!
+@SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove
+Valério: Você de novo? / Admiro a persistência. Já pensou em estagiar conosco? / Mas agora ninguém nos segura! / Ou vai nos seguir até a nossa sede, na Baía Bela? / Hahahaha…
+@SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine
+Capitão Estrela: Por quê… / Por que levaram o meu submarino? / Não pode ser por causa do Pokémon que dorme no fundo do mar… / Eu não tenho a menor chance contra eles…
+@SlateportCity_Harbor_Text_TeamAquaLeftNeedDive
+Capitão Estrela: Ah, {PLAYER}… / Então eles escaparam… / Não se culpe. A culpa é deles. / Alcançar um submarino é quase impossível. / Só com um Pokémon que saiba Mergulho… / Em Lança Céu há muitos mergulhadores. Talvez alguém lhe ensine…
+@SlateportCity_Harbor_Text_NeedDiveToCatchSub
+Capitão Estrela: Alcançar um submarino é quase impossível. / Só com um Pokémon que saiba Mergulho… / Em Lança Céu há muitos mergulhadores. Talvez alguém lhe ensine…
+@SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry
+Capitão Estrela: Ah, o Seu Dorival veio ao estaleiro. / Falta pouco para o navio ficar pronto!
+@SlateportCity_Harbor_Text_FinishedMakingFerry
+Capitão Estrela: {PLAYER}! / O navio Pororoca está pronto! / E tudo graças ao seu amigo Seu Dorival. / Vá dar um passeio nele!
+@SlateportCity_Harbor_Text_WouldYouTradeScanner
+Capitão Estrela: Ué, {PLAYER}, isso aí… / É um Escâner! Ajudaria muito a nossa pesquisa. / Quer trocar por alguma coisa? / Tenho um Dente do Mar e uma Escama do Mar.
+@SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow
+Capitão Estrela: Tem certeza? Para você não serve de nada… / Tudo bem. Se mudar de ideia, me avise.
+@SlateportCity_Harbor_Text_TradeForDeepSeaTooth
+Capitão Estrela: Vai trocar pelo Dente do Mar?
+@SlateportCity_Harbor_Text_TradeForDeepSeaScale
+Capitão Estrela: Vai trocar pela Escama do Mar?
+@SlateportCity_Harbor_Text_WhichOneDoYouWant
+Capitão Estrela: Qual dos dois você quer?
+@SlateportCity_Harbor_Text_HandedScannerToStern
+{PLAYER} entregou o Escâner ao Capitão Estrela.
+@SlateportCity_Harbor_Text_ThisWillHelpResearch
+Capitão Estrela: Obrigado, {PLAYER}! Vai ajudar demais!
+@SlateportCity_BattleTentLobby_Text_CouldntFindMonForMe
+Tipo assim, não achei nenhum Pokémon que fosse, tipo, a minha cara. / Aí fui reclamar com o cara ali, sacou? / E ele nem me ouviu! Mó vacilo, mano! / Ei, tipo, você! Fica na sua e leva isto, tá ligado?
+@SlateportCity_BattleTentLobby_Text_ExplainTorment
+É a MT41, tá ligado? Tormento, mano! / Tipo, o outro não consegue repetir o mesmo golpe, sacou? / Mas, ó, não é para me atormentar, não!
+@SlateportCity_BattleTentLobby_Text_IllTryUsingBugMons
+Não sou chegado em Inseto, mas vou usar uns para variar. / Vai que eu gosto!
+@SlateportCity_BattleTentLobby_Text_BattleEvenWithoutToughMons
+Aqui dá para lutar à vontade, mesmo sem Pokémon forte.
+@SlateportCity_BattleTentLobby_Text_NiceIfMoreSelection
+Bem que podia ter mais opções, né?
+@SlateportCity_PokemonFanClub_Text_MeetChairman
+A-hem! Eu sou o Presidente do Fã-Clube de Pokémon! / Logo, sou o mais importante! / Ninguém cria Pokémon melhor do que eu! / Ah, os Concursos! Neles, a gente exibe o seu Pokémon para o mundo! / Só que são em cidades distantes, e a coluna não me ajuda. / Por isso a gente se reúne aqui, para mostrar os nossos.
+@SlateportCity_PokemonFanClub_Text_LikeToSeeEnteredContestPokemon
+Eu queria ver um Pokémon que já esteve num Concurso…
+@SlateportCity_PokemonFanClub_Text_AllowMeToExamineYourPokemon
+A-hem! Vejo que você já esteve num Concurso! / Por favor, deixe-me ver como cria os seus Pokémon! / O sorriso de um Pokémon bem cuidado… / O olhar carinhoso do Treinador… / Ai, fico todo emocionado! / Perdão, me empolguei! / Deixe-me ver como o seu Pokémon cresceu!
+@SlateportCity_PokemonFanClub_Text_HowIsYourPokemonGrowing
+Como vai o seu Pokémon? Deixe-me ver.
+@SlateportCity_PokemonFanClub_Text_HmHmISee
+Hum, hum… Entendo…
+@SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks
+Hummm… Nem bom, nem ruim… / Você precisa se dedicar mais! / Que tal dar mais {POKEBLOCK}?
+@SlateportCity_PokemonFanClub_Text_NoSpaceForReward
+Minha nossa! / Ele está ótimo, merece um prêmio. / Mas não há espaço na sua mochila.
+@SlateportCity_PokemonFanClub_Text_MonMostImpressiveGiveItThis
+O seu {STR_VAR_1} está uma beleza! Que exemplar! / E, com isto aqui, vai ficar ainda melhor!
+@SlateportCity_PokemonFanClub_Text_ExplainRedScarf
+Ponha esse Lenço Vermelho no Pokémon. / Ninguém vai resistir ao estilo dele!
+@SlateportCity_PokemonFanClub_Text_ExplainBlueScarf
+Ponha esse Lenço Azul no Pokémon. / A beleza dele vai saltar aos olhos!
+@SlateportCity_PokemonFanClub_Text_ExplainPinkScarf
+Ponha esse Lenço Rosa no Pokémon. / Vai ficar mais fofo ainda!
+@SlateportCity_PokemonFanClub_Text_ExplainGreenScarf
+Ponha esse Lenço Verde no Pokémon. / Vai realçar a esperteza dele!
+@SlateportCity_PokemonFanClub_Text_ExplainYellowScarf
+Ponha esse Lenço Amarelo no Pokémon. / Vai mostrar toda a garra dele!
+@SlateportCity_PokemonFanClub_Text_NothingElseToGiveYou
+Desculpe, não tenho mais nada para dar! / Também, você tem um dom! Nem precisa de item!
+@SlateportCity_PokemonFanClub_Text_ShowMePokemonThatLoveYou
+Adoro ver Pokémon que ama o seu Treinador. / Eles sentem tudo o que a gente sente. / Trate com amor, e ele devolve em dobro. / Quando o seu gostar muito de você, venha me mostrar.
+@SlateportCity_PokemonFanClub_Text_PokemonAdoresYou
+O seu Pokémon adora você! / Este é um presente do Fã-Clube para um Treinador de bom coração!
+@SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove
+Pokémon sente tudo o que a gente sente. / Trate com amor, e ele devolve em dobro.
+@SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting
+Se o Pokémon desmaia toda hora, ele fica magoado. / Aos poucos, perde a confiança no Treinador.
+@SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein
+Será que Pokémon gosta de item? / O meu ficou todo feliz com uma Proteína.
+@SlateportCity_PokemonFanClub_Text_Skitty
+Skitty: Fffmiaaau…
+@SlateportCity_PokemonFanClub_Text_Zigzagoon
+Zigzagoon: Kiuuu…
+@SlateportCity_PokemonFanClub_Text_Azumarill
+Azumarill: Marimari?
+@SlateportCity_NameRatersHouse_Text_PleasedToRateMonNickname
+Olá, olá! Eu sou o Avaliador de Nomes! Leio nomes como quem lê a mão! / Será um prazer avaliar o apelido do seu Pokémon.
+@SlateportCity_NameRatersHouse_Text_CritiqueWhichMonNickname
+De qual Pokémon eu avalio o apelido?
+@SlateportCity_NameRatersHouse_Text_FineNameSuggestBetterOne
+Hummm… {STR_VAR_1}, é? Um belo nome. / Mas que tal um ainda melhor?
+@SlateportCity_NameRatersHouse_Text_WhatShallNewNameBe
+Ótimo! Qual vai ser o novo apelido?
+@SlateportCity_NameRatersHouse_Text_MonShallBeKnownAsName
+Pronto! De agora em diante, ele se chama {STR_VAR_1}! / Bem melhor do que antes! Que sorte a sua!
+@SlateportCity_NameRatersHouse_Text_DoVisitAgain
+Entendo. Volte sempre.
+@SlateportCity_NameRatersHouse_Text_NameNoDifferentYetSuperior
+Pronto! De agora em diante, ele se chama {STR_VAR_1}! / Parece igual, mas é muito superior! / Que sorte a sua!
+@SlateportCity_NameRatersHouse_Text_MagnificentName
+Hummm… {STR_VAR_1}! / Que apelido magnífico! Não mudo uma letra! / Cuide bem do seu {STR_VAR_1}.
+@SlateportCity_NameRatersHouse_Text_ThatIsMerelyAnEgg
+Ora, ora. Isso é só um Ovo!
+@SlateportCity_House_Text_NatureToDoWithStatGains
+Meu Pokémon é apressado. / Ele tem mais Velocidade do que os outros. / Acho que o jeito de cada um muda a força dele.
+@SlateportCity_House_Text_MustBeGoingToBattleTent
+Você é Treinador, né? / Em Porto Maré, Treinador vai é à Tenda de Batalha.
+@SlateportCity_Mart_Text_SomeItemsOnlyAtMart
+A feira tem cada coisa interessante. / Mas certos itens só têm no PokéMercado.
+@SlateportCity_Mart_Text_GreatBallIsBetter
+A Grande Bola captura melhor do que a Poké Bola. / Agora aquele danado não me escapa…
+@SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon
+Quer uma dica? / Crie Pokémon de tipos diferentes, todos por igual. / Não adianta ter só um forte. / Se o tipo não ajudar, acabou a luta.
+@SlateportCity_PokemonCenter_1F_Text_TradedMonWithFriend
+Eu troco Pokémon com os meus amigos. / Se ele vem segurando um item, fico feliz em dobro!
+@Route110_Text_WeCantTalkAboutAquaActivities
+Os projetos da Progresso S.A.? É informação confidencial.
+@Route110_Text_KickUpARuckus
+Quero chegar logo a Porto Maré e botar para quebrar!
+@Route110_Text_MyFirstJobInAqua
+É o meu primeiro serviço na Progresso S.A. Dá um medinho…
+@Route110_Text_AquaActionsBringSmiles
+A Progresso S.A. trabalha pelo seu sorriso! Pelo menos é o que diz o crachá.
+@Route110_Text_MayLetsBattle
+{RIVAL}: Oi, {PLAYER}, quanto tempo! / De tanto procurar Pokémon, os meus ficaram fortes. / Então… que tal uma batalha?
+@Route110_Text_MayDefeated
+Vixe! Você está melhor do que eu pensava!
+@Route110_Text_MayTakeThis
+{RIVAL}: Você também andou treinando, né, {PLAYER}? / Merece um prêmio! Tome, é meu presente!
+@Route110_Text_MayExplainItemfinder
+{RIVAL}: É um Detector. / Ele apita quando tem item escondido por perto. / Até a próxima, {PLAYER}! / E treine bastante, viu? Quero ver evolução!
+@Route110_Text_BrendanLetsBattle
+{RIVAL}: Ei, {PLAYER}! Então era aqui que você estava! / Treinou os seus Pokémon? Deixe eu conferir!
+@Route110_Text_BrendanDefeated
+Hum… Você manda bem.
+@Route110_Text_BrendanTakeThis
+{RIVAL}: {PLAYER}, você treinou escondido, né? / Está ótimo! Tome, é seu.
+@Route110_Text_BrendanExplainItemfinder
+{RIVAL}: É um Detector. / Serve para achar item escondido. / Se tiver algo por perto, ele apita. / Bom, vou atrás de Pokémon novo!
+@Route110_Text_RideBikeAtFullSpeed
+Descer a ciclovia a toda… Existe coisa melhor?
+@Route110_Text_HairStreamsBehindMe
+Que tal o meu cabelo preto voando no vento? / Deixei crescer só para isso.
+@Route110_Text_YouGotBikeFromRydel
+Opa, você ganhou essa bicicleta do Zé Magrela! / Está na cara. Está escrito em todo canto… / Zé Magrela, Zé Magrela, Zé Magrela, Zé Magrela… / Até no aro está escrito Zé Magrela! / Rode bastante por aí. É propaganda de graça!
+@Route110_Text_TwoRoads
+Uma estrada em cima, outra embaixo… / Uma para as pessoas, outra para os Pokémon. Assim é que é justo.
+@Route110_Text_WalkOnTheLowRoad
+Não tenho bicicleta. Vou passeando pela estrada de baixo.
+@Route110_Text_BikeTechniques
+Com umas manobras, pedalar fica ainda melhor. / Há lugares que só se alcançam com manobra.
+@Route110_Text_WhichShouldIChoose
+E agora? / Vou voando para Nova Faísca pela ciclovia ou procuro Pokémon pela estrada de baixo?
+@Route110_Text_CyclingChallengeResultSummary
+Batidas: … … {STR_VAR_1}! / Tempo total: … … {STR_VAR_2}!
+@Route110_Text_ChallengeReactionBest
+Bravo! Que espetáculo! / Você pedala com a alma! Fiquei até arrepiado!
+@Route110_Text_ChallengeReactionGood
+Que técnica! / Agora tente ir mais rápido sem bater.
+@Route110_Text_ChallengeReactionOk
+Você ainda está aprendendo. / Mas nunca perca o gosto de pedalar.
+@Route110_Text_ChallengeReactionBad
+Minha nossa… Dá medo ver você pedalar. / Treine bastante, por favor.
+@Route110_Text_ChallengeReactionWorst
+…Estou sem palavras… / Talvez bicicleta não seja a sua praia. / Pense em devolver essa ao Zé Magrela.
+@Route110_Text_RatedForNumberOfCollisions
+Esta é a ciclovia. / Quem desce de Nova Faísca a Porto Maré na bicicleta de corrida recebe uma nota pelas batidas e pelo tempo.
+@Route110_Text_AlwaysAimHigher
+Não importa a nota, volte sempre. Mire mais alto!
+@Route110_Text_AcroBikesDoNotQualify
+Nesta ciclovia, a gente dá nota para a bicicleta de corrida, pelas batidas e pelo tempo. / A de manobra não vale: ela faz curva fácil demais.
+@Route110_Text_SlateportCitySign
+Rota 110|{DOWN_ARROW} Porto Maré
+@Route110_Text_CyclingRoadSign
+Ciclovia Beira-Mar
+@Route110_Text_AquaWasHere
+“A Progresso S.A. passou por aqui!” / Alguém pichou por cima: “Coivara manda!”
+@Route110_Text_Route103Sign
+Rota 110|{LEFT_ARROW} Rota 103
+@Route110_Text_SeasideParkingSign
+Bicicletário Beira-Mar
+@Route110_Text_MauvilleCitySign
+Rota 110|{UP_ARROW} Nova Faísca
+@Route110_Text_TrainerTipsPrlzSleep
+Dica para Treinador / Paralise o adversário ou ponha-o para dormir. É meio caminho para a vitória.
+@Route110_Text_TrainerTipsRegisterItems
+Dica para Treinador / Aperte Select para organizar os itens da mochila.
+@Route110_Text_TrickHouseSign
+“Três passos para {RIGHT_ARROW} e dois para {UP_ARROW}: você chegou à incrível Casa da Pegadinha.”
+@Route110_Text_BestRecord
+Melhor marca até hoje… / Batidas: {STR_VAR_1} / Tempo: {STR_VAR_2}
+@Route110_Text_ThereIsNoRecord
+Melhor marca até hoje… / Ninguém encarou o desafio ainda.
+@Route110_Text_ImagineSeeingYouHere
+Prof. Jacarandá: Olha só, {PLAYER}! Você por aqui! / E {RIVAL}, por onde anda?
+@Route110_Text_HeardYouInstallMatchCall
+Ah, cada um no seu caminho. Está certo. / Soube que instalaram a Chamada no seu PokéNav. / Vou registrar você no meu! / Assim posso avaliar a sua Pokédex de longe. / … … … … … …
+@Route110_Text_RegisteredBirchInPokenav
+Prof. Jacarandá agora está no PokéNav.
+@Route110_Text_KeepAnEyeOutForRival
+Prof. Jacarandá: {PLAYER}… / Fique de olho em {RIVAL} para mim, sim? … … … / Bom, tenho que ir. Até mais, {PLAYER}!
+@Route110_SeasideCyclingRoadNorthEntrance_Text_GoAllOutOnCyclingRoad
+Na ciclovia dá para pedalar a toda. / É uma delícia, mas não vá atropelar ninguém!
+@Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad
+Na ciclovia dá para pedalar a toda. / É uma delícia, mas não vá atropelar ninguém!
+@Route110_SeasideCyclingRoadNorthEntrance_Text_TooDangerousToWalk
+Desculpe, a pé não pode, é perigoso. / Volte com uma bicicleta.
+@Route110_SeasideCyclingRoadSouthEntrance_Text_TooDangerousToWalk
+Desculpe, a pé não pode, é perigoso. / Volte com uma bicicleta.
+@Route110_TrickHouseEntrance_Text_YoureBeingWatched
+Tem alguém olhando para você…
+@Route110_TrickHouseEntrance_Text_ConcealedBeneathDesk
+Hã? Grrr… / Como descobriu que eu estava debaixo da mesa? Que esperteza!
+@Route110_TrickHouseEntrance_Text_ConcealedBehindTree
+Hã? Grrr… / Como descobriu que eu estava atrás da árvore? Que esperteza!
+@Route110_TrickHouseEntrance_Text_ConcealedInDresser
+Hã? Grrr… / Como descobriu que eu estava dentro da cômoda? Que esperteza!
+@Route110_TrickHouseEntrance_Text_ConealedBeyondWindow
+Hã? Grrr… / Como descobriu que eu estava do lado de fora da janela? Que esperteza!
+@Route110_TrickHouseEntrance_Text_ConcealedInPlanter
+Hã? Grrr… / Como descobriu que eu estava dentro do vaso? Que esperteza!
+@Route110_TrickHouseEntrance_Text_ConcealedInCupboard
+Hã? Grrr… / Como descobriu que eu estava dentro do armário? Que esperteza!
+@Route110_TrickHouseEntrance_Text_ConcealedBehindWindow
+Hã? Grrr… / Como descobriu que eu estava atrás da janela? Que esperteza!
+@Route110_TrickHouseEntrance_Text_ConcealedBeneathCushion
+Hã? Grrr… / Como descobriu que eu estava debaixo da almofada? Que esperteza!
+@Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster
+Tchã-rã! / Sou o maior mistério vivo de Pindorama! Me chamam de… / Mestre da Pegadinha! Hahaha! Muito prazer!
+@Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse
+Veio desafiar a minha Casa da Pegadinha, não veio? / Veio, sim! Está na cara! / Desafio aceito! / Entre por aquele cartaz e pode começar! / Espero você lá no fundo!
+@Route110_TrickHouseEntrance_Text_ItsAScroll
+É um cartaz.
+@Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll
+Tem um buraco enorme atrás do cartaz! / Quer entrar?
+@Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote
+Há um bilhete preso no cartaz… / “Fui viajar. Não me procure.|Mestre da Pegadinha”
+@Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick
+Na próxima, vou usar este truque, aquela arapuca, mais aquela armadilha… / Hehehe… Está tão difícil que nem eu consigo!
+@Route110_TrickHouseEntrance_Text_InMidstOfDevisingNewChallenges
+Hã? Quê?! Ah, é você! / Estou inventando novas pegadinhas! / Me dê mais um tempinho para pensar e volte depois!
+@Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward
+Ah, é você! Veio buscar aquele prêmio, não foi? / Tome! É todo seu!
+@Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward
+Hã? Não veio buscar o prêmio?
+@Route110_TrickHouseEntrance_Text_MechadollWhichTent
+Sou o Robô 5! Se você não levar o prêmio, não pode seguir o Mestre. / Barraca vermelha ou azul?
+@Route110_TrickHouseEntrance_Text_ThenFarewell
+Então, adeus.
+@Route110_TrickHouseEntrance_Text_PCFullAgain
+Seu PC: cheio de novo. Você é mau.
+@Route110_TrickHousePuzzle_Text_FoundAScroll
+{PLAYER} achou um cartaz.
+@Route110_TrickHousePuzzle_Text_MemorizedSecretCode
+{PLAYER} decorou o código secreto do cartaz.
+@Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt
+Há um código secreto escrito nele.
+@Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere
+A porta está trancada. / …Olhando bem, está escrito: “Escreva aqui o código secreto.”
+@BerryTree_Text_ItsSoftLoamySoil
+É uma terra fofa e boa.
+@BerryTree_Text_WantToPlant
+É uma terra fofa e boa. Quer plantar uma fruta?
+@BerryTree_Text_PlantedOneBerry
+{PLAYER} plantou {STR_VAR_1} na terra fofa.
+@BerryTree_Text_BerryGrowthStageTrunk
+O tronco de {STR_VAR_1} está crescendo!
+@BerryTree_Text_BerryGrowthStageBudding
+{STR_VAR_1} deu botões!
+@BerryTree_Text_CareAdverbGreat
+lindamente
+@BerryTree_Text_CareAdverbPoor
+com graça
+@BerryTree_Text_CareAdverbGood
+que é uma beleza
+@BerryTree_Text_WantToPick
+Há {STR_VAR_2} {STR_VAR_1}! / Quer colher {STR_VAR_1}?
+@BerryTree_Text_PickedTheBerry
+{PLAYER} colheu {STR_VAR_2} {STR_VAR_1}.
+@BerryTree_Text_PutAwayBerry
+{PLAYER} guardou {STR_VAR_1} no bolso de frutas. / A terra voltou a ficar fofa.
+@BerryTree_Text_BerryPocketFull
+O bolso de frutas está cheio. / Não deu para levar {STR_VAR_1}.
+@BerryTree_Text_BerryLeftUnpicked
+{PLAYER} deixou {STR_VAR_1} no pé.
+@BerryTree_Text_WantToWater
+Quer regar {STR_VAR_1} com o Regador Wailmer?
+@BerryTree_Text_WateredTheBerry
+{PLAYER} regou {STR_VAR_1}.
+@BerryTree_Text_PlantIsDelighted
+A planta parece feliz da vida.
+@BerryTree_Text_ExclamationPoint
+!
+@BerryTree_Text_WantToPick_Mutation
+Há {STR_VAR_2} {STR_VAR_1} e 1 {STR_VAR_3}! / Quer colher?
+@gText_HowMayIServeYou
+Bem-vindo! / Posso ajudar?
+@gText_PleaseComeAgain
+Volte sempre!
+@gText_PlayerWhatCanIDoForYou
+{PLAYER}, bem-vindo! / Em que posso ajudar?
+@Text_SprayWoreOff
+O efeito de {STR_VAR_1} acabou…
+@Text_SprayWoreOffAskUseAnother
+O efeito de {STR_VAR_1} acabou! Usar outro?
+@Text_SprayWoreOffAskUseX
+O efeito de {STR_VAR_1} acabou… Usar {STR_VAR_2}?
+@Text_SprayWoreOffUseX
+{PLAYER} usou {STR_VAR_2}.
+@Route111_Text_MakingRoomUseTMToMakeYourOwn
+O quê? O que estou fazendo? / Quero fazer um quarto só meu, usando um golpe de Pokémon. / Já sei! Fique com esta MT e faça o seu também!
+@Route111_Text_ExplainSecretPower
+Ache uma árvore grande, dessas cheias de cipó. / Use Poder Secreto na frente dela. O cipó desce, e você sobe! / Lá em cima há espaço para as suas coisas. / É a sua Base Secreta! / E não precisa ser só em árvore. / Tente também nos paredões que têm uma reentrância. / Vou procurar outros lugares. Tchau!
+@Route111_Text_DontWantThis
+Não quer? Se mudar de ideia, me avise, tá?
+@Route111_Text_DontHaveAnyRoom
+Ih, não tem espaço. / Eu guardo para você. Volte depois, tá?

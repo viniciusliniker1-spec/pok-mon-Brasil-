@@ -1,0 +1,162 @@
+@LittlerootTown_Text_OurNewHomeLetsGoInside
+Mainha: {PLAYER}, chegamos, meu bem! / Viajar no baú do caminhão junto com a mudança deve ter moído suas costas, né? / Pois bem, esta é a Vila Cafundó. / O que achou? É a nossa casa nova! / É pequenininha, mas aqui todo mundo se conhece e tem cheiro de café a qualquer hora. / E você ganhou um quarto só seu, {PLAYER}! Bora entrar!
+@LittlerootTown_Text_WaitPlayer
+Mainha: Peraí, {PLAYER}!
+@LittlerootTown_Text_WearTheseRunningShoes
+Mainha: {PLAYER}! {PLAYER}! Você foi se apresentar ao Prof. Jacarandá? / Eita! Que Pokémon mais lindo! Foi o professor que lhe deu? / Puxou ao pai mesmo. Vocês dois ficam uma graça juntos! / Tome, leve este tênis. Quem vai rodar o mundo não pode ir de chinelo. / Com ele você corre feito vento!
+@LittlerootTown_Text_SwitchShoesWithRunningShoes
+{PLAYER} trocou o chinelo pelo Tênis de Corrida.
+@LittlerootTown_Text_ExplainRunningShoes
+Mainha: {PLAYER}, veio um papelzinho com as instruções. / “Segure o Botão B para correr com o seu Tênis de Corrida. / Calce, amarre bem e ganhe a estrada!”
+@LittlerootTown_Text_ComeHomeIfAnythingHappens
+… … … … … … … …|… … … … … … … … / Quem diria, você já com um Pokémon só seu… Seu pai vai ficar todo bobo. / Mas tome cuidado, viu? Leve um casaco, coma direito e não aceite carona. / Se precisar, a porta está sempre aberta. Vá com Deus, meu bem!
+@LittlerootTown_Text_CanUsePCToStoreItems
+No PC dá para guardar itens e até Pokémon. / A ciência é um negócio de doido!
+@LittlerootTown_Text_BirchSpendsDaysInLab
+O Prof. Jacarandá passa dias trancado no laboratório e, do nada, some no meio do mato para pesquisar. / Será que esse homem almoça em casa?
+@LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut
+Ó, ó, ó! / Se você entrar no mato alto, pula Pokémon selvagem em cima de você!
+@LittlerootTown_Text_DangerousIfYouDontHavePokemon
+É perigoso sair por aí sem um Pokémon seu.
+@LittlerootTown_Text_CanYouGoSeeWhatsHappening
+Ei, oi! / Tem Pokémon bravo lá fora! Dá para ouvir a gritaria daqui! / Eu queria ver o que é, mas não tenho nenhum Pokémon… / Vai lá dar uma olhada por mim?
+@LittlerootTown_Text_YouSavedBirch
+Você salvou o Prof. Jacarandá! Ufa, que alívio!
+@LittlerootTown_Text_GoodLuckCatchingPokemon
+Vai sair para capturar Pokémon? Boa sorte!
+@LittlerootTown_Text_TownSign
+Vila Cafundó|“Onde o vento faz a curva.”
+@LittlerootTown_Text_ProfBirchsLab
+Laboratório do Prof. Jacarandá
+@LittlerootTown_Text_PlayersHouse
+Casa de {PLAYER}
+@LittlerootTown_Text_ProfBirchsHouse
+Casa do Prof. Jacarandá
+@LittlerootTown_Text_BirchSomethingToShowYouAtLab
+Prof. Jacarandá: Ora, ora, {PLAYER}! Que trabalho bonito você fez por aí! / Desde a primeira vez que vi você, senti que tinha algo especial. Mas por essa nem eu esperava. / Ah, você ainda tem a Pokédex que eu lhe dei? / Tenho uma coisa para mostrar. Vamos ao laboratório.
+@PlayersHouse_1F_Text_IsntItNiceInHere
+Mainha: Viu, {PLAYER}? Por dentro é uma belezura também, não é?
+@PlayersHouse_1F_Text_MoversPokemonGoSetClock
+Os Pokémon da mudança carregam tudo e ainda varrem o chão. Que mão na roda! / {PLAYER}, seu quarto é lá em cima. Vá ver! / Painho comprou um relógio novo para marcar a mudança. Não esqueça de acertar a hora!
+@PlayersHouse_1F_Text_ArentYouInterestedInRoom
+Mainha: E aí, {PLAYER}? / Não quer ver o quarto que é só seu?
+@PlayersHouse_1F_Text_GoSetTheClock
+Mainha: {PLAYER}. / Vá acertar o relógio do seu quarto, meu bem.
+@PlayersHouse_1F_Text_OhComeQuickly
+Mainha: Ô {PLAYER}! {PLAYER}! Corre aqui, corre!
+@PlayersHouse_1F_Text_MaybeDadWillBeOn
+Mainha: Olhe! É o Ginásio de Ouro Velho! Será que Painho vai aparecer?
+@PlayersHouse_1F_Text_ItsOverWeMissedHim
+Mainha: Ih… Acabou. / Acho que ele apareceu e a gente perdeu. Que pena!
+@PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor
+Ah, é mesmo! Tem um amigo de Painho que mora aqui na vila. / É o Prof. Jacarandá. / Ele é nosso vizinho de porta. Vá lá se apresentar, que educação nunca é demais.
+@PlayersHouse_1F_Text_SeeYouHoney
+Mainha: Até mais, meu bem!
+@PlayersHouse_1F_Text_DidYouMeetProfBirch
+Mainha: Já foi se apresentar ao Prof. Jacarandá?
+@PlayersHouse_1F_Text_YouShouldRestABit
+Mainha: Tudo bem, {PLAYER}? Está com uma carinha de cansaço… / Deite um pouco enquanto eu passo um café.
+@PlayersHouse_1F_Text_TakeCareHoney
+Mainha: Vá com cuidado, meu bem!
+@PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom
+Mainha: Oxe! Painho lhe deu essa insígnia? / Então tome também um presente da sua mãe!
+@PlayersHouse_1F_Text_DontPushYourselfTooHard
+Não se mate de tanto treinar. A casa é sua, volte quando quiser. / Agora vá e mostre a que veio!
+@PlayersHouse_1F_Text_IsThatAPokenav
+Mainha: Que troço é esse? Um PokéNav? Foi alguém da Mandacaru que lhe deu? / Pois registre logo o número da sua mãe! / … … …
+@PlayersHouse_1F_Text_RegisteredMom
+Mainha foi registrada no PokéNav.
+@PlayersHouse_1F_Text_Vigoroth1
+Fugiiiih!
+@PlayersHouse_1F_Text_Vigoroth2
+Huggoh, uggo uggo…
+@PlayersHouse_1F_Text_ReportFromPetalburgGym
+Repórter: …E essas foram as notícias, direto do Ginásio de Ouro Velho.
+@PlayersHouse_1F_Text_TheresAMovieOnTV
+Está passando um filme na TV. / Um cangaceiro e um cachorro enganam a própria sorte no sertão. / Melhor ir andando!
+@PlayersHouse_1F_Text_RunningShoesManual
+É o folheto do Tênis de Corrida. / “Segure o Botão B para correr. / Amarre bem e ganhe a estrada!”
+@PlayersHouse_1F_Text_TicketFromBrineyCameForYou
+Painho: Hum? / Olha só, é {PLAYER}! / Faz tempo que a gente não se vê, mas você está… mais forte. / É a impressão que dá. Só que o seu velho ainda não pendurou as chuteiras! / Ah, chegou isto aqui para você. Quem mandou foi um tal de Seu Dorival.
+@PlayersHouse_1F_Text_PortsInSlateportLilycove
+Painho: Hum, passagem de balsa? / Se não me engano, ela sai de Porto Maré e de Baía Bela.
+@PlayersHouse_1F_Text_BetterGetBackToGym
+Preciso voltar para o Ginásio de Ouro Velho. / Obrigado por cuidar da casa enquanto eu fico fora.
+@PlayersHouse_1F_Text_DadShouldStayLonger
+Mainha: Esse seu pai… / Aparece em casa depois de um tempão e só sabe falar de Pokémon. / Podia ao menos ficar para o jantar.
+@PlayersHouse_1F_Text_IsThatABreakingStory
+Mainha: Isso aí é plantão de notícia?
+@PlayersHouse_1F_Text_LatiEmergencyNewsFlash
+Interrompemos a programação para um plantão de última hora! / Moradores de toda Pindorama viram um redemoinho de cor BZZT… cruzando o céu. / Dizem que há um Pokémon dentro dele, rindo. / Voltamos com a programação normal.
+@PlayersHouse_1F_Text_WhatColorDidTheySay
+Mainha: {PLAYER}, você ouviu? / De que cor eles falaram que era o redemoinho?
+@PlayersHouse_1F_Text_StillUnknownPokemon
+Mainha: Mas veja só! Ainda existe Pokémon que ninguém conhece.
+@LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork
+Hein? O Prof. Jacarandá? / Está em campo. Ou seja, não está aqui. / Pesquisa de campo é estudar a natureza no lugar dela: no mato, na serra, na beira do rio. / O professor não para sentado. Ele aprende mais com o pé na lama do que com a cara no livro.
+@LittlerootTown_ProfessorBirchsLab_Text_BirchIsntOneForDeskWork
+O professor não para sentado. Ele aprende mais com o pé na lama do que com a cara no livro.
+@LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo
+O Prof. Jacarandá estuda onde vivem os Pokémon de Pindorama. / {RIVAL} ajuda bastante. Os dois se dão muito bem.
+@LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon
+Prof. Jacarandá: Então, {PLAYER}… / Seu pai me falou muito de você. / Disse que você ainda não tinha um Pokémon. / Mas do jeito que você lutou agora há pouco, parecia gente com anos de estrada! / É, está no sangue! / Como agradecimento por me salvar, quero que fique com o Pokémon que usou. / {PLAYER} recebeu {STR_VAR_1}!
+@LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon
+Prof. Jacarandá: Aproveitando, que tal dar um apelido para {STR_VAR_1}?
+@LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival
+Prof. Jacarandá: Com treino e carinho, você vai longe. Tenho certeza! / {RIVAL}, da minha família, também estuda Pokémon e me ajuda nas pesquisas. / Que tal ir conhecer {RIVAL}, {PLAYER}?
+@LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou
+Prof. Jacarandá: Que bom! {RIVAL} vai adorar. / Peça umas dicas de como ser Treinador de verdade.
+@LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay
+Prof. Jacarandá: Ah, deixe disso. Vá lá, vocês vão se dar bem.
+@LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome
+Prof. Jacarandá: {RIVAL}? Acho que foi para casa. / Ou está enfiado em algum matagal de novo… / Se você ou seus Pokémon cansarem, descanse em casa.
+@LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex
+Prof. Jacarandá: Oi, {PLAYER}! / Soube que você venceu {RIVAL} logo na primeira batalha. Que maravilha! / {RIVAL} me ajuda há anos e já tem muita estrada como Treinador. / Tome, {PLAYER}. Encomendei isto para a pesquisa, mas acho que vai ser mais útil com você. É uma Pokédex.
+@LittlerootTown_ProfessorBirchsLab_Text_ReceivedPokedex
+{PLAYER} recebeu a Pokédex!
+@LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex
+Prof. Jacarandá: A Pokédex registra sozinha cada Pokémon que você encontra ou captura. / Meu sonho é ver nela os Pokémon de todos os cantos de Pindorama: da mata, do sertão, do mangue, do cerrado e do pampa. / Cada um deles guarda um pedaço da história da nossa gente.
+@LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait
+Prof. Jacarandá: Tem um mundo de Pokémon esperando por você! / Ai, ai… já me deu coceira de voltar para o mato!
+@LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese
+{RIVAL}: Eita, {PLAYER}! Você também ganhou uma Pokédex! / Que massa! Igualzinha à minha! Tome, trouxe uma coisa para você!
+@LittlerootTown_ProfessorBirchsLab_Text_CatchCutePokemonWithPokeBalls
+{RIVAL}: Quanto mais Pokémon, melhor a festa! / Vou rodar tudo atrás deles. Se eu vir um legal, já jogo a Poké Bola!
+@LittlerootTown_ProfessorBirchsLab_Text_OhYourBagsFull
+Ué? Sua mochila está cheia.
+@LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext
+{RIVAL}: Onde será que eu procuro Pokémon agora?
+@LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese
+{RIVAL}: Opa… Então você também ganhou uma Pokédex. / Pois tome aqui. É presente meu.
+@LittlerootTown_ProfessorBirchsLab_Text_CatchCoolPokemonWithPokeBalls
+{RIVAL}: Quanto mais Pokémon, melhor a festa! / Vou rodar tudo atrás deles. Se eu vir um arretado, já jogo a Poké Bola!
+@LittlerootTown_ProfessorBirchsLab_Text_HeyYourBagsFull
+Ei, sua mochila está cheia.
+@LittlerootTown_ProfessorBirchsLab_Text_BrendanWhereShouldIGoNext
+{RIVAL}: Onde é que eu procuro Pokémon agora…
+@LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine
+É uma máquina de respeito. O professor deve usar nas pesquisas.
+@LittlerootTown_ProfessorBirchsLab_Text_PCUsedForResearch
+É o PC da pesquisa. Melhor não mexer.
+@LittlerootTown_ProfessorBirchsLab_Text_CrammedWithBooksOnPokemon
+A estante está abarrotada de livros sobre Pokémon e de folhetos de cordel.
+@LittlerootTown_ProfessorBirchsLab_Text_BookTooHardToRead
+O livro é difícil demais.
+@LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational
+Prof. Jacarandá: Muito bem… / {PLAYER} e {RIVAL}, vocês dois me ajudaram demais nesta pesquisa. / Graças a vocês, descobrimos que em Pindorama também vivem Pokémon de outras regiões. / É a prova de como a nossa natureza é rica e recebe bem quem chega. / Por isso, vou atualizar as Pokédex de vocês para o Modo Nacional. / Deixem-me ver as duas.
+@LittlerootTown_ProfessorBirchsLab_Text_MayUpgradeSoCool
+{RIVAL}: Hehehe! / Que chique, até a minha Pokédex vai ser atualizada! / Tudo porque você capturou um monte de Pokémon, {PLAYER}!
+@LittlerootTown_ProfessorBirchsLab_Text_BrendanYouCanThankMe
+{RIVAL}: Eu rodei Pindorama inteira de olho nos Pokémon. / Pode me agradecer pela Pokédex Nacional. / Que sorte a sua, {PLAYER}!
+@LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone
+Prof. Jacarandá: Prontinho!
+@LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational
+A Pokédex de {PLAYER} foi atualizada para o Modo Nacional!
+@LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2
+Prof. Jacarandá: Mas escute. Você virou Campeão, só que a viagem não acabou. / A estrada dos Pokémon não tem fim. / Em algum canto deste país tem um matinho esperando por você!
+@LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork
+{RIVAL}: Vou dar um tempo na pesquisa de campo e ajudar por aqui.
+@LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork
+{RIVAL}: Vou dar um tempo na pesquisa de campo e ajudar o professor por aqui.
+@LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon
+Prof. Jacarandá: Ah, {PLAYER}! Deixe-me ver a sua Pokédex. / … … … … … …|… … … … … … / Não há dúvida. / Você completou a Pokédex de Pindorama! / Isso é coisa de entrar para a história. / Tenho um presente para agradecer por esse trabalho fantástico. / É um Pokémon raro, que só existe em outra região. Escolha um destes três!

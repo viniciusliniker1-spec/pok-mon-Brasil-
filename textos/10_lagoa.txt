@@ -1,0 +1,1038 @@
+@MossdeepCity_Text_WantKingsRockStevenGaveMe
+O Ciro me deu isto, mas não sei para que serve. / Acho que se chama Pedra do Rei. Você quer?
+@MossdeepCity_Text_YouCanKeepIt
+Para que você quer isso? Que gente esquisita. / Pode ficar, mas não conte para o Ciro!
+@MossdeepCity_Text_StevensHouseOverThere
+A casa do Ciro é logo ali!
+@MossdeepCity_Text_WhatToDoWithWeirdRock
+Viu? Você também acha! O que a gente faz com uma pedra dessas?
+@MossdeepCity_Text_WailmerWatching
+Perto de Lança Céu dá para ver Wailmer selvagem. / O nome disso é… Como era mesmo… / Obs, obs, obs… / Observação de Wailmer!
+@MossdeepCity_Text_SpaceCenterReceivedLetter
+O Centro Espacial lança foguetes enormes daqui da ilha. / Anda uma confusão por lá, por causa de uma carta que chegou.
+@MossdeepCity_Text_SpaceCenterLaunchingRockets
+O Centro Espacial lança foguetes enormes daqui da ilha.
+@MossdeepCity_Text_MossdeepTargetedByMagma
+Um amigo marinheiro contou que a Progresso S.A. abriu filial em Baía Bela. / E que alguém chegou lá e varreu todo mundo! / Mas quem anda rondando Lança Céu é a Coivara. / Se quiser saber o que eles querem, vá ao Centro Espacial.
+@MossdeepCity_Text_FeelReliefOnLand
+Sou marinheiro, então gosto mais do mar. / Mas sabe? Pisar em terra depois de uma viagem longa dá um alívio!
+@MossdeepCity_Text_NiceIfWorldCoveredByFlowers
+Não seria bom? / Se o mundo todo fosse verde e florido como esta ilha?
+@MossdeepCity_Text_LifeNeedsSeaToLive
+Toda vida precisa do mar, até a que mora em terra. / E, quando acaba, ela vira chão e volta para a terra. / E o mar está sempre ligado à terra. / Sim, como nesta praia.
+@MossdeepCity_Text_SurfExhilarating
+Viajar de navio é bom. / Mas atravessar o mar surfando num Pokémon… / Isso, sim, é viagem! Não acha?
+@MossdeepCity_Text_SpecialSpaceCenterRock
+Esta pedra é especial para o povo do Centro Espacial. / Puseram aqui para o foguete voar em segurança. / Quando você faz um pedido, usa o quê? Estrela cadente? / Eu amarro fitinha no pulso, com três nós.
+@MossdeepCity_Text_ItsAWhiteRock
+É uma pedra branca.
+@MossdeepCity_Text_GymSign
+Ginásio Pokémon de Lança Céu|Líderes: Cosme e Damião / “Os gêmeos que fazem milagre!”
+@MossdeepCity_Text_CitySign
+Lança Céu / “Cuide bem dos seus Pokémon!”
+@MossdeepCity_Text_SpaceCenterSign
+Centro Espacial de Lança Céu / “O lugar mais perto do espaço.”
+@MossdeepCity_Text_ScottSomethingWrongWithTown
+Olavo: {PLAYER}, tudo bem? Eu estou ótimo! / Dizem que os Líderes daqui são fortes, e vim conferir. / Mas esta cidade está esquisita. / Só se fala numa carta de aviso e no Centro Espacial… / Acho que não é comigo, não.
+@MossdeepCity_Text_SootopolisNewGymLeader
+Aaah… Que delícia, a onda molhando o pé… / Falando em onda, conhece a Lagoa Funda? / Parece que o Ginásio de lá tem Líder novo. / Dizem que ele foi mestre do Iberê.
+@MossdeepCity_Gym_Text_GymGuideAdvice
+E aí, {PLAYER}, futuro Campeão! / Os Líderes daqui usam Pokémon Psíquicos. / Se você vier com Lutador ou Venenoso, vai sofrer! / E ainda atacam em dupla, que é um perigo. / Mostre a união do seu time e vá com fé!
+@MossdeepCity_Gym_Text_GymGuidePostVictory
+Uau, que espanto! Você é um grande Treinador!
+@MossdeepCity_Gym_Text_PrestonIntro
+Batalha se ganha com espírito forte! Espírito fraco nunca vence!
+@MossdeepCity_Gym_Text_PrestonDefeat
+Perdi! Tenho que fortalecer o espírito de novo!
+@MossdeepCity_Gym_Text_PrestonPostBattle
+Quem hesita perde. É o meu aviso.
+@MossdeepCity_Gym_Text_VirgilIntro
+Mostre o seu talento!
+@MossdeepCity_Gym_Text_VirgilDefeat
+Que talento espetacular!
+@MossdeepCity_Gym_Text_VirgilPostBattle
+Se existe prodígio neste mundo, são os nossos Líderes! / Mas talvez você tenha ainda mais talento…
+@MossdeepCity_Gym_Text_BlakeIntro
+Hehehe… Veja, vou levantar uma Poké Bola com a mente! / Uooooooaaaa! … … … … / Às vezes, eu saio de sintonia…
+@MossdeepCity_Gym_Text_BlakeDefeat
+Lutando eu também saio de sintonia!
+@MossdeepCity_Gym_Text_BlakePostBattle
+A Poké Bola era pesada demais. Mas esta bolinha de poeira… / Fuuuuuuuu! … … … … / Não, não é truque! Eu não soprei! Juro!
+@MossdeepCity_Gym_Text_HannahIntro
+Quando perder para mim, não fique triste. / Você não é fraco. Eu é que sou forte demais!
+@MossdeepCity_Gym_Text_HannahDefeat
+Você é que é forte demais!
+@MossdeepCity_Gym_Text_HannahPostBattle
+Não vou desanimar por isso. É só treinar mais. / Pensamento positivo é o meu forte!
+@MossdeepCity_Gym_Text_SamanthaIntro
+Estou vendo… Vejo o seu futuro… / Se me vencer, eu conto!
+@MossdeepCity_Gym_Text_SamanthaDefeat
+Eu me rendo!
+@MossdeepCity_Gym_Text_SamanthaPostBattle
+Você vai ter uma luta terrível com os nossos Líderes… / O resultado… Esse eu não conto!
+@MossdeepCity_Gym_Text_MauraIntro
+Os caminhos que você andou… Tudo o que viveu… / Venha com tudo o que aprendeu!
+@MossdeepCity_Gym_Text_MauraDefeat
+Que caminho grandioso o seu!
+@MossdeepCity_Gym_Text_MauraPostBattle
+Quem se esforça tem um futuro brilhante. / Para quem ficou à toa, só resta o desespero. / Quem planta colhe…
+@MossdeepCity_Gym_Text_SylviaIntro
+Vou ganhar esta luta, custe o que custar!
+@MossdeepCity_Gym_Text_SylviaDefeat
+O que você faz… me assusta…
+@MossdeepCity_Gym_Text_SylviaPostBattle
+Como ousa me vencer… / Se algo terrível lhe acontecer, não é culpa minha…
+@MossdeepCity_Gym_Text_NateIntro
+Hohoho. / Vou mostrar como o tipo Psíquico é teimoso.
+@MossdeepCity_Gym_Text_NateDefeat
+Oh! Que estilo de luta fantástico!
+@MossdeepCity_Gym_Text_NatePostBattle
+E-eu não me a-abalo com d-derrota nenhuma.
+@MossdeepCity_Gym_Text_KathleenIntro
+Vou lhe mostrar uma coisa horrível, de arrepiar!
+@MossdeepCity_Gym_Text_KathleenDefeat
+N-nãããão!
+@MossdeepCity_Gym_Text_KathleenPostBattle
+A sua animação é contagiosa! Saia de perto de mim!
+@MossdeepCity_Gym_Text_CliffordIntro
+Já não sou moça, mas não me trate com pena.
+@MossdeepCity_Gym_Text_CliffordDefeat
+Ah, você transborda juventude!
+@MossdeepCity_Gym_Text_CliffordPostBattle
+Não consegui vencer a força da sua juventude.
+@MossdeepCity_Gym_Text_MaceyIntro
+Você não vai chegar ao fim! Não se depender de mim!
+@MossdeepCity_Gym_Text_MaceyDefeat
+Como pode ser tão absurdamente forte?
+@MossdeepCity_Gym_Text_MaceyPostBattle
+Hunf! Você é forte, mas não leva jeito para Psíquico! / Seu jeito de lutar é muito bruto!
+@MossdeepCity_Gym_Text_NicholasIntro
+Uoooaar! Prove o meu superpoder Pokémon!
+@MossdeepCity_Gym_Text_NicholasDefeat
+Oh! Acabou!
+@MossdeepCity_Gym_Text_NicholasPostBattle
+Certo! Agora vou inventar um poder Pokémon invencível.
+@MossdeepCity_Gym_Text_TateAndLizaIntro
+Damião: Hihihi… Ficou surpreso? / Cosme: Hihihi… Ficou surpreso? / Damião: Com dois Líderes?|Cosme: Com dois Líderes? / Damião: Somos gêmeos!|Cosme: Somos gêmeos! / Damião: Nem precisamos falar…|Cosme: Um já sabe o que… / Damião: O outro pensa…|Cosme: Na hora! / Damião: Se ganhar, tem bala!|Cosme: Se perder, não tem!
+@MossdeepCity_Gym_Text_TateAndLizaDefeat
+Damião: Quê?! A nossa dupla…|Cosme: Foi derrotada! / Damião: Fazer o quê? Ganhou…|Cosme: Então leve isto.
+@MossdeepCity_Gym_Text_ReceivedMindBadge
+{PLAYER} recebeu de Cosme e Damião a Insígnia Mente.
+@MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis
+Damião: Com a Insígnia Mente, o seu time fica mais forte. / Cosme: E dá para usar Mergulho fora da batalha. / Damião: Leve isto também.
+@MossdeepCity_Gym_Text_ExplainCalmMind
+Damião: A MT04 ensina…|Cosme: Mente Calma! / Damião: Sobe o Ataque Especial…|Cosme: E a Defesa Especial! / Damião: É perfeita…|Cosme: Para os Psíquicos! / … … … … … …
+@MossdeepCity_Gym_Text_RegisteredTateAndLiza
+Os Líderes Cosme e Damião agora estão no PokéNav.
+@MossdeepCity_Gym_Text_TateAndLizaPostBattle
+Damião: Você e os seus Pokémon são mais unidos do que nós dois, que somos gêmeos! / Cosme: Vai ficar ainda mais forte! A gente lutou, a gente sabe.
+@MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons
+Damião: Hihihi… Ficou surpreso? / Cosme: Com dois Líderes? / Damião: Ih, você só tem um…|Cosme: Pokémon em pé. / Damião: Assim não dá! / Cosme: Volte com mais Pokémon.
+@MossdeepCity_Gym_Text_GymStatue
+Ginásio Pokémon de Lança Céu
+@MossdeepCity_Gym_Text_GymStatueCertified
+Ginásio Pokémon de Lança Céu / Treinadores reconhecidos por Cosme e Damião:|{PLAYER}
+@MossdeepCity_Gym_Text_TateAndLizaPreRematch
+Damião: Pokémon…|Cosme: Pokémon… / Damião: Muda-se o time…|Cosme: E muda a luta. / Damião: Mas eu…|Cosme: Mas eu… / Damião: Estou sempre com o Cosme!|Cosme: E eu, com o Damião! / Damião: A nossa dupla…|Cosme: Vai aprontar de novo!
+@MossdeepCity_Gym_Text_TateAndLizaRematchDefeat
+Damião: Você e os seus Pokémon…|Cosme: Parecem irmãos!
+@MossdeepCity_Gym_Text_TateAndLizaPostRematch
+Damião: Pode derrubar, que a gente levanta! / Cosme: Porque um sempre dá a mão ao outro!
+@MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons
+Damião: Você voltou…|Cosme: Você voltou… / Damião: Para a revanche.|Cosme: Para a revanche. / Damião: Mas…|Cosme: Para lutar… / Damião: Só trouxe um Pokémon!|Cosme: Só trouxe um Pokémon! / Damião: Tem que trazer…|Cosme: Pelo menos dois.
+@MossdeepCity_House1_Text_HmmYourPokemon
+Hum! O seu {STR_VAR_1}…
+@MossdeepCity_House1_Text_ItLikesXPokeblocks
+Ele gosta de {STR_VAR_1}, não é? / Não, tenho certeza! Ele gosta de {STR_VAR_1}!
+@MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks
+Parece que ele não prefere nenhum {POKEBLOCK}.
+@MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes
+O meu marido olha para o Pokémon e já sabe de qual {POKEBLOCK} ele gosta.
+@MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree
+A minha irmãzinha troca cartas com o namorado de Seringal. / Não tenho inveja nenhuma. Nenhuminha.
+@MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth
+Não vejo o meu amor de Seringal, mas o meu Pokémon leva as nossas cartas. / Longe, mas não sozinha!
+@MossdeepCity_House2_Text_Wingull
+Wingull: Pihiôô!
+@MossdeepCity_House3_Text_YouWantSuperRod
+E aí, Treinador! A Super Vara é super mesmo! / Esta belezinha pesca até no fundo do mar! / E aí, quer para você?
+@MossdeepCity_House3_Text_SuperRodIsSuper
+É isso aí! A Super Vara é super mesmo!
+@MossdeepCity_House3_Text_TryDroppingRodInWater
+Onde tiver água, jogue a linha e veja o que morde!
+@MossdeepCity_House3_Text_DontYouLikeToFish
+Hã? Não gosta de pescar?
+@MossdeepCity_House3_Text_GoAfterSeafloorPokemon
+Vá atrás dos Pokémon do fundo com a Super Vara.
+@MossdeepCity_House4_Text_BrotherLikesToFindBases
+O meu irmãozinho adora procurar a Base Secreta dos outros.
+@MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle
+O meu irmãozinho adora visitar Bases Secretas e lutar lá dentro.
+@MossdeepCity_House4_Text_YouMadeSecretBaseNearX
+Foi você quem fez uma Base Secreta perto de {STR_VAR_1}?
+@MossdeepCity_House4_Text_MakeSecretBase
+Faça uma Base Secreta em algum lugar. Eu vou achar!
+@MossdeepCity_House4_Text_Skitty
+Skitty: Miaau?
+@MossdeepCity_StevensHouse_Text_YouveEarnedHMDive
+Ciro: {PLAYER}… / Como você vê, não tem muita coisa, mas esta é a minha casa. / Obrigado por tudo o que você fez. / Este é o meu agradecimento: a MO Mergulho. / Não faça cerimônia, você mereceu.
+@MossdeepCity_StevensHouse_Text_ExplainDive
+Ciro: Quando estiver surfando, repare nas manchas escuras da água. / Nelas, use Mergulho para descer até o fundo. / Para voltar, use Mergulho de novo. / Só que há lugares onde não dá para subir.
+@MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis
+Ciro: Parece que há uma caverna no fundo do mar, entre Lança Céu e a Lagoa Funda. / É aquela que o Capitão Estrela achou com o submarino.
+@MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum
+{PLAYER} olhou a Poké Bola. / Dentro dela há um Beldum. / Quer pegar a Poké Bola?
+@MossdeepCity_StevensHouse_Text_ObtainedBeldum
+{PLAYER} recebeu Beldum.
+@MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon
+Não há espaço para mais um Pokémon.
+@MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas
+{PLAYER} deixou a Poké Bola onde estava.
+@MossdeepCity_StevensHouse_Text_LetterFromSteven
+É uma carta. / … … … … … … / Para {PLAYER}… / Resolvi viajar um pouco, para treinar e pensar na vida. / Não volto tão cedo. / Quero lhe pedir um favor. / Pegue a Poké Bola da mesa. / Nela está um Beldum, o meu Pokémon preferido. / Conto com você. / Que os nossos caminhos se cruzem de novo. / Ciro Rocha
+@MossdeepCity_StevensHouse_Text_CollectionOfRareRocks
+É a coleção de pedras raras do Ciro.
+@MossdeepCity_SpaceCenter_1F_Text_RocketLaunchImminent
+Falta pouco para o lançamento do foguete!
+@MossdeepCity_SpaceCenter_1F_Text_SuccessfulLaunchNumber
+O foguete subiu direitinho! É o lançamento número {STR_VAR_1}!
+@MossdeepCity_SpaceCenter_1F_Text_HaywireButRocketLaunchImminent
+Sei que a coisa está meio confusa, mas… / Falta pouco para o lançamento do foguete!
+@MossdeepCity_SpaceCenter_1F_Text_HaywireButSuccessfulLaunchNumber
+Sei que a coisa está meio confusa, mas… / O foguete subiu direitinho! É o lançamento número {STR_VAR_1}!
+@MossdeepCity_SpaceCenter_1F_Text_RocketLaunchDemandsPerfection
+Lançar foguete exige perfeição. Não pode errar nem 1%. / Se 99% está certo e 1% não está, não serve. / Mesmo assim, a gente nunca desiste. Por quê? Porque é um sonho sem fim.
+@MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter
+A Coivara está de olho no Centro Espacial. / Mas não vai ser isso que vai parar o nosso foguete!
+@MossdeepCity_SpaceCenter_1F_Text_FoundThisYouCanHaveIt
+Achei isto passeando na praia. / Eu não preciso. Pode ficar.
+@MossdeepCity_SpaceCenter_1F_Text_HoennFamousForMeteorShowers
+Pindorama é famosa pelas chuvas de meteoros há muito tempo.
+@MossdeepCity_SpaceCenter_1F_Text_MagmaCantStealFuelTakeThis
+A Coivara não pode levar o combustível do foguete! / Ah, sim, pode ficar com esta pedra que achei na praia.
+@MossdeepCity_SpaceCenter_1F_Text_CantStrollOnBeachWithMagma
+Com a Coivara por aqui, nem dá para passear na praia.
+@MossdeepCity_SpaceCenter_1F_Text_DidPokemonComeFromSpace
+Tem gente que diz que os Pokémon vieram do espaço. Será?
+@MossdeepCity_SpaceCenter_1F_Text_AquaShouldBeatMagma
+A Progresso S.A. bem que podia dar um jeito na Coivara! / Mas aí quem ia se achar era a Progresso S.A., né?
+@MossdeepCity_SpaceCenter_1F_Text_RocketsBoggleMyMind
+Um trambolho de metal rasga o céu e vai para o espaço… / Não me entra na cabeça!
+@MossdeepCity_SpaceCenter_1F_Text_MagmaWantsToSpoilMyDream
+Um trambolho de metal rasga o céu e vai para o espaço… / E a Coivara quer estragar o meu sonho! / Não vou deixar!
+@MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel
+Ciro: {PLAYER}, você já leu o aviso? / A Coivara vem buscar o combustível dos foguetes. / Não sei para que, mas não podemos deixar. / Vou ficar de olho aqui. / Enquanto isso, dê uma volta pela cidade.
+@MossdeepCity_SpaceCenter_1F_Text_Grunt3Intro
+Como prometido, viemos buscar o combustível!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt3Defeat
+Acabou o meu combustível…
+@MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle
+Não se ache só porque ganhou de mim!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt1Intro
+A gente avisou! Ninguém aqui é traiçoeiro!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt1Defeat
+Grrr… A gente devia ter sido traiçoeiro…
+@MossdeepCity_SpaceCenter_1F_Text_Grunt1PostBattle
+Tá, já entendi! Da próxima vez, a gente vem sem avisar.
+@MossdeepCity_SpaceCenter_1F_Text_Grunt4Intro
+O que a gente quer é o combustível que está guardado aqui. / E vai levar até a última gota!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt4Defeat
+Por favor, me dá um pouquinho? Pode ser um copinho!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt4PostBattle
+Para que a gente quer o combustível? / Sei lá! Pergunte ao Coronel, lá em cima!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro
+O Coronel falou que ninguém, ninguém mesmo, passa por mim!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat
+Ai! Ai! Aaai!
+@MossdeepCity_SpaceCenter_1F_Text_Grunt2PostBattle
+Por favor, diga ao Coronel que não abandonei o posto. Que aguentei até o fim…
+@MossdeepCity_SpaceCenter_1F_Text_MagmaIntentToStealNotice
+Isto é… um aviso de roubo? / “Prezados do Centro Espacial, / tudo bem? Por aqui, tudo na paz. / Vamos aí buscar o combustível dos foguetes. / Façam o favor de não atrapalhar. Vamos levar de qualquer jeito. / Terra limpa para todos!|Coivara”
+@MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets
+Em Lança Céu quase sempre faz sol, e o vento é calmo. / É o lugar ideal para lançar foguetes.
+@MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel
+Mas por que a Coivara quer roubar combustível de foguete?
+@MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut
+Se eu fosse mais novo, queria ser astronauta… / Não… Ainda dá tempo! Eu vou tentar!
+@MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis
+Se a Coivara levar o combustível, não vou para o espaço! / Isso é um absurdo!
+@MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace
+Queria que gente comum também pudesse ir ao espaço…
+@MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace
+A Coivara… Será que também quer ir ao espaço?
+@MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn
+Qual é a sua? / Somos três contra um, e ainda quer brigar?
+@MossdeepCity_SpaceCenter_2F_Text_GoodAnswer
+Boa resposta! Isso é que é esperteza!
+@MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro
+Que valentia, hein? Está bem, eu vou primeiro!
+@MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat
+Perdi! Mas!
+@MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro
+Não comemore ainda! Agora sou eu!
+@MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat
+Também perdi! Mas!
+@MossdeepCity_SpaceCenter_2F_Text_Grunt7Intro
+Aposto que você quer descansar. Pois não vou deixar!
+@MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat
+A gente é que devia ter descansado… Devia mesmo…
+@MossdeepCity_SpaceCenter_2F_Text_Grunt6PostBattle
+Somos três, e olhe só a vergonha que passamos.
+@MossdeepCity_SpaceCenter_2F_Text_Grunt7PostBattle
+Os três perdendo juntos… É vergonha em triplo!
+@MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle
+Será que a gente serve para alguma coisa?
+@MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou
+Hehehe! / A gente vem até aqui atrás de combustível e lá vem você de novo! / Se vai se meter, sobra para você também!
+@MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere
+Brasa: Saia da frente! Não se atreva a atrapalhar!
+@MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel
+Ciro: Coivara… / Para que vocês querem combustível de foguete?
+@MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano
+Brasa: Hehehe… Já que tanto quer saber, eu explico. / Vamos jogar tudo dentro do Morro da Chaminé! / O Curupyro fugiu. Então o vulcão que faça o serviço! / Com esse combustível, ele explode! / E o fogo vai limpar tudo até o mar!
+@MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle
+Ciro: {PLAYER}! Você vai me ajudar? / Vamos lutar lado a lado! Está pronto?
+@MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly
+Ciro: Então depressa! Prepare-se!
+@MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand
+Eu só queria… mais terra para plantar…
+@MossdeepCity_SpaceCenter_Text_TabithaDefeat
+Estou com o Coronel…
+@MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided
+Brasa: O vulcão não explodiu… / O Curupyro acordou e fugiu de mim… / Será que terra limpa… não é isso que eu pensava? / … … … … … … / Se… se a Coivara estiver errada… … … … / a Progresso S.A., que quer prender os rios, também não está?
+@MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp
+Brasa: Está bem… Fiquem com o combustível… / Tenho coisas mais importantes para pensar…
+@MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome
+Ciro: Ufa, que sufoco! {PLAYER}, obrigado. / Tenho uma coisa para lhe dar, em agradecimento. / Depois passe na minha casa. / Ah, sim: eu não moro em Pedra Grande. Moro aqui mesmo, na ilha.
+@RS_MysteryEventsHouse_Text_OldManGreeting
+Quando moço, viajei o mundo como Treinador. / Agora que virei velho, a minha diversão é ver a garotada lutar.
+@SootopolisCity_MysteryEventsHouse_1F_Text_OnlyAmusementWatchingBattles
+Quando moço, viajei o mundo como Treinador. / Agora que virei velho, a minha diversão é ver a garotada lutar.
+@RS_MysteryEventsHouse_Text_DoorIsLocked
+A porta parece trancada.
+@SootopolisCity_MysteryEventsHouse_1F_Text_DoorAppearsToBeLocked
+A porta parece trancada.
+@RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer
+Um Treinador, {STR_VAR_1}, está na minha casa. / Quer desafiar {STR_VAR_1}?
+@SootopolisCity_MysteryEventsHouse_1F_Text_ChallengeVisitingTrainer
+Um Treinador, {STR_VAR_1}, está na minha casa. / Quer desafiar {STR_VAR_1}?
+@RS_MysteryEventsHouse_Text_YouWontBattle
+Não quer lutar? Que pena…
+@SootopolisCity_MysteryEventsHouse_1F_Text_YouWontBattle
+Não quer lutar? Que pena…
+@RS_MysteryEventsHouse_Text_KeepItToA3On3
+Que bom, que bom! / Mas a minha casa não é muito firme. / Pode ser uma luta de três contra três?
+@SootopolisCity_MysteryEventsHouse_1F_Text_KeepItTo3On3
+Que bom, que bom! / Mas a minha casa não é muito firme. / Pode ser uma luta de três contra três?
+@RS_MysteryEventsHouse_Text_SaveYourProgress
+Antes da batalha, salve o seu progresso.
+@SootopolisCity_MysteryEventsHouse_1F_Text_SaveProgressBeforeBattle
+Antes da batalha, salve o seu progresso.
+@RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch
+Espero ver uma bela luta!
+@SootopolisCity_MysteryEventsHouse_1F_Text_HopeToSeeGoodMatch
+Espero ver uma bela luta!
+@RS_MysteryEventsHouse_Text_BattleTie
+Então deu empate. / Que partida! Ninguém arredou o pé!
+@SootopolisCity_MysteryEventsHouse_1F_Text_BrilliantStandoff
+Então deu empate. / Que partida! Ninguém arredou o pé!
+@RS_MysteryEventsHouse_Text_BattleWon
+Que beleza! / Foi como me ver quando moço!
+@SootopolisCity_MysteryEventsHouse_1F_Text_ThatWasSuperlative
+Que beleza! / Foi como me ver quando moço!
+@RS_MysteryEventsHouse_Text_BattleLost
+Ah, que pena! / Mas foi uma boa luta. Da próxima vez você ganha.
+@SootopolisCity_MysteryEventsHouse_1F_Text_TooBadForYou
+Ah, que pena! / Mas foi uma boa luta. Da próxima vez você ganha.
+@MossdeepCity_Mart_Text_ReviveIsFantastic
+Reviver é fantástico! / Dê a um Pokémon desmaiado, e ele se levanta. / Mas cuidado: não recupera o PP dos golpes.
+@MossdeepCity_Mart_Text_MaxRepelLastsLongest
+O Repelente Máximo espanta todos os Pokémon fracos. / É o que dura mais.
+@MossdeepCity_Mart_Text_NetAndDiveBallsRare
+A Bola Rede e a Bola Mergulho são raras, feitas só aqui. / A Bola Rede é boa contra Inseto e Água. / A Bola Mergulho é boa no fundo do mar.
+@MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable
+Os Líderes daqui são uma dupla de respeito. / O ataque combinado deles é, tipo, uau!
+@MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves
+Conforme a habilidade do Pokémon, alguns golpes mudam ou nem funcionam.
+@ShoalCave_LowTideLowerRoom_Text_CanOvercomeColdWithFocus
+O frio daqui atrapalha qualquer treino. / Mas com foco a gente supera! / Com esta Faixa de Foco, aperte os dentes e aguente!
+@ShoalCave_LowTideLowerRoom_Text_EverythingStartsWithFocus
+Tudo começa pelo foco!
+@Underwater_SeafloorCavern_Text_SubExplorer1
+No casco está escrito “Submarino Explorador 1”. / É o submarino que a Progresso S.A. roubou em Porto Maré! / Eles devem ter descido aqui.
+@SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep
+Ei! Eu conheço essa cara! / Se você está aqui, é para atrapalhar de novo! / Acha mesmo que pode com a Progresso S.A.? / Volte daqui a um trilhão de anos! / Você combina é com a Coivara! / Aliás, dizem que eles foram vistos em Lança Céu. / Aquela gente não combina nada com o mar!
+@SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort
+Acha mesmo que pode com a Progresso S.A.? / Volte daqui a um trilhão de anos! / Você combina é com a Coivara! / Aliás, dizem que eles foram vistos em Lança Céu. / Aquela gente não combina nada com o mar!
+@SeafloorCavern_Room1_Text_Grunt1Intro
+Não precisamos de criança aqui! Vá para casa!
+@SeafloorCavern_Room1_Text_Grunt1Defeat
+Eu é que queria ir para casa…
+@SeafloorCavern_Room1_Text_Grunt1PostBattle
+Quero ser promovido e mandar nos estagiários…
+@SeafloorCavern_Room1_Text_Grunt2Intro
+Aquele submarino é um ovo! Estou todo dolorido!
+@SeafloorCavern_Room1_Text_Grunt2Defeat
+Perder também dói!
+@SeafloorCavern_Room1_Text_Grunt2PostBattle
+Aquele submarino é pior do que ônibus às seis da tarde. Que aperto!
+@SeafloorCavern_Room3_Text_ShellyIntro
+Ahahahaha! / Como você chegou aqui sem submarino? Que criança impressionante! / Mas não posso deixar você atrapalhar. / E ainda me deve pelo Instituto do Clima… / Prepare-se, que vai doer um pouquinho!
+@SeafloorCavern_Room3_Text_ShellyDefeat
+Ahahahaha! / Ai!
+@SeafloorCavern_Room3_Text_ShellyPostBattle
+Ahahahaha! Que força danada! / Que pena que você não trabalha conosco. / Você ia adorar o mundo que o Doutor prometeu…
+@SeafloorCavern_Room3_Text_Grunt5Intro
+Para o nosso sonho dar certo, precisamos da força dos Pokémon. / E você usa a força dos Pokémon para nos atrapalhar até aqui! / A vida não ajuda mesmo!
+@SeafloorCavern_Room3_Text_Grunt5Defeat
+Guáá!
+@SeafloorCavern_Room3_Text_Grunt5PostBattle
+Sabe, a gente nunca questiona o Doutor. / E aí vem uma criança e o enfrenta. / Talvez… você seja alguém especial…
+@SeafloorCavern_Room4_Text_Grunt3Intro
+Quem é você? Por onde entrou?
+@SeafloorCavern_Room4_Text_Grunt3Defeat
+Já era…
+@SeafloorCavern_Room4_Text_Grunt3PostBattle
+Não acho a saída! / Não estou com medo, não! Que fique claro!
+@SeafloorCavern_Room4_Text_Grunt4Intro
+Quem é você? Aonde pensa que vai?
+@SeafloorCavern_Room4_Text_Grunt4Defeat
+Não consegui ganhar!
+@SeafloorCavern_Room4_Text_Grunt4PostBattle
+O meu colega esqueceu o mapa no submarino! / Já viu coisa mais inútil?
+@SeafloorCavern_Room9_Text_ArchieHoldItRightThere
+Valério: Parado aí.
+@SeafloorCavern_Room9_Text_ArchieSoItWasYou
+Valério: Hehehe… Eu sabia que era você.
+@SeafloorCavern_Room9_Text_ArchieBeholdKyogre
+Valério: Contemple! / A mãe das águas, a Iarapema, dormindo na sua morada! / Quanto tempo esperei por este dia…
+@SeafloorCavern_Room9_Text_ArchieYouMustDisappear
+Valério: Estou surpreso que você tenha vindo até aqui. / Mas acabou. / Toda a água de Pindorama vai ser minha. Cada rio, cada chuva, cada torneira! / E, para isso, você tem que sair do caminho!
+@SeafloorCavern_Room9_Text_ArchieDefeat
+Quê?! Perdi para uma criança?!
+@SeafloorCavern_Room9_Text_ArchieWithThisRedOrb
+Valério: Hehehe… / Meus parabéns. Você tem mesmo talento. / Mas! Eu tenho isto aqui! / Com a Esfera Vermelha, eu mando na Iarapema…
+@SeafloorCavern_Room9_Text_RedOrbShinesByItself
+De repente, a Esfera Vermelha começou a brilhar sozinha!
+@SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo
+Valério: Quê?! / Eu não fiz nada! Por que a Esfera… / Para onde foi a Iarapema?
+@SeafloorCavern_Room9_Text_ArchieAMessageFromOutside
+Valério: Hum? É uma chamada do pessoal lá de fora…
+@SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard
+Valério: Sim, o que foi? / Hum… Está chovendo forte? / Ótimo! Era o previsto. Foi para isso que a acordamos! / Quê?! / Chove muito mais do que o previsto? Estão em perigo? / Não pode ser… Isso não estava na planilha… / Fiquem onde estão e me mantenham informado!
+@SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear
+Valério: Tem alguma coisa errada… / A Esfera Vermelha devia controlar a Iarapema… / Mas… por quê? Por que ela sumiu? / Por quê?!
+@SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought
+Brasa: O que você fez? / Valério… Você acordou mesmo a Iarapema? / E se essa chuva não parar nunca mais? / Pindorama inteira vai para o fundo d'água…
+@SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty
+Valério: Q-quê?! Não venha me dar lição de moral! / Quem enfureceu o Curupyro foi você! / Enquanto eu tiver esta Esfera, eu controlo a Iarapema… / Eu tenho que controlar…
+@SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue
+Brasa: Não há tempo para discutir! / Vá lá fora e veja com os seus olhos! / Veja se é esse o mundo que a gente queria!
+@SeafloorCavern_Room9_Text_MaxieComeOnPlayer
+Brasa: {PLAYER}, venha! Você também tem que sair daqui!
+@SootopolisCity_Text_GymSign
+Ginásio Pokémon da Lagoa Funda|Líder: Januário / “A elegância das águas claras!”
+@SootopolisCity_Text_CitySign
+Lagoa Funda / “Onde a história dorme.”
+@SootopolisCity_Text_DoorIsClosed
+A porta está fechada.
+@SkyPillar_Outside_Text_DoorIsClosed
+A porta está fechada.
+@SootopolisCity_Text_PhysicallyFitLivingHere
+Mergulhar no mar, subir e descer escada o dia inteiro… / Quem mora aqui nem precisa de academia.
+@SootopolisCity_Text_GiantPokemonSuddenlyAppeared
+Dois Pokémon gigantes apareceram no meio da cidade! / Eu nunca vi nada assim! / Por que estão se batendo desse jeito? / Por que não podem ser amigos?
+@SootopolisCity_Text_WhatIsThatGreenPokemon
+Quê? Quê? Quê? Que serpente é aquela?!
+@SootopolisCity_Text_WhereDidLegendariesGo
+O Curupyro e a Iarapema… Para onde foram? / Será que vão causar seca ou enchente em outro lugar?
+@SootopolisCity_Text_TwoPokemonArentAngry
+Não sei por quê, mas acho que eles não estão com raiva. / Acho que estão com medo…
+@SootopolisCity_Text_FlyingMonStoppedRampage
+Aquele Pokémon desceu do céu e acalmou os outros dois…
+@SootopolisCity_Text_WonderWhatWorldIsLike
+Eu… nunca saí desta cidade. / Como será o mundo do outro lado deste céu redondo?
+@SootopolisCity_Text_ThisIsWicked
+Uau! Que irado!
+@SootopolisCity_Text_ThatWasWicked
+Uau! Foi irado!
+@SootopolisCity_Text_GoRedAndBlueMon
+Vai, bicho do fogo! Não desista, moça da água!
+@SootopolisCity_Text_DoYouKnowMonNames
+… … … … … … / Oi, você sabe o nome daqueles Pokémon?
+@SootopolisCity_Text_GreenOneSettlesThings
+Eu queria saber quem ia ganhar, o da mata ou a da água. E não é que uma serpente resolveu tudo? / Que reviravolta!
+@SootopolisCity_Text_SeeingLegendWithOwnEyes
+Os antigos diziam que a mata e o rio nasceram de uma briga de Pokémon. / Pois eu estou vendo com estes olhos! / Eita! Nunca pensei em ver uma coisa dessas!
+@SootopolisCity_Text_SawLegendWithOwnEyes
+Os antigos diziam que a mata e o rio nasceram de uma briga de Pokémon. / Pois eu vi com estes olhos! / Eita! Nunca pensei em ver uma coisa dessas!
+@SootopolisCity_Text_BigPokemonFighting
+Um Pokémon grandão está brigando com outro grandão! / Alguém faça eles pararem!
+@SootopolisCity_Text_PrettyMonCameFromSky
+Um Pokémon lindo desceu do céu…
+@SootopolisCity_Text_SootopolisWillBeWrecked
+Ai, não! Vão destruir a Lagoa Funda!
+@SootopolisCity_Text_SootopolisDidntGetWrecked
+A Lagoa Funda está inteirinha!
+@SootopolisCity_Text_NoOrdinaryTourist
+Hum! Veio até a Lagoa Funda? Turista comum você não é. / Mas também não precisa se achar.
+@SootopolisCity_Text_CityRegainedCalm
+A paz voltou à cidade…
+@SootopolisCity_Text_CaveOfOriginPleaseLeave
+Quem é você? / Esta é a Gruta da Origem. / Dizem que aqui renascem os espíritos acalmados no Monte das Almas. / Retire-se, por favor.
+@SootopolisCity_Text_LeadSuperiorTrainerToCave
+Alguém de vontade firme e grande talento… / Alguém que conheça muitos Pokémon… / Se aparecesse uma pessoa assim, o Iberê me pediu para trazê-la a esta gruta.
+@SootopolisCity_Text_AwakenedPokemonClash
+Minha nossa… / Foi preciso acordar um terceiro Pokémon para acalmar os outros dois…
+@SootopolisCity_Text_CaveOfOriginSleepsToo
+Esta é a Gruta da Origem… / O perigo passou. A gruta também vai dormir…
+@SootopolisCity_Text_SootopolisSkyBeautiful
+A Lagoa Funda nasceu dentro da cratera de um vulcão. / Olhando para cima, só se vê uma roda de céu. / É por isso que o céu daqui é o mais bonito.
+@SootopolisCity_Text_GiganticPokemonFight
+Com dois Pokémon desse tamanho brigando assim, a gente não pode fazer nada.
+@SootopolisCity_Text_FearedWorstWhenPokemonFlewDown
+Quando o terceiro desceu, eu pensei: agora acabou tudo.
+@SootopolisCity_Text_NightSkyFavoriteScenery
+Uma roda de céu à noite, na boca do vulcão… / E dentro dela as estrelas piscam como se fossem gente… É a minha vista preferida.
+@SootopolisCity_Text_WeatherWentWild
+De manhã fazia sol, mas… / De repente escureceu, caiu um toró, com raio e trovão! / O tempo endoidou! / Será culpa daqueles Pokémon?
+@SootopolisCity_Text_YouBroughtFlyingMon
+Oh? / Foi você quem trouxe aquela serpente? / Mas que coisa incrível!
+@SootopolisCity_Text_GroudonPleaseStop
+Brasa: C… Curupyro… Por favor! Pare! / Eu já entendi! / Se continuar, não é só a cidade: Pindorama inteira vai virar cinza!
+@SootopolisCity_Text_AfterAllOurScheming
+Brasa: Então não eram só o Curupyro e a Iarapema… / Tanta briga nossa, tanta queimada, e aquela serpente resolve tudo num instante… / He… Hahaha… / Eu só queria deixar terra para os meus netos. E ia deixar cinza…
+@SootopolisCity_Text_KyogreCalmDown
+Valério: Iarapema! O que foi? Olhe para cá! Olhe a Esfera! Acalme-se! / … … … … … … / Não adianta! Ela nem me ouve!
+@SootopolisCity_Text_TryingMeaninglessToPokemon
+Valério: Os dois foram embora, sabe-se lá para onde. / O tempo em Pindorama voltou ao normal… / Haha… Hahaha… / Eu quis pôr preço na chuva. E, para eles, eu nem existia…
+@SootopolisCity_Text_InvolvedWithCrisisComeWithMe
+Ciro: O Curupyro… e a Iarapema… / Dormiam há séculos, e nós os acordamos. / Agora se batem com uma força que nem eles controlam… / …{PLAYER}. / Se você veio até aqui, é porque quer ajudar. / Então há alguém que você precisa conhecer. / Venha comigo.
+@SootopolisCity_Text_DoesThisMakeYourFearPokemon
+Ciro: Escute, {PLAYER}. / Vendo os dois assim, você acha que é preciso ter medo dos Pokémon? / Não é verdade. Eles são… / …Por que estou perguntando? Você já sabe.
+@SootopolisCity_Text_HereWereAreHelpWallace
+Ciro: Chegamos! / Aí dentro está um homem chamado Iberê. / Acho que você tem o que ele precisa…
+@SootopolisCity_Text_KnowWhatsNeededToHelpHim
+Ciro: Acho que você tem o que ele precisa…
+@SootopolisCity_Text_NeverBeenToSkyPillar
+Ciro: O Pilar do Céu… / Nunca fui lá. Onde será que fica?
+@SootopolisCity_Text_SoThatsRayquaza
+Ciro: Então essa é Aeroará… / A serpente de nuvem das pinturas da caverna. / Os dois se acalmaram só de vê-la…
+@SootopolisCity_Text_MaxieArchieLeft
+Ciro: Parece que o Brasa e o Valério foram embora. / Devem ter ido ao Monte das Almas, devolver as Esferas…
+@SootopolisCity_Text_HaventYouScaledSkyPillar
+Iberê: Hum? {PLAYER}? / Ainda não subiu o Pilar do Céu? / Tenho certeza de que você consegue chegar ao topo…
+@SootopolisCity_Text_AquaMagmaDidntMeanHarm
+Iberê: {PLAYER}… / O que o Brasa e o Valério fizeram foi grave, e eles vão ter que consertar. / Mas não custa ouvir o que eles têm a dizer.
+@SootopolisCity_Text_ThankYouForHelpAcceptThis
+Iberê: {PLAYER}… Eu não me enganei com você. / Graças a você, a Lagoa Funda… Não, Pindorama inteira foi salva. / Em nome do povo, obrigado. / Este é um presente meu. Aceite, por favor.
+@SootopolisCity_Text_ExplainWaterfallGoToGym
+Essa MO ensina Cachoeira. / Com a Insígnia Chuva, o seu Pokémon consegue subir cachoeiras. / E como se consegue a Insígnia Chuva? Você sabe, não é? / Isso mesmo! Vencendo o Líder da Lagoa Funda. / Quando estiver pronto, passe por aquela porta.
+@SootopolisCity_Text_DazzledByMentor
+Iberê: Você vai ficar de queixo caído com a elegância do meu mestre.
+@SootopolisCity_Gym_1F_Text_GymGuideAdvice
+E aí, {PLAYER}, futuro Campeão! / O Januário, da Lagoa Funda, é mestre do tipo Água. / Para chegar até ele, tem um chão de gelo no caminho… / Olha, desculpe, mas é todo o conselho que eu tenho. / O resto é com você!
+@SootopolisCity_Gym_1F_Text_GymGuidePostVictory
+Eita! Você ganhou até do Januário, que diziam ser o melhor de Pindorama! / Certo! Olhe o seu Cartão de Treinador. / Se já tem todas as Insígnias, pode encarar a Liga Pokémon!
+@SootopolisCity_Gym_1F_Text_JuanIntro
+Permita-me perguntar: você sabia? Ora, vou direto ao assunto. / Fui eu quem ensinou ao Iberê tudo sobre Pokémon. / Eu já havia me aposentado. / Deixei o Ginásio nas mãos dele. / Mas surgiu um motivo de força maior, e cá estou de volta. / Ah, mas chega de prosa. Vamos à nossa batalha? / Contemple a nossa arte: / um espetáculo de água, criado por mim e pelos meus Pokémon!
+@SootopolisCity_Gym_1F_Text_JuanDefeat
+Hahaha, excelente! Muito bem, a vitória é sua. / Em você brilha um talento capaz de superar tudo. / Mas, perto de mim ou do Iberê, falta-lhe um pouco de elegância. / Quer o meu paletó de linho emprestado? / … … … … … … / Hahaha, é brincadeira! / Em vez do paletó, leve isto: a Insígnia Chuva!
+@SootopolisCity_Gym_1F_Text_ReceivedRainBadge
+{PLAYER} recebeu de Januário a Insígnia Chuva.
+@SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis
+Com a Insígnia Chuva, todos os seus Pokémon obedecem a você, sem exceção. / E dá para usar Cachoeira e subir as quedas d'água. / E, para que não se esqueça da nossa batalha, leve isto…
+@SootopolisCity_Gym_1F_Text_ExplainWaterPulse
+Essa Máquina Técnica ensina Pulso d'Água. / Às vezes, ela deixa o alvo confuso. / … … … … … …
+@SootopolisCity_Gym_1F_Text_RegisteredJuan
+O Líder Januário agora está no PokéNav.
+@SootopolisCity_Gym_1F_Text_JuanPostBattle
+Quem juntou todas as Insígnias de Pindorama deve seguir para o destino final. / A Liga Pokémon. / Vá para o extremo leste, até a ilha do Planalto. / É lá que fica a Liga.
+@SootopolisCity_Gym_1F_Text_GoGetFortreeBadge
+Falta só uma Insígnia para você. / Para encarar a Liga, precisa conquistar a do Ginásio de Seringal.
+@SootopolisCity_Gym_1F_Text_GymStatue
+Ginásio Pokémon da Lagoa Funda
+@SootopolisCity_Gym_1F_Text_GymStatueCertified
+Ginásio Pokémon da Lagoa Funda / Treinadores reconhecidos por Januário:|{PLAYER}
+@SootopolisCity_Gym_1F_Text_JuanPreRematch
+Januário: Ah, o Ginásio estava tão sossegado… / E eis que o nosso jovem furacão volta! / Pois muito bem! / Dançarei com você quantas vezes quiser!
+@SootopolisCity_Gym_1F_Text_JuanRematchDefeat
+Hahaha, a vitória é sua! De novo!
+@SootopolisCity_Gym_1F_Text_JuanPostRematch
+Januário: Se eu o convidasse para ser meu aprendiz, você recusaria. / Queria lhe dar o meu paletó. / Mas isso você também recusaria. / E aí está, meu caro, um sinal de nobreza!
+@SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons
+Januário: Ah, o Ginásio estava tão sossegado… / E eis que o nosso jovem furacão volta! / Pois muito bem! Dançarei com você… / Ah, não, não, não. Você só tem um Pokémon. / Volte com dois ou mais, por gentileza.
+@SootopolisCity_House1_Text_DevelopedThisTM
+Há trinta anos eu treino aqui na Lagoa Funda. / Criei uma MT de arrebentar. É sua!
+@SootopolisCity_House1_Text_ExplainBrickBreak
+A MT31 ensina Quebra-Telha! É um golpe tão terrível que nem consigo descrever.
+@SootopolisCity_House1_Text_Kecleon
+Kecleon: Puu puhiaa.
+@SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs
+O Monte das Almas… / No topo dele há duas Esferas, uma ao lado da outra. Sabia?
+@SootopolisCity_House2_Text_YesTwoOrbsSideBySide
+Sim, uma ao lado da outra… / Só de olhar, a gente fica em paz…
+@SootopolisCity_House2_Text_OughtToVisitAndSee
+Ah, não? Pois devia ir lá ver…
+@SootopolisCity_House3_Text_JuanHasManyFansDoYou
+Você é Treinador, não é? / O Januário tem muitos fãs. Mais até do que o Iberê! / E você, tem algum?
+@SootopolisCity_House3_Text_YouMustBePrettyStrong
+Ah, então você deve ser forte.
+@SootopolisCity_House3_Text_LonesomeTryWorkingHarder
+Ai, que solidão. / Capriche mais, que os fãs aparecem.
+@SootopolisCity_House3_Text_TrainerFanClubWasWild
+Vem fã até de fora de Pindorama. / O fã-clube de Baía Bela é uma loucura!
+@SootopolisCity_House4_Text_AncientTreasuresWaitingInSea
+Escute, vou contar uma coisa boa. / Dizem que há uma ruína antiga no mar, aqui por perto. / Pode ter tesouro lá embaixo!
+@SootopolisCity_House4_Text_StrollUnderwaterWithPokemon
+Tesouros antigos… / Tomara que existam. Mas, se não existirem, passear no fundo do mar com o meu Pokémon já é lindo.
+@SootopolisCity_House4_Text_Azumarill
+Azumarill: Marurii.
+@SootopolisCity_House5_Text_SootopolisMtPyreConnection
+Parece que a Lagoa Funda tem ligação com o Monte das Almas. / Eu e os meus colegas pesquisamos isso no laboratório.
+@SootopolisCity_House5_Text_BrotherUsedToStudySea
+O meu irmão mais velho estudava o mar.
+@SootopolisCity_House6_Text_FirstGuestInWhileTakeDoll
+Olá! Fazia tempo que não vinha visita. / Você alegrou o meu dia! Tome este bonecão de Wailmer!
+@SootopolisCity_House6_Text_TakeGoodCareOfIt
+Cuide bem dele!
+@SootopolisCity_House6_Text_IllHoldItForYou
+Ah, você quer, mas agora não dá? Tudo bem, eu guardo.
+@SootopolisCity_House6_Text_DontWantThisDoll
+Tem certeza? Não quer o boneco?
+@SootopolisCity_House6_Text_LovePlushDolls
+Eu amo boneco de pelúcia!
+@SootopolisCity_House7_Text_CityFromEruptedVolcano
+Um vulcão explodiu no fundo do mar e subiu até a superfície. / A cratera ficou para fora e se encheu de água da chuva. / Foi assim que nasceu a Lagoa Funda.
+@SootopolisCity_House7_Text_CaveMadeToKeepSomething
+A gruta que liga a Lagoa Funda ao resto do mundo… / Parece feita para não deixar alguma coisa sair. / Ou será imaginação minha?
+@SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot
+Conhece o Seedot? Quase não se vê por aqui. / Eu amo Seedot grande! Quanto maior, melhor! / O meu irmão mais novo diz que o Lotad é maior. / Que bobagem! O Seedot é que é maior! / Hã? Você tem um Seedot? M-m-me mostra!
+@SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad
+{STR_VAR_2}! Minha nossa, que grandão! / Deve ganhar até do Lotad que o meu irmão viu! / Obrigado por mostrar! Tome isto!
+@SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1
+{PLAYER} recebeu uma Poção.
+@SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2
+{PLAYER} recebeu uma Poção.
+@SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1
+Ih, a sua mochila está cheia.
+@SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2
+Ih, a sua mochila está cheia.
+@SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot
+{STR_VAR_2}, é? / Hum… Já vi um Seedot maior.
+@SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot
+Oh, que coisa… Mas isso não é um Seedot!
+@SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot
+Não tem um Seedot grande? Que pena… / Se conseguir um, venha me mostrar.
+@SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory
+O maior Seedot da história! O gigante {STR_VAR_3}, de {STR_VAR_2}! / Procura-se Seedot maior do que Lotad!
+@SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad
+Conhece o Lotad? Quase não se vê por aqui. / Eu amo, amo Lotad grande! / O meu irmão mais velho diz que o Seedot é maior. / Nada disso! O Lotad é muito maior! / Hã? Você tem um Lotad? M-m-me mostra!
+@SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot
+{STR_VAR_2}! Uau, que grandão! / Deve ser maior até do que o Seedot que o meu irmão viu! / Obrigado por mostrar! Tome isto!
+@SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad
+{STR_VAR_2}? / Hum… Já vi um Lotad maior.
+@SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad
+Ora, que coisa! Mas isso não é um Lotad!
+@SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad
+Não tem um Lotad grande? Que pena… / Se conseguir um, venha me mostrar!
+@SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory
+O maior Lotad da história! O colosso {STR_VAR_3}, de {STR_VAR_2}! / Procura-se Lotad maior do que Seedot!
+@SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Tie
+{STR_VAR_1}
+@SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Won
+{STR_VAR_1}
+@SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Lost
+{STR_VAR_1}
+@SootopolisCity_MysteryEventsHouse_B1F_Text_MatchEndedUpDraw
+A batalha terminou empatada.
+@SootopolisCity_Mart_Text_PPUpIsGreat
+PP Mais é ótimo! / Aumenta os pontos de poder, o PP, de um golpe.
+@SootopolisCity_Mart_Text_TooScaryOutside
+O que… O que está acontecendo? / Quero saber, mas tenho medo de sair.
+@SootopolisCity_Mart_Text_FullRestoreItemOfDreams
+Conhece o Restaurador Total? / Recupera todo o PS e cura tudo! / É o item dos sonhos!
+@SootopolisCity_Mart_Text_DidSomethingAwaken
+Este tempo… Será que alguma coisa acordou?
+@SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn
+Dizem que o Iberê é o Treinador mais forte de Pindorama. / E quem ensinou o Iberê é o Líder daqui. / Mas a Elite dos Quatro… Dizem que é mais forte até do que o mestre dele. / Já pensou?
+@SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge
+Está todo mundo escondido em casa. / Nem eu quero sair.
+@SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon
+Aconteça o que acontecer, vou ser sempre amiga dos Pokémon. / Porque é bom estar com eles!
+@SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends
+Os Pokémon não são nossos amigos? / Por que estão assim?
+@CaveOfOrigin_B1F_Text_WallaceStory
+Ah, então você é {PLAYER}? Já ouvi falar das suas façanhas. / Eu me chamo Iberê. / Fui Líder da Lagoa Funda, mas surgiu um imprevisto. / Por isso deixei o Ginásio com o meu mestre, Januário. / … … … … … … / O Curupyro e a Iarapema são Pokémon do tempo dos antigos. / Um guarda a mata, a outra guarda as águas. / Mas há mais um. / O meu avô chamava de Aeroará, a serpente dos rios voadores. / É ela quem leva a água da mata pelo céu, até virar chuva. / Dizem que foi ela quem acalmou os dois, naquele tempo. / Mas nem eu sei onde ela está…
+@CaveOfOrigin_B1F_Text_WhereIsRayquaza
+Iberê: {PLAYER}, por acaso você sabe onde está Aeroará? / Se souber, por favor, me diga.
+@CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin
+Iberê: Na Gruta da Origem? / Mas nós estamos nela! Pense melhor! / Por favor, onde Aeroará pode estar agora?
+@CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat
+Iberê: No Monte das Almas? / Mas falei com a senhora de lá, e ela não disse nada. / Duvido que ela esconderia isso de mim… / {PLAYER}, pense com mais calma, por favor.
+@CaveOfOrigin_B1F_Text_CantYouRememberSomehow
+Iberê: Hã? Não se lembra? Hum… Isso é um problema… / Não consegue lembrar de jeito nenhum?
+@CaveOfOrigin_B1F_Text_WellHeadToSkyPillar
+Iberê: No Pilar do Céu? / É isso! Só pode ser no Pilar do Céu! / {PLAYER}, não há um segundo a perder! Vamos para lá!
+@SkyPillar_Outside_Text_OpenedDoorToSkyPillar
+Iberê: Ah, mil desculpas! / Na pressa, nem vi que deixei você para trás! / Já abri a porta do Pilar do Céu. / {PLAYER}, vamos!
+@SkyPillar_Outside_Text_EarthquakeNotMomentToWaste
+Iberê: Um terremoto! / Não há tempo a perder! Depressa!
+@SkyPillar_Outside_Text_SituationGettingWorse
+Iberê: Hum… A situação está piorando…
+@SkyPillar_Outside_Text_GotToGoBackForSootopolis
+Iberê: Isto não é nada bom… / O temporal está chegando até aqui… / {PLAYER}. / Aeroará deve estar lá em cima. / Estou preocupado com a Lagoa Funda. Preciso voltar. / Agora está tudo nas suas mãos. Contamos com você!
+@SkyPillar_Top_Text_RayquazaFlewOff
+Aeroará acordou e voou para longe…
+@PacifidlogTown_Text_FastRunningCurrent
+Entre Palafita e Porto Maré, a correnteza é muito forte. / Quem sai surfando pode ir parar em outro lugar.
+@PacifidlogTown_Text_NeatHousesOnWater
+Olha que legal! As casas ficam em cima da água! / Eu nasci aqui!
+@PacifidlogTown_Text_SkyPillarTooScary
+O Pilar do Céu? / …Ah, aquela torre altíssima, mais para lá. / Eu é que não subo! Tenho medo de altura. / Fico aqui embaixo, em Palafita, que está bom demais.
+@PacifidlogTown_Text_TownSign
+Palafita / “Onde o sol acorda dentro da água.”
+@PacifidlogTown_House1_Text_RegiStory
+Em Pindorama há três Pokémon que têm o poder da pedra, do gelo e do aço. / Dizem que se escondem no fundo das cavernas. / Ouvi essa história quando era pequeno.
+@PacifidlogTown_House1_Text_SixDotsOpenThreeDoors
+“Seis pontos abrem três portas.” / O vovô dizia isso, mas nunca entendi.
+@PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation
+Aham! / Eu sou o irmão mais novo do presidente do Fã-Clube Pokémon. / Estou aqui de férias com os meus Pokémon.
+@PacifidlogTown_House2_Text_AhYourPokemon
+Ah! O seu Pokémon…
+@PacifidlogTown_House2_Text_AdoringPokemonTakeThis
+Dá para ver que ele adora você. / Um Pokémon tão carinhoso merece esta MT, não acha?
+@PacifidlogTown_House2_Text_PutInSomeMoreEffort
+Hum… Não está ruim, mas também não está bom. / Você precisa se dedicar um pouco mais.
+@PacifidlogTown_House2_Text_ViciousPokemonTakeThis
+Ele tem uma cara de mau… / Um Pokémon assustador merece esta MT.
+@PacifidlogTown_House2_Text_ExplainReturnFrustration
+Quanto mais o Pokémon gosta de você, mais forte fica Retorno. / Quanto menos gosta, mais forte fica Frustração.
+@PacifidlogTown_House2_Text_GetGoodTMInXDays
+Ah, sim. Daqui a uns {STR_VAR_1} dias, devo receber MTs boas. / Volte aqui, e eu lhe dou a que combina com o seu Pokémon.
+@PacifidlogTown_House2_Text_Rurii
+Azurill: Rurii.
+@PacifidlogTown_House2_Text_VeryFriendlyWithTrainer
+Ele parece muito amigo do Treinador.
+@PacifidlogTown_House2_Text_Rururi
+Azurill: Rururi!
+@PacifidlogTown_House2_Text_DoesntLikeTrainerVeryMuch
+Parece que ele não gosta muito do Treinador.
+@PacifidlogTown_House3_Text_WillingToTradeIt
+Olhe só este {STR_VAR_2}! / Peguei ontem, para comemorar o meu aniversário! / Ah, já vi que você quer! Também, não tem preço! / Vamos fazer assim: troco por um {STR_VAR_1}.
+@PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou
+Ah, então isto é um {STR_VAR_1}? / Parece um pouco com {STR_VAR_2}, mas é diferente. / Obrigada!
+@PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon
+Não, não, não! Só aceito um {STR_VAR_1} de verdade!
+@PacifidlogTown_House3_Text_NotDesperateOrAnything
+Ah, desistiu? / Tudo bem. Também não estou desesperada.
+@PacifidlogTown_House3_Text_ReallyWantedToGetBagon
+Eu sei que podia ir procurar um, mas… / Eu queria um que outro Treinador tivesse capturado…
+@PacifidlogTown_House3_Text_IsThatAPokedex
+Isso é uma Pokédex? / Você já viu muitos Pokémon? / Queria ser como você.
+@PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon
+Dizem que viram um Pokémon voando bem alto. / Será que ele voa o tempo todo? Não descansa nunca?
+@PacifidlogTown_House4_Text_SkyPokemon
+Bicho do céu! Bicho do céu!
+@PacifidlogTown_House4_Text_WhereDidYouComeFrom
+De onde você veio?
+@PacifidlogTown_House4_Text_YesTown
+Sim? Cidade Sim? / Nunca ouvi falar.
+@PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere
+Não? Como assim? De algum lugar você veio. / Ah! Peraí! Não vai me dizer que nasceu no fundo do mar?
+@PacifidlogTown_House5_Text_CantSeeMirageIslandToday
+Hoje não dá para ver a Ilha da Miragem…
+@PacifidlogTown_House5_Text_CanSeeMirageIslandToday
+Oh! Minha nossa! Hoje dá para ver a Ilha da Miragem!
+@PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather
+A Ilha da Miragem… / Deve aparecer e sumir conforme o tempo. / Ou será que ela some de verdade?
+@PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard
+De que cor é o seu Cartão de Treinador? O meu é de cobre!
+@PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola
+Palafita flutua em cima de um monte de Corsola. / Se eu contasse isso, você acreditava?
+@PacifidlogTown_PokemonCenter_1F_Text_AncestorsLivedOnBoats
+Os antepassados do povo de Palafita nasciam, viviam e morriam nos barcos. / Dizem que procuravam alguma coisa.
+@AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner
+Estou investigando este navio para o Capitão Estrela. / Ele também pediu para achar um Escâner, mas até agora nada…
+@AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner
+Oh! Isso é um Escâner! / Escute, pode entregar ao Capitão Estrela? / Quero investigar mais um pouco.
+@AbandonedShip_CaptainsOffice_Text_ThisIsSSCactus
+Este navio se chama Cacto. Parece ser de outro tempo.
+@AbandonedShip_Corridors_1F_Text_CharlieIntro
+Qual é a graça de eu usar boia dentro do navio?
+@AbandonedShip_Corridors_1F_Text_CharlieDefeat
+Uau, você me atropelou!
+@AbandonedShip_Corridors_1F_Text_CharliePostBattle
+Não é fácil jogar Poké Bola segurando uma boia!
+@AbandonedShip_Corridors_1F_Text_IsntItFunHere
+Não é legal aqui? Fico animado só de entrar!
+@AbandonedShip_Corridors_B1F_Text_DuncanIntro
+No mar, todo marinheiro leva os seus Pokémon. Que tal uma luta rápida?
+@AbandonedShip_Corridors_B1F_Text_DuncanDefeat
+Ih, afundei!
+@AbandonedShip_Corridors_B1F_Text_DuncanPostBattle
+A parte de baixo do navio está debaixo d'água. / Se um Pokémon soubesse mergulhar, dava para avançar…
+@AbandonedShip_Corridors_B1F_Text_YayItsAShip
+Oba! Um navio!
+@AbandonedShip_Corridors_B1F_Text_DoorIsLocked
+A porta está trancada. / Nela está escrito “Depósito”.
+@AbandonedShip_Corridors_B1F_Text_InsertedStorageKey
+{PLAYER} girou a Chave do Depósito. / A chave emperrou, mas a porta abriu.
+@AbandonedShip_Text_TheDoorIsOpen
+A porta está aberta.
+@AbandonedShip_HiddenFloorRooms_Text_BrightShinyTrash
+Como brilha! Mas é só lixo…
+@AbandonedShip_Rooms_1F_Text_TakingALookAround
+Navio assim é raro, então estou dando uma olhada. / Hum… Parece que há outras cabines…
+@AbandonedShip_Rooms_1F_Text_ThaliaIntro
+O que você veio fazer aqui? Que curiosidade!
+@AbandonedShip_Rooms_1F_Text_ThaliaDefeat
+Além de curioso, é forte…
+@AbandonedShip_Rooms_1F_Text_ThaliaPostBattle
+O homem da cabine ao lado… / Diz que está só passeando, mas sei não.
+@AbandonedShip_Rooms_1F_Text_ThaliaRegister
+Que Treinador forte! Vou registrar você, de lembrança!
+@AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro
+O que você veio fazer aqui de novo? Que curiosidade!
+@AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat
+Você não é forte demais?
+@AbandonedShip_Rooms_1F_Text_ThaliaPostRematch
+Aquele homem está tramando alguma coisa! Que jeito suspeito!
+@AbandonedShip_Rooms_1F_Text_DemetriusIntro
+Aaah! Me acharam! …Hã?
+@AbandonedShip_Rooms_1F_Text_DemetriusDefeat
+Ah, você não é a minha mãe.
+@AbandonedShip_Rooms_1F_Text_DemetriusPostBattle
+Aprontei com a minha mãe e fugi. Não conte que estou aqui!
+@AbandonedShip_Rooms2_1F_Text_DanIntro
+Dan: Procurando tesouro, achamos um Treinador!
+@AbandonedShip_Rooms2_1F_Text_DanDefeat
+Dan: Nem juntos a gente conseguiu…
+@AbandonedShip_Rooms2_1F_Text_DanPostBattle
+Dan: Não achamos tesouro nenhum… Será que alguém já pegou?
+@AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons
+Dan: Você nem tem dois Pokémon. Assim não dá para ganhar da gente.
+@AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons
+Dan: Você nem tem dois Pokémon. Assim não dá para ganhar da gente.
+@AbandonedShip_Rooms2_1F_Text_KiraIntro
+Quira: Oh? A gente procurava tesouro e achou um Treinador!
+@AbandonedShip_Rooms2_1F_Text_KiraDefeat
+Quira: Nossa, que força!
+@AbandonedShip_Rooms2_1F_Text_KiraPostBattle
+Quira: Onde será que está o tesouro? / Já até sei o que vou comprar!
+@AbandonedShip_Rooms2_1F_Text_KiraNotEnoughMons
+Quira: Ah, você não tem dois Pokémon? Fica para outro dia!
+@AbandonedShip_Rooms2_1F_Text_KiraRematchNotEnoughMons
+Quira: Ah, você não tem dois Pokémon? Fica para outro dia!
+@AbandonedShip_Rooms2_1F_Text_KiraRegister
+Quira: Ai, que raiva! Vou registrar você!
+@AbandonedShip_Rooms2_1F_Text_DanRematchIntro
+Dan: Passamos esse tempo todo atrás de tesouro. / Os nossos Pokémon também cresceram. Quer ver?
+@AbandonedShip_Rooms2_1F_Text_DanRematchDefeat
+Dan: Forte como sempre!
+@AbandonedShip_Rooms2_1F_Text_DanPostRematch
+Dan: Não achamos tesouro, perdemos a luta… / Quero ir para casa… Mas, se eu falar isso, ela fica uma fera…
+@AbandonedShip_Rooms2_1F_Text_KiraRematchIntro
+Quira: Oh? Você de novo! / Também não desistiu do tesouro, né? / Vamos combinar: quem perder desiste!
+@AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat
+Quira: Ah, perdemos de novo…
+@AbandonedShip_Rooms2_1F_Text_KiraPostRematch
+Quira: A gente só sai daqui forte e com o tesouro na mão!
+@AbandonedShip_Rooms2_1F_Text_JaniIntro
+Não sei nadar direito, mas lutar eu sei!
+@AbandonedShip_Rooms2_1F_Text_JaniDefeat
+Ops. Não deu muito certo.
+@AbandonedShip_Rooms2_1F_Text_JaniPostBattle
+Andar descalço neste navio é meio nojento.
+@AbandonedShip_Rooms2_1F_Text_GarrisonIntro
+Força e bondade… São esses os tesouros de um Treinador!
+@AbandonedShip_Rooms2_1F_Text_GarrisonDefeat
+Ah, você tem um brilho diferente.
+@AbandonedShip_Rooms2_1F_Text_GarrisonPostBattle
+Vi alguma coisa brilhando numa das cabines.
+@AbandonedShip_Rooms_B1F_Text_GettingQueasy
+Ughhh… / Só de estar neste navio, já fico enjoado… / E ele nem está andando…
+@AbandonedShip_Rooms2_B1F_Text_PerfectPlaceToGoExploring
+Lugar perfeito para explorar! Que emoção! / Aposto que tem um tesouro incrível aqui!
+@EverGrandeCity_Text_EnteringVictoryRoad
+Entrada da Estrada da Vitória
+@EverGrandeCity_Text_EnteringPokemonLeague
+Entrada da Liga Pokémon
+@EverGrandeCity_Text_CitySign
+Planalto / “Paraíso das flores, do mar e dos Pokémon.”
+@EverGrandeCity_PokemonCenter_1F_Text_LeagueAfterVictoryRoad
+A Liga fica logo depois da Estrada da Vitória. / Se você chegou até aqui, só resta seguir em frente, né?
+@EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon
+A longa e dura Estrada da Vitória… / É como rever o caminho da própria vida… / Confie nos seus Pokémon e dê tudo de si!
+@EverGrandeCity_PokemonCenter_1F_Text_ScottHappyForYou
+Olavo: {PLAYER}, você chegou à Liga Pokémon! / Que alegria! Valeu a pena torcer! / {PLAYER}, se você virar Campeão… / eu entro em contato. / Vai lá, {PLAYER}! Traz a taça!
+@EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges
+Daqui em diante, só passa quem tem todas as Insígnias. / Treinador, vamos conferir as suas.
+@EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges
+Faltam Insígnias. / Para entrar na Liga, volte com todas elas.
+@EverGrandeCity_PokemonLeague_1F_Text_GoForth
+Treinador! Confie em si e nos seus Pokémon, e siga em frente!
+@VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore
+Tico: Oi, {PLAYER}! / Aposto que você não esperava me ver aqui! / Cheguei até aqui, e foi graças a você! / Perder para você naquele dia me deixou mais forte! / Mas não vou perder mais! / Vou ganhar! Pelos Pokémon que me deram coragem! / Certo… Lá vou eu!
+@VictoryRoad_1F_Text_WallyEntranceDefeat
+Uau! {PLAYER}, você é forte mesmo!
+@VictoryRoad_1F_Text_WallyDefeat
+Uau! {PLAYER}, você é forte mesmo!
+@VictoryRoad_1F_Text_WallyPostEntranceBattle
+Tico: Hoje eu não consegui, {PLAYER}. Mas um dia eu alcanço você!
+@VictoryRoad_1F_Text_WallyIntro
+Tico: Oi, {PLAYER}! / Fiquei mais forte desde aquele dia! Queria lhe mostrar! / Certo… Lá vou eu!
+@VictoryRoad_1F_Text_WallyPostBattle
+Tico: Também não foi desta vez… Mas um dia, {PLAYER}, eu alcanço você… / e encaro a Liga!
+@VictoryRoad_1F_Text_EdgarIntro
+Já cheguei até aqui algumas vezes, mas o último trecho é tão longo…
+@VictoryRoad_1F_Text_EdgarDefeat
+Meu sonho acaba aqui de novo…
+@VictoryRoad_1F_Text_EdgarPostBattle
+Você chegou até aqui. Mantenha o ritmo e seja Campeão! Se alguém consegue, é você!
+@VictoryRoad_1F_Text_AlbertIntro
+Não vim até aqui para perder. Isso não existe!
+@VictoryRoad_1F_Text_AlbertDefeat
+Impossível… Eu perdi?
+@VictoryRoad_1F_Text_AlbertPostBattle
+Perdi aqui… / Quer dizer que ainda não sirvo para Campeão…
+@VictoryRoad_1F_Text_HopeIntro
+Esta estrada dura e sem fim faz jus ao nome.
+@VictoryRoad_1F_Text_HopeDefeat
+Seu estilo de luta é fantástico…
+@VictoryRoad_1F_Text_HopePostBattle
+Você tem jeito de quem vai ser Campeão.
+@VictoryRoad_1F_Text_QuincyIntro
+O que é a Estrada da Vitória? Se ganhar, eu conto!
+@VictoryRoad_1F_Text_QuincyDefeat
+Certo! Muito bem!
+@VictoryRoad_1F_Text_QuincyPostBattle
+Atravessar isto aqui é a prova final de quem quer ser Campeão. / Por isso se chama Estrada da Vitória.
+@VictoryRoad_1F_Text_KatelynnIntro
+Não tenho nada a dizer a quem chegou até aqui. Venha!
+@VictoryRoad_1F_Text_KatelynnDefeat
+Que vergonha…
+@VictoryRoad_1F_Text_KatelynnPostBattle
+Hunf, pode passar. Nem ligo.
+@VictoryRoad_B1F_Text_SamuelIntro
+Só de pensar que a Liga está perto… / dá um frio na barriga…
+@VictoryRoad_B1F_Text_SamuelDefeat
+Não consegui fazer nada…
+@VictoryRoad_B1F_Text_SamuelPostBattle
+A Liga ficou longe de novo… Que tristeza…
+@VictoryRoad_B1F_Text_ShannonIntro
+Para vencer a Liga, você precisa da confiança dos seus Pokémon.
+@VictoryRoad_B1F_Text_ShannonDefeat
+A confiança entre vocês é sólida.
+@VictoryRoad_B1F_Text_ShannonPostBattle
+É andando sempre juntos que Pokémon e Treinador criam confiança.
+@VictoryRoad_B1F_Text_MichelleIntro
+Isto não é a chegada. É só um pedaço do caminho até a Liga.
+@VictoryRoad_B1F_Text_MichelleDefeat
+É assim que se faz!
+@VictoryRoad_B1F_Text_MichellePostBattle
+Você vai se dar bem, com certeza! Os seus Pokémon estão doidos para lutar!
+@VictoryRoad_B1F_Text_MitchellIntro
+Os meus Pokémon são coisa de outro planeta!
+@VictoryRoad_B1F_Text_MitchellDefeat
+Nunca vi ninguém como você.
+@VictoryRoad_B1F_Text_MitchellPostBattle
+Mesmo fora da batalha, sinto uma força incrível em vocês.
+@VictoryRoad_B1F_Text_HalleIntro
+Calma, não precisa se arrepiar! Vamos numa boa!
+@VictoryRoad_B1F_Text_HalleDefeat
+Eita! Que maravilha!
+@VictoryRoad_B1F_Text_HallePostBattle
+Sim, esta é a Estrada da Vitória. / Mas não é tão diferente do que você já andou. / Aproveite o resto do caminho!
+@VictoryRoad_B2F_Text_VitoIntro
+Treinei com a minha família inteira! Não perco para ninguém!
+@VictoryRoad_B2F_Text_VitoDefeat
+Melhor do que a minha família?! Pode isso?!
+@VictoryRoad_B2F_Text_VitoPostBattle
+Eu era o melhor lá de casa. Nunca tinha perdido… / Perdi a confiança… Acho que vou para casa…
+@VictoryRoad_B2F_Text_OwenIntro
+Ouvi falar de uma criança forte por aí. É você?
+@VictoryRoad_B2F_Text_OwenDefeat
+O toquinho de gente é forte!
+@VictoryRoad_B2F_Text_OwenPostBattle
+Dizem que a tal criança forte é filha do Líder de Ouro Velho.
+@VictoryRoad_B2F_Text_CarolineIntro
+Você já deve estar cansado.
+@VictoryRoad_B2F_Text_CarolineDefeat
+Nem sinal de cansaço!
+@VictoryRoad_B2F_Text_CarolinePostBattle
+A Estrada da Vitória e a Liga são longas e duras. Cuidado com o cansaço!
+@VictoryRoad_B2F_Text_JulieIntro
+Não se acomode só porque tem muitas Insígnias. / Sempre vai haver alguém melhor!
+@VictoryRoad_B2F_Text_JulieDefeat
+Você é melhor do que eu!
+@VictoryRoad_B2F_Text_JuliePostBattle
+Olhe para as suas Insígnias e lembre-se de quem você enfrentou.
+@VictoryRoad_B2F_Text_FelixIntro
+Cheguei até aqui, mas o nervosismo me deu uma dor de barriga…
+@VictoryRoad_B2F_Text_FelixDefeat
+Uuuh… Dói…
+@VictoryRoad_B2F_Text_FelixPostBattle
+A Liga está chegando, e eu não consigo relaxar. / Mal consigo fingir calma.
+@VictoryRoad_B2F_Text_DianneIntro
+Nesta caverna se reúne a nata da nata. / O que está achando?
+@VictoryRoad_B2F_Text_DianneDefeat
+Nem se abalou!
+@VictoryRoad_B2F_Text_DiannePostBattle
+Que garra! Gostei! Siga em frente!
+@EverGrandeCity_SidneysRoom_Text_IntroSpeech
+Seja bem-vindo! Eu sou Ferrugem, da Elite dos Quatro. / Gosto desse seu olhar. Isto vai ser bom! Muito bom! / Então vamos! Você e eu, numa batalha que só se vê aqui na Liga!
+@EverGrandeCity_SidneysRoom_Text_Defeat
+E não é que perdi? Bom, foi divertido, então tudo bem.
+@EverGrandeCity_SidneysRoom_Text_PostBattleSpeech
+Escute o que este perdedor tem a dizer. / Você tem o que é preciso para ir longe. Agora, siga para a próxima sala e aproveite!
+@EverGrandeCity_PhoebesRoom_Text_IntroSpeech
+Ahahaha! / Eu sou Dandara, da Elite dos Quatro. Treinei no Monte das Almas. / Lá aprendi a conversar com os que já se foram. Os meus ancestrais lutam comigo! / O laço entre nós ninguém desata. / Venha! Quero ver se consegue ao menos arranhar os meus Pokémon!
+@EverGrandeCity_PhoebesRoom_Text_Defeat
+Ah, puxa. Perdi mesmo.
+@EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech
+Entre você e os seus Pokémon também há um laço. / Eu não enxerguei isso, e por isso perdi. / Quero ver até onde esse laço leva você. / Vá, siga para a próxima sala.
+@EverGrandeCity_GlaciasRoom_Text_IntroSpeech
+Bem-vindo. Eu sou Catarina, da Elite dos Quatro. / Venho do alto da serra, onde a geada branqueia o campo e o pinhão assa na chapa. / Aqui, só tenho visto desafiantes fracos. / E você? / Nada me alegraria mais do que lutar com tudo!
+@EverGrandeCity_GlaciasRoom_Text_Defeat
+Você e os seus Pokémon… Que espírito quente! / Derreteu tudo. / Não admira que o meu gelo não tenha funcionado.
+@EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech
+Siga para a próxima sala. / Lá você verá como a Liga pode ser assustadora.
+@EverGrandeCity_DrakesRoom_Text_IntroSpeech
+Eu sou o último da Elite dos Quatro: Jaú, o mestre dos Dragões! / Cinquenta anos de rio me ensinaram: o Pokémon é livre como a correnteza. / Às vezes atrapalha a gente, às vezes ajuda. / Para lutar ao lado deles, você sabe o que é preciso? / Se não souber, nunca vai passar por mim!
+@EverGrandeCity_DrakesRoom_Text_Defeat
+Soberbo, devo dizer.
+@EverGrandeCity_DrakesRoom_Text_PostBattleSpeech
+Você merece todo o respeito por ter chegado até aqui. / E sabe o que é preciso. / Sim: um Treinador precisa de um coração bom. / É dele que o Pokémon aprende o certo e o errado. / É com ele que o Pokémon fica forte. / Vá! Siga em frente! O Campeão espera!
+@EverGrandeCity_ChampionsRoom_Text_IntroSpeech
+Iberê: Bem-vindo, {PLAYER}. / O que você fez na Lagoa Funda… Que trabalho soberbo, acabar com aquela crise. / Ops! / Não seria justo dizer que foi você quem fez tudo. / Você venceu porque foi um só com os seus Pokémon. / Nós damos itens a eles, ensinamos golpes. / Mas também aprendemos muito com eles. / A mata, o rio e a chuva: um não vive sem o outro. Com a gente é igual. / Agora! / Quem dança melhor com os seus Pokémon em Pindorama? / Mostre-me, aqui e agora!
+@EverGrandeCity_ChampionsRoom_Text_Defeat
+Eu, o Campeão, fui derrotado… / Que maravilha! Você foi elegante de dar raiva. E foi glorioso! / Parabéns, {PLAYER}! / Você é um Treinador de verdade!
+@EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech
+Iberê: Os seus Pokémon… / ora dançavam como a brisa, ora caíam como raio. / E você os guiou com leveza e firmeza. / Até eu fiquei encantado! / Você chegou ao topo da Liga Pokémon. / Eu declaro você, de hoje em diante, em toda a Pindorama…
+@EverGrandeCity_ChampionsRoom_Text_MayAdvice
+{RIVAL}: {PLAYER}! / Vim dar umas dicas antes de você enfrentar o Campeão…
+@EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver
+{RIVAL}: Hã? Quê? Quê? / {PLAYER}… Não me diga que… já acabou?
+@EverGrandeCity_ChampionsRoom_Text_BrendanAdvice
+{RIVAL}: {PLAYER}! / Quer umas dicas antes de enfrentar o Campeão?…
+@EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon
+{RIVAL}: {PLAYER}… / Está me dizendo que… já ganhou do Campeão?
+@EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex
+Jacarandá: Viu? O que foi que eu falei, {RIVAL}? / Não disse que não precisava se preocupar? / … … … … {PLAYER}, você conseguiu. / Quando soube que você venceu o seu próprio pai, pensei: quem sabe… / Mas virar Campeão de verdade! / Ah, sim! / E a Pokédex, como vai? Deixe-me ver.
+@EverGrandeCity_ChampionsRoom_Text_BirchCongratulations
+Jacarandá: Enfim, parabéns! / Agora vá, de cabeça erguida, até a última sala!
+@EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe
+Iberê: {PLAYER}… / Não, vou falar do jeito certo. / Campeão de Pindorama! / Venha comigo.
+@EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside
+Iberê: Desculpe, mas… / daqui em diante só entra quem já foi Campeão. / Espere lá fora com o Prof. Jacarandá.
+@EverGrandeCity_ChampionsRoom_Text_MayCongratulations
+{RIVAL}: Aaah… / … … … … … … / Brincadeira! Tudo bem! Regra é regra! / {PLAYER}! De coração, parabéns!
+@EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations
+{RIVAL}: Quêêê?! … … … … / Se é a regra, fazer o quê? / Boa, {PLAYER}! Parabéns!
+@EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions
+Iberê: Esta sala… / é onde guardamos a memória dos Pokémon que venceram as batalhas mais duras. / Aqui os Campeões são homenageados.
+@EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames
+Iberê: Venha, vamos registrar o seu nome e o dos companheiros que lutaram com você.
+@Text_VoiceRangOutDontRunAway
+Uma voz ecoou: “Não fuja!”

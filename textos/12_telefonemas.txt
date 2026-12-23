@@ -1,0 +1,634 @@
+@MatchCall_WildBattleText1
+Oi, {PLAYER}! Aqui é {STR_VAR_1}. / Outro dia vi {STR_VAR_2}, mas não consegui pegar. / Foi por pouco! Bom, até mais!
+@MatchCall_WildBattleText2
+Alô, {PLAYER}. Aqui é {STR_VAR_1}. / Há pouco tentei pegar {STR_VAR_2}. / Mas fugiu. Fiquei tão triste! / Tá bom, tchau!
+@MatchCall_WildBattleText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. / Acabei de tentar pegar {STR_VAR_2}, mas escapou. / Faltou um tiquinho assim! / Estragou o meu dia… Bom, até mais!
+@MatchCall_WildBattleText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Sabe aquele Pokémon, {STR_VAR_2}? Quase peguei um. / Foi agorinha. Achei que era meu, mas escapou. / Se eu vir de novo, pego com certeza. / Tá bom, a gente se fala.
+@MatchCall_WildBattleText5
+Opa, {PLAYER}! É {STR_VAR_1}. Tem pegado Pokémon? / Há pouco quase peguei um, mas se soltou. / Falou, se cuida!
+@MatchCall_WildBattleText6
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Pegou algum Pokémon? / Outro dia quase peguei um. Mas não sei como, ele escapou. / Se cuida.
+@MatchCall_WildBattleText7
+…Ahn, {PLAYER}? Sou eu, {STR_VAR_1}. / Opa! Espera! Dá para pegar {STR_VAR_2}… / Aaargh! Escapuliu! Essa foi por muito pouco!
+@MatchCall_WildBattleText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. / Tem conseguido pegar Pokémon? / Há pouco cheguei bem perto, mas ele se soltou. / Preciso me esforçar mais! Até a próxima!
+@MatchCall_WildBattleText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / E aí? Está juntando mais Pokémon? / Eu estou numa fase horrível! Todos fogem de mim! / Até mais!
+@MatchCall_WildBattleText10
+Ah, {PLAYER}, olá… Aqui é {STR_VAR_1}. / Escuta, faltou um triz para eu pegar {STR_VAR_2}… / Mas me passou a perna… / Preciso me esforçar mais. A gente se vê.
+@MatchCall_WildBattleText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. Como vão as coisas? / Mais cedo tentei pegar {STR_VAR_2}, mas conseguiu fugir. / Que derrota…
+@MatchCall_WildBattleText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Ainda pegando Pokémon? / Eu também venho tentando, mas não é tão fácil. / O caminho dos Pokémon é fundo!
+@MatchCall_WildBattleText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! Tem pegado Pokémon? / Eu também venho tentando, mas com pouco sucesso. / O caminho dos Pokémon é fundo!
+@MatchCall_WildBattleText14
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. / Agorinha tentei pegar {STR_VAR_2}, uma fofura. / Mas fugiu! Fiquei triste, viu? / Tchauzinho!
+@MatchCall_WildBattleText15
+Ei, {PLAYER}! Aqui é {STR_VAR_1}! / Ando pensando em pegar uns Pokémon. / Mas não acho nenhum. É um mistério para mim! / Não sei mais o que fazer! Até mais!
+@MatchCall_NegativeBattleText1
+Oi, {PLAYER}! Aqui é {STR_VAR_1}. / Lutei com outro Treinador, mas perdi. / Fiquei bem triste. Bom, até mais!
+@MatchCall_NegativeBattleText2
+Alô, {PLAYER}. Aqui é {STR_VAR_1}. / Desafiei outra pessoa depois da nossa luta. / Cheguei perto, mas acabei perdendo. Paciência!
+@MatchCall_NegativeBattleText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. / Acabei de levar uma surra numa luta. / Acho que preciso treinar mais o meu time!
+@MatchCall_NegativeBattleText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Ontem tentei mais uma luta, mas não deu para ganhar. / O meu time precisa treinar mais. A gente se fala.
+@MatchCall_NegativeBattleText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Como vão as coisas? / Continuo lutando, mas quase não ganho. / Não acerto o passo. Falou, se cuida!
+@MatchCall_NegativeBattleText6
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Como vai a vida? / Ando lutando muito, mas com pouco sucesso. / Não entro no ritmo. Se cuida.
+@MatchCall_NegativeBattleText7
+Aqui é {STR_VAR_1}. Tudo certo por aí? / Ontem perdi uma luta e não penso em outra coisa. / Tenho que bolar um plano… Até.
+@MatchCall_NegativeBattleText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. / E os seus Pokémon? Outro dia perdi uma luta. / Preciso me esforçar mais! Até a próxima!
+@MatchCall_NegativeBattleText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Escuta, escuta, você precisa ouvir isso! / Lutei mais cedo, mas perdi no último segundo. / Ai, que raiva!
+@MatchCall_NegativeBattleText10
+Ah, {PLAYER}, olá… Aqui é {STR_VAR_1}. / Agora há pouco lutei. Mas perdi. / Preciso treinar mais os meus Pokémon. A gente se vê.
+@MatchCall_NegativeBattleText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. Como vão os seus Pokémon? / Acabei de perder mais uma luta. / Bom, até mais!
+@MatchCall_NegativeBattleText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Ainda lutando muito? / Eu perdi outro dia, então estou treinando o time do zero. / A gente se encontra de novo.
+@MatchCall_NegativeBattleText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! / Espero que esteja tudo bem. / Lutei agorinha, um pouco antes de ligar. / {PLAYER}, tenha a minha energia! Até mais!
+@MatchCall_NegativeBattleText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. / Está tudo bem? / Mas vê se passa em casa de vez em quando, viu? / Tchauzinho!
+@MatchCall_PositiveBattleText1
+Oi, {PLAYER}! Aqui é {STR_VAR_1}! / Lutei com outro Treinador. Ganhei! Ganhei! / {STR_VAR_2} deu tudo por mim. Que alegria!
+@MatchCall_PositiveBattleText2
+Alô, {PLAYER}! Aqui é {STR_VAR_1}! / Ontem lutei e ganhei! Foi demais!
+@MatchCall_PositiveBattleText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}! Como vão as lutas? / Outro dia lutei, e {STR_VAR_2} arrasou! / Da próxima vez que a gente lutar, {PLAYER}, não sou eu quem perde!
+@MatchCall_PositiveBattleText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Lutei mais cedo. Ganhei, mas foi apertado. / {STR_VAR_2} lutou com inspiração.
+@MatchCall_PositiveBattleText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Como vão as coisas? Lutando muito? / Ganhei agora há pouco! {STR_VAR_2} brilhou! / Me aguarde. Na próxima eu ganho de você! Falou, se cuida!
+@MatchCall_PositiveBattleText6
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Como vai a vida? / Estou numa fase ótima. Acabei de ganhar uma luta. / Na nossa próxima, eu é que não perco!
+@MatchCall_PositiveBattleText7
+{PLAYER}? Aqui é {STR_VAR_1}. / {STR_VAR_2} é uma potência! Me deu mais uma vitória agorinha! / Mal posso esperar pela nossa revanche.
+@MatchCall_PositiveBattleText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. / Espero que esteja bem. Liguei para contar que ganhei. / {STR_VAR_2} deu um duro danado pela vitória. / Até a próxima!
+@MatchCall_PositiveBattleText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Como vão os seus Pokémon? Os meus acabaram de ganhar! / {STR_VAR_2} foi um espetáculo, modéstia à parte! / Queria que você visse! Até mais!
+@MatchCall_PositiveBattleText10
+Ah, {PLAYER}, olá… Aqui é {STR_VAR_1}. / Como a vida tem tratado você? / Os meus Pokémon parecem cheios de energia. / Acabei de ganhar uma luta com eles. A gente se vê.
+@MatchCall_PositiveBattleText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. / Lutou ultimamente? Hoje ganhei mais uma! / Ninguém me segura! Hahahaha! Bom, até mais!
+@MatchCall_PositiveBattleText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. / Você vai bem? Eu ainda estou cheio de vida! / Agorinha ganhei mais uma luta. Ainda não dou lugar aos mais novos!
+@MatchCall_PositiveBattleText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! / Espero que você esteja bem. Eu ainda tenho muita lenha para queimar! / Acabei de ganhar outra luta. Ainda não perco para gente jovem! / Até mais!
+@MatchCall_PositiveBattleText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. / Lutei outro dia, e {STR_VAR_2} foi excepcional! / Queria que você tivesse visto, {PLAYER}. Tchauzinho!
+@MatchCall_SameRouteBattleRequestText1
+Oi, {PLAYER}! Aqui é {STR_VAR_1}. / Hein? Espera, você está perto daqui: {STR_VAR_2}? / Uau, então a gente tem que lutar! Estou esperando! Até já!
+@MatchCall_SameRouteBattleRequestText2
+Alô, {PLAYER}! Aqui é {STR_VAR_1}. / Ah, você está perto daqui: {STR_VAR_2}? / Quer lutar agora? Eu espero! Até já!
+@MatchCall_SameRouteBattleRequestText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. / Opa, você está perto daqui: {STR_VAR_2}? / Que tal lutar comigo agora mesmo? / Não vou perder de novo! Estou esperando! Até já!
+@MatchCall_SameRouteBattleRequestText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Por onde você anda? Hein? {STR_VAR_2}? / Quer lutar agora? Eu espero. Até já!
+@MatchCall_SameRouteBattleRequestText5
+Opa, {PLAYER}! É {STR_VAR_1}. Como vão as coisas? / Onde você está? {STR_VAR_2}? / Então que tal uma revanche rapidinha? / Fico de olho para ver se você vem. Até já!
+@MatchCall_SameRouteBattleRequestText6
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Como vão os seus Pokémon? / Ah, é mesmo? Está por aqui: {STR_VAR_2}? / Então a gente tem que fazer uma revanche. / Eu espero, sim. Até já!
+@MatchCall_SameRouteBattleRequestText7
+…Ahn, {PLAYER}? Aqui é {STR_VAR_1}… / Ah, você está perto daqui: {STR_VAR_2}? / Então vamos lutar. Agora mesmo. / Vou mostrar os meus Pokémon. Estou esperando.
+@MatchCall_SameRouteBattleRequestText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. / Espero que esteja bem. Ah, você está perto: {STR_VAR_2}. / Então, gostaria de lutar comigo? / Eu espero você. Até já!
+@MatchCall_SameRouteBattleRequestText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Está em forma? Ah, você está perto: {STR_VAR_2}? / Então não acha que a gente devia lutar? / Não me deixa esperando muito!
+@MatchCall_SameRouteBattleRequestText10
+Ah, {PLAYER}, olá… Aqui é {STR_VAR_1}. / Como vão as coisas? Ah, você está perto: {STR_VAR_2}. / Então a gente devia lutar agora. / Já estou esperando. Vem logo!
+@MatchCall_SameRouteBattleRequestText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. / Ah, então você está por aqui: {STR_VAR_2}? / Então a gente tem que lutar, não acha? / Fico esperando você! Até já!
+@MatchCall_SameRouteBattleRequestText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Por onde anda? / {STR_VAR_2}? É bem pertinho! / Que tal uma luta agora? / Eu espero. Até já!
+@MatchCall_SameRouteBattleRequestText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! / Espero que esteja bem. Ah, você está perto: {STR_VAR_2}? / Como não é longe, venha lutar comigo. / Eu espero você. Até logo.
+@MatchCall_SameRouteBattleRequestText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. / Você está onde? …{STR_VAR_2}? É bem pertinho. / Não acha que a gente devia lutar? / Vou ficar procurando você! Tchauzinho!
+@MatchCall_DifferentRouteBattleRequestText1
+Oi, {PLAYER}! Aqui é {STR_VAR_1}. / Quer lutar comigo? / Estou esperando você por aqui: {STR_VAR_2}!
+@MatchCall_DifferentRouteBattleRequestText2
+Alô, {PLAYER}! Aqui é {STR_VAR_1}. / Quer lutar comigo de novo? / Você me acha por aqui: {STR_VAR_2}. Estou esperando!
+@MatchCall_DifferentRouteBattleRequestText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. / Os meus Pokémon ficaram muito mais fortes. / Quero ver a força deles contra os seus, {PLAYER}. / Então vamos lutar! / Estou esperando você por aqui: {STR_VAR_2}.
+@MatchCall_DifferentRouteBattleRequestText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Como vão as coisas? / Os meus Pokémon ficaram bem fortes. / Que tal lutar comigo outra vez? / Me encontra por aqui: {STR_VAR_2}. Pode ser?
+@MatchCall_DifferentRouteBattleRequestText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Os meus Pokémon estão crescendo direitinho. / Queria muito lutar com você de novo. / Fico de olho por aqui: {STR_VAR_2}. Até já!
+@MatchCall_DifferentRouteBattleRequestText6
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Espero que esteja tudo em dia. / Andei pensando em lutar com você outra vez. O que acha? / Se der vontade, venha para cá: {STR_VAR_2}. / Até!
+@MatchCall_DifferentRouteBattleRequestText7
+…Ahn, {PLAYER}? Aqui é {STR_VAR_1}… E aí? Os seus Pokémon cresceram? / Os meus ficaram mais fortes. Queria mostrar. / Vou estar por aqui: {STR_VAR_2}. Vem lutar comigo. / A gente se vê.
+@MatchCall_DifferentRouteBattleRequestText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. / Espero que esteja bem. Os meus Pokémon estão animados. / Se passar por aqui, me dê uma revanche. / Vou estar em: {STR_VAR_2}. Até lá!
+@MatchCall_DifferentRouteBattleRequestText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! Como vão os seus Pokémon? / Os meus só melhoram. Queria mostrar para você, {PLAYER}. / Estou por aqui: {STR_VAR_2}. Se estiver perto, vamos lutar. / Espero ver você logo!
+@MatchCall_DifferentRouteBattleRequestText10
+Ah, {PLAYER}, olá… Aqui é {STR_VAR_1}. E aí, como vão as coisas? / Os meus Pokémon estão muito mais fortes que antes. / Adoraria lutar com você de novo, {PLAYER}. / Vou estar por aqui: {STR_VAR_2}. Se estiver perto, vem me ver.
+@MatchCall_DifferentRouteBattleRequestText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. Por onde anda? / Os meus Pokémon estão cheios de vida e com saudade dos seus, {PLAYER}. / Estou por aqui: {STR_VAR_2}. Tomara que venha.
+@MatchCall_DifferentRouteBattleRequestText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. / Olha, os meus Pokémon andam bem robustos. / Queria ver uma luta deles com você, {PLAYER}. / Vamos estar por aqui: {STR_VAR_2}. Venha quando quiser!
+@MatchCall_DifferentRouteBattleRequestText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! Os seus Pokémon vão bem? / Os meus têm tanta saúde que nem parece que podem perder! / Adoraria lutar com você outra vez. / Se estiver perto, venha nos ver: {STR_VAR_2}.
+@MatchCall_DifferentRouteBattleRequestText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. Espero que esteja bem. / Ah, sim! Os meus Pokémon estão muito mais fortes que antes. / Não acha que a gente devia lutar, {PLAYER}? / Vamos esperar você por aqui: {STR_VAR_2}. / Venha quando quiser, tá?
+@MatchCall_PersonalizedText1
+Sou eu, {STR_VAR_1}, apaixonado por serra! / E aí, desde que a gente se viu, pegou gosto pela serra? / É raro eu ver você nas trilhas… / Da próxima vez, a gente se vê por aqui: {STR_VAR_2}.
+@MatchCall_PersonalizedText2
+Aqui é {STR_VAR_1}. Olá. / Eu falava de você para uma Treinadora nova. / Contei de alguém forte que cria os Pokémon com carinho. / Espero que um dia todo mundo admire você. / Tomara que a gente se veja de novo!
+@MatchCall_PersonalizedText3
+Alô! É {STR_VAR_1}. / Amo o lugar onde estou. É tão cheiroso! / Acho que alguém plantou frutas, e elas floresceram. / A gente se vê um dia desses!
+@MatchCall_PersonalizedText4
+Alô! Trinta anos de exploração, {STR_VAR_1} às ordens! / Pelo jeito você viaja para lá e para cá com energia. / Descobriu alguma ruína nova? Se descobriu, me conte! / Agora, com licença, tenho ruínas para explorar.
+@MatchCall_PersonalizedText5
+É {STR_VAR_1}! / Sabe o que estou fazendo hoje? Olhando as ondas na praia! / Ai, ai… As ondas brilham tanto. É daqui que o mar é mais lindo. Está me dando fome, tchauzinho!
+@MatchCall_PersonalizedText6
+Nhac-nhac… Ah, oi, é {STR_VAR_1}. Adoro comer na praia. / Eu e o meu Pokémon estamos ótimos, de tanque cheio! Vou nadar. Tchau!
+@MatchCall_PersonalizedText7
+Alô, aqui é {STR_VAR_1}… / Ando meio cansada dessa história de ser craque… / Todo mundo acha que sou perfeita, e eu tento ser o que esperam. / Mas acho que faz parte. / Vou ter que levantar a cabeça… e aguentar firme. / Só com você eu consigo me abrir assim. / Mas quando a gente se vir, não se preocupe, não vou reclamar!
+@MatchCall_PersonalizedText8
+Iuhu, é {STR_VAR_1}! Como vai? / Ando treinando os meus Pokémon de olho em você. / Quando a gente lutar de novo, não pretendo perder. / Não é ótimo ter amigos Treinadores? Até a próxima!
+@MatchCall_PersonalizedText9
+É {STR_VAR_1}… Agora mesmo, atrás de você… Não tem alguma coisa…? / A força dos Pokémon que dormem no Monte das Almas… / Está me falando de você… / Saia depressa daí e não olhe para trás… / Hihihi… Adeus…
+@MatchCall_PersonalizedText10
+Aqui é {STR_VAR_1}. Como vai? / Não é prático poder conversar assim de longe? / Antes, para falar com alguém, eu dependia da carona do meu pai… / Preciso ir. Adorei a nossa conversa.
+@MatchCall_PersonalizedText11
+É {STR_VAR_1}! Escuta só! / Gosto muito da Zona Safári, mas sempre que vou, me perco! / É muito mato alto! E é grande demais! / Só de desabafar já me sinto melhor! / Vou para a Zona Safári de novo! Até!
+@MatchCall_PersonalizedText12
+Alô, aqui é {STR_VAR_1}. Isso, eu sou rico, sim. / Devo dizer que a minha fortuna cresceu desde que nos vimos. / E os meus Pokémon também ficaram mais fortes. / Não me sai da cabeça que o mundo existe para mim! / Ah, não precisa dizer nada! Todo mundo sabe que é verdade! / Agora me desculpe, tenho um jantar de gala.
+@MatchCall_PersonalizedText13
+Hihihihi… Sou eu, {STR_VAR_1}… / Adivinha o que estou vendo? Dois Pokémon lutando. É {STR_VAR_2} contra {STR_VAR_2}. / Acho que vou tentar pegar quem ganhar… Hihihihi… / E-estou meio ocupado. Tenho que ir.
+@MatchCall_PersonalizedText14
+Ah, é {STR_VAR_1}! / Eu pensava aqui que já enjoei do Navio Abandonado. / Mas já que estou aqui e quero vencer você uma vez, vou ficar mais um pouco. / Se der vontade, por que não vem me ver? / Acho que hoje finalmente desafio o cara da cabine ao lado. / Até mais!
+@MatchCall_PersonalizedText15
+Eu sou {STR_VAR_1}! O homem do mar! / Sabe o que eu acho? / Os Treinadores de alto-mar são os mais fortes de todos! / Você devia aprender comigo e treinar no mar… / Opa, vem vindo um ondão! / É uma ótima chance de treinar! Desculpa, tenho que ir!
+@MatchCall_PersonalizedText16
+É {STR_VAR_1}! Escuta, ando ensinando karatê aos meus Pokémon. / Mas agora eles são melhores que eu! Só apanho deles! / Posso perder para os meus Pokémon, mas para outro Treinador, não senhor! / A gente tem que lutar de novo! Aaaargh!
+@MatchCall_PersonalizedText17
+Sou eu, {STR_VAR_1}. Como vai a estrada? / …Uau, é mesmo? Parece emocionante! / Acho que dava para fazer uma música sobre uma dessas histórias. / …Opa, estou sentindo. Já ouço o som na cabeça. / Tenho que compor isso direito, então fui! Até!
+@MatchCall_PersonalizedText18
+Aqui é {STR_VAR_1}… Ouça a minha música nova. / Lalalá, {STR_VAR_2}, {STR_VAR_2}! Por que você é {STR_VAR_2}? Por que não sou {STR_VAR_2}? Lalá, {STR_VAR_2} e {STR_VAR_1}, {STR_VAR_1} e {STR_VAR_2}… / Repete o refrão e vai sumindo…
+@MatchCall_PersonalizedText19
+Sou {STR_VAR_1}, sabe, especialista em acampar! / Quando a gente lutou, não teve jeito, perdi. / Afinal, o que eu sei mesmo é acampar. / Mas ganhando ou perdendo, gosto de lutar no acampamento. / Luta com a gente de novo, tá? Ah, e vamos acampar também!
+@MatchCall_PersonalizedText20
+Sou eu, eu, {STR_VAR_1}! / Para falar a verdade, queria subir outros morros além deste. / Mas não sei se teria moças como as do Morro da Chaminé. / Se souber de outro morro com moças, me avisa! / Hehehe, até mais!
+@MatchCall_PersonalizedText21
+… … … … … … … … … … … … É {STR_VAR_1}… / … … … … … … … … … … … … Por hoje é só…
+@MatchCall_PersonalizedText22
+Aqui é {STR_VAR_1}. Hoje senti que ia falar com você. / A minha vontade de vencer você cresce dia e noite. / Você tem um rival assim, né? Queria que fosse eu… / Que bom que me ouviu. Até mais!
+@MatchCall_PersonalizedText23
+É {STR_VAR_1}. / Quando tem alguém forte por perto, às vezes eu sinto. / Você passou por aqui, {PLAYER}? Vai ver era você. / Fico esperando a sua visita. Tchau!
+@MatchCall_PersonalizedText24
+Alô, aqui é {STR_VAR_1}. Que voz boa, {PLAYER}. / Viajei o mundo, mas confesso que me encantei por Pindorama. / Pretendo ficar um tempo. Quem sabe a gente se encontra? / Não esqueci as suas técnicas deslumbrantes. / Espero mesmo uma revanche.
+@MatchCall_PersonalizedText25
+Snif… É… {STR_VAR_1}… …Buá… / A Aurora me deu bronca na aula hoje. / Mas não é que eu não goste dela. / A Aurora diz direitinho o que errei, para eu aprender. / Amanhã vou à Escola de Treinadores de novo, com certeza! / Até mais!
+@MatchCall_PersonalizedText26
+É {STR_VAR_1}! / Ontem a Aurora me deixou lutar com ela. / O resultado… Um horror, nem precisa perguntar. / Mas fiquei tão feliz por ela aceitar o meu desafio! / Agora admiro ela mais ainda! / Vou me dedicar de verdade! Tenho que ir!
+@MatchCall_PersonalizedText27
+Oi, é a Anna! Hoje estou com a Meg, a minha caloura, de novo. / Adoro cuidar da Meg e dos Pokémon. São tão fofos! / Queria cuidar deles como se fossem meus irmãos! / Ah, oi, Meg! Trouxe o pão de queijo? / Hein? Não, não, não trato você como empregada! / Você perdeu a luta, então o castigo é buscar o lanche! / Eu nunca faria isso, Meg! Você é especial demais! / Tenho que ir. Hora do lanche!
+@MatchCall_PersonalizedText28
+Eu amo Pokémon! É {STR_VAR_1}, do Fã-Clube! / Você tem que ouvir esta! O meu Pokémon querido… / Hahaha! Não posso contar! É segredo! É fofo demais! / Ah, {STR_VAR_2} está pedindo um {POKEBLOCK}! / Que cena mais fofa! / Desculpa, não posso falar agora! Conto na próxima!
+@MatchCall_PersonalizedText29
+Hohoho! / Aqui é {STR_VAR_1}! Preciso contar do meu Pokémon querido! / Por favor, escute. É sobre {STR_VAR_2}. / Quando alguém pega no colo, pula direto para os meus braços! / Ah… Ah… Existe alegria maior? / Ah, é o paraíso! / Que bom dividir um pouco da minha felicidade com você. / Bom, preciso ir. Tchauzinho!
+@MatchCall_PersonalizedText30
+Eu sou… {STR_VAR_1}. Dizem que sou veterano. / Mas de uma coisa eu sei: não cheguei aqui sozinho. / Só com a ajuda dos Pokémon alguém vira veterano. / Humpf! Acho que acabei de dizer algo profundo! / Fique em paz!
+@MatchCall_PersonalizedText31
+É {STR_VAR_1}. Que bom falar com você! / Estou renovada, de molho nesta fonte de água quente. / Lutei com muito jovem desde então, mas você ainda é o melhor de todos. / Aposto que vai ser um veterano quando envelhecer! Hohoho…
+@MatchCall_PersonalizedText32
+Eba! Aqui é {STR_VAR_1}! E aí? / Pode ser impressão minha, mas quando ganho uma luta a minha bermuda fica melhor. O tecido, sabe? / Como assim? É difícil explicar, mas… Como é que eu digo… Fica mais macia! / E quando lutei com você, {PLAYER}, ela ficou áspera, uma lixa. / … … … … … … Você não acreditou, né? Hehehe, é só isso! Tchau!
+@MatchCall_PersonalizedText33
+Ô de bordo! Aqui é {STR_VAR_1}! / Como sempre, estou pescando feito doido! / Será que dá para pescar em outro lugar além de mar e rio? / Me dá vontade de pescar em tudo quanto é canto! / Ih, droga! A minha linha embolou! / Fui! Me acha uns lugares novos de pesca!
+@MatchCall_PersonalizedText34
+E aí! É {STR_VAR_1}. Está levando a vida de boa? / Desde pequeno, sabe, eu sempre fui sossegado, né? / Nunca fui de estresse nem de pressa. / E não é que virei triatleta? / A gente nunca sabe aonde a vida leva, entende? / Hoje você é Treinador, mas quem sabe o futuro, né? / Já pensou em ser professor, ou artista? Bacana, né? / Mas ó, fica de boa. Leva na calma. A gente se vê.
+@MatchCall_PersonalizedText35
+Aqui é {STR_VAR_1}! Estou pedalando agora. / Amo nadar e correr, mas o ciclismo é o meu primeiro amor! / Parece que o corpo todo vira vento. / Me anima como se eu voasse! / Beleza! Hoje vou bater o recorde da ciclovia! / Você também devia tentar! Até mais!
+@MatchCall_PersonalizedText36
+E aí, aqui é {STR_VAR_1}! Estou bem no meio de um triatlo! / Mas sempre tenho tempo para um papo! / Malhar com os Pokémon é bom demais! / Sem trocar palavra, a gente entra em sintonia, como se tivesse um coração só. / É lindo! / Uff… Falar correndo… cansa… Uff… Tenho… que… ir…
+@MatchCall_PersonalizedText37
+Oi, é {STR_VAR_1}. Quer mais fôlego? Treine na altitude! / Experimente correr no alto da serra. Falta ar rapidinho! / Já está me faltando também! Até!
+@MatchCall_PersonalizedText38
+Ah, é {STR_VAR_1}, olá. / Tenho nadado muito, mas não consigo chegar ao Planalto. / Vai ver que estou nadando em círculos. / Não, não, impossível. Hahahaha. Se cuida!
+@MatchCall_PersonalizedText39
+Ei, é {STR_VAR_1}… Opa! / Tchibum! / Blug-blug-blug-blug… / Splash! / Fush-fush! Fush-fush! / Ei! Foi mal! Eu tinha acabado de passar bronzeador. / Aí o PokéNav escorregou da minha mão e caiu na água! / Mas o PokéNav da Mandacaru é forte. Aguentou o mergulho! / Bom, estou ocupada tomando sol, a gente conversa outra hora.
+@MatchCall_PersonalizedText40
+Alô, aqui é {STR_VAR_1}. / Das três provas do triatlo, prefiro a natação. / Mas, se eu ficar muito no mar, não vou enrugar toda? / Ai, o triatlo é uma prova de resistência! Tchau!
+@MatchCall_PersonalizedText41
+Alô, {PLAYER}. Aqui é {STR_VAR_1}. / Como vão os seus Pokémon? / Os meus Dragões parecem no auge da forma. Até logo.
+@MatchCall_PersonalizedText42
+Aqui é {STR_VAR_1}. / {STR_VAR_2} ficou ainda mais forte que da última vez. / Não vou perder de novo para você. Me aguarde! / A gente se vê!
+@MatchCall_PersonalizedText43
+Aqui é {STR_VAR_1}. / Sigo estudando a arte de me esconder. / Mas fiquei bom demais. Ninguém me acha. O sucesso me deixa sozinho… / Como fumaça, eu sumo! Adeus!
+@MatchCall_PersonalizedText44
+Aqui é {STR_VAR_1}. Continuei treinando desde que a gente se viu. / {STR_VAR_2} está ficando bem forte. / Treinar na praia funciona, como eu pensava. Tchau!
+@MatchCall_PersonalizedText45
+Como vai? Aqui é {STR_VAR_1}. / Quando será que esta cinza nojenta vai parar de cair? / Se ficar muito funda, vai cobrir o desenho da minha sombrinha… / Promete que a gente se vê de novo!
+@MatchCall_PersonalizedText46
+Oi, aqui é {STR_VAR_1}. / Sabia que é mais fácil boiar no mar do que na piscina? / É só ficar quietinho que o corpo boia. / Mas se boiar tempo demais, cuidado para não ir longe. / …Onde é que eu estou, aliás? Tenho que ir!
+@MatchCall_PersonalizedText47
+Ah, {PLAYER}, alô! Aqui é {STR_VAR_1}. Estou na serra. / Mas o chão é muito irregular. Não dá para armar a barraca… / Ah, tive uma ideia brilhante! / Acho que o meu Pokémon consegue aplainar o chão! / Vou tentar! Tchauzinho!
+@MatchCall_PersonalizedText48
+Ah, oi, oi, aqui é {STR_VAR_1}! / Estou criando Pokémon com a Liv! A gente se esforça muito! / Se a gente se esforçar mais, vira a número um? Tchauzinho!
+@MatchCall_PersonalizedText49
+Aqui é {STR_VAR_1}! / Sou marinheiro, mas agora não estou em barco nenhum. / Aí fico pensando: como se chama um marinheiro em terra? / É nisso que penso, olhando as ondas. / Tá bom, até a próxima!
+@MatchCall_PersonalizedText50
+É {STR_VAR_1}. E aí? Pegou mais Pokémon? / Se pegar um novo, tem que vir me mostrar. / Não vou ficar pedindo, juro. Estou esperando. Até.
+@MatchCall_PersonalizedText51
+Aqui é {STR_VAR_1}. / Você está criando os seus Pokémon do melhor jeito? / Aqui o ar é puro. É o lugar perfeito para criar Pokémon. / Se quiser se dedicar a isso, venha para cá: {STR_VAR_2}. Se cuide.
+@MatchCall_PersonalizedText52
+Oi, aqui é {STR_VAR_1}. / Dei um {POKEBLOCK} para {STR_VAR_2}. Parece que gostou muito. / Pelo jeito, cada Pokémon tem o seu gosto para {POKEBLOCK}. / Acho isso fascinante. Se cuide, viu?
+@MatchCall_PersonalizedText53
+Aqui é {STR_VAR_1}. / Quem coopera com os Pokémon vive bem no mato. / Todo mundo devia perceber isso e cooperar mais. / Seria o ideal. Acho mesmo. / Você está no caminho certo! A gente se fala!
+@MatchCall_PersonalizedText54
+Oi, é {STR_VAR_1}. Sabe, quem nunca sai sem preparo! / {PLAYER}, você tem itens que cheguem? Os seus Pokémon estão prontos? / Deixar tudo sempre em ordem é o segredo para seguir viagem. / Vou conferir a minha mochila! Olho vivo!
+@MatchCall_PersonalizedText55
+É {STR_VAR_1}! É {STR_VAR_1}! / Aqui passa muita gente: {STR_VAR_2}. Todo dia aparece Treinador me desafiando. / Hoje ganhei cinco lutas e só perdi três! / E você, como foi hoje? Me conta na próxima, tá?
+@MatchCall_PersonalizedText56
+Sou eu, {STR_VAR_1}. / Sou popular porque tenho um monte de Pokémon Inseto, né? / Hoje levei uns bichinhos dos meus favoritos para a escola. / A menina de quem eu gosto começou a chorar! Pode rir, vai. / Tenho que ensinar para ela o que os Pokémon Inseto têm de bom. / Snif… Até!
+@MatchCall_PersonalizedText57
+Uff! Uff! Uff! Uff! / Oi! É {STR_VAR_1}! Uff! Uff! / Conversar… subindo morro… é puxado… Uff! Uff! / Urgh! Ai… Ficou mais íngreme… A gente conversa… outra hora… Uff! Uff! Uff!
+@MatchCall_PersonalizedText58
+Ah, oi! / Ainda procuro tesouro com a Kira! / Vai ver que aqui nem tem tesouro… / Mas o importante é procurar do lado da Kira. / Opa, ei, Kira! P-por que está brava? / Não estou ignorando você, amor! Só tenho olhos para você! / …{PLAYER}, tenho que ir, tchau!
+@MatchCall_PersonalizedText59
+Aqui é {STR_VAR_1}! / Fui treinar de novo no Ginásio da Ilha da Jangada. / O Mestre Dendê, o Líder, parece mais forte agora. / Disse que foi a roda de capoeira na beira do mar… / Mas continua bacana como sempre. A mulherada adora! Dá até inveja. / Fico pensando… Será que o amigo dele, o Bruno, é igual? / Sabe, todo suado, batendo palma e cantando o dia inteiro. / Mas ó, ciúme é feio, né? / Esquece que eu falei disso, tá? Até!
+@MatchCall_PersonalizedText60
+É um prazer conversar com gente jovem como você. / Imagino que vai gostar de Pokémon em qualquer idade. / Não seria bom ter uma parceria como a nossa? / Claro, {PLAYER}, você já tem a confiança e a companhia dos seus Pokémon. / Já tem tudo para uma amizade de vida inteira! / Hahaha! Nunca desanime!
+@MatchCall_PersonalizedText61
+Oi, aqui é {STR_VAR_1}! A gente acabou de ganhar uma luta! / É raro a gente ganhar, mas era um nadador bonitão. / A minha irmã ficou uma fera! / Ela queria se fingir de fraca para impressionar! / Ela sempre me dá bronca, ganhando ou perdendo! / {PLAYER}, fala com ela da próxima vez? / Tá bom, até!
+@MatchCall_PersonalizedText62
+Aqui é {STR_VAR_1}, sim. Ontem saí para o mar. / Esperava achar uma ruína nova para explorar. / Mas parece que a maré me trouxe de volta para onde comecei. / Continuo fraco nas lutas também… Pode rir… Mas não desisto. / Vai chegar o dia em que descubro uma ruína nova! / É só o que tenho a dizer! Até logo!
+@MatchCall_PersonalizedText63
+Ô de bordo! Sou eu, {STR_VAR_1}! Estou na Rota 108! Ou seja, onde sempre estou! / Hoje uma nadadora linda passou por mim! / Aí dei um grito e ela levou um susto! / E me olhou com uma cara feia! / Direto da Rota 108, falou {STR_VAR_1}!
+@MatchCall_PersonalizedText64
+É {STR_VAR_1}! / Estou meio ocupada, mas quis avisar que hoje venci cinco Treinadores de novo. / Nesse ritmo, acho que venço você da próxima vez. / Acho que daremos bons rivais, eu e você. Até logo!
+@MatchCall_BattleFrontierStreakText1
+Oi! Aqui é {STR_VAR_1}. Fiquei sabendo! / Dizem que você arrasou aqui: {STR_VAR_2}. / Que demais, {STR_VAR_3} vitórias seguidas? Até!
+@MatchCall_BattleFrontierStreakText2
+Alô, é {STR_VAR_1}! Ouvi falar de você! / Disseram que ganhou {STR_VAR_3} lutas seguidas: {STR_VAR_2}. / Que especial! Também vou me esforçar! Até!
+@MatchCall_BattleFrontierRecordStreakText2
+Alô, é {STR_VAR_1}! Ouvi falar de você! / Disseram que ganhou {STR_VAR_3} lutas seguidas: {STR_VAR_2}. / Que especial! Também vou me esforçar! Até!
+@MatchCall_BattleFrontierStreakText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. / Ouvi dizer que você passou o rodo: {STR_VAR_2}! / Foram {STR_VAR_3} vitórias seguidas… É um recordão, não é? / Também tenho que me ajeitar! Até mais!
+@MatchCall_BattleFrontierRecordStreakText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. / Ouvi dizer que você passou o rodo: {STR_VAR_2}! / Foram {STR_VAR_3} vitórias seguidas… É um recordão, não é? / Também tenho que me ajeitar! Até mais!
+@MatchCall_BattleFrontierStreakText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Tudo bem? / Corre um boato de que você emendou {STR_VAR_3} vitórias aqui: {STR_VAR_2}. / Também tenho que caprichar. Até!
+@MatchCall_BattleFrontierRecordStreakText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Tudo bem? / Corre um boato de que você emendou {STR_VAR_3} vitórias aqui: {STR_VAR_2}. / Também tenho que caprichar. Até!
+@MatchCall_BattleFrontierStreakText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Você ganhou {STR_VAR_3} lutas seguidas? {STR_VAR_2}, foi? Que coisa! / Tenho que treinar mais os meus Pokémon. Até mais!
+@MatchCall_BattleFrontierStreakText6
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Tudo bem? / Aliás, soube da sua façanha: {STR_VAR_3} vitórias seguidas. {STR_VAR_2}, né? / Isso me inspira a treinar o meu time.
+@MatchCall_BattleFrontierStreakText7
+…Ahn, {PLAYER}? Aqui é {STR_VAR_1}… / Ah, é, você esteve aqui: {STR_VAR_2}, né? / E ganhou {STR_VAR_3} lutas seguidas. / Opa, passou um Pokémon raro! Tenho que ir!
+@MatchCall_BattleFrontierRecordStreakText7
+…Ahn, {PLAYER}? Aqui é {STR_VAR_1}… / Ah, é, você esteve aqui: {STR_VAR_2}, né? / E ganhou {STR_VAR_3} lutas seguidas. / Opa, passou um Pokémon raro! Tenho que ir!
+@MatchCall_BattleFrontierStreakText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. Espero que esteja bem. / Ah, mas está. Soube que ganhou {STR_VAR_3} lutas seguidas: {STR_VAR_2}. / Impressionante! Que o sucesso continue.
+@MatchCall_BattleFrontierStreakText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Fiquei sabendo! {STR_VAR_3} vitórias seguidas: {STR_VAR_2}! / Que demais! Também vou me esforçar!
+@MatchCall_BattleFrontierRecordStreakText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Fiquei sabendo! {STR_VAR_3} vitórias seguidas: {STR_VAR_2}! / Que demais! Também vou me esforçar!
+@MatchCall_BattleFrontierStreakText10
+Ah, {PLAYER}, olá… Aqui é {STR_VAR_1}. / Ganhou {STR_VAR_3} lutas seguidas? {STR_VAR_2}? / É um feito e tanto. Preciso me dedicar mais.
+@MatchCall_BattleFrontierRecordStreakText10
+Ah, {PLAYER}, olá… Aqui é {STR_VAR_1}. / Ganhou {STR_VAR_3} lutas seguidas? {STR_VAR_2}? / É um feito e tanto. Preciso me dedicar mais.
+@MatchCall_BattleFrontierStreakText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você é o terror daqui: {STR_VAR_2}. / Ganhou, quanto, {STR_VAR_3} seguidas? / Você é bom, viu? Quantas será que eu ganharia?
+@MatchCall_BattleFrontierRecordStreakText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você é o terror daqui: {STR_VAR_2}. / Ganhou, quanto, {STR_VAR_3} seguidas? / Você é bom, viu? Quantas será que eu ganharia?
+@MatchCall_BattleFrontierStreakText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Tudo bem com você? / Me falaram de você. Ganhou {STR_VAR_3} lutas seguidas num lugar chamado {STR_VAR_2}? / Isso dá uma bela história. Até!
+@MatchCall_BattleFrontierRecordStreakText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Tudo bem com você? / Me falaram de você. Ganhou {STR_VAR_3} lutas seguidas num lugar chamado {STR_VAR_2}? / Isso dá uma bela história. Até!
+@MatchCall_BattleFrontierStreakText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! Espero que esteja bem. / Dizem que ganhou {STR_VAR_3} lutas seguidas: {STR_VAR_2}. / Admiro a sua energia! Até logo.
+@MatchCall_BattleFrontierRecordStreakText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! Espero que esteja bem. / Dizem que ganhou {STR_VAR_3} lutas seguidas: {STR_VAR_2}. / Admiro a sua energia! Até logo.
+@MatchCall_BattleFrontierStreakText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. / Ouvi falar de você! Não ganhou {STR_VAR_3} lutas seguidas? {STR_VAR_2}, né? / Você é uma inspiração! Tchauzinho!
+@MatchCall_BattleFrontierRecordStreakText1
+Oi! Aqui é {STR_VAR_1}. Fiquei sabendo! / Dizem que você arrasou aqui: {STR_VAR_2}. / Que demais: {STR_VAR_3} vitórias seguidas? Até!
+@MatchCall_BattleFrontierRecordStreakText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Você ganhou {STR_VAR_3} lutas seguidas? {STR_VAR_2}, foi? Que coisa! / Eu? Vou indo, devagar e sempre. Até mais!
+@MatchCall_BattleFrontierRecordStreakText6
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. Tudo bem? / Aliás, soube da sua façanha: {STR_VAR_3} vitórias seguidas. {STR_VAR_2}, né? / Também tenho que me esforçar! Até mais!
+@MatchCall_BattleFrontierRecordStreakText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. Espero que esteja bem. / Ah, mas está. Soube que ganhou {STR_VAR_3} lutas seguidas: {STR_VAR_2}. / Impressionante! Também vou treinar os meus Pokémon!
+@MatchCall_BattleFrontierRecordStreakText14
+Ah, oi, {PLAYER}. Aqui é {STR_VAR_1}. Ouvi falar de você! / Não ganhou {STR_VAR_3} lutas seguidas? {STR_VAR_2}, né? / Você é uma inspiração! Tchauzinho!
+@MatchCall_BattleDomeText1
+Oi! {PLAYER}? Alô, aqui é {STR_VAR_1}! Fiquei sabendo! / Você foi campeão {STR_VAR_3} vezes? {STR_VAR_2}? / Que demais! Tenho que melhorar! Até!
+@MatchCall_BattleDomeText2
+Alô, é {STR_VAR_1}! Ouvi falar de você! / Disseram que ganhou {STR_VAR_3} títulos: {STR_VAR_2}. / Super! Será que eu também consigo?
+@MatchCall_BattleDomeText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. Tudo certo? / Soube que você ganhou {STR_VAR_3} vezes: {STR_VAR_2}! / Que venha mais uma! Até mais!
+@MatchCall_BattleDomeText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você foi campeão {STR_VAR_3} vezes: {STR_VAR_2}. / Está se dedicando, hein? Vou tentar acompanhar!
+@MatchCall_BattleDomeText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Soube que você ganhou {STR_VAR_3} vezes: {STR_VAR_2}. / Também tenho que correr atrás! Até mais!
+@MatchCall_BattleDomeText6
+Ei, {PLAYER}? Aqui é {STR_VAR_1}. Tudo bem? / Aliás, soube que você foi campeão {STR_VAR_3} vezes: {STR_VAR_2}. / Tenho que treinar antes que você dispare na frente.
+@MatchCall_BattleDomeText7
+{PLAYER}? Aqui é {STR_VAR_1}. / Você foi campeão {STR_VAR_3} vezes? {STR_VAR_2}? / Bacana. Aliás, pegou algum Pokémon raro? / Ah, é mesmo. Tá bom, tchau.
+@MatchCall_BattleDomeText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. Espero que esteja bem. Ah, mas está. / Soube que ganhou {STR_VAR_3} títulos: {STR_VAR_2}. / Tenho que criar os meus Pokémon como você. Até a próxima.
+@MatchCall_BattleDomeText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Fiquei sabendo! Você levou {STR_VAR_3} títulos: {STR_VAR_2}! / Que demais! Também vou me esforçar!
+@MatchCall_BattleDomeText10
+Ah, {PLAYER}, olá. Aqui é {STR_VAR_1}. / Ganhou {STR_VAR_3} vezes seguidas? {STR_VAR_2}? / É um feito e tanto. Preciso me dedicar mais.
+@MatchCall_BattleDomeText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você é o terror daqui: {STR_VAR_2}. / Já ganhou, quanto, {STR_VAR_3} vezes seguidas? / Será que um dia eu viro campeão? / …Quase impossível? Bom, até mais!
+@MatchCall_BattleDomeText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Tudo bem com você? / Ganhou {STR_VAR_3} torneios num lugar chamado {STR_VAR_2}? / Isso dá uma bela história. Até!
+@MatchCall_BattleDomeText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! Espero que esteja bem. / Dizem que ganhou {STR_VAR_3} torneios: {STR_VAR_2}. / Admiro a sua energia! Até logo.
+@MatchCall_BattleDomeText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. Ouvi falar de você! / Não ganhou {STR_VAR_3} títulos? {STR_VAR_2}, né? / Você é uma inspiração! Até mais!
+@MatchCall_BattlePikeText1
+Oi! {PLAYER}? Alô, aqui é {STR_VAR_1}! Fiquei sabendo! / Você passou por {STR_VAR_3} salas: {STR_VAR_2}! / Que demais! Até!
+@MatchCall_BattlePikeText2
+Alô, é {STR_VAR_1}! Ouvi falar de você! / Disseram que venceu {STR_VAR_3} salas: {STR_VAR_2}. / Tenho que me esforçar muito mais! Tchau!
+@MatchCall_BattlePikeText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. Tudo certo? / Soube que você venceu {STR_VAR_3} salas: {STR_VAR_2}! / Tenta ir ainda melhor da próxima! Até mais!
+@MatchCall_BattlePikeText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você varreu {STR_VAR_3} salas: {STR_VAR_2}. / Tenho que treinar para tentar acompanhar!
+@MatchCall_BattlePikeText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Soube que você passou por {STR_VAR_3} salas: {STR_VAR_2}. / Também tenho que correr atrás! Até mais!
+@MatchCall_BattlePikeText6
+Ei, {PLAYER}? Aqui é {STR_VAR_1}. Tudo bem? / Aliás, soube que você passou por {STR_VAR_3} salas: {STR_VAR_2}. / Tenho que treinar antes que você dispare na frente.
+@MatchCall_BattlePikeText7
+{PLAYER}? Aqui é {STR_VAR_1}. / Você venceu {STR_VAR_3} salas? {STR_VAR_2}? / Irado. / Opa, passou um Pokémon raro! Tá bom, tchau.
+@MatchCall_BattlePikeText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. Espero que esteja bem. Ah, mas está. / Soube que passou por {STR_VAR_3} salas: {STR_VAR_2}. / Impressionante! Tenho que criar os meus Pokémon como você. Até a próxima.
+@MatchCall_BattlePikeText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Fiquei sabendo! Você venceu {STR_VAR_3} salas: {STR_VAR_2}! / Que demais! Também vou me esforçar!
+@MatchCall_BattlePikeText10
+Ah, {PLAYER}, olá. Aqui é {STR_VAR_1}. / Você venceu {STR_VAR_3} salas? {STR_VAR_2}? / É um feito e tanto. Preciso me dedicar mais.
+@MatchCall_BattlePikeText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você é o terror daqui: {STR_VAR_2}. / Passou por, quanto, {STR_VAR_3} salas? Não é pouca coisa. / Será que um dia eu viro campeão? / …Quase impossível? Bom, até mais!
+@MatchCall_BattlePikeText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Tudo bem com você? / Venceu {STR_VAR_3} salas num lugar chamado {STR_VAR_2}? / Isso dá uma bela história. Até!
+@MatchCall_BattlePikeText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! Espero que esteja bem. / Dizem que venceu {STR_VAR_3} salas: {STR_VAR_2}. / Admiro a sua energia! Até logo.
+@MatchCall_BattlePikeText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. Ouvi falar de você! / Não passou por {STR_VAR_3} salas? {STR_VAR_2}, né? / Você é uma inspiração! Até mais!
+@MatchCall_BattlePyramidText1
+Oi! {PLAYER}? Alô, aqui é {STR_VAR_1}! Fiquei sabendo! / Você subiu {STR_VAR_3} andares, né? {STR_VAR_2}! / Que demais! Também devia tentar esse desafio.
+@MatchCall_BattlePyramidText2
+Alô, é {STR_VAR_1}! Ouvi falar de você! / Disseram que venceu {STR_VAR_3} andares: {STR_VAR_2}. / Uau, fantástico! Também tenho que treinar!
+@MatchCall_BattlePyramidText3
+E aí, {PLAYER}! Sou eu, {STR_VAR_1}. Tudo certo? / Soube que você subiu {STR_VAR_3} andares: {STR_VAR_2}! / Tenta ir ainda melhor da próxima! Até mais!
+@MatchCall_BattlePyramidText4
+Ei, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você escalou {STR_VAR_3} andares: {STR_VAR_2}. / Tenho que dar duro para tentar acompanhar!
+@MatchCall_BattlePyramidText5
+Opa, {PLAYER}! É {STR_VAR_1}. / Soube que você subiu {STR_VAR_3} andares: {STR_VAR_2}. / Também tenho que correr atrás! Até mais!
+@MatchCall_BattlePyramidText6
+Ei, {PLAYER}? Aqui é {STR_VAR_1}. Tudo bem? / Aliás, soube que você passou por {STR_VAR_3} andares: {STR_VAR_2}. / Tenho que treinar antes que você dispare na frente.
+@MatchCall_BattlePyramidText7
+{PLAYER}? Aqui é {STR_VAR_1}. / Você subiu {STR_VAR_3} andares? {STR_VAR_2}? / Bacana. Tinha Pokémon raro lá? / Não, é? Tá bom, tchau.
+@MatchCall_BattlePyramidText8
+Oi, {PLAYER}, como vai? Aqui é {STR_VAR_1}. Espero que esteja bem. Ah, mas está. / Soube que passou por {STR_VAR_3} andares: {STR_VAR_2}. / Impressionante! Tenho que criar os meus Pokémon como você. Até a próxima.
+@MatchCall_BattlePyramidText9
+Oi, {PLAYER}, tudo bom? Aqui é {STR_VAR_1}! / Fiquei sabendo! Você venceu {STR_VAR_3} andares: {STR_VAR_2}! / Que demais! Também vou me esforçar!
+@MatchCall_BattlePyramidText10
+Ah, {PLAYER}, olá. Aqui é {STR_VAR_1}. / Você subiu {STR_VAR_3} andares? {STR_VAR_2}? / É um feito e tanto. Preciso me dedicar mais.
+@MatchCall_BattlePyramidText11
+Ah, {PLAYER}. Aqui é {STR_VAR_1}. / Soube que você é o terror daqui: {STR_VAR_2}. / Subiu, quanto, {STR_VAR_3} andares? Não é pouca coisa. / Será que um dia eu viro campeão? / …Quase impossível? Bom, até mais!
+@MatchCall_BattlePyramidText12
+Alô, {PLAYER}. Sou eu, {STR_VAR_1}. Tudo bem com você? / Venceu {STR_VAR_3} andares num lugar chamado {STR_VAR_2}? / Isso dá uma bela história. Até!
+@MatchCall_BattlePyramidText13
+Ah, alô, {PLAYER}! Aqui é {STR_VAR_1}! Espero que esteja bem. / Dizem que subiu {STR_VAR_3} andares: {STR_VAR_2}. / Admiro a sua energia! Até logo.
+@MatchCall_BattlePyramidText14
+Oi, {PLAYER}. Aqui é {STR_VAR_1}. Ouvi falar de você! / Não passou por {STR_VAR_3} andares? {STR_VAR_2}, né? / Você é uma inspiração! Até mais!
+@MatchCall_Text_Mom1
+Mainha: O seu pai e você… Todo mundo é louco por Pokémon. / Qual é o encanto deles? / Eu? Eu adoro os que me ajudam no serviço de casa.
+@MatchCall_Text_Mom2
+Mainha: Oi, {PLAYER}! O seu pai vive enfurnado no Ginásio de Ouro Velho. / Só aparece em casa de vez em quando. Raspa a panela de feijão e volta para o Ginásio. / Acho que perder para você mexeu com o orgulho dele!
+@MatchCall_Text_Mom3
+Mainha: {PLAYER}… Não se preocupe comigo nem com a casa. / Use esse Tênis de Corrida até gastar, meu amor!
+@MatchCall_Text_Roxanne_Preparing
+Aurora: Ah, olá, {PLAYER}! / Voltei a treinar com afinco desde que nos vimos. / Ainda preciso de um tempo para reabrir o Ginásio. / Mas quando reabrir, venha para uma revanche!
+@MatchCall_Text_Roxanne_PreparingPostGame
+Aurora: É {PLAYER}? Parabéns! Só se fala em você! / Eu ainda preciso de um tempo para reabrir o Ginásio. / Mas quando reabrir, venha para uma revanche!
+@MatchCall_Text_Roxanne_RematchReady
+Aurora: {PLAYER}! O meu Ginásio está pronto! / Venha a Pedra Grande quando puder!
+@MatchCall_Text_Roxanne_PostRematch
+Aurora: Aqui no Ginásio de Pedra Grande, a nossa luta, {PLAYER}, é motivo de orgulho.
+@MatchCall_Text_Brawly_Preparing
+Mestre Dendê: Ô, {PLAYER}! / Aprendi muito com aquela nossa roda. / Vou refazer o meu treino e reabrir o Ginásio. / Ainda leva um tempo para eu voltar a comandar. / Mas quando reabrir, quero que você venha jogar com a gente de novo.
+@MatchCall_Text_Brawly_PreparingPostGame
+Mestre Dendê: Ô, {PLAYER}! Parabéns! / A maré trouxe a notícia das suas façanhas! / Pelo jeito preciso treinar mais um bocado. / Ainda leva um tempo para eu voltar a comandar. / Mas quando reabrir, quero que você venha jogar com a gente de novo.
+@MatchCall_Text_Brawly_RematchReady
+Mestre Dendê: Ô, {PLAYER}! O meu Ginásio está pronto para a roda! / Volte à Ilha da Jangada quando quiser!
+@MatchCall_Text_Brawly_PostRematch
+Mestre Dendê: {PLAYER}, acho que nunca vou enjoar de lutar com você!
+@MatchCall_Text_Wattson_Preparing
+Seu Faísca: Ah, é você! / Depois daquela luta, refaço o meu treino do zero. / Preciso de mais um tempinho para reabrir o Ginásio. / Vai ter que esperar! Hahahaha!
+@MatchCall_Text_Wattson_PreparingPostGame
+Seu Faísca: Hahahaha! / Você conseguiu mesmo, hein? Só se fala em você! / Pelo jeito preciso treinar mais um pouco. / Preciso de mais um tempinho para reabrir o Ginásio. / Vai ter que esperar! Hahahaha!
+@MatchCall_Text_Wattson_RematchReady
+Seu Faísca: Ah, é você! O meu Ginásio está pronto! / Apareça em Nova Faísca quando quiser! Hahahaha!
+@MatchCall_Text_Wattson_PostRematch
+Seu Faísca: Hahahaha! / Lutar com você é sempre de dar choque!
+@MatchCall_Text_Flannery_Preparing
+Jurema: {PLAYER}… / Na nossa luta eu vi o quanto ainda estava verde. / Mas não acabou! / Vou refazer o meu treino e reabrir o Ginásio. / Quando chegar a hora, {PLAYER}, desafie a gente de novo.
+@MatchCall_Text_Flannery_PreparingPostGame
+Jurema: Alô, {PLAYER}? Parabéns! / A notícia do seu sucesso chegou quente como lava! / O nosso treino vai muito bem. / Quando o Ginásio estiver pronto, vai aparecer uma marca ao lado do meu nome nos Contatos.
+@MatchCall_Text_Flannery_RematchReady
+Jurema: Ah, {PLAYER}? O nosso Ginásio está pronto! / Venha a Águas Quentes para um banho e um desafio!
+@MatchCall_Text_Flannery_PostRematch
+Jurema: {PLAYER}… Tenho certeza de que você melhora a cada treino.
+@MatchCall_Text_Winona_Preparing
+Iracema: Alô, {PLAYER}! / Graças à nossa luta, entendi os meus pontos fracos! / Quando eu reabrir o Ginásio, não caio de novo!
+@MatchCall_Text_Winona_PreparingPostGame
+Iracema: Você conseguiu, {PLAYER}! / A notícia do novo Campeão chegou até Seringal! / Mas… A nossa próxima luta não vai acabar do mesmo jeito.
+@MatchCall_Text_Winona_RematchReady
+Iracema: É {PLAYER}? O nosso Ginásio voltou a funcionar! / Estamos esperando você em Seringal!
+@MatchCall_Text_Winona_PostRematch
+Iracema: {PLAYER}… Mesmo perdendo, as minhas asas nunca se quebram. / Assim como você nunca perdeu de vista o seu sonho.
+@MatchCall_Text_TateLiza_Preparing
+Cosme: Ah! É… Damião: {PLAYER}! / Cosme: A gente voltou a treinar… Damião: Para reabrir o Ginásio! / Cosme: Quando estiver pronto… Damião: Quando estiver pronto… / Cosme: Vai ter uma marca no nosso nome… Damião: Lá nos Contatos.
+@MatchCall_Text_TateLiza_PreparingPostGame
+Cosme: {PLAYER}, parabéns! Damião: {PLAYER}, parabéns! / Cosme: Nós dois ainda estamos… Damião: Treinando! / Cosme: Falta um pouco, mas… Damião: Quando o Ginásio estiver pronto… / Cosme: Vai ter uma marca no nosso nome… Damião: Lá nos Contatos.
+@MatchCall_Text_TateLiza_RematchReady
+Cosme: {PLAYER}! Damião: {PLAYER}! / Cosme: O Ginásio está pronto! Damião: O Ginásio está pronto! / Cosme: Venha a Lança Céu… Damião: Quando quiser!
+@MatchCall_Text_TateLiza_PostRematch
+Cosme: {PLAYER}, a nossa luta… Damião: Foi um presente. / Cosme: Seria tão bom se… Damião: A gente lutasse de novo!
+@MatchCall_Text_Juan_Preparing
+Januário: Hmm… {PLAYER}… Não é? / A nossa luta me trouxe a lembrança de quando conheci o Iberê. / Talvez você seja um gênio capaz de superar até ele!
+@MatchCall_Text_Juan_PreparingPostGame
+Januário: Hehe… {PLAYER}… Enfim alcançou o seu objetivo. / O meu olho para talento não falhou… / Quero outra chance de encontrar você, que chegou ao topo.
+@MatchCall_Text_Juan_RematchReady
+Januário: Hoho… {PLAYER}… / O nosso Ginásio de Lagoa Funda enfim reabriu. / Se quiser me ver, venha quando desejar.
+@MatchCall_Text_Juan_PostRematch
+Januário: {PLAYER}… / Como o mais fino chorinho, as nossas lutas tocam as cordas do meu coração… / Quando fecho os olhos, vejo você voando com a melodia…
+@MatchCall_Text_Sidney
+Ferrugem: E aí, {PLAYER}! / Se quiser lutar comigo de novo, volta para a Liga Pokémon quando der na telha. / Eu estou sempre aqui! Vou esperar!
+@MatchCall_Text_Phoebe
+Dandara: Oi, {PLAYER}! / Que tal voltar aqui um dia desses? / Quero ver quanto cresceu a sua amizade com os Pokémon.
+@MatchCall_Text_Glacia
+Catarina: Olá, {PLAYER}. / Espero que não tenha se acomodado com a sua força. / Se precisar esfriar um pouco as emoções, venha à Liga Pokémon…
+@MatchCall_Text_Drake
+Jaú: Essa voz… É {PLAYER}? Parece que vai bem… / Soube que agora existe uma tal Fronteira de Batalha para testar os Treinadores. / Mas, se quer luta de verdade, nada substitui a Liga Pokémon! / Não concorda, {PLAYER}?
+@MatchCall_Text_Wallace
+Iberê: Olá, {PLAYER}. Você conheceu o Ciro? / Ele é… na verdade, um Treinador incrível. / Mas é uma alma diferente, que quase não luta. / Prefere procurar pedras raras. / Aposto que está cavando alguma gruta ou serra por aí. / Mas o que será uma pedra rara? Só me vem à cabeça um Meteorito…
+@MatchCall_Text_MayRayquazaCall
+… … … … … … … … … … … Bip! / Caju: Oi, {PLAYER}! / Eu estava em Palafita agora há pouco. / Vi uma arara gigante, toda luminosa, voando lá no alto. / Eu… nunca vi nada igual. / O que será que era? Será uma grande descoberta? / … … … … … … … … … … … Clique!
+@MatchCall_Text_BrendanRayquazaCall
+… … … … … … … … … … … Bip! / Caju: Ei, {PLAYER}! Acabei de passar por Palafita. / Vi uma arara enorme, toda luminosa, cruzando o céu. / Nunca vi nada tão incrível. / Queria que você tivesse visto, {PLAYER}. / … … … … … … … … … … … Clique!
+@MatchCall_Text_May1
+Caju: Oi, {PLAYER}! / O Seu Dorival se aposentou, mas às vezes ainda vejo ele no mar com a Pipa. / Deve amar o mar até hoje.
+@MatchCall_Text_May2
+Caju: Oi, {PLAYER}! / Sabe que até Ouro Velho e a Ilha da Jangada têm Ginásio? / E Porto Maré, que é um portão, não tem. / Quando construírem um lá, vou me candidatar a Líder.
+@MatchCall_Text_May3
+Caju: Oi, {PLAYER}! / Lembra do Cortador, lá de Pedra Grande? Ele tinha uma casa lá, lembra? / Pois descobri que o irmão mais novo mora em Nova Faísca. / Adivinha como chamam ele? / … … … … … … … … … … … … / Quebra-Pedra!
+@MatchCall_Text_May4
+Caju: {PLAYER}? / O Túnel da Esperança… Deram esse nome porque o povo esperou anos para ligar Pedra Grande a Brejo Verde.
+@MatchCall_Text_May5
+Caju: {PLAYER}, tudo bem? / Estou na Rota 111. / Vou descansar na casa de uma velhinha. / Ela mora logo ao norte do deserto.
+@MatchCall_Text_May6
+Caju: Oi, {PLAYER}! / Sabia da Torre da Miragem, no deserto? / Dizem que ela aparece e some, que nem miragem. / Queria tanto ver.
+@MatchCall_Text_May7
+Caju: {PLAYER}, iuhu! Estou na Rota 119. / Tem um riozão aqui, e chove todo dia. / Me molhei inteira!
+@MatchCall_Text_May8
+Caju: {PLAYER}, oi. / O Monte das Almas é um memorial aos Pokémon que já partiram. / Deve ser por isso que é cheio de Pokémon Fantasma!
+@MatchCall_Text_May9
+Caju: Oi, {PLAYER}! / Eu ia para a fonte de Águas Quentes. / Mas no caminho, na Trilha das Pedras, dei de cara com uns tipos esquisitos. Que clima pesado!
+@MatchCall_Text_May10
+Caju: Oi, {PLAYER}! Viu o jornal? / Dizem que o Capitão Estrela descobriu a Morada da Iara na expedição de submarino.
+@MatchCall_Text_May11
+Caju: Oi, {PLAYER}! Não é bacana? / Mesmo sem barco, dá para cruzar o mar com um golpe de Pokémon. / E sabia que tem mais? / Tem um golpe que leva a gente ao fundo do mar.
+@MatchCall_Text_May12
+Caju: Oi, {PLAYER}! Tomara que esteja tudo bem! / Já ficou no mar sem achar passagem para o outro lado? / Tenta mergulhar e seguir as valas do fundo. / Do outro lado, é só subir. Fácil!
+@MatchCall_Text_May13
+Caju: Oi, {PLAYER}! / Como vai? Está enchendo a Pokédex? / Ouvi um boato de que existem Pokémon de lenda, antiquíssimos. São três! / Adoraria ver pelo menos um…
+@MatchCall_Text_May14
+Caju: {PLAYER}! Fiquei sabendo! / Você venceu o Líder de Lagoa Funda? / Então falta pouco, né?
+@MatchCall_Text_May15
+Caju: Não tem mais um Treinador em Pindorama que não conheça você, {PLAYER}! / Quando conto que somos amigos, todo mundo se espanta!
+@MatchCall_Text_Brendan1
+Caju: Ei, {PLAYER}! / O Seu Dorival se aposentou, mas às vezes ainda vejo ele no mar com a Pipa. / Acho que ainda ama o mar.
+@MatchCall_Text_Brendan2
+Caju: Ei, {PLAYER}! / Não entendo por que Ouro Velho e a Ilha da Jangada têm Ginásio. / É que Porto Maré, que é um portão, não tem! / Quando construírem um lá, vou me candidatar a Líder.
+@MatchCall_Text_Brendan3
+Caju: E aí, {PLAYER}! / Lembra do Cortador, lá de Pedra Grande? Ele tinha uma casa lá, né? / Pois o irmão mais novo dele mora em Nova Faísca. / Adivinha como chamam ele? / … … … … … … … … … … … … / Quebra-Pedra!
+@MatchCall_Text_Brendan4
+Caju: Essa voz… {PLAYER}? / O Túnel da Esperança tem esse nome porque o povo esperou anos para ligar Pedra Grande a Brejo Verde. / Sabia disso?
+@MatchCall_Text_Brendan5
+Caju: {PLAYER}, beleza? / Ei, estou na Rota 111. / Vou descansar na casa de uma velhinha, ao norte do deserto. / Se passar por aqui, faz uma visita para ela.
+@MatchCall_Text_Brendan6
+Caju: Ei, {PLAYER}! / Sabia da Torre da Miragem, no deserto? / Dizem que só aparece de vez em quando, que nem miragem. / Queria ver isso!
+@MatchCall_Text_Brendan7
+Caju: Quem é? Ah, {PLAYER}? Adivinha? Estou na Rota 119. / Tem um riozão aqui, e chove o tempo todo. / Fiquei encharcado!
+@MatchCall_Text_Brendan8
+Caju: {PLAYER}! / O Monte das Almas é um memorial aos Pokémon que já partiram. / Deve ser por isso que é cheio de Pokémon Fantasma!
+@MatchCall_Text_Brendan9
+Caju: E aí, {PLAYER}. / Eu voltava para a fonte de Águas Quentes. / Mas na Trilha das Pedras dei de cara com uns tipos mal-encarados. / Aquela gente… Acho que era da Coivara.
+@MatchCall_Text_Brendan10
+Caju: Oi, {PLAYER}! Viu o jornal? / Dizem que o Capitão Estrela descobriu a Morada da Iara na expedição de submarino.
+@MatchCall_Text_Brendan11
+Caju: E aí, {PLAYER}! Não é demais? / Mesmo sem barco, dá para cruzar o mar com um golpe de Pokémon. / E tem um golpe que leva a gente ao fundo do mar. / Rapaz, Pokémon faz de tudo!
+@MatchCall_Text_Brendan12
+Caju: Opa, {PLAYER}! Tudo firme? / Já ficou no mar sem achar passagem para o outro lado? / Tenta mergulhar e seguir as valas do fundo. / Do outro lado, é só subir. Simples!
+@MatchCall_Text_Brendan13
+Caju: E aí, {PLAYER}! / Como vai? A Pokédex está enchendo? / Ouvi um boato de que existem Pokémon de lenda, antiquíssimos. E não é um: são três! / Adoraria pegar pelo menos um…
+@MatchCall_Text_Brendan14
+Caju: {PLAYER}! Fiquei sabendo! / Você venceu o Líder de Lagoa Funda? Demais! / Agora falta bem pouquinho!
+@MatchCall_Text_Brendan15
+Caju: Não tem um Treinador em Pindorama que não conheça você, {PLAYER}! / Quando conto que somos amigos, todo mundo fica com inveja!
+@MatchCall_Text_Wally1
+Tico: Ah, {PLAYER}! / A minha saúde está melhor, e já aguento mais. / Tomara que eu vire um Treinador como você logo, {PLAYER}!
+@MatchCall_Text_Wally2
+Tico: {PLAYER}, alô! / Desde que abriram o Túnel da Esperança, a Vanda está tão feliz!
+@MatchCall_Text_Wally3
+Tico: Ah, {PLAYER}! / Eu… eu saí da casa do meu tio, em Brejo Verde, sem avisar ninguém. / Será que ele está furioso comigo…? / {PLAYER}, você me entende, né?
+@MatchCall_Text_Wally4
+Tico: {PLAYER}? Sou eu, o Tico! / O mundo dos Treinadores é incrível! / Quando ando com o meu Pokémon, todo mundo me cumprimenta! / Parece que os Pokémon ligam as pessoas!
+@MatchCall_Text_Wally5
+Tico: {PLAYER}? Que demais! Lembra do Pokémon que pegamos juntos? Ele evoluiu, {PLAYER}! / Vai ver que tenho talento… / Ah, mas não posso me achar assim! / Quem merece elogio é o Pokémon!
+@MatchCall_Text_Wally6
+… … … … … … … … … … … … / O Tico parece estar fora da área do PokéNav…
+@MatchCall_Text_Wally7
+Tico: Ah, {PLAYER}! / Antes de conhecer você, eu quase não saía de casa… / Mas agora estou numa aventura com os meus próprios Pokémon… / {PLAYER}… Obrigado…
+@MatchCall_Text_Scott1
+Olavo: Opa, {PLAYER}! / Sabe que tem Pokémon em todo canto? / Na serra, no mar, em qualquer mato alto? / Com Treinador é a mesma coisa. / Aí tenho que correr para todo canto também. Que correria!
+@MatchCall_Text_Scott2
+Olavo: Estou na Rota 119. Está cheia de Treinador! / E parece que só tem mato alto. / Andar de bermuda aqui dá uma coceira!
+@MatchCall_Text_Scott3
+Olavo: Oi, oi, {PLAYER}! / Já teve chance de subir o Monte das Almas? / É um memorial aos Pokémon que já partiram. / Todo Treinador devia subir até o topo pelo menos uma vez.
+@MatchCall_Text_Scott4
+Olavo: Oi, {PLAYER}! / Ouvi falar de uns grupos que andam perturbando. / Coivara e Progresso S.A., acho que era isso. / Deve ter uns Treinadores bons no meio deles. / …Mas se são bandidos…
+@MatchCall_Text_Scott5
+Olavo: Ah, oi, {PLAYER}. / Será que tem Treinador forte no fundo do mar? / Não dá para eu ir ver. Primeiro, não sei nadar. E não crio Pokémon…
+@MatchCall_Text_Scott6
+Olavo: Oi, oi, {PLAYER}! / Sabe que quem junta todas as Insígnias pode desafiar a Liga Pokémon? / Com o seu talento, ser Campeão não é sonho impossível. / Mas sabia? Existe um lugar ainda melhor. / Por enquanto é só isso que vou contar. / É para você ter o que esperar. / Quando vencer a Liga e entrar no Salão da Fama!
+@MatchCall_Text_Scott7
+… … … … … … … … … … … … / O Olavo parece estar fora da área do PokéNav…
+@MatchCall_Text_Norman1
+Painho: Em Pedra Grande tem um homem com um apelido estranho: Cortador. / Se passar por lá, faça uma visita.
+@MatchCall_Text_Norman2
+Painho: Hum… Aos poucos, mas com firmeza, você está ficando mais forte, {PLAYER}. / Quanto mais forte, mais longe e mais alto você voa de mim e de Mainha… / É difícil explicar o que sinto.
+@MatchCall_Text_Norman3
+Painho: Entendi… Você juntou quatro Insígnias… / Agora não tem jeito. Vamos lutar, como prometi. / Venha quando quiser. Estamos todos esperando!
+@MatchCall_Text_Norman4
+Painho: {PLAYER}! Vê se visita Mainha de vez em quando. / Eu vou ficar aqui e dobrar o treino. / O caminho da luta é fundo e não perdoa!
+@MatchCall_Text_Norman5
+Painho: Ah, oi, {PLAYER}! / O quê? Emblema da Coivara? Não sei do que se trata. / Mas coivara é fogo no mato… Pode ter ligação com um vulcão!
+@MatchCall_Text_Norman_Preparing
+Painho: Hiá! Rá! Dá! / …Ah? {PLAYER}! / Você me pegou bem no meio do treino!
+@MatchCall_Text_Norman_PreparingPostGame
+Painho: {PLAYER}! / Quem diria que você viraria Campeão da Liga Pokémon… / Muito bem! Não vou ficar para trás!
+@MatchCall_Text_Norman_RematchReady
+Painho: Hum? {PLAYER}? Que boa hora! / Desta vez sou eu que desafio você. / Espero no Ginásio de Ouro Velho. Aceite o meu desafio quando quiser!
+@MatchCall_Text_Norman_PostRematch
+Painho: …Você me surpreende, {PLAYER}. Até onde vai voar?
+@MatchCall_Text_Steven1
+Ciro: Oi, {PLAYER}! / Já esteve em Nova Faísca? / Passe na loja de bicicletas e pegue uma de corrida. / Depois explore bem a gruta da Ilha da Jangada. / Talvez faça uma descoberta por lá.
+@MatchCall_Text_Steven2
+Ciro: Oi, {PLAYER}! / Já conheci muitos Treinadores. / Mas você é diferente. Não se parece com ninguém.
+@MatchCall_Text_Steven3
+Ciro: Oi, {PLAYER}! / Quando viaja com os seus Pokémon, no que você pensa? / Vê neles parceiros fortes? / Ou bons companheiros de estrada? / Conforme a resposta, a sua aventura muda de sentido.
+@MatchCall_Text_Steven4
+Ciro: Alô? {PLAYER}? / Estou metido numa confusão no Centro Espacial. / Desculpe, não posso falar agora. Tchau!
+@MatchCall_Text_Steven5
+Ciro: Ah! {PLAYER}! / Não precisa dizer nada. Já passou da hora de falar. / Acredite em você e faça o que é certo.
+@MatchCall_Text_Steven6
+… … … … … … / Parece que o Ciro não está recebendo a ligação…
+@MatchCall_Text_Steven7
+Ciro: {PLAYER}… Parabéns por entrar no Salão da Fama. / … … … … … … … … … … … … / Espero que a gente se encontre de novo por aí!
+@MatchCall_Text_BirchRegisterCall
+Prof. Jacarandá: Ah, {PLAYER}! Já me contaram! / Parece que o seu PokéNav ganhou a função de Contatos. / Então vou me registrar também! / Assim posso avaliar a sua Pokédex mesmo com você na estrada. / … … … … … …
+@MatchCall_Text_RegisteredBirch
+O Prof. Jacarandá foi registrado no PokéNav.
+@MatchCall_Text_UnusedProfBirch
+Prof. Jacarandá: Com a Pokédex e o PokéNav na mão, estudar Pokémon fica mais divertido, hein?
+@MatchCall_Text_MrStone1
+Seu Rocha: Ah? {PLAYER}! / Se conseguiu me ligar, o PokéNav está funcionando! / Outras pessoas vão se registrar, então ligue para elas também! / Muito bem! Muito bem! Você parece feliz! / Hum… Como é que eu sei? / É que estou vendo você da janela da minha sala! / Hahahaha! Até a próxima!
+@MatchCall_Text_MrStone2
+Seu Rocha: Ah? {PLAYER}! / O que foi? Esqueceu do meu favorzinho? / Preciso que entregue a minha carta ao Ciro, na Ilha da Jangada. / Depois, entregue o pacote ao Capitão Estrela, em Porto Maré. / Lembrou, né? / Agora tenho que ir, vida de presidente é corrida! Tchauzinho!
+@MatchCall_Text_MrStone3
+Seu Rocha: Ah! {PLAYER}! / Então você encontrou o Ciro! Merece uma recompensa! / Quando voltar a Pedra Grande, passe na minha sala. / Vou esperar!
+@MatchCall_Text_MrStone4
+Seu Rocha: Ah! {PLAYER}! / Sabia que era a Mandacaru que cavava o Túnel da Esperança? / Mas paramos a obra para proteger os Pokémon de lá. / Nem precisa pensar muito. / É mais importante deixar os Pokémon em paz do que a nossa comodidade.
+@MatchCall_Text_MrStone5
+Seu Rocha: Alô, alô, {PLAYER}! / Alguém de Ouro Velho me contou que o Bento é seu pai! / Por isso você é tão capaz!
+@MatchCall_Text_MrStone6
+Seu Rocha: Como é? / Você lutou com o próprio pai e venceu? / Que espanto! / Não sabia que tinha feito amizade com alguém tão especial! Hahaha!
+@MatchCall_Text_MrStone7
+Alô! Aqui é da Mandacaru… Ah, olá, {PLAYER}! / O nosso presidente estava aqui há pouco, mas saiu. / Ele vive ocupado, mas você também parece viver, {PLAYER}.
+@MatchCall_Text_MrStone8
+…Hein? …Como é? / CURU… Sim? …PYRO? / Está cortando… …não ouço… / BZZZZ…
+@MatchCall_Text_MrStone9
+…Hein? …Como é? / Mora… Sim? …da Iara…? / Está cortando… …não ouço… / BZZZZ…
+@MatchCall_Text_MrStone10
+Seu Rocha: {PLAYER}! Sou eu! / Parece que você se meteu em muita coisa, mas eu, sempre ocupado, não sei direito em quê! / Ainda assim, siga o caminho em que acredita. / Estou sempre do seu lado! Se cuide!
+@MatchCall_Text_MrStone11
+Seu Rocha: … … … … … … Será que é {PLAYER}? / A sua voz tem tanta confiança que nem reconheci! / Hum! Venha nos visitar na Mandacaru um dia desses!

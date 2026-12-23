@@ -1,0 +1,156 @@
+@Route101_Text_HelpMe
+S-socorro!
+@Route101_Text_PleaseHelp
+Ei! Você aí! Me acuda, pelo amor de Deus! / Na minha mochila! Tem uma Poké Bola lá dentro!
+@Route101_Text_DontLeaveMe
+A-aonde você vai?! Não me deixe aqui sozinho!
+@Route101_Text_YouSavedMe
+Prof. Jacarandá: Ufa… / Eu estava no mato alto estudando os Pokémon quando levei esse carreirão. / Você me salvou. Muito obrigado! / Ué? / Você é {PLAYER}! / Aqui não é lugar de prosa. Passe no meu laboratório daqui a pouco, está bem?
+@Route101_Text_TakeTiredPokemonToPokeCenter
+Pokémon cansado a gente leva ao Centro Pokémon. / Tem um pertinho, no Arraial do Meio.
+@Route101_Text_WildPokemonInTallGrass
+No mato alto, os Pokémon selvagens pulam em cima da gente. / Mas quem quer capturar um tem que entrar lá e procurar.
+@Route101_Text_RouteSign
+Rota 101|{UP_ARROW} Arraial do Meio
+@OldaleTown_Text_SavingMyProgress
+Quero descansar um pouco, então estou salvando o meu progresso.
+@OldaleTown_Text_IWorkAtPokemonMart
+Oi! Eu trabalho no PokéMercado. / Venha comigo um instantinho?
+@OldaleTown_Text_ThisIsAPokemonMart
+Este é o PokéMercado. É só procurar o telhado azul. / A gente vende de tudo, até Poké Bola para capturar Pokémon. / Tome, leve isto. É brinde da casa.
+@OldaleTown_Text_PotionExplanation
+A Poção serve a qualquer hora. No meio do mato, ela vale mais do que um Centro Pokémon.
+@OldaleTown_Text_WaitDontComeInHere
+Eita! Peraí! Não pise aqui, não! / Acabei de achar as pegadas de um Pokémon raríssimo! / Espere eu terminar de desenhar.
+@OldaleTown_Text_DiscoveredFootprints
+Acabei de achar as pegadas de um Pokémon raríssimo! / Espere eu terminar de desenhar.
+@OldaleTown_Text_FinishedSketchingFootprints
+Terminei o desenho das pegadas! / Só que… era o rastro do meu próprio chinelo.
+@OldaleTown_Text_MayLetsGoBack
+{RIVAL}: {PLAYER}! Aqui! Bora voltar!
+@OldaleTown_Text_BrendanLetsGoBack
+{RIVAL}: Estou voltando para o laboratório. Venha logo também, {PLAYER}!
+@OldaleTown_Text_TownSign
+Arraial do Meio|“Aqui tudo começa com pouco.”
+@OldaleTown_House1_Text_LeftPokemonGoesOutFirst
+Na batalha, quem entra primeiro é o Pokémon que está no começo da lista. / Quando tiver mais de um, experimente trocar a ordem. / Isso pode decidir a luta.
+@OldaleTown_House2_Text_PokemonLevelUp
+De tanto lutar, os Pokémon sobem de nível e ficam mais fortes.
+@OldaleTown_House2_Text_YoullGoFurtherWithStrongPokemon
+Com Pokémon fortes, você vai cada vez mais longe.
+@OldaleTown_Mart_Text_PokeBallsAreSoldOut
+A moça disse que acabou tudo. Fiquei sem Poké Bola.
+@OldaleTown_Mart_Text_ImGoingToBuyPokeBalls
+Vou comprar um saco de Poké Bolas e capturar um monte de Pokémon!
+@OldaleTown_Mart_Text_RestoreHPWithPotion
+Se o PS de um Pokémon acaba, ele desmaia e não luta mais. / Use uma Poção antes que isso aconteça.
+@Route102_Text_WatchMeCatchPokemon
+Tico: {PLAYER}… É em mato alto assim que os Pokémon se escondem, né? / Fique olhando, por favor. Quero ver se consigo capturar um direitinho. / …Opa!
+@Route102_Text_WallyIDidIt
+Tico: Consegui… É meu… O meu Pokémon!
+@Route102_Text_LetsGoBack
+{PLAYER}, obrigado! Vamos voltar para o Ginásio!
+@Route102_Text_ImNotVeryTall
+Eu sou… baixinho, então sumo dentro do mato. / O capim entra no meu nariz e… Ah… ah… / Atchim!
+@Route102_Text_CatchWholeBunchOfPokemon
+Vou capturar um montão de Pokémon!
+@Route102_Text_RouteSignOldale
+Rota 102|{RIGHT_ARROW} Arraial do Meio
+@Route102_Text_RouteSignPetalburg
+Rota 102|{LEFT_ARROW} Ouro Velho
+@Route103_Text_MayRoute103Pokemon
+{RIVAL}: Deixe eu ver… Os Pokémon da Rota 103 são…
+@Route103_Text_MayLetsBattle
+Oi, {PLAYER}! / Ah, então você já ganhou um Pokémon do professor! / Já que estamos aqui, que tal uma batalha rapidinha? / Vou lhe mostrar como é ser Treinador de verdade!
+@Route103_Text_MayDefeated
+Eita! Que massa! Você manda bem, {PLAYER}!
+@Route103_Text_MayTimeToHeadBack
+{RIVAL}: Agora entendi por que o professor botou fé em você. / Faz tão pouco tempo, e o seu Pokémon já gosta de você. / Acho que você faz amizade com qualquer Pokémon. / Bom, está na hora de voltar para o laboratório.
+@Route103_Text_BrendanRoute103Pokemon
+{RIVAL}: Então é este e aquele ali que vivem na Rota 103…
+@Route103_Text_BrendanLetsBattle
+Opa, {PLAYER}! / Ah, é, o professor lhe deu um Pokémon. / Já que estamos aqui, que tal uma batalha rapidinha? / Vou lhe mostrar como é ser Treinador de verdade!
+@Route103_Text_BrendanDefeated
+Vixe, {PLAYER}, você não é de brincadeira.
+@Route103_Text_BrendanTimeToHeadBack
+{RIVAL}: Agora entendi por que o professor botou fé em você. / Faz tão pouco tempo, e o seu Pokémon já gosta de você. / Acho que você faz amizade com qualquer Pokémon, {PLAYER}. / Vamos voltar para o laboratório.
+@Route103_Text_ShouldHaveBroughtPotion
+Meu Pokémon está morto de cansado… Eu devia ter trazido uma Poção…
+@Route103_Text_ShortcutToOldale
+Atravessando a água por aqui, você corta caminho até o Arraial do Meio. / Hehe, bom saber, né?
+@Route103_Text_RouteSign
+Rota 103|{DOWN_ARROW} Arraial do Meio
+@PetalburgCity_Text_WhereIsWally
+Cadê o nosso Tico? / Já está quase na hora de sair para o Brejo Verde…
+@PetalburgCity_Text_AreYouRookieTrainer
+Opa! Você começou agora como Treinador? / Sabe o que todo Treinador faz quando chega a uma cidade? / Vai logo ver que tipo de Ginásio tem nela!
+@PetalburgCity_Text_ThisIsPetalburgGym
+Viu? Este é o Ginásio de Ouro Velho.
+@PetalburgCity_Text_ThisIsGymSign
+Esta é a placa do Ginásio. Procure por ela em cada cidade.
+@PetalburgCity_Text_WaterReflection
+Meu rosto aparece na água. / Será um sorriso cheio de esperança… / Ou um silêncio de quem tem medo? / E no seu rosto, o que a água mostra?
+@PetalburgCity_Text_FullPartyExplanation
+Digamos que você já tem seis Pokémon e captura mais um… / Ele vai direto para uma Caixa, pelo PC.
+@PetalburgCity_Text_GymSign
+Ginásio Pokémon de Ouro Velho|Líder: Bento|“O garimpeiro da força!”
+@PetalburgCity_Text_CitySign
+Ouro Velho|“Ladeira, sino e pão de queijo.”
+@PetalburgCity_Text_WallyHouseSign
+Casa do Tico
+@PetalburgCity_Text_AreYouATrainer
+Com licença! / Pelo seu jeito, deixe eu adivinhar: você é Treinador Pokémon?
+@PetalburgCity_Text_WellMaybeNot
+… … … … … … / Hum, talvez não. Suas roupas estão limpas demais. / Ou começou ontem, ou está só passeando.
+@PetalburgCity_Text_ImLookingForTalentedTrainers
+Ando por aí atrás de Treinadores de talento. A empresa paga bem. / Desculpe tomar o seu tempo.
+@PetalburgCity_WallysHouse_Text_ThanksForPlayingWithWally
+Você… Ah, deve ser {PLAYER}, não é? / Obrigado por ajudar o Tico agora há pouco. / Ele tem a saúde fraquinha desde bebê. / Vai passar um tempo com uns parentes no Brejo Verde. / Lá o ar é bem mais limpo. / Como? Onde ele está? Já foi embora, o nosso Tico. / Por onde será que ele anda agora?
+@PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing
+Como será que está o nosso Tico?
+@PetalburgCity_WallysHouse_Text_PleaseExcuseUs
+{PLAYER}! Desculpe puxar você para dentro assim. / É que o Tico ficou bem mais forte desde que foi para o Brejo Verde. / E a gente deve isso a você! / Foi você quem ajudou o menino a capturar o primeiro Pokémon, não foi? / Ele ficou feliz demais. E eu, que sou pai, também. / Feliz por ele ter uma amizade como a sua. / Não é por obrigação, não, é de coração. Fique com isto.
+@PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces
+Com um Pokémon que sabe Surfar, você chega a tudo que é canto.
+@PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon
+O Tico volta logo. Mal posso esperar.
+@PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity
+Oxe! Você viu o Tico no Planalto? / Que é isso, {PLAYER}, pare de brincadeira. / Ele melhorou, mas não ia tão longe assim sozinho.
+@PetalburgCity_WallysHouse_Text_WallyWasReallyHappy
+O Tico ficou tão feliz quando contou que capturou um Pokémon. / Fazia tempo que eu não via aquele sorriso.
+@PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling
+Não conte ao meu marido, mas… / O Tico saiu do Brejo Verde sem avisar ninguém. / Ele é fraquinho de corpo, mas teimoso que só vendo. / Um dia ele volta são e salvo, tenho fé!
+@RivalsHouse_1F_Text_OhYoureTheNewNeighbor
+Oi! Quem é você? / … … … … … … … … / Ah, é {PLAYER}, da mudança! Bem-vindo seja quem chega! / A gente tem {STR_VAR_1} mais ou menos da sua idade. / Estava numa ansiedade só para conhecer você. / Deve estar lá em cima. A casa é sua, pode subir!
+@RivalsHouse_1F_Text_LikeChildLikeFather
+Filho de peixe, peixinho é. Meu marido também é doido por Pokémon. / Se não está no laboratório, está enfiado no meio do mato.
+@RivalsHouse_1F_Text_TooBusyToNoticeVisit
+Ai, {RIVAL}! / Fica tão no mundo dos Pokémon que nem viu você chegar, {PLAYER}.
+@RivalsHouse_1F_Text_WentOutToRoute103
+Ih, {RIVAL} saiu agorinha para a Rota 103. / Puxou ao pai. Não esquenta cadeira.
+@RivalsHouse_1F_Text_ShouldGoHomeEverySoOften
+Acho lindo quem viaja com seus Pokémon. / Mas volte para casa de vez em quando, para a sua mãe ver que está tudo bem. / Ela não diz, mas deve ficar com o coração na mão.
+@RivalsHouse_1F_Text_MayWhoAreYou
+Oxe! Q-quem é você? / … … … … … … … … / Ah, você é {PLAYER}! A mudança era hoje! / Eu sou {RIVAL}. Prazer! / Meu sonho é fazer amizade com Pokémon do mundo todo. / O Prof. Jacarandá falou de você. Eu estava torcendo para ser gente boa! / Que bobagem, né? A gente acabou de se conhecer. Hehehe… / Vixe, esqueci! Fiquei de ajudar o professor a capturar Pokémon! / Até mais, {PLAYER}!
+@RivalsHouse_1F_Text_BrendanWhoAreYou
+Ei! Quem é você? / Ah, é {PLAYER}, da casa ao lado! / O Prof. Jacarandá disse que vinha gente da família do Líder de Ouro Velho. / Eu sou {RIVAL}. Prazer! / Ué, {PLAYER}, você não tem Pokémon ainda? / Quer que eu capture um para você? / Vixe, esqueci… Fiquei de ajudar o professor no mato. / Fica para a próxima, tá?
+@RivalsHouse_1F_Text_DoYouHavePokemon
+Oi! Você já tem um Pokémon só seu?
+@RivalsHouse_2F_Text_MayWhoAreYou
+Oxe! Q-quem é você? / … … … … … … … … / Ah, você é {PLAYER}! A mudança era hoje! / Eu sou {RIVAL}. Prazer! / Meu sonho é fazer amizade com Pokémon do mundo todo. / O Prof. Jacarandá falou de você. Eu estava torcendo para ser gente boa! / Que bobagem, né? A gente acabou de se conhecer. Hehehe… / Vixe, esqueci! Fiquei de ajudar o professor a capturar Pokémon! / Até mais, {PLAYER}!
+@RivalsHouse_2F_Text_MayGettingReady
+Pokémon descansados! Itens na mochila, e…
+@RivalsHouse_2F_Text_BrendanWhoAreYou
+Ei! Quem é você? / Ah, é {PLAYER}, da casa ao lado! / O Prof. Jacarandá disse que vinha gente da família do Líder de Ouro Velho. / Eu sou {RIVAL}. Prazer! / Ué, {PLAYER}, você não tem Pokémon ainda? / Quer que eu capture um para você? / Vixe, esqueci… Fiquei de ajudar o professor no mato. / Fica para a próxima, tá?
+@RivalsHouse_2F_Text_BrendanGettingReady
+Pokémon descansados… Itens na mochila, e…
+@RivalsHouse_2F_Text_ItsRivalsPokeBall
+É a Poké Bola de {RIVAL}! / Melhor deixar onde está.
+@RivalsHouse_2F_Text_MayJustCheckingMyPokedex
+{RIVAL}: {PLAYER}! / Eu estava olhando a minha Pokédex. / Tem um monte que eu vi e não capturei. / E tem outros que ainda devem evoluir. Aonde será que eu vou agora?
+@RivalsHouse_2F_Text_MayWhereShouldIGoNext
+{RIVAL}: Aonde será que eu vou capturar Pokémon agora? / Já pensou se a gente se esbarra por aí, {PLAYER}?
+@RivalsHouse_2F_Text_BrendanJustCheckingMyPokedex
+{RIVAL}: Opa, {PLAYER}. / Eu estava olhando a minha Pokédex. / Falta muito Pokémon ainda, mas já está bonita. / Dá até vontade de botar o pé na estrada de novo.
+@RivalsHouse_2F_Text_BrendanWhereShouldIGoNext
+{RIVAL}: Não sei aonde vou capturar Pokémon agora. / Ei, {PLAYER}, se a gente se esbarrar por aí, topa uma batalha?

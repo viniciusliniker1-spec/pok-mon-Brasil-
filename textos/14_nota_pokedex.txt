@@ -1,0 +1,50 @@
+@gBirchDexRatingText_AreYouCurious
+Prof. Jacarandá: Ah, {PLAYER}! / Quer saber como vai a sua Pokédex?
+@gBirchDexRatingText_Cancel
+Hm? Ah, você ainda pegou poucos Pokémon para valer a conta.
+@gBirchDexRatingText_SoYouveSeenAndCaught
+Hum, hum… / Então você viu {STR_VAR_1} Pokémon e pegou {STR_VAR_2}…
+@gBirchDexRatingText_LessThan10
+Entre mais no mato e procure os Pokémon com calma.
+@gBirchDexRatingText_LessThan20
+Acho que você está pegando o jeito. Mas daqui para a frente é mais difícil.
+@gBirchDexRatingText_LessThan30
+Tem Pokémon que só aparece em certos lugares. Tem que insistir.
+@gBirchDexRatingText_LessThan40
+Podia ter mais, mas agora já parece uma Pokédex de verdade.
+@gBirchDexRatingText_LessThan50
+Está indo muito bem. Continue assim.
+@gBirchDexRatingText_LessThan60
+Está usando a vara de pescar? O mar é cheio de Pokémon.
+@gBirchDexRatingText_LessThan70
+Além de pegar Pokémon, que tal fazer eles evoluírem?
+@gBirchDexRatingText_LessThan80
+Esta vai ser uma Pokédex fantástica. É o que eu sinto.
+@gBirchDexRatingText_LessThan90
+Você já juntou tudo isso… Que talento!
+@gBirchDexRatingText_LessThan100
+Já foi à Zona Safári? / Dizem que tem Pokémon que só se pega lá.
+@gBirchDexRatingText_LessThan110
+Você já passou bem da metade. / É uma Pokédex impressionante!
+@gBirchDexRatingText_LessThan120
+Deve ter Pokémon que aparece quando se quebra pedra.
+@gBirchDexRatingText_LessThan130
+Troque com os amigos para conseguir mais Pokémon.
+@gBirchDexRatingText_LessThan140
+Ouvi falar de Pokémon que evolui quando ama de verdade o Treinador.
+@gBirchDexRatingText_LessThan150
+Eu não fazia ideia de que Pindorama tinha tantas espécies de Pokémon.
+@gBirchDexRatingText_LessThan160
+De vez em quando aparece um bando enorme de um mesmo Pokémon. / Não perca essas chances.
+@gBirchDexRatingText_LessThan170
+Olhando a sua Pokédex, dá para entender bem os Pokémon de Pindorama.
+@gBirchDexRatingText_LessThan180
+Eu diria que você já pode ser Professor Pokémon, e dos bons!
+@gBirchDexRatingText_LessThan190
+Com uma Pokédex tão completa, você já é profissional!
+@gBirchDexRatingText_LessThan200
+Falta bem pouco para completar esta Pokédex. Sinto nos ossos!
+@gBirchDexRatingText_DexCompleted
+Parabéns! A sua Pokédex está completa!
+@gBirchDexRatingText_OnANationwideBasis
+Hum, hum… Contando o mundo todo… / Você viu {STR_VAR_1} Pokémon e pegou {STR_VAR_2}…

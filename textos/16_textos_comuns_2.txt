@@ -1,0 +1,1196 @@
+@MauvilleCity_PokemonCenter_1F_Text_WantToTradeDecor
+Oi, eu sou o Trocador. Quer trocar enfeites comigo?
+@MauvilleCity_PokemonCenter_1F_Text_TraderFeelingTheBlues
+Ah… Você me deixou triste…
+@MauvilleCity_PokemonCenter_1F_Text_StorytellerFeelingTheBlues
+Ah… Você me deixou triste…
+@MauvilleCity_PokemonCenter_1F_Text_GiddyFeelingTheBlues
+Ah… Você me deixou triste…
+@MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues1
+Ah… Você me deixou triste…
+@MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues2
+Ah… Você me deixou triste…
+@MauvilleCity_PokemonCenter_1F_Text_WeveAlreadyTraded
+Mas a gente já trocou enfeites, você e eu.
+@MauvilleCity_PokemonCenter_1F_Text_PickADecorItem
+Se vir algum enfeite meu que você queira, é só falar.
+@MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything
+Não quer nada? Ninguém me quer…
+@MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt
+Esse enfeite já foi de {STR_VAR_1}. / Você quer?
+@MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor
+Ahn… Espera aí. Você não tem nem um enfeite!
+@MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade
+Certo, escolha o enfeite que você vai me dar.
+@MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade
+Não vai trocar comigo? Ninguém me quer…
+@MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis
+Você já tem o máximo de enfeites do tipo {STR_VAR_2}. Não cabe mais.
+@MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor
+Certo, então trocamos {STR_VAR_3} por {STR_VAR_2}?
+@MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse
+Esse enfeite está em uso. Não dá para trocar.
+@MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC
+Então está trocado! Vou mandar o meu enfeite para o seu PC.
+@MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne
+Opa! Desculpe! Esse enfeite é raríssimo. Não posso trocar! / Que tal outra coisa?
+@MauvilleCity_PokemonCenter_1F_Text_WillYouHearMyTale
+Eu sou o Contador de Causos. Conto histórias de Treinadores lendários. / Quer ouvir um causo?
+@MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell
+Conheço estas lendas. Qual delas eu conto?
+@MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales
+Mas não conheço nenhum Treinador lendário. Por isso não tenho causo. / Onde será que tem um Treinador digno de uma lenda?
+@MauvilleCity_PokemonCenter_1F_Text_YouDidStatXTimes
+O quê?! Você… Você… / {STR_VAR_2}: {STR_VAR_1} vez(es)?! / Que magnífico! Nasce uma nova lenda!
+@MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends
+Isso me faz pensar: será que existem Treinadores com lendas ainda melhores por aí?
+@MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales
+Você é Treinador? / Então me diga, tem algum causo que chegue perto de uma lenda?
+@MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale
+Aliás… Quer ouvir mais um causo?
+@MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend
+Hmm… Não me convenceu… / Queria que você me trouxesse algo digno de lenda.
+@MauvilleCity_PokemonCenter_1F_Text_IWishMorePeopleWereInterested
+Queria que mais gente se interessasse pelos meus causos de Treinadores lendários.
+@MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle
+O Treinador que Sempre Salva
+@MauvilleCity_PokemonCenter_1F_Text_SavedGameAction
+Salvou o jogo
+@MauvilleCity_PokemonCenter_1F_Text_SavedGameStory
+Este é o causo de {STR_VAR_3}. / Este Treinador salvou o jogo {STR_VAR_1} vezes! / Treinador mais prevenido que {STR_VAR_3} não existe!
+@MauvilleCity_PokemonCenter_1F_Text_TrendsStartedTitle
+O Treinador da Moda
+@MauvilleCity_PokemonCenter_1F_Text_TrendsStartedAction
+Lançou modas
+@MauvilleCity_PokemonCenter_1F_Text_TrendsStartedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador lançou {STR_VAR_1} modas! / {STR_VAR_3} dita a moda em toda Pindorama!
+@MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedTitle
+O Treinador das Frutas
+@MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedAction
+Plantou frutas
+@MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador plantou frutas {STR_VAR_1} vezes! / {STR_VAR_3} ama frutas como ninguém!
+@MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle
+O Treinador das Bicicletas
+@MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction
+Trocou de bicicleta
+@MauvilleCity_PokemonCenter_1F_Text_BikeTradesStory
+Este é o causo de {STR_VAR_3}. / Este Treinador trocou de bicicleta {STR_VAR_1} vezes! / {STR_VAR_3} deve ter paixão por bicicleta!
+@MauvilleCity_PokemonCenter_1F_Text_InterviewsTitle
+O Treinador Entrevistado
+@MauvilleCity_PokemonCenter_1F_Text_InterviewsAction
+Deu entrevistas
+@MauvilleCity_PokemonCenter_1F_Text_InterviewsStory
+Este é o causo de {STR_VAR_3}. / Este Treinador deu entrevista {STR_VAR_1} vezes! / {STR_VAR_3} deve chamar muita atenção!
+@MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesTitle
+O Treinador Bom de Briga
+@MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesAction
+Lutou
+@MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesStory
+Este é o causo de {STR_VAR_3}. / Este Treinador lutou {STR_VAR_1} vezes! / {STR_VAR_3} nunca deve recusar uma luta!
+@MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtTitle
+O Treinador Apanhador
+@MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtAction
+Pegou Pokémon
+@MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtStory
+Este é o causo de {STR_VAR_3}. / Este Treinador pegou {STR_VAR_1} Pokémon! / {STR_VAR_3} é uma lenda na captura de Pokémon!
+@MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtTitle
+O Treinador Pescador
+@MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtAction
+Pescou Pokémon
+@MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtStory
+Este é o causo de {STR_VAR_3}. / Este Treinador pegou {STR_VAR_1} Pokémon pescando! / {STR_VAR_3} é uma lenda da pescaria!
+@MauvilleCity_PokemonCenter_1F_Text_EggsHatchedTitle
+O Treinador dos Ovos
+@MauvilleCity_PokemonCenter_1F_Text_EggsHatchedAction
+Chocou Ovos
+@MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador chocou {STR_VAR_1} Ovos de Pokémon! / {STR_VAR_3} é uma lenda no choco!
+@MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle
+O Treinador da Evolução
+@MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction
+Evoluiu Pokémon
+@MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador fez {STR_VAR_1} Pokémon evoluírem! / {STR_VAR_3} é craque em evolução!
+@MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle
+O Fã do Centro Pokémon
+@MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction
+Usou o Centro Pokémon
+@MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory
+Este é o causo de {STR_VAR_3}. / Este Treinador curou os Pokémon {STR_VAR_1} vezes no Centro Pokémon! / Ninguém ama mais o Centro Pokémon que {STR_VAR_3}!
+@MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeTitle
+O Treinador Caseiro
+@MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeAction
+Descansou em casa
+@MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeStory
+Este é o causo de {STR_VAR_3}. / Este Treinador curou os Pokémon {STR_VAR_1} vezes em casa! / Ninguém é mais de casa que {STR_VAR_3}!
+@MauvilleCity_PokemonCenter_1F_Text_SafariGamesTitle
+O Treinador do Safári
+@MauvilleCity_PokemonCenter_1F_Text_SafariGamesAction
+Foi à Zona Safári
+@MauvilleCity_PokemonCenter_1F_Text_SafariGamesStory
+Este é o causo de {STR_VAR_3}. / Este Treinador entrou na Zona Safári {STR_VAR_1} vezes! / O lado selvagem de {STR_VAR_3} aparece na Zona Safári!
+@MauvilleCity_PokemonCenter_1F_Text_UsedCutTitle
+O Treinador do Corte
+@MauvilleCity_PokemonCenter_1F_Text_UsedCutAction
+Usou Cortar
+@MauvilleCity_PokemonCenter_1F_Text_UsedCutStory
+Este é o causo de {STR_VAR_3}. / Este Treinador usou Cortar {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar cortar mato!
+@MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashTitle
+O Quebrador de Pedras
+@MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashAction
+Quebrou pedras
+@MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashStory
+Este é o causo de {STR_VAR_3}. / Este Treinador usou Quebra-Pedra {STR_VAR_1} vezes! / {STR_VAR_3} não deixa pedra sobre pedra!
+@MauvilleCity_PokemonCenter_1F_Text_MovedBasesTitle
+O Treinador das Mudanças
+@MauvilleCity_PokemonCenter_1F_Text_MovedBasesAction
+Mudou a Base Secreta
+@MauvilleCity_PokemonCenter_1F_Text_MovedBasesStory
+Este é o causo de {STR_VAR_3}. / Este Treinador mudou a Base Secreta {STR_VAR_1} vezes! / {STR_VAR_3} adora uma mudança!
+@MauvilleCity_PokemonCenter_1F_Text_UsedSplashTitle
+O Treinador do Espirro
+@MauvilleCity_PokemonCenter_1F_Text_UsedSplashAction
+Usou Espirrar Água
+@MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory
+Este é o causo de {STR_VAR_3}. / Este Treinador usou Espirrar Água {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar uma molhadeira!
+@MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle
+O Treinador Teimoso
+@MauvilleCity_PokemonCenter_1F_Text_UsedStruggleAction
+Usou Desespero
+@MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory
+Este é o causo de {STR_VAR_3}. / Este Treinador teve que usar Desespero {STR_VAR_1} vezes! / {STR_VAR_3} nunca se entrega na dificuldade!
+@MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle
+O Rei do Caça-Níquel
+@MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsAction
+Tirou a sorte grande
+@MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsStory
+Este é o causo de {STR_VAR_3}. / Este Treinador tirou a sorte grande no caça-níquel {STR_VAR_1} vezes! / {STR_VAR_3} tem muita sorte no caça-níquel!
+@MauvilleCity_PokemonCenter_1F_Text_RouletteWinsTitle
+O Rei da Roleta
+@MauvilleCity_PokemonCenter_1F_Text_RouletteWinsAction
+Vitórias seguidas na roleta:
+@MauvilleCity_PokemonCenter_1F_Text_RouletteWinsStory
+Este é o causo de {STR_VAR_3}. / Este Treinador ganhou na roleta {STR_VAR_1} vezes seguidas! / A bolinha da roleta gosta de {STR_VAR_3}!
+@MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesTitle
+O Desafiante da Torre
+@MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesAction
+Desafiou a Torre de Batalha
+@MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesStory
+Este é o causo de {STR_VAR_3}. / Este Treinador desafiou a Torre de Batalha {STR_VAR_1} vezes! / {STR_VAR_3} busca a perfeição na Torre de Batalha!
+@MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksTitle
+O Treinador dos {POKEBLOCK}
+@MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksAction
+Fez {POKEBLOCK}
+@MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory
+Este é o causo de {STR_VAR_3}. / Este Treinador fez {POKEBLOCK} {STR_VAR_1} vezes! / Ninguém usa o Liquidificador melhor que {STR_VAR_3}!
+@MauvilleCity_PokemonCenter_1F_Text_EnteredContestsTitle
+O Fã dos Concursos
+@MauvilleCity_PokemonCenter_1F_Text_EnteredContestsAction
+Entrou em Concursos
+@MauvilleCity_PokemonCenter_1F_Text_EnteredContestsStory
+Este é o causo de {STR_VAR_3}. / Este Treinador entrou em Concursos {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar exibir os seus Pokémon!
+@MauvilleCity_PokemonCenter_1F_Text_WonContestsTitle
+O Mestre dos Concursos
+@MauvilleCity_PokemonCenter_1F_Text_WonContestsAction
+Venceu Concursos
+@MauvilleCity_PokemonCenter_1F_Text_WonContestsStory
+Este é o causo de {STR_VAR_3}. / Este Treinador venceu Concursos {STR_VAR_1} vezes! / {STR_VAR_3} deve ser um mestre dos Concursos!
+@MauvilleCity_PokemonCenter_1F_Text_TimesShoppedTitle
+O Comprador Feliz
+@MauvilleCity_PokemonCenter_1F_Text_TimesShoppedAction
+Fez compras
+@MauvilleCity_PokemonCenter_1F_Text_TimesShoppedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador fez compras {STR_VAR_1} vezes! / {STR_VAR_3} deve ter nascido para fazer compras.
+@MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderTitle
+O Achador de Itens
+@MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderAction
+Usou o Detector
+@MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderStory
+Este é o causo de {STR_VAR_3}. / Este Treinador usou o Detector {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar procurar coisa escondida no chão!
+@MauvilleCity_PokemonCenter_1F_Text_TimesRainedTitle
+O Treinador da Chuva
+@MauvilleCity_PokemonCenter_1F_Text_TimesRainedAction
+Tomou chuva
+@MauvilleCity_PokemonCenter_1F_Text_TimesRainedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador tomou chuva {STR_VAR_1} vezes! / O charme de {STR_VAR_3} deve atrair até a chuva!
+@MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexTitle
+O Leitor da Pokédex
+@MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexAction
+Consultou a Pokédex
+@MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexStory
+Este é o causo de {STR_VAR_3}. / Este Treinador consultou a Pokédex {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar estudar os Pokémon!
+@MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsTitle
+O Colecionador de Fitas
+@MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsAction
+Ganhou fitas
+@MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsStory
+Este é o causo de {STR_VAR_3}. / Este Treinador ganhou fitas {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar colecionar fitas!
+@MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedTitle
+O Saltador de Barrancos
+@MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedAction
+Pulou barrancos
+@MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador pulou barrancos {STR_VAR_1} vezes! / Se tem barranco para pular, {STR_VAR_3} não resiste!
+@MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle
+O Noveleiro Lendário
+@MauvilleCity_PokemonCenter_1F_Text_TVWatchedAction
+Viu TV
+@MauvilleCity_PokemonCenter_1F_Text_TVWatchedStory
+Este é o causo de {STR_VAR_3}. / Este Treinador viu TV {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar uma novela!
+@MauvilleCity_PokemonCenter_1F_Text_CheckedClockTitle
+O Treinador Pontual
+@MauvilleCity_PokemonCenter_1F_Text_CheckedClockAction
+Olhou a hora
+@MauvilleCity_PokemonCenter_1F_Text_CheckedClockStory
+Este é o causo de {STR_VAR_3}. / Este Treinador olhou a hora {STR_VAR_1} vezes! / {STR_VAR_3} deve ser muito pontual.
+@MauvilleCity_PokemonCenter_1F_Text_WonLotteryTitle
+O Mago da Loteria
+@MauvilleCity_PokemonCenter_1F_Text_WonLotteryAction
+Ganhou na Loteria
+@MauvilleCity_PokemonCenter_1F_Text_WonLotteryStory
+Este é o causo de {STR_VAR_3}. / Este Treinador ganhou na Loteria Pokémon {STR_VAR_1} vezes! / {STR_VAR_3} deve ter muitos amigos para trocar Pokémon!
+@MauvilleCity_PokemonCenter_1F_Text_UsedDaycareTitle
+O Treinador da Creche
+@MauvilleCity_PokemonCenter_1F_Text_UsedDaycareAction
+Usou a Creche
+@MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory
+Este é o causo de {STR_VAR_3}. / Este Treinador deixou Pokémon na Creche {STR_VAR_1} vezes! / {STR_VAR_3} leva a criação de Pokémon a sério!
+@MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle
+O Fã do Teleférico
+@MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction
+Andou de teleférico
+@MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory
+Este é o causo de {STR_VAR_3}. / Este Treinador andou de teleférico {STR_VAR_1} vezes! / {STR_VAR_3} vive subindo e descendo!
+@MauvilleCity_PokemonCenter_1F_Text_HotSpringsTitle
+O Fã das Águas Quentes
+@MauvilleCity_PokemonCenter_1F_Text_HotSpringsAction
+Tomou banho termal
+@MauvilleCity_PokemonCenter_1F_Text_HotSpringsStory
+Este é o causo de {STR_VAR_3}. / Este Treinador tomou banho termal {STR_VAR_1} vezes! / {STR_VAR_3} deve ter pele de bebê!
+@MauvilleCity_PokemonCenter_1F_Text_HearMyStory
+Eu sou o Avoado! Tenho uma história brilhante para você! / Quer ouvir a minha história?
+@MauvilleCity_PokemonCenter_1F_Text_AlsoIWasThinking
+Ah, eu também estava pensando…
+@MauvilleCity_PokemonCenter_1F_Text_WeShouldChatAgain
+Acho que é só isso… / Vamos conversar de novo! Tchauzinho!
+@MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToHearMySong
+Oi, eu sou o Repentista. Quer ouvir a minha música?
+@MauvilleCity_PokemonCenter_1F_Text_WishICouldPlaySongForOthers
+Ah, que música emocionante… Queria tocar para os outros…
+@MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToWriteSomeLyrics
+E então? Gostou da minha música? / Mas a letra não me agrada muito. / Que tal escrever uma letra nova para mim?
+@MauvilleCity_PokemonCenter_1F_Text_LetMeSingItForYou
+Muito agradecido! Deixe eu cantar para você.
+@MauvilleCity_PokemonCenter_1F_Text_ThatHowYouWantedSongToGo
+Era assim que você queria a música?
+@MauvilleCity_PokemonCenter_1F_Text_IllSingThisSongForAWhile
+Certo! Então é isso. Vou cantar esta música por um tempo.
+@MauvilleCity_PokemonCenter_1F_Text_TeachWhatsHipAndHappening
+E aí, beleza? Me chamam de Descolado. Vou ensinar o que está na moda.
+@MauvilleCity_PokemonCenter_1F_Text_IAlreadyTaughtYou
+Mas eu já ensinei o que está na moda para você. / Quero espalhar a novidade para mais gente.
+@MauvilleCity_PokemonCenter_1F_Text_IveGotNothingNewToTeach
+Mas você já sabe tudo o que está na moda. / Não tenho nada de novo para ensinar!
+@MauvilleCity_PokemonCenter_1F_Text_HaveYouHeardOfWord
+Ei, já ouviu falar em “{STR_VAR_1}”? / O que quer dizer? Bom… Pergunte para o papai ou a mamãe, tá?
+@LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase
+Olá! / Esta é a recepção dos Concursos Pokémon. / Ué? Parece que você ainda não tem um Porta-{POKEBLOCK}. / Nesse caso, precisamos lhe dar um!
+@LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp
+Pronto, tudo resolvido… / Olá! / Esta é a recepção dos Concursos Pokémon.
+@LilycoveCity_ContestLobby_Text_ContestReception
+Olá! / Esta é a recepção dos Concursos Pokémon.
+@LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests
+Olá! / Esta recepção é só para Concursos de 4 jogadores.
+@LilycoveCity_ContestLobby_Text_EnterContest1
+Quer inscrever um Pokémon no Concurso?
+@LilycoveCity_ContestLobby_Text_WhichTopic1
+Sobre o que quer saber?
+@LilycoveCity_ContestLobby_Text_WhichTopic2
+Sobre o que quer saber?
+@LilycoveCity_ContestLobby_Text_ExplainContests
+No Concurso Pokémon, quatro Treinadores inscrevem um Pokémon cada. / O Concurso tem duas fases de avaliação. / A primeira é o voto popular da plateia. / Na segunda, os Pokémon se apresentam usando os golpes. / Planeje bem as apresentações para chamar a atenção do jurado e animar a plateia. / No fim, somamos os pontos das duas fases. / O Pokémon com mais pontos é o vencedor.
+@LilycoveCity_ContestLobby_Text_ExplainContestTypes
+Existem cinco tipos de Concurso: / Estilo, Beleza, Fofura, Esperteza e Garra. / Escolha o que combina com o Pokémon que vai entrar.
+@LilycoveCity_ContestLobby_Text_ExplainContestRanks
+Os Concursos têm quatro níveis: / Normal, Super, Hiper e Mestre. / No nível Normal, qualquer Pokémon pode entrar. / Quem vence no Normal pode subir para o Super da mesma categoria. / Do mesmo jeito, quem vence no Super vai para o Hiper, e quem vence no Hiper vai para o Mestre. / Quem vence no Mestre pode competir nele quantas vezes o Treinador quiser.
+@LilycoveCity_ContestLobby_Text_EnterWhichRank
+Em qual nível quer entrar?
+@LilycoveCity_ContestLobby_Text_EnterWhichContest1
+Em qual Concurso quer entrar?
+@LilycoveCity_ContestLobby_Text_EnterWhichContest2
+Em qual Concurso quer entrar?
+@LilycoveCity_ContestLobby_Text_EnterWhichContest3
+Em qual Concurso quer entrar?
+@LilycoveCity_ContestLobby_Text_EnterWhichPokemon1
+Qual Pokémon vai participar?
+@LilycoveCity_ContestLobby_Text_EnterWhichPokemon2
+Qual Pokémon vai participar?
+@LilycoveCity_ContestLobby_Text_EnterWhichPokemon3
+Qual Pokémon vai participar?
+@MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon
+Qual Pokémon vai participar?
+@LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank
+Sinto muito, mas o seu Pokémon ainda não pode competir neste nível…
+@LilycoveCity_ContestLobby_Text_EggCannotTakePart
+Desculpe, mas um Ovo não pode participar do Concurso.
+@LilycoveCity_ContestLobby_Text_EggCannotTakePart2
+Desculpe, mas um Ovo não pode participar do Concurso.
+@LilycoveCity_ContestLobby_Text_MonInNoConditionForContest
+O seu Pokémon não parece em condições de participar…
+@LilycoveCity_ContestLobby_Text_MonInNoCondition2
+O seu Pokémon não parece em condições de participar…
+@LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway
+Ah, mas essa fita… / O seu Pokémon já venceu este Concurso, não foi? / Quer inscrever mesmo assim?
+@LilycoveCity_ContestLobby_Text_ConfirmContestMon
+É esse o seu Pokémon para o Concurso?
+@LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4
+Certo, o seu Pokémon está inscrito. / Ele é o número 4. O Concurso já vai começar.
+@LilycoveCity_ContestLobby_Text_ComeThroughHere
+Entre por aqui, por favor. Boa sorte!
+@LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize
+Parabéns! O seu Pokémon venceu o Concurso! / O prêmio está aqui. Por aqui, por favor!
+@LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater
+Volte depois para buscar o seu prêmio.
+@ContestHall_Text_GettingStartedParticipantsAsFollows
+Olá! Está começando mais um Concurso Pokémon: {STR_VAR_2}, nível {STR_VAR_3}! / Os Treinadores e os Pokémon participantes são:
+@ContestHall_Text_GettingStartedParticipantsAsFollowsLink
+Olá! Está começando um Concurso Pokémon para 4 jogadores: {STR_VAR_2}! / Os Treinadores e os Pokémon participantes são:
+@ContestHall_Text_EntryXTrainersMon
+Número {STR_VAR_2}! {STR_VAR_3}, de {STR_VAR_1}!
+@ContestHall_Text_SeenContestantsAudienceWillVote
+Conhecemos os quatro Pokémon participantes. / Agora é a hora da primeira avaliação! / A plateia vai votar no seu favorito. / Sem mais demora, que comece a votação!
+@ContestHall_Text_VotingUnderWay
+Votação em andamento…
+@ContestHall_Text_VotingCompleteLetsAppeal
+A votação terminou! / Enquanto contamos os votos, vamos à segunda avaliação! / Chegou a tão esperada hora das apresentações! / Que os participantes nos encantem com golpes deslumbrantes! / Quero ouvir a animação! Vamos lá!
+@ContestHall_Text_ThatsItForJudging
+A avaliação terminou!
+@ContestHall_Text_ThankYouForAppeals
+Obrigado a todos por apresentações tão maravilhosas! / Assim encerramos a avaliação! Obrigado pelo esforço!
+@ContestHall_Text_JudgeLooksReady
+Agora só falta anunciar o vencedor. Que emoção! / O jurado parece pronto para falar!
+@ContestHall_Text_WeWillNowDeclareWinner
+Jurado: Vamos anunciar o vencedor!
+@ContestHall_Text_CongratsTrainerXandMon
+Número {STR_VAR_2}! / {STR_VAR_3} e {STR_VAR_1}, parabéns!
+@ContestHall_Text_CongratsPleaseCompeteAgain
+Parabéns! Participe de novo!
+@ContestHall_Text_AcceptYourPrize
+Aqui está! Receba o seu prêmio!
+@ContestHall_Text_ConferRibbonAsPrize
+Entregamos a você esta fita como prêmio!
+@ContestHall_Text_ReceivedRibbon
+{PLAYER} recebeu uma fita.
+@ContestHall_Text_PutRibbonOnMon
+{PLAYER} pôs a fita em {STR_VAR_1}.
+@ContestHall_Text_PickUpPrizeAtCounterLater
+Busque o seu prêmio depois na recepção. Participe de novo!
+@ContestHall_Text_OnlyRegister4Players
+Eu só inscrevo quatro jogadores nos Concursos. / Se mais três jogadores se conectarem, os quatro entram no mesmo Concurso. / Quer participar?
+@LilycoveCity_ContestLobby_Text_ProgressWillBeSaved
+Antes do Concurso, o seu progresso será salvo.
+@LilycoveCity_ContestLobby_Text_ParticipateAnotherTime
+Esperamos que participe outra hora.
+@LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2
+Esperamos que participe outra hora.
+@LilycoveCity_ContestLobby_Text_EnterContest2
+Quer entrar em um Concurso?
+@LilycoveCity_ContestLobby_Text_EnterContest3
+Quer entrar em um Concurso?
+@LilycoveCity_ContestLobby_Text_Explain4PlayerContest
+Quando os quatro jogadores estiverem prontos, conectem o cabo Game Link e façam a inscrição comigo. / Escolham todos o mesmo Concurso. / Ele começa assim que todos se inscreverem. / Depois disso, valem as regras de sempre.
+@LilycoveCity_ContestLobby_Text_Transmitting
+Transmitindo…
+@LilycoveCity_ContestLobby_Text_TransmissionError
+Erro de transmissão…
+@LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest
+Talvez você tenha escolhido um Concurso diferente do outro jogador.
+@LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice
+Talvez você tenha feito uma escolha diferente do outro jogador.
+@LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel
+Aguarde. … … Botão B: Cancelar
+@gText_PleaseWaitForLink
+Aguarde. … … Botão B: Cancelar
+@LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain
+Erro de transmissão. Tente de novo.
+@LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX
+O seu Pokémon está inscrito no Concurso. / Ele é o número {STR_VAR_2}.
+@LilycoveCity_ContestLobby_Text_ContestBeginShortly
+O Concurso já vai começar.
+@LilycoveCity_ContestLobby_Text_LinkContestReception
+Bem-vindo! Esta é a recepção dos Concursos com amigos. / Aqui você participa junto com um ou mais amigos.
+@LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader
+Decidam quem vai ser o Líder do Grupo. / Os outros devem escolher “Entrar no grupo”.
+@CableClub_Text_ChooseGroupLeader
+Decidam quem vai ser o Líder do Grupo. / Os outros devem escolher “Entrar no grupo”.
+@LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode
+Algum jogador entrou pela recepção de 4 jogadores. / É preciso ter quatro jogadores ligados pelo cabo Game Link. / Quando os quatro estiverem prontos, escolha o Modo G (Global) e inscreva-se de novo.
+@LilycoveCity_ContestLobby_Text_ExplainLinkContest
+Este é um Concurso para dois a quatro jogadores ligados pelo Adaptador sem Fio ou pelo cabo Game Link. / Primeiro, vocês escolhem o modo. / São dois modos diferentes. / O Modo E (Esmeralda) é para dois a quatro jogadores, todos com Pokémon Esmeralda. / O Modo G (Global) é só para quatro jogadores com Pokémon Esmeralda, Rubi ou Safira. / Combinem o modo e escolham todos o mesmo. / Quando todos escolherem o mesmo Concurso no mesmo modo, a inscrição está pronta. / Depois disso, o Concurso começa normalmente.
+@LilycoveCity_ContestLobby_Text_ExplainEMode
+No Modo E (Esmeralda), o Concurso é para dois a quatro jogadores, todos com Pokémon Esmeralda. / Eles devem estar ligados pelo Adaptador sem Fio ou pelo cabo Game Link. / Se houver menos de quatro, Treinadores do teatro completam o grupo. / O Modo E não existe em Pokémon Rubi e Safira.
+@LilycoveCity_ContestLobby_Text_ExplainGMode
+O Modo G (Global) é só para quatro jogadores ligados pelo cabo Game Link. / Cada um deve ter Pokémon Esmeralda, Rubi ou Safira. / O Concurso começa quando todos escolhem o Modo G (Esmeralda) ou entram pela recepção de 4 jogadores (Rubi ou Safira).
+@LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode
+Sinto muito. / O Modo G não funciona com o Adaptador sem Fio. / Escolha o Modo E ou tente de novo com o cabo Game Link.
+@LilycoveCity_ContestLobby_Text_WhichContestMode
+Em qual modo quer entrar?
+@ContestHall_Text_GettingStartedWireless
+Olá! Está começando um Concurso Pokémon para 4 jogadores: {STR_VAR_2}!
+@ContestHall_Text_ParticipantsAsFollows
+Os Treinadores e os Pokémon participantes são:
+@ContestHall_Text_WeveSeenContestants
+Conhecemos os quatro Pokémon participantes. / Agora é a hora da primeira avaliação!
+@ContestHall_Text_AudienceWillVote
+A plateia vai votar no seu favorito.
+@ContestHall_Text_LetVotingBegin
+Sem mais demora, que comece a votação!
+@ContestHall_Text_VotingComplete
+A votação terminou! / Enquanto contamos os votos, vamos à segunda avaliação!
+@ContestHall_Text_SecondStageOfJudging
+Chegou a tão esperada hora das apresentações! / Que os participantes nos encantem com golpes deslumbrantes!
+@ContestHall_Text_LetsAppeal
+Quero ouvir a animação! Vamos lá!
+@BerryBlender_Text_WantToMakePokeblocks
+Ah? Quer fazer {POKEBLOCK} com este velho aqui?
+@BerryBlender_Text_Excellent
+Excelente!
+@BerryBlender_Text_MadeOldTimerSad
+Ah… Você deixou este velho triste…
+@BerryBlender_Text_KnowHowToMakePokeblocks
+Sabe fazer {POKEBLOCK}?
+@BerryBlender_Text_LetsBerryBlender
+Então vamos começar! / Liga o Liquidificador!
+@BerryBlender_Text_LetsBerryBlender2
+Então vamos começar! / Liga o Liquidificador!
+@BerryBlender_Text_ExplainBerryBlending
+Certo, vou explicar. / Não se preocupe, é bem simples. / Quando a seta do Liquidificador chegar na sua marca, aperte o Botão A. / É só isso. Você vai ver como é fácil.
+@BerryBlender_Text_DontHaveAnyBerries
+Ué? Você não tem frutas? / Sem fruta não dá para fazer {POKEBLOCK}.
+@BerryBlender_Text_CanHaveOneOfMyBerries
+Ih, assim não dá, não é? / Se não se importa com sobra, fique com uma das minhas frutas. / Assim a gente faz {POKEBLOCK} junto no Liquidificador.
+@BerryBlender_Text_DontHaveAnyBerriesToSpare
+Se tivesse sobrado fruta, eu lhe daria com prazer… / Mas hoje não tenho nenhuma. Fica para outra hora.
+@BerryBlender_Text_PokeblockCaseIsFull
+Mas o seu Porta-{POKEBLOCK} está cheio. / Use alguns {POKEBLOCK} antes de voltar aqui.
+@BerryBlender_Text_DontHavePokeblockCase
+Mas você não tem um Porta-{POKEBLOCK}. / Arranje um e volte aqui.
+@BerryBlender_Text_LetsGetBlendingAlready
+Vamos bater logo essas frutas!
+@BerryBlender_Text_WhatKindOfPokeblockWillIGet
+Que {POKEBLOCK} será que vai sair? Que emoção!
+@BerryBlender_Text_WantToBlendPokeblocksWithUs
+Oi! Quer fazer {POKEBLOCK} com a gente?
+@BerryBlender_Text_Okay
+Beleza!
+@BerryBlender_Text_ThatsTooBad
+Que pena… / Mas a gente está sempre aqui, quando der vontade!
+@BerryBlender_Text_KnowHowToMakePokeblocks2
+Você sabe fazer {POKEBLOCK}, não sabe?
+@BerryBlender_Text_ExplainBerryBlending2
+Beleza! Eu explico! / Quando a seta do Liquidificador chegar na sua marca, aperte o Botão A. / É só isso. Fácil, não é?
+@BerryBlender_Text_DontHaveAnyBerries2
+Ah, espera aí… Você não tem frutas. / Sem fruta não dá para fazer {POKEBLOCK}… / A gente está sempre aqui. Volte quando tiver.
+@BerryBlender_Text_PokeblockCaseIsFull2
+Ah, espera aí… O seu Porta-{POKEBLOCK} está cheio. / Use alguns {POKEBLOCK} e depois volte.
+@BerryBlender_Text_DontHavePokeblockCase2
+Ah, espera aí… Você não tem um Porta-{POKEBLOCK}. / Arranje um e depois volte.
+@BerryBlender_Text_MakePokeblocksWithOurGroup
+Ah, olá! Quer fazer {POKEBLOCK} com a nossa turminha?
+@BerryBlender_Text_OhDear
+Ai, que bom!
+@BerryBlender_Text_LeftUsInShock
+Ai, meu Deus… / Você nos deixou chocados!
+@BerryBlender_Text_KnowHowToMakePokeblocks3
+Você sabe fazer {POKEBLOCK}, claro, não sabe?
+@BerryBlender_Text_LetsBerryBlender3
+Certo, meu bem! Vamos começar! / Liga o Liquidificador!
+@BerryBlender_Text_ExplainBerryBlending3
+Ah, meu bem! / Então vou explicar direitinho. / Quando a seta do Liquidificador chegar na sua marca, aperte o Botão A. / É só isso. Simples, não é?
+@BerryBlender_Text_DontHaveAnyBerries3
+Você não tem frutas, tem? / Sem fruta não dá para fazer {POKEBLOCK}. / A gente está sempre por aqui. Quando tiver uma frutinha, fazemos juntos.
+@BerryBlender_Text_PokeblockCaseIsFull3
+Parece que o seu Porta-{POKEBLOCK} está cheio. / Use alguns {POKEBLOCK} e depois volte.
+@BerryBlender_Text_DontHavePokeblockCase3
+Parece que você ainda não tem um Porta-{POKEBLOCK}. / Precisa arranjar um antes de voltar.
+@BerryBlender_Text_SetNewBlenderRecord
+Beleza! Hoje eu bato o recorde de velocidade do Liquidificador!
+@BerryBlender_Text_LookGoodAtBlendingJoinUs
+Ah, você tem cara de quem é bom nisso. Quer se juntar a nós?
+@BerryBlender_Text_MakeDeliciousPokeblocks
+Vou fazer {POKEBLOCK} gostosos e deixar o meu Pokémon mais fofo.
+@BerryBlender_Text_SaveGameBeforeBerryBlenderLink
+Você vai fazer {POKEBLOCK} com os amigos no Liquidificador de frutas. / Tudo bem salvar o jogo antes de conectar?
+@BerryBlender_Text_SearchingForFriends
+Procurando os seus amigos… … … Botão B: Cancelar
+@BerryBlender_Text_Player1Arrived
+{STR_VAR_1} chegou.
+@BerryBlender_Text_Player1And2Arrived
+{STR_VAR_1} e {STR_VAR_2} chegaram.
+@BerryBlender_Text_AllPlayersArrived
+{STR_VAR_1}, {STR_VAR_2} e {STR_VAR_3} chegaram.
+@BerryBlender_Text_NoBerriesLink
+Você não tem frutas. Não dá para usar o Liquidificador.
+@BerryBlender_Text_PokeblockCaseIsFullLink
+O Porta-{POKEBLOCK} está cheio. Não dá para usar o Liquidificador.
+@BerryBlender_Text_DontHavePokeblockCaseLink
+Você não tem Porta-{POKEBLOCK}. Não dá para usar o Liquidificador.
+@BerryBlender_Text_LoveMakingPokeblocks
+Adoro fazer {POKEBLOCK}. / Sempre ando com umas frutas.
+@BerryBlender_Text_MakePokeblocksUsingBerryBlender
+Se quiser, a gente faz {POKEBLOCK} junto no Liquidificador.
+@BerryBlender_Text_DontHaveAnyBerriesHaveOne
+Ué? Você não tem frutas? / Ih, assim não dá, não é? / Se não se importa com sobra, fique com uma das minhas.
+@BerryBlender_Text_UseItToMakePokeblocksTogether
+Vamos usar para fazer {POKEBLOCK} juntos no Liquidificador.
+@BerryBlender_Text_DontHaveAnyBerriesNoneToSpare
+Ué? Você não tem frutas? / Se tivesse sobrado, eu lhe daria com prazer… / Mas hoje não tenho nenhuma. Desculpe.
+@LilycoveCity_PokemonCenter_1F_Text_ImTheFavorLady
+Eu sou a Moça dos Favores…
+@LilycoveCity_PokemonCenter_1F_Text_ObsessedWithThing
+Ultimamente ando obcecada por coisas do tipo {STR_VAR_1}…
+@LilycoveCity_PokemonCenter_1F_Text_ThankYouForLastTime
+Ah… Obrigada pela outra vez…
+@LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing
+Da outra vez, acho que foi {STR_VAR_3}… / {STR_VAR_3} me deu {STR_VAR_2}, dizendo que era {STR_VAR_1}. / Mas não era {STR_VAR_1}. Nem um pouquinho.
+@LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeGreatThing
+Da outra vez, {STR_VAR_3} me deu {STR_VAR_2}, bem {STR_VAR_1}. / Guardo com muito carinho.
+@LilycoveCity_PokemonCenter_1F_Text_WillYouShareThing
+Escute, se tiver algo {STR_VAR_1}, divide comigo?
+@LilycoveCity_PokemonCenter_1F_Text_WhatWillYouGiveMe
+…Sério? O que você vai me dar?
+@LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye
+É mesmo? Então, adeus…
+@LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare
+Ah… Não quer dividir?
+@LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt
+Ah? {STR_VAR_2} é {STR_VAR_1}? / …Ah, é mesmo? / Bom, obrigada assim mesmo. Vou tentar guardar com carinho…
+@LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis
+Ah… / {STR_VAR_2}, bem {STR_VAR_1}… / Não é lindo? Parece um sonho… / Obrigada… Vou guardar com carinho…
+@LilycoveCity_PokemonCenter_1F_Text_IWillTreasureThis
+…Ai, ai, ai… / Que incrível! Isto é {STR_VAR_1} de verdade! / Nunca pensei que {STR_VAR_2} pudesse ser tão {STR_VAR_1}! / Obrigada! / Vou guardar para o resto da vida!
+@LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn
+Tome este item maravilhoso em troca do seu presente fabuloso. / Espero que cuide bem dele…
+@LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt
+Ah, sem espaço não dá para levar. / Volte quando arrumar a sua mochila…
+@LilycoveCity_PokemonCenter_1F_Text_ImTheQuizLady
+Eu sou a Moça do Quiz! Adoro um quiz!
+@LilycoveCity_PokemonCenter_1F_Text_WaitingToTakeYourQuiz
+Ah? / Estou esperando alguém responder o quiz que você fez. / A gente conversa outra hora, tá?
+@LilycoveCity_PokemonCenter_1F_Text_WaitingForChallenger
+Estou esperando alguém para o quiz que {STR_VAR_1} inventou!
+@LilycoveCity_PokemonCenter_1F_Text_TakeQuizChallenge
+Se acertar, você ganha prêmios fabulosos! / Quer responder o quiz?
+@LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer
+… … … … … … … … … … … …
+@LilycoveCity_PokemonCenter_1F_Text_HowBoringBye
+Ah, que chato! Tchauzinho!
+@LilycoveCity_PokemonCenter_1F_Text_YoureGoingToQuit
+Aaah! Vai desistir?
+@LilycoveCity_PokemonCenter_1F_Text_TakeTheQuizAnotherTime
+Volte para responder o quiz outra hora!
+@LilycoveCity_PokemonCenter_1F_Text_YouGotItRight
+Que incrível! Acertou! Você é muito esperto!
+@LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize
+Parabéns! Você acertou o quiz! / Ganhou um prêmio oferecido por {STR_VAR_1}!
+@LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY
+{STR_VAR_1} recebeu {STR_VAR_2}!
+@LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp
+Ué? A sua mochila está cheia! Volte quando tiver espaço.
+@LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs
+Hmm… Errou! A resposta certa é “{STR_VAR_3}”!
+@LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize
+Que pena! / Agora o prêmio {STR_VAR_1} fica comigo!
+@LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz
+Escute, escute! Quer fazer o seu próprio quiz?
+@LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime
+Ah, entendi… Bom, quem sabe na próxima!
+@LilycoveCity_PokemonCenter_1F_Text_PickYourPrize
+Certo, primeiro escolha o prêmio para quem acertar o seu quiz. / Mas cuidado: se a pessoa errar, o prêmio fica comigo!
+@LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize
+Sem prêmio não dá para fazer o quiz. / Vai desistir de fazer o quiz?
+@LilycoveCity_PokemonCenter_1F_Text_WriteYourQuiz
+Ah, que legal! É um prêmio maravilhoso! / Agora escreva a pergunta e a resposta.
+@LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion
+Vai desistir de escrever a pergunta?
+@LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer
+Vai desistir de escolher a resposta?
+@LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger
+Obrigada! O seu quiz ficou ótimo. / Vou já procurar alguém para responder.
+@LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady
+Eu sou a Moça dos Concursos! Como eu adoro Concurso!
+@LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock
+Obrigada pelo {POKEBLOCK} da outra vez!
+@LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality
+Este é o meu amigo {STR_VAR_1}! Ele é pura {STR_VAR_2}! / Mas acho que ele pode mostrar ainda mais {STR_VAR_2}!
+@LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase
+Por isso preciso da sua ajuda! / Me dá um {POKEBLOCK}, por favor? Só unzinho! / …Ah, mas… Você não tem um Porta-{POKEBLOCK}? Que pena. Fica para a próxima!
+@LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock
+Por isso preciso da sua ajuda! / Me dá um {POKEBLOCK}, por favor? Só unzinho!
+@LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock
+Aaah! Nem unzinho?!
+@LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate
+Credo! Que pão-duro!
+@LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock
+Eba! Obrigada! / Vou dar o seu {POKEBLOCK} para o meu Pokémon agora mesmo.
+@LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks
+…Parece que não mudou nada… / Hmm… / Ah, tudo bem! Muito obrigada!
+@LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks
+Ah, eba! Ele adorou! / Acho que {STR_VAR_1} ganhou mais {STR_VAR_2} também. / Muito obrigada!
+@LilycoveCity_PokemonCenter_1F_Text_ReadyToEnterContests
+Hmm… / Acho que já dá para entrar em uns Concursos. / Se vir a gente por lá, torça por nós.
+@LilycoveCity_PokemonCenter_1F_Text_Zigzagoon
+{STR_VAR_1}: Guguuu!
+@LilycoveCity_PokemonCenter_1F_Text_Kecleon
+{STR_VAR_1}: Igigigiii!
+@LilycoveCity_PokemonCenter_1F_Text_Poochyena
+{STR_VAR_1}: Baaarun…
+@LilycoveCity_PokemonCenter_1F_Text_Pikachu
+{STR_VAR_1}: Pika!
+@LilycoveCity_PokemonCenter_1F_Text_Skitty
+{STR_VAR_1}: Miaaau!
+@SecretBase_Text_Trainer0Intro
+Você já fez a sua Base Secreta? / Rodei tudo quanto é canto antes de escolher este lugar. / Já que você está aqui, que tal uma luta?
+@SecretBase_Text_Trainer0AcceptBattle
+Beleza! Lá vamos nós!
+@SecretBase_Text_Trainer0DeclineBattle
+Hein? Ah, agora você não pode…
+@SecretBase_Text_Trainer0Defeated
+Aaargh! Você é forte demais! Sobre eu ter perdido… Guarde segredo!
+@SecretBase_Text_Trainer0PostBattle
+O que achou da minha Base Secreta? Venha me visitar amanhã.
+@SecretBase_Text_Trainer0PreChampion
+Você já fez a sua Base Secreta? / Rodei tudo quanto é canto antes de escolher este lugar. / Fique à vontade!
+@SecretBase_Text_Trainer5Intro
+Tem muito lugar para fazer Base Secreta. / Mas este é o meu preferido. Não é bacana? / Ah, quer lutar?
+@SecretBase_Text_Trainer5AcceptBattle
+Certo, lá vai!
+@SecretBase_Text_Trainer5DeclineBattle
+Ah… Agora não dá, tudo bem.
+@SecretBase_Text_Trainer5Defeated
+Hmmm… Perdemos… Mas não conte para ninguém! É segredo de verdade!
+@SecretBase_Text_Trainer5PostBattle
+Se passar por aqui de novo, venha me visitar.
+@SecretBase_Text_Trainer5PreChampion
+Tem muito lugar para fazer Base Secreta. / Mas este é o meu preferido. Não é bacana?
+@SecretBase_Text_Trainer1Intro
+Este lugar é muito disputado. Está sempre ocupado. / Ah! Você também estava de olho nele? / Façamos assim: se me vencer, o lugar é seu.
+@SecretBase_Text_Trainer1AcceptBattle
+Beleza! Vou defender a minha Base Secreta!
+@SecretBase_Text_Trainer1DeclineBattle
+Hein? É mesmo? Não quer este lugar?
+@SecretBase_Text_Trainer1Defeated
+Não aguento mais! Eu me rendo!
+@SecretBase_Text_Trainer1PostBattle
+Certo, quando eu me mudar um dia, este lugar vai ser seu!
+@SecretBase_Text_Trainer1PreChampion
+Este lugar é muito disputado. Está sempre ocupado. / Esperei um tempão até vagar. Enfim consegui!
+@SecretBase_Text_Trainer6Intro
+Bem-vindo ao meu laboratório Pokémon. / Aqui eu pesquiso lutas em segredo. / Quer ver a minha força?
+@SecretBase_Text_Trainer6AcceptBattle
+Vou com tudo!
+@SecretBase_Text_Trainer6DeclineBattle
+Ah. Outra hora, então!
+@SecretBase_Text_Trainer6Defeated
+Hmm… Ainda tenho muito que aprender. Preciso estudar mais.
+@SecretBase_Text_Trainer6PostBattle
+Obrigado pela luta. Volte amanhã.
+@SecretBase_Text_Trainer6PreChampion
+Bem-vindo ao meu laboratório Pokémon. / Aqui eu pesquiso lutas em segredo.
+@SecretBase_Text_Trainer2Intro
+Uma mansão é legal, mas prefiro um lugar assim. / Gosto porque vem visita de todo tipo. / E aí, quer lutar?
+@SecretBase_Text_Trainer2AcceptBattle
+É isso aí!
+@SecretBase_Text_Trainer2DeclineBattle
+Quando quiser, dê um grito!
+@SecretBase_Text_Trainer2Defeated
+Aaah! Acabou comigo! Mas lutar é sempre divertido!
+@SecretBase_Text_Trainer2PostBattle
+Bom, agora vou comprar uns enfeites e uns móveis. / Quero que a minha Base Secreta seja um lugar gostoso para todos.
+@SecretBase_Text_Trainer2PreChampion
+Uma mansão é legal, mas prefiro um lugar assim. / Gosto porque vem visita de todo tipo.
+@SecretBase_Text_Trainer7Intro
+Eu amo comprar enfeites e móveis. / E amo criar Pokémon do mesmo tanto. / Faria a gentileza de lutar com o meu Pokémon?
+@SecretBase_Text_Trainer7AcceptBattle
+Obrigada. Vamos começar?
+@SecretBase_Text_Trainer7DeclineBattle
+Ah. Que decepção…
+@SecretBase_Text_Trainer7Defeated
+Eu me rendo…
+@SecretBase_Text_Trainer7PostBattle
+Foi divertido! Agora vou às compras.
+@SecretBase_Text_Trainer7PreChampion
+Eu amo comprar enfeites e móveis. / E amo criar Pokémon do mesmo tanto.
+@SecretBase_Text_Trainer3Intro
+Tem gente que faz a Base Secreta em lugar difícil de achar. Será que quer se esconder? / Mas já que me achou, que tal uma luta?
+@SecretBase_Text_Trainer3AcceptBattle
+Não vou cair fácil!
+@SecretBase_Text_Trainer3DeclineBattle
+Ah… Cansou de tanto procurar este lugar?
+@SecretBase_Text_Trainer3Defeated
+Caí…
+@SecretBase_Text_Trainer3PostBattle
+Onde fica a sua Base Secreta? Preciso visitar você.
+@SecretBase_Text_Trainer3PreChampion
+Tem gente que faz a Base Secreta em lugar difícil de achar. Será que quer se esconder?
+@SecretBase_Text_Trainer8Intro
+Me disseram que dá para conseguir enfeites de vários jeitos. / Vamos ver quem arranja os enfeites e móveis mais bonitos! / Enquanto isso, quer lutar?
+@SecretBase_Text_Trainer8AcceptBattle
+Esta é a minha Base Secreta. Não posso perder!
+@SecretBase_Text_Trainer8DeclineBattle
+Luto com você quando quiser.
+@SecretBase_Text_Trainer8Defeated
+Hein? Eu perdi?
+@SecretBase_Text_Trainer8PostBattle
+Mas nos enfeites eu não perco! Volte sempre!
+@SecretBase_Text_Trainer8PreChampion
+Me disseram que dá para conseguir enfeites de vários jeitos. / Vamos ver quem arranja os enfeites e móveis mais bonitos!
+@SecretBase_Text_Trainer4Intro
+Achei um lugar bom e enchi dos meus enfeites favoritos. / Crio o meu Pokémon favorito e fico mais forte com ele. / Essa é a minha vida. Quer lutar comigo?
+@SecretBase_Text_Trainer4AcceptBattle
+Mostre do que você é feito!
+@SecretBase_Text_Trainer4DeclineBattle
+Tem hora que a gente não está com vontade mesmo.
+@SecretBase_Text_Trainer4Defeated
+Agora eu sei direitinho do que você é feito.
+@SecretBase_Text_Trainer4PostBattle
+Nós dois podemos ficar mais fortes. Vamos em frente!
+@SecretBase_Text_Trainer4PreChampion
+Achei um lugar bom e enchi dos meus enfeites favoritos. / Crio o meu Pokémon favorito e fico mais forte com ele. / Todo dia é um dia ótimo.
+@SecretBase_Text_Trainer9Intro
+Dá para saber muito do gosto de alguém pelos enfeites e pelo jeito de arrumar. / O que achou do meu gosto? Ficou sem palavras? / Quer ver o meu gosto na luta?
+@SecretBase_Text_Trainer9AcceptBattle
+Não vou me segurar!
+@SecretBase_Text_Trainer9DeclineBattle
+Mostro o meu estilo quando você quiser.
+@SecretBase_Text_Trainer9Defeated
+Que talento supremo! A sua força parece não ter limite…
+@SecretBase_Text_Trainer9PostBattle
+O que achou do meu estilo? Vou continuar aprimorando!
+@SecretBase_Text_Trainer9PreChampion
+Dá para saber muito do gosto de alguém pelos enfeites e pelo jeito de arrumar. / O que achou do meu gosto? Ficou sem palavras?
+@BerryBlender_Text_BlendWithTheBlendMaster
+Mestre do Liquidificador: Sou eu mesmo! O Mestre do Liquidificador! / Venha bater frutas comigo e veja o que é maestria!
+@BerryBlender_Text_SeeMyMasteryInAction
+Mestre do Liquidificador: Hmmm! Quer ver a minha maestria em ação?
+@BerryBlender_Text_TooBusyNowIsee
+Hmmm! / Está sem tempo agora, entendi! / Não tema! Fico aqui o dia inteiro! Resolva a sua vida e volte logo!
+@BerryBlender_Text_BlendMasterNoBerries
+Hmmm! / Você não tem nem uma fruta! / Fico aqui o dia inteiro! Traga frutas e volte logo!
+@BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks
+Claro! Claro! / Aliás… Você sabe fazer {POKEBLOCK} com frutas?
+@BerryBlender_Text_BlendMasterExplainBerryBlending
+Hmmm! / Ah, mas é simples! / Quando a seta do Liquidificador chegar na sua marca, aperte o Botão A. / É só isso. / Quando vir a minha precisão no Botão A, você vai entender.
+@BerryBlender_Text_BlendMasterLetsBerryBlender
+Ótimo! / Então vamos começar! / Todos juntos com o Mestre: liga o Liquidificador!
+@BerryBlender_Text_BlendMasterNoPokeblockCase
+Hmmm! / Parece que você não tem o Porta-{POKEBLOCK}! / Fico aqui o dia inteiro! Arranje um e volte logo!
+@BerryBlender_Text_BlendMasterPokeblockCaseFull
+Hmmm! / Parece que o seu Porta-{POKEBLOCK} está cheio! / Fico aqui o dia inteiro! Use alguns {POKEBLOCK} e volte logo!
+@BerryBlender_Text_WhoaAwesome
+Uau! Que máximo!
+@BerryBlender_Text_WickedlyFast
+Rápido demais!
+@BerryBlender_Text_WhatAnExpert
+Que craque!
+@BerryBlender_Text_MadeAmazingPokeblocksWithMaster
+Bati frutas com o Mestre e saíram {POKEBLOCK} incríveis!
+@BerryBlender_Text_QualitiesOfBlendMaster
+Olhos que seguem a seta feito máquina… / Mão que aperta o Botão A com precisão de relógio… / É isso que faz do Mestre do Liquidificador alguém tão grande.
+@BerryBlender_Text_MasterWorksOnSkillsInMountains
+Dizem que o Mestre do Liquidificador treina no fundo das montanhas. / Às vezes ele vem a Baía Bela e passa o dia batendo frutas.
+@gPokeNewsTextSlateport_Upcoming
+Saudações! Está no ar o Jornal Pokémon. / O Guru da Energia, o queridinho de Porto Maré, é notícia de novo! / Ele promete: “Vou fazer algo estupendo daqui a {STR_VAR_1} dia(s)!” / Ele não quis dizer o que vai ser, mas aconselhou: “Economizem dinheiro. É bom…” / Parece que vale a pena passar em Porto Maré nesse dia. / Este foi o Jornal Pokémon.
+@gPokeNewsTextSlateport_Ongoing
+Saudações! Está no ar o Jornal Pokémon. / É a notícia que todos esperavam! / O Guru da Energia de Porto Maré está com tudo na feira! / Ele promete preços imbatíveis em Cálcio e Proteína! / Uma visita a Porto Maré vale a pena. Que tal comprar até não querer mais? / Este foi o Jornal Pokémon.
+@gPokeNewsTextSlateport_Ending
+Saudações! Está no ar o Jornal Pokémon. / É a notícia que todos esperavam! / O Guru da Energia de Porto Maré está com tudo na feira! / Ele promete preços imbatíveis em Cálcio e Proteína! / Segundo o Guru, ainda tem muita mercadoria. / Que tal um passeio de compras em Porto Maré? / Este foi o Jornal Pokémon.
+@gPokeNewsTextGameCorner_Upcoming
+Saudações! Está no ar o Jornal Pokémon. / Está chegando! Está quase aí! / O dia especial do Salão de Jogos é daqui a {STR_VAR_1} dia(s)! / Até quem é azarado pode ter sorte nesse dia! / Este foi o Jornal Pokémon.
+@gPokeNewsTextGameCorner_Ongoing
+Saudações! Está no ar o Jornal Pokémon. / Chegou! Finalmente chegou! / É o dia especial do Salão de Jogos! / Será que você tem sorte no caça-níquel e na roleta? / O lugar é Nova Faísca. É lá mesmo! / Este foi o Jornal Pokémon.
+@gPokeNewsTextGameCorner_Ending
+Saudações! Está no ar o Jornal Pokémon. / Chegou! Finalmente chegou! / É o dia especial do Salão de Jogos! / Será que você tem sorte no caça-níquel e na roleta? / O tempo está quase acabando. O lugar é Nova Faísca. / Este foi o Jornal Pokémon.
+@gPokeNewsTextLilycove_Upcoming
+Saudações! Está no ar o Jornal Pokémon. / Recebemos uma ótima notícia do Shopping Baía Bela. / A liquidação do Shopping é daqui a {STR_VAR_1} dia(s)! / Aquele troço ou aquela coisinha que você sempre quis pode ser sua! / Este foi o Jornal Pokémon.
+@gPokeNewsTextLilycove_Ongoing
+Saudações! Está no ar o Jornal Pokémon. / É a notícia que todos esperavam! / Chegou a liquidação do Shopping Baía Bela! / Todos os troços e coisinhas com que você sempre sonhou… / Pode ser o encontro da sua vida! / Este foi o Jornal Pokémon.
+@gPokeNewsTextLilycove_Ending
+Saudações! Está no ar o Jornal Pokémon. / É a notícia que todos esperavam! / Chegou a liquidação do Shopping Baía Bela! / Todos os troços e coisinhas com que você sempre sonhou… / Pode ser o encontro da sua vida! / Este foi o Jornal Pokémon.
+@gPokeNewsTextBlendMaster_Upcoming
+Saudações! Está no ar o Jornal Pokémon. / Temos uma grande notícia para quem faz {POKEBLOCK}. / O lendário Mestre do Liquidificador chega a Baía Bela daqui a apenas {STR_VAR_1} dia(s)! / Dizem que ele é o melhor de toda Pindorama no Liquidificador de frutas. / Quem quer fazer ótimos {POKEBLOCK} ou ver o Mestre em ação deve guardar as frutas. / Este foi o Jornal Pokémon.
+@gPokeNewsTextBlendMaster_Ongoing
+Saudações! Está no ar o Jornal Pokémon. / Temos uma grande notícia para quem faz {POKEBLOCK}. / O lendário Mestre do Liquidificador apareceu! / Ele está no Teatro de Concursos de Baía Bela. / Quem quer fazer ótimos {POKEBLOCK} ou ver o Mestre em ação deve correr para lá. / Este foi o Jornal Pokémon.
+@gPokeNewsTextBlendMaster_Ending
+Saudações! Está no ar o Jornal Pokémon. / Incrível! Incrível demais! / O Liquidificador está girando de dar tontura! / O Mestre fez jus à fama! / Logo ele vai embora de Baía Bela. / Se ainda não viu o Mestre em ação, não perca a chance! Corra para Baía Bela! / Este foi o Jornal Pokémon.
+@EventTicket_Text_ShowOldSeaMap
+O navio para Porto Maré é… / Como? Se dá para navegar até este lugar do mapa? / Conheço alguém que pode ajudar melhor. Aguarde.
+@EventTicket_Text_ThatPass
+O navio para Porto Maré é… / Ué? Esse passe…
+@EventTicket_Text_ShowEonTicket
+Opa, foi você que trouxe esse passe esquisito? / Olha, você quer ir a uma ilhota perdida lá no sul. / Não dá para saber o que tem por lá. Chego a tremer! / Todos a bordo!
+@EventTicket_Text_SouthernIslandSailBack
+Opa, não tem nada para ver nem fazer nesta ilha esquecida. / Que tal voltar para Baía Bela?
+@EventTicket_Text_SailHome
+Certo, então! De volta para casa!
+@EventTicket_Text_AsYouLike
+Certo, como quiser.
+@SouthernIsland_Interior_Text_Sign
+“Todo sonho é só outra realidade. Nunca se esqueça…”
+@SouthernIsland_Exterior_Text_Sign
+“Quem perde as lembranças tenta gravar tudo no coração…”
+@EventTicket_Text_OldSeaMapTooFar
+E aí, meu jovem? / O quê, é você que tem um mapa velho e rasgado? / Deixe eu ver. … … … … … … / Rapaz, isso fica longe demais. Acho que não posso ajudar…
+@EventTicket_Text_BrineyHoldOnASecond
+Dorival: Espera aí! / Que história é essa de recusar alguém a quem eu devo tanto?
+@EventTicket_Text_BrineyLetsSail
+{PLAYER}, me desculpe. / Você veio pedir a minha ajuda e quase mandamos você embora. / Deixe eu consertar isso. / Vamos zarpar agora mesmo, claro! / Vamos achar a ilha deste Mapa Marítimo Antigo!
+@EventTicket_Text_OddTicketGetOnBoard
+Foi você que trouxe esse bilhete esquisito? / O lugar aonde você quer ir é uma ilha muito, muito longe. / Ninguém sabe o que tem por lá… / Só de pensar, ferve o meu sangue de marinheiro! / Suba a bordo, meu jovem!
+@FarawayIsland_Entrance_Text_SailorReturn
+O Capitão Dorival muda de ideia toda hora… / Quer voltar para Baía Bela?
+@BirthIsland_Harbor_Text_SailorReturn
+Que ilha de formato esquisito, hein? Quer voltar para Baía Bela?
+@EventTicket_Text_OddTicketsWhereTo
+Foi você que trouxe esses bilhetes esquisitos? / … … …Hum. / Estes bilhetes levam a ilhas muito, muito longe. / Ninguém sabe o que tem por lá nem o que pode acontecer. / Só de pensar, ferve o meu sangue de marinheiro! / Suba a bordo, meu jovem! Para onde vamos primeiro?
+@NavelRock_Harbor_Text_SailorReturn
+V-você ouviu? Um rosnado baixo lá do fundo. / Tem certeza de que é seguro? Não é melhor ir embora?
+@FarawayIsland_Entrance_Text_Sign
+A escrita está se apagando, como se fosse muito antiga… / “…bro, dia 6 Se algum humano… pisar aqui… de novo… que seja uma pessoa de bom cora… Com essa esperança, eu par…”
+@FarawayIsland_Interior_Text_Mew
+Miuu…
+@FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent
+Bem-vindo à Tenda de Batalha de Cinzal! / Sou o guia do Torneio de Três Turnos!
+@FallarborTown_BattleTentLobby_Text_TakeChallenge
+Então, quer enfrentar o Torneio de Três Turnos?
+@FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge
+Aguardamos o seu desafio em outra ocasião!
+@FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2
+Aguardamos o seu desafio em outra ocasião!
+@FallarborTown_BattleTentLobby_Text_ExplainFallarborTent
+Na Tenda de Batalha de Cinzal, disputamos o Torneio de Três Turnos. / Cada participante entra com três Pokémon. / Eles devem estar na ordem em que vão lutar. / Na luta, aparecem um por vez, nessa ordem. / Depois que entra, o Pokémon fica até a decisão. / Se em três turnos ninguém cair, o juiz decide. / Se quiser interromper o desafio, salve o jogo. / Se não salvar, não poderá continuar. / Se vencer três Treinadores seguidos, você ganha um belo prêmio.
+@FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge
+Antes de levar você à Tenda, preciso salvar. Tudo bem?
+@FallarborTown_BattleTentLobby_Text_WhichLevelMode
+Temos dois tipos de desafio: Nível 50 e Nível Livre. Qual prefere?
+@FallarborTown_BattleTentLobby_Text_SelectThreeMons
+Muito bem, agora escolha os seus três Pokémon.
+@FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50
+Caro desafiante! / Você não tem os três Pokémon necessários. / Eles também não podem segurar itens iguais. / Ovos{STR_VAR_1} não valem. / Quando estiver tudo pronto, volte aqui.
+@FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen
+Caro desafiante! / Você não tem os três Pokémon necessários. / Traga três Pokémon de espécies diferentes. / Eles também não podem segurar itens iguais. / Ovos{STR_VAR_1} não valem. / Quando estiver tudo pronto, volte aqui.
+@FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent
+Vou levar você à Tenda de Batalha.
+@FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting
+Caro desafiante! / Você desligou sem salvar o jogo, não foi? / Infelizmente, por isso foi desclassificado. / Mas pode começar um desafio novo, claro.
+@FallarborTown_BattleTentLobby_Text_BeatThreeTrainers
+Que esplêndido! Venceu três Treinadores seguidos!
+@FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame
+Aguarde enquanto salvo o jogo.
+@FallarborTown_BattleTentLobby_Text_PresentYouWithPrize
+Pelas suas 3 vitórias seguidas, receba este prêmio.
+@FallarborTown_BattleTentLobby_Text_ReceivedPrize
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@SlateportCity_BattleTentLobby_Text_ReceivedPrize
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize
+Ué? A sua mochila parece cheia. / Abra espaço e volte para buscar o prêmio.
+@FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving
+Muito obrigado por participar! / Aguarde enquanto salvo o jogo.
+@FallarborTown_BattleTentLobby_Text_LookingForwardToArrival
+Estávamos esperando você. / Antes de ir à Tenda, preciso salvar o jogo. Aguarde.
+@VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent
+Bem-vindo à Tenda de Batalha de Brejo Verde! / Aqui se testa a confiança do Treinador no Pokémon.
+@VerdanturfTown_BattleTentLobby_Text_TakeChallenge
+Quer enfrentar o desafio da Tenda de Brejo Verde?
+@VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent
+Na Tenda de Brejo Verde, existe uma regra que todos têm que seguir. / O Treinador só pode trocar de Pokémon. / Fora isso, não pode dar nenhuma ordem. / Os Pokémon agem segundo a natureza deles e lutam sozinhos. / Confie nos seus Pokémon e cuide deles com o olhar. / Se vencer três Treinadores seguidos, você ganha um prêmio. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes, será desclassificado.
+@VerdanturfTown_BattleTentLobby_Text_ReturnFortified
+Quando você e os seus Pokémon estiverem preparados, volte.
+@VerdanturfTown_BattleTentLobby_Text_WhichLevelMode
+São dois níveis de dificuldade: Nível 50 e Nível Livre. Qual prefere?
+@VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50
+Ai, ai… / Você não tem os três Pokémon necessários. / Traga três Pokémon de espécies diferentes. / Eles também não podem segurar itens iguais. / Ovos{STR_VAR_1} não valem. / Volte quando estiver tudo pronto.
+@VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen
+Ai, ai… / Você não tem os três Pokémon necessários. / Traga três Pokémon de espécies diferentes. / Eles também não podem segurar itens iguais. / Ovos{STR_VAR_1} não valem. / Volte quando estiver tudo pronto.
+@VerdanturfTown_BattleTentLobby_Text_SelectThreeMons
+Ótimo. Agora escolha os seus três Pokémon.
+@VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge
+Preciso salvar antes de levar você à Tenda. Tudo bem?
+@VerdanturfTown_BattleTentLobby_Text_NowFollowMe
+Ótimo. Agora me siga.
+@VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded
+Foi uma honra ver os feitos dos seus Pokémon. / Vou registrar o resultado. Aguarde um momento.
+@VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak
+Três vitórias seguidas… / O laço entre você e os seus Pokémon parece firme e verdadeiro.
+@VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded
+O seu feito será registrado. Aguarde um momento.
+@VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize
+Pelas suas 3 vitórias seguidas, receba este prêmio.
+@SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent
+Bem-vindo à Tenda de Batalha de Porto Maré! / Sou o guia do Torneio de Trocas.
+@SlateportCity_BattleTentLobby_Text_TakeChallenge
+Quer enfrentar o Torneio de Trocas?
+@SlateportCity_BattleTentLobby_Text_ExplainSlateportTent
+Na Tenda de Porto Maré, fazemos o Torneio de Trocas com Pokémon alugados. / Primeiro, você recebe três Pokémon emprestados. / Com eles, disputa uma luta simples. / Se vencer, pode trocar um dos alugados. / Repita lutas e trocas. Se vencer três vezes seguidas, ganha um belo prêmio. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes, será desclassificado.
+@SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit
+Esperamos a sua próxima visita.
+@SlateportCity_BattleTentLobby_Text_WhichLevelMode
+Qual nível quer enfrentar? Nível 50 ou Nível 100?
+@SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge
+Antes de começar, preciso salvar os dados. Tudo bem?
+@SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping
+Certo, guardo os seus Pokémon enquanto você compete.
+@SlateportCity_BattleTentLobby_Text_StepThisWay
+Por aqui, por favor.
+@SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults
+Obrigado por participar! / Vou devolver os seus Pokémon e recolher os alugados. / Também preciso salvar o resultado. Aguarde.
+@SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals
+Vou devolver os seus Pokémon e recolher os alugados.
+@SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons
+Parabéns! Você venceu três vezes seguidas! / Vou devolver os seus Pokémon e recolher os alugados. / Também preciso salvar o resultado. Aguarde.
+@SlateportCity_BattleTentLobby_Text_AwardYouThisPrize
+Pelas suas 3 vitórias seguidas, receba este prêmio.
+@SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom
+Ué? Parece que você não tem espaço. / Abra espaço na mochila e me avise.
+@SlateportCity_BattleTentLobby_Text_BeenWaitingForYou
+Estávamos esperando você! / Antes de continuar o desafio, preciso salvar o jogo.
+@SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting
+Sinto dizer, mas da última vez você parou sem salvar. / Por isso foi desclassificado do desafio.
+@SlateportCity_BattleTentLobby_Text_ReturnPersonalMons
+Vamos devolver os seus Pokémon.
+@SlateportCity_BattleTentLobby_Text_RulesAreListed
+Aqui estão as regras do Torneio de Trocas.
+@SlateportCity_BattleTentLobby_Text_ReadWhichHeading
+Qual item quer ler?
+@VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading
+Qual item quer ler?
+@SlateportCity_BattleTentLobby_Text_ExplainBasicRules
+No Torneio de Trocas, você só usa três Pokémon. / Alugando ou trocando, a equipe não pode ter dois Pokémon iguais.
+@SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules
+Você só pode trocar com o Treinador que acabou de vencer. / E só pelos Pokémon que ele usou.
+@SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules
+Depois de cada vitória, você pode trocar por um Pokémon do rival vencido. / Com o terceiro Treinador não dá mais para trocar.
+@SlateportCity_BattleTentLobby_Text_ExplainSwapNotes
+Há dois pontos importantes nas trocas. / Primeiro: não dá para ver os atributos do Pokémon que você vai receber. / Segundo: os Pokémon ficam na ordem em que você alugou. / Essa ordem não muda, nem com as trocas.
+@SlateportCity_BattleTentLobby_Text_ExplainMonRules
+Os Pokémon da Tenda de Porto Maré são todos alugados. / Todos ficam no Nível 30.
+@VerdanturfTown_BattleTentLobby_Text_RulesAreListed2
+Aqui estão as regras da Tenda de Brejo Verde.
+@VerdanturfTown_BattleTentLobby_Text_RulesAreListed
+Aqui estão as regras da Tenda de Brejo Verde.
+@VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules
+Na Tenda de Brejo Verde, os Pokémon pensam e lutam sozinhos. / Quem vive com gente age de um jeito diferente, conforme a natureza.
+@VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules
+Conforme a natureza, um Pokémon pode preferir atacar sempre. / Outro pode preferir se proteger. / E outro pode gostar de irritar ou confundir o rival. / Cada natureza tem os golpes preferidos, que usa bem. / E também os golpes de que não gosta e que usa mal.
+@VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules
+Há golpes de ataque, que causam dano direto. / Há golpes de defesa, que preparam para o ataque do rival ou curam PS. / E há golpes diferentes, que atrapalham o rival com veneno, paralisia e coisas assim. / Os Pokémon escolhem entre essas três categorias.
+@VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules
+Sem ordem do Treinador, o Pokémon pode não usar bem certos golpes. / Ele não é bom nos golpes de que não gosta. / Se só souber golpes que não combinam com a natureza dele, não vai render tudo o que pode.
+@VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules
+Conforme a natureza, o Pokémon em apuros pode usar golpes que não combinam com ele. / Se ele agir de forma estranha na hora do aperto, observe com atenção.
+@BattleTentLobby_Text_ExplainLevelRules
+Nesta Tenda, o nível dos rivais se ajusta ao dos seus Pokémon. / Mas nenhum rival terá Pokémon abaixo do Nível 30.
+@CableClub_Text_WelcomeWhichCableClubService
+Bem-vindo ao Clube do Cabo Pokémon. / Qual serviço deseja usar?
+@CableClub_Text_WhichService
+Qual serviço deseja usar?
+@CableClub_Text_TradeUsingLinkCable
+Troque Pokémon com outro jogador usando o cabo Game Link.
+@CableClub_Text_BattleUsingLinkCable
+Lute com outro Treinador usando o cabo Game Link.
+@CableClub_Text_RecordCornerUsingLinkCable
+Use o Canto dos Registros com outros pelo cabo Game Link.
+@CableClub_Text_CloseThisMenu
+Fechar este menu.
+@CableClub_Text_NeedTwoMonsForDoubleBattle
+Para a Luta em Dupla, você precisa de pelo menos dois Pokémon.
+@CableClub_Text_NeedTwoMonsToTrade
+Para trocar, você precisa ter pelo menos dois Pokémon.
+@CableClub_Text_CantTradeEnigmaBerry
+Um Pokémon segurando {STR_VAR_1} não pode ser trocado.
+@gText_ConfirmLinkWhenPlayersReady
+Quando todos estiverem prontos… Botão A: Confirmar Botão B: Cancelar
+@gText_ConfirmStartLinkWithXPlayers
+Conectar com {STR_VAR_1} jogadores. Botão A: Confirmar Botão B: Cancelar
+@gText_AwaitingLinkup
+Aguardando conexão… … … Botão B: Cancelar
+@CableClub_Text_OkayToSaveProgress
+É preciso salvar antes de conectar. Tudo bem salvar?
+@CableClub_Text_PleaseEnter
+Pode entrar.
+@CableClub_Text_DirectYouToYourRoom
+Vou levar você até a sala.
+@Text_SomeoneIsNotReadyToLink
+Alguém não está pronto. / Volte quando todos estiverem preparados.
+@Text_LinkErrorPleaseReset
+Desculpe, houve um erro de conexão… Reinicie e tente de novo.
+@Text_PlayersMadeDifferentSelections
+Parece que vocês fizeram escolhas diferentes.
+@CableClub_Text_PleaseVisitAgain
+Volte sempre.
+@CableClub_Text_IncorrectNumberOfParticipants
+O número de participantes está errado.
+@CableClub_Text_CantSingleBattleWithXPlayers
+A Luta Simples não aceita {STR_VAR_1} jogadores.
+@CableClub_Text_CantDoubleBattleWithXPlayers
+A Luta em Dupla não aceita {STR_VAR_1} jogadores.
+@CableClub_Text_NeedFourPlayers
+Este modo de luta precisa de quatro jogadores.
+@CableClub_Text_PleaseConfirmNumberAndRestart
+Confira o número de jogadores e comece de novo.
+@Text_TerminateLinkConfirmation
+A conexão termina se você sair da sala. Tudo bem?
+@Text_TerminateLinkPleaseWait
+Encerrando a conexão… Você será levado para fora. Aguarde.
+@CableClub_Text_TooBusyToNotice
+Este Treinador está ocupado demais para notar…
+@CableClub_Text_GotToLookAtTrainerCard
+Oba! Deu para ver o Cartão de Treinador de {STR_VAR_1}!
+@CableClub_Text_GotToLookAtColoredTrainerCard
+Oba! Deu para ver o Cartão de Treinador de {STR_VAR_1}! / É um cartão {STR_VAR_2}!
+@BattleColosseum_2P_Text_TakePlaceStartBattle
+Tome o seu lugar e comece a luta.
+@TradeCenter_Text_TakeSeatStartTrade
+Sente-se e comece a troca.
+@RecordCorner_Text_ThanksForComing
+Obrigado por vir.
+@CableClub_Text_TrainerCardDataOverwritten
+Os dados do Cartão de Treinador serão substituídos.
+@CableClub_Text_HopeToSeeYouAgain
+Espero ver você de novo!
+@CableClub_Text_NotSetUpForFarAwayRegion
+Sinto muito. / Ainda não podemos fazer trocas com Treinadores de regiões distantes…
+@CableClub_Text_OtherTrainerNotReady
+O outro Treinador não está pronto.
+@CableClub_Text_YouHaveAMonThatCantBeTaken
+Você tem pelo menos um Pokémon que não pode ir.
+@RecordCorner_Text_TakeSeatAndWait
+Sente-se e aguarde.
+@RecordCorner_Text_PlayerSentOverOneX
+{STR_VAR_1} enviou {STR_VAR_2}.
+@CableClub_Text_CantMixWithJapaneseGame
+Desculpe, houve um erro de transmissão. / Não dá para misturar registros com jogos Rubi ou Safira do Japão. / Também não dá para misturar Esmeralda do Japão com jogos de outros países ao mesmo tempo.
+@CableClub_Text_AdapterNotConnected
+O Adaptador sem Fio não está bem conectado.
+@CableClub_Text_ParticipantsStepUpToCounter
+Participantes, venham até a recepção.
+@CableClub_Text_Hello
+Olá!
+@CableClub_Text_PleaseWait
+Aguarde, por favor.
+@CableClub_Text_YouMayTradeHere
+Aqui você troca Pokémon com outro Treinador.
+@CableClub_Text_YouMayBattleHere
+Aqui você luta com os seus amigos.
+@CableClub_Text_CanMakeBerryPowder
+De dois a cinco Treinadores podem fazer pó de fruta juntos.
+@CableClub_Text_CanMixRecords
+Dois a quatro jogadores podem misturar os registros.
+@CableClub_Text_GuideToVariousServices
+Um guia dos serviços do Clube sem Fio.
+@CableClub_Text_CancelSelectedItem
+Cancela o item escolhido no menu.
+@CableClub_Text_WhichBattleMode
+Qual modo de luta você quer?
+@CableClub_Text_ReturnsToPreviousStep
+Volta ao passo anterior.
+@CableClub_Text_NeedBerryForBerryCrush
+Para usar o Amassa-Frutas, você precisa de pelo menos uma fruta.
+@CableClub_Text_NeedTwoMonsForUnionRoom
+Para entrar na Sala União, você precisa de pelo menos dois Pokémon.
+@CableClub_Text_NoEnigmaBerryInUnionRoom
+Nenhum Pokémon segurando {STR_VAR_1} pode entrar na Sala União.
+@CableClub_Text_UnionRoomAdapterNotConnected
+Esta é a Sala União do Clube sem Fio Pokémon. / Infelizmente, o seu Adaptador sem Fio não está bem conectado. / Volte outra hora.
+@CableClub_Text_OhExcuseMe
+Ah… Com licença!
+@CableClub_Text_PlayerIsWaiting
+Parece que {STR_VAR_1} está jogando agora. Vá lá!
+@MossdeepCity_GameCorner_1F_Text_DescribeWhichGame
+Se quiser, explico as regras dos jogos. / Qual jogo devo explicar?
+@MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo
+“Pula-Pokémon” / Faça o Pokémon pular a corda de cipó com o Botão A. / Só entram Pokémon de até uns 70 centímetros. / Quem só nada, cava ou voa não pula bem. / Por isso, esses Pokémon não podem participar. / Coisas boas acontecem se todos pularem no ritmo.
+@MossdeepCity_GameCorner_1F_Text_DodrioBerryPickingInfo
+“Colheita do Dodrio” / Comande as três cabeças do Dodrio para pegar as frutas que caem. / Aperte direita, cima ou esquerda no Controle {PLUS} para mover as cabeças. / Para jogar, você precisa de um Dodrio.
+@MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay
+Se quiser jogar, fale com o velhinho ao meu lado.
+@MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait
+Oi, bem-vindo! Veio jogar com a Comunicação sem Fio? / Pode esperar um pouquinho?
+@MossdeepCity_GameCorner_1F_Text_ComeAgain
+Tudo bem, volte sempre!
+@MossdeepCity_GameCorner_1F_Text_AdapterNotConnected
+O Adaptador sem Fio não está conectado. Volte quando estiver!
+@MossdeepCity_GameCorner_1F_Text_PlayWhichGame
+Certo, qual jogo você quer jogar?
+@MossdeepCity_GameCorner_1F_Text_AllGoodToGo
+Beleza, tudo pronto. Não perca para os outros!
+@MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain
+Já vai embora? Volte sempre!
+@MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon
+Parece que você não tem nenhum Pokémon que possa entrar… / Quer que eu explique quais podem?
+@MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed
+O “Pula-Pokémon” aceita Pokémon de até uns 70 centímetros. / Não pode entrar quem não consegue pular. / Sabe, os que só nadam, cavam ou voam. / É só isso que você precisa saber.
+@MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed
+Na Colheita do Dodrio só entra Dodrio.
+@MossdeepCity_GameCorner_1F_Text_RetryPlease
+Pode tentar de novo desde o começo, por favor?
+@CableClub_Text_WelcomeWhichDirectCornerRoom
+Bem-vindo ao Canto Direto do Clube sem Fio Pokémon. / Aqui você joga direto com os amigos. / Em qual sala quer entrar?
+@CableClub_Text_TradePokemon
+Quer trocar Pokémon?
+@CableClub_Text_PlayWhichBattleMode
+Qual modo de luta você quer jogar?
+@CableClub_Text_AccessRecordCorner
+Quer usar o Canto dos Registros?
+@CableClub_Text_UseBerryCrush
+Quer usar o Amassa-Frutas?
+@CableClub_Text_ExplainBattleModes
+São três modos de luta. / A Luta Simples é para dois Treinadores com um ou mais Pokémon cada. / Cada um usa um Pokémon por vez. / A Luta em Dupla é para dois Treinadores com dois ou mais Pokémon cada. / Cada um usa dois Pokémon por vez. / A Luta Múltipla é para quatro Treinadores com um ou mais Pokémon cada. / Cada um usa um Pokémon por vez.
+@CableClub_Text_ChooseGroupLeaderOfTwo
+Decidam qual dos dois vai ser o Líder. / O outro deve escolher “Entrar no grupo”.
+@CableClub_Text_ChooseGroupLeaderOfFour
+Decidam qual dos quatro vai ser o Líder do Grupo. / Os outros devem escolher “Entrar no grupo”.
+@CableClub_Text_WelcomeUnionRoomEnter
+Bem-vindo à Sala União do Clube sem Fio Pokémon. / Aqui você encontra outros Treinadores, até quem você não conhece. / Quer entrar na sala?
+@CableClub_Text_UnionRoomInfo
+Na Sala União ficam os jogadores por perto que também entraram nela. / Dá para fazer muita coisa, como trocar cumprimentos. / Você pode usar dois Pokémon de até Nível 30 numa luta. / Pode bater papo em grupos de dois a cinco. / Ou pode registrar um Pokémon para troca. / Quer entrar na sala?
+@CableClub_Text_EnjoyUnionRoom
+Aproveite a Sala União.
+@CableClub_Text_FirstTimeRightThisWay
+Olá! Eu me chamo Teca. / Deve ser a sua primeira vez aqui em cima. / Vou mostrar como funciona a Comunicação sem Fio. / Primeiro, vou apresentar este andar do Centro Pokémon. / Por aqui, por favor.
+@CableClub_Text_ExplainWirelessClubFirstTime
+No andar de cima há duas salas. / A da esquerda é a Sala União. / Lá você encontra os Treinadores por perto que também entraram. / Com eles dá para conversar, lutar e trocar. / A da direita é o Canto Direto. / Nela você troca ou luta com os seus amigos. / Sem o Adaptador sem Fio, ainda dá para usar o cabo Game Link. / Nesse caso, vá ao Canto Direto. / Aproveite a Comunicação sem Fio.
+@CableClub_Text_AskAboutLinking
+Olá, {PLAYER}! / Sou eu, a Teca, do segundo andar do Centro Pokémon. / Quer perguntar algo sobre conexão?
+@CableClub_Text_ExplainWirelessClub
+Vou explicar o Clube sem Fio Pokémon. / Neste andar há duas salas. / A da esquerda é a Sala União. / Lá você encontra os Treinadores por perto que também entraram. / Com eles dá para conversar, lutar e trocar. / A da direita é o Canto Direto. / Nela você troca ou luta com os seus amigos. / Às vezes você pode não achar os seus amigos nas salas. / Nesse caso, chegue mais perto deles. / Sem o Adaptador sem Fio, ainda dá para usar o cabo Game Link. / Nesse caso, vá ao Canto Direto. / Aproveite a Comunicação sem Fio.
+@CableClub_Text_HopeYouEnjoyWirelessSystem
+Aproveite a Comunicação sem Fio.
+@Text_IdLoveToHearYourProfile
+Oi, prazer! / …Que antipatia. Que tal dizer oi também? / Vamos, me conte de você. / Eu ia adorar ouvir o seu perfil!
+@Text_TellMeWhatsYourProfile
+Me conte algo de bom sobre você. Qual é o seu perfil?
+@Text_ExplainProfile
+O perfil usa quatro palavras ou frases. / Tem muita palavra para escolher. / Elas ficam em vários grupos. / Primeiro escolha um grupo, depois uma palavra ou frase. / …É mais fácil do que parece. Que tal tentar?
+@Text_WhatsYourProfile
+Qual é o seu perfil?
+@Text_DontBeLikeThat
+Aaah… Não seja assim. Pode me contar o seu perfil.
+@Text_DecidedNotTo
+Ah, desistiu? Você muda de ideia fácil, hein?
+@Text_HiWeMeetAgain
+Oi! A gente se encontrou de novo!
+@Text_ChangeYourProfile
+Quer mudar o seu perfil?
+@Text_WhatAreYouLikeNow
+Como você está agora? Quero muito saber.
+@Text_LikeProfileWayItIs
+Tá bom, você gosta do perfil do jeito que está. / Eu também acho.
+@Text_ProfileSaysSomethingAboutYou
+Hum, hum… / O seu perfil diz mesmo quem você é. / Agora que conheço você melhor, somos mais amigos do que nunca!
+@Text_HeardThatBefore
+Ah, já ouvi isso antes… / Acho que era o meu primo, que mora longe, que sempre dizia.
+@Text_TellMoreNextTime
+Me conte mais sobre você na próxima!

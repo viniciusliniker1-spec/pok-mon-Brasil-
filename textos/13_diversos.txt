@@ -1,0 +1,478 @@
+@Route110_TrickHouseEnd_Text_YouveMadeItToMe
+Ai! Você chegou até mim? Hmmm… Você é esperto!
+@Route110_TrickHouseEnd_Text_AllNightToPlantTrees
+Passei a noite inteira plantando aquelas árvores… / Você está quase à minha altura, só faltam um, dois, três, quatro, cinco, seis degraus!
+@Route110_TrickHouseEnd_Text_AllNightToMakeMaze
+Passei a noite inteira fazendo o labirinto… / Você está quase à minha altura, só faltam um, dois, três, quatro, cinco degraus!
+@Route110_TrickHouseEnd_Text_AllNightToPreparePanels
+Passei a noite inteira preparando os painéis… / Você está quase à minha altura, só faltam um, dois, três, quatro degraus!
+@Route110_TrickHouseEnd_Text_AllNightToShoveBoulders
+Passei a noite inteira empurrando aqueles pedregulhos… / Você está quase à minha altura, só faltam um, dois, três degraus!
+@Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls
+Passei uma noite fazendo os Robonecos e outra bolando as perguntas… / Você está quase à minha altura, só faltam um, dois degraus!
+@Route110_TrickHouseEnd_Text_AllNightToInstallDoors
+Passei a noite inteira instalando as portas… / Você está quase à minha altura!
+@Route110_TrickHouseEnd_Text_AllNightSettingUpArrows
+Passei a noite inteira pondo as setas… / Você está à minha altura!
+@Route110_TrickHouseEnd_Text_AllNightPolishingFloors
+Passei a noite inteira encerando o chão… / Você passou da minha altura! Talvez…
+@Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry
+E-e agora? A minha fonte de pegadinhas secou… / Vai ver que é hora de rodar o país atrás de ideias novas…
+@Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent
+Odeio admitir, mas você me venceu! / Mas foi o meu carisma que fez você voltar tantas vezes. Só pode ter sido! / Não que isso tenha a ver com a minha derrota! / Em nome da amizade entre você, tão persistente, e este gênio que sou eu, exijo que leve uma lembrança! / São duas opções: uma Barraca Vermelha e uma Barraca Azul. Qual você prefere?
+@Route110_TrickHouseEnd_Text_NoRoomInPC
+O quê? Não tem espaço no seu PC? Como é que pode? / Era o que eu queria dizer, mas sou bonzinho demais. Volte depois!
+@Route110_TrickHouseEnd_Text_LeavingOnJourney
+… … … … … … / Vou partir numa viagem de descoberta, atrás de pegadinhas novas. / Espero que um dia você volte para me divertir. / E agora, adeus!
+@Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward
+Está bem! Você mereceu este prêmio!
+@Route110_TrickHouseEnd_Text_NoRoomForThis
+O quê? Não tem espaço? Que tanta tralha você carrega? / Mas tudo bem, o seu prêmio fica guardado comigo.
+@Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou
+Pode tirar esse sorrisinho da cara! É cedo demais para cantar vitória! / Vou bolar pegadinhas novas, vou sim. Só ria de mim quando acabar. / Volte para o próximo capítulo!
+@Route110_TrickHouseEnd_Text_YoureIgnoringMe
+Ei, ei! Está me ignorando? Assim você parte o meu coração!
+@SootopolisCity_Gym_B1F_Text_AndreaIntro
+Vou mostrar as técnicas sublimes que aprendi com o nosso Líder Januário!
+@SootopolisCity_Gym_B1F_Text_AndreaDefeat
+Me perdoe, Januário…
+@SootopolisCity_Gym_B1F_Text_AndreaPostBattle
+Veja o que acontece se você rachar todos os ladrilhos.
+@SootopolisCity_Gym_B1F_Text_CrissyIntro
+Veio até aqui, mas não vai ver o Januário. / Não se perder para mim!
+@SootopolisCity_Gym_B1F_Text_CrissyDefeat
+Você é forte! A sua carinha fofa me enganou!
+@SootopolisCity_Gym_B1F_Text_CrissyPostBattle
+Acho que você aguenta mais de um golpe do Januário.
+@SootopolisCity_Gym_B1F_Text_DaphneIntro
+Ver o Januário reger uma luta… / Foi essa beleza que me fez virar Treinadora.
+@SootopolisCity_Gym_B1F_Text_DaphneDefeat
+Você lutou com mais beleza do que eu…
+@SootopolisCity_Gym_B1F_Text_DaphnePostBattle
+A graça que você põe na luta é fabulosa. / Ah… Que sorte a minha ter encontrado os Pokémon.
+@SootopolisCity_Gym_B1F_Text_ConnieIntro
+Vou ensinar como uma luta pode ser dura.
+@SootopolisCity_Gym_B1F_Text_ConnieDefeat
+Ah. Você é forte.
+@SootopolisCity_Gym_B1F_Text_ConniePostBattle
+Vou contar uma coisa boa. / Para chegar ao Januário, pise em cada ladrilho uma vez só.
+@SootopolisCity_Gym_B1F_Text_BridgetIntro
+O Ginásio de nível mais alto de Pindorama… / É o Ginásio de Lagoa Funda.
+@SootopolisCity_Gym_B1F_Text_BridgetDefeat
+Que nível alto o seu!
+@SootopolisCity_Gym_B1F_Text_BridgetPostBattle
+Em vez de se contentar com um Ginásio forte, treinar em outros lugares deve deixar a gente mais forte. E parece bem mais divertido.
+@SootopolisCity_Gym_B1F_Text_OliviaIntro
+Treino os meus Pokémon junto com o Januário. / Não pense que sou moleza.
+@SootopolisCity_Gym_B1F_Text_OliviaDefeat
+Fui vencida…
+@SootopolisCity_Gym_B1F_Text_OliviaPostBattle
+Acho que você tem futuro. Por que não fica e treina com a gente?
+@SootopolisCity_Gym_B1F_Text_TiffanyIntro
+Deslizar com graça no gelo sem cruzar nenhuma linha… / Um Treinador que fizesse isso seria de uma elegância!
+@SootopolisCity_Gym_B1F_Text_TiffanyDefeat
+Mas o que é isso?!
+@SootopolisCity_Gym_B1F_Text_TiffanyPostBattle
+É óbvio, mas a força de um Treinador não tem nada a ver com a idade.
+@SootopolisCity_Gym_B1F_Text_BethanyIntro
+Quando estou com os meus Pokémon, o tempo voa antes que eu diga “Opa!”
+@SootopolisCity_Gym_B1F_Text_BethanyDefeat
+Opa!
+@SootopolisCity_Gym_B1F_Text_BethanyPostBattle
+Queria esquecer as causas perdidas antes de conseguir dizer “Opa!”
+@SootopolisCity_Gym_B1F_Text_AnnikaIntro
+Se quiser, posso lutar com um Pokémon bem raro.
+@SootopolisCity_Gym_B1F_Text_AnnikaDefeat
+Pronto! Deu para ver bem o meu Pokémon?
+@SootopolisCity_Gym_B1F_Text_AnnikaPostBattle
+Vim para este Ginásio porque o Januário elogiou o meu Pokémon. / Ah, se eu tivesse conhecido o Januário quando era mais nova…
+@SootopolisCity_Gym_B1F_Text_BriannaIntro
+Hihi… Que charme essa sua cara séria.
+@SootopolisCity_Gym_B1F_Text_BriannaDefeat
+Ai, ai. Peguei leve demais com você.
+@SootopolisCity_Gym_B1F_Text_BriannaPostBattle
+No Januário você não encosta nem um dedo, tenho certeza. Hihi…
+@Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “O Mestre das Pegadinhas é um gênio.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle5_Text_Mechadoll1Intro
+CLIQUE-CLAQUE… SOU O ROBONECO 1! / SE ACERTAR AS PERGUNTAS, VOCÊ CHEGA AO ROBONECO 5. AÍ VAI RECEBER O CÓDIGO SECRETO.
+@Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1
+PERGUNTA DO ROBONECO 1. / Um destes Pokémon não é encontrado na Rota 110. Qual deles?
+@Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2
+PERGUNTA DO ROBONECO 1. / Um destes Pokémon não é do tipo Água. Qual deles?
+@Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3
+PERGUNTA DO ROBONECO 1. / Um destes Pokémon não usa Suga Vida. Qual deles?
+@Route110_TrickHousePuzzle5_Text_CorrectGoThrough
+PARABÉNS. RESPOSTA CERTA. PODE PASSAR. POR FAVOR.
+@Route110_TrickHousePuzzle5_Text_DisappointmentError
+BZZZT. QUE DECEPÇÃO. ERRADO.
+@Route110_TrickHousePuzzle5_Text_Wahahahaha
+HAHAHAHA! HAHAHAHA! CLIQUE-CLAQUE!
+@Route110_TrickHousePuzzle5_Text_WaitForNextChallenge
+AGUARDAMOS O SEU PRÓXIMO DESAFIO.
+@Route110_TrickHousePuzzle5_Text_Mechadoll2Intro
+CLIQUE-CLAQUE… SOU O ROBONECO 2! / A PERGUNTA DO ROBONECO 1 É FÁCIL DEMAIS.
+@Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1
+PERGUNTA DO ROBONECO 2. / Qual destes Pokémon o Tico pegou emprestado do seu pai?
+@Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2
+PERGUNTA DO ROBONECO 2. / Qual destes Pokémon corria atrás do Prof. Jacarandá?
+@Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3
+PERGUNTA DO ROBONECO 2. / Qual destes Pokémon a Progresso S.A. usou na mata perto de Ouro Velho?
+@Route110_TrickHousePuzzle5_Text_Mechadoll3Intro
+CLIQUE-CLAQUE… SOU O ROBONECO 3! / SÓ PENSO EM DINHEIRO.
+@Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1
+PERGUNTA DO ROBONECO 3. / O que custa mais? Três Cartas do Porto ou uma Antiqueimadura?
+@Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2
+PERGUNTA DO ROBONECO 3. / Venda uma Grande Bola e compre uma Poção. Quanto dinheiro sobra?
+@Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3
+PERGUNTA DO ROBONECO 3. / Um Repelente e um Refrigerante custam mais que uma Super Poção?
+@Route110_TrickHousePuzzle5_Text_Mechadoll4Intro
+CLIQUE-CLAQUE… O ROBONECO 4 SOU EU! / A MINHA PERGUNTA É UMA OBRA DE ARTE.
+@Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1
+PERGUNTA DO ROBONECO 4. / Na Barraca da Praia, havia mais homens ou mulheres?
+@Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2
+PERGUNTA DO ROBONECO 4. / Em Águas Quentes, havia mais velhinhos ou velhinhas?
+@Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3
+PERGUNTA DO ROBONECO 4. / Na Escola de Treinadores, quantas alunas havia?
+@Route110_TrickHousePuzzle5_Text_Mechadoll5Intro
+CLIQUE-CLAQUE… SOU O ROBONECO 5! / SOU A MELHOR OBRA E O MAIOR ORGULHO DO MESTRE.
+@Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1
+PERGUNTA DO ROBONECO 5. / No Fã-Clube Pokémon de Porto Maré, quantos Pokémon havia?
+@Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2
+PERGUNTA DO ROBONECO 5. / Em Seringal, quantas casas na árvore havia?
+@Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz3
+PERGUNTA DO ROBONECO 5. / Na ciclovia, quantos triatletas havia?
+@LittlerootTown_ProfessorBirchsLab_Text_CanHaveAnyOneOfRarePokemon
+Prof. Jacarandá: Estes são Pokémon raros, que só existem em outra região! / Você pode ficar com um dos três!
+@LittlerootTown_ProfessorBirchsLab_Text_YoullTakeCyndaquil
+Prof. Jacarandá: Gostou do Cyndaquil, o Pokémon de Fogo! / Continua com o olho afiado! / Então vai ser o Cyndaquil?
+@LittlerootTown_ProfessorBirchsLab_Text_YoullTakeTotodile
+Prof. Jacarandá: Gostou do Totodile, o Pokémon de Água! / Você sabe escolher. / Então vai levar o Totodile?
+@LittlerootTown_ProfessorBirchsLab_Text_YoullTakeChikorita
+Prof. Jacarandá: Gostou da Chikorita, o Pokémon de Planta! / Você sabe mesmo o que faz. / Então vai levar a Chikorita?
+@LittlerootTown_ProfessorBirchsLab_Text_TakeYourTimeAllInvaluable
+Prof. Jacarandá: Decida com calma. / Todos são Pokémon preciosos.
+@LittlerootTown_ProfessorBirchsLab_Text_PickedFinePokemon
+Prof. Jacarandá: Muito bem! Que bela escolha!
+@LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter
+{PLAYER} recebeu {STR_VAR_1} do Prof. Jacarandá!
+@LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter
+Quer dar um apelido para {STR_VAR_1}?
+@LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting
+Prof. Jacarandá: Escute, {PLAYER}. Você completou a Pokédex de Pindorama, mas a viagem não acabou. / O caminho dos Pokémon não tem fim. / Em algum lugar tem um matinho esperando por você!
+@LittlerootTown_ProfessorBirchsLab_Text_BetterLeaveOthersAlone
+Você já recebeu o Pokémon prometido. Melhor deixar os outros em paz.
+@LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon
+Ah, você não tem espaço para este Pokémon.
+@LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere
+Caju: {PLAYER}, e depois disso… O que você vai fazer? / Vai continuar lutando e melhorando? / Ou vai tentar completar a Pokédex Nacional? / Eu vou ficar aqui ajudando o Professor.
+@LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly
+Caju: Em vez de colecionar Pokémon, prefiro criar com calma aquele que eu escolhi.
+@LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier
+Caju: Ah, oi, {PLAYER}! Já foi naquele lugar, a Fronteira de Batalha?
+@LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier
+Caju: Ei, {PLAYER}! Já foi naquele lugar, a Fronteira de Batalha?
+@LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall
+… … … … … … … … … … … Bip! / Olavo: Oi, oi, {PLAYER}! Sou eu, o Olavo. / Estou a bordo do Pororoca. É bom demais estar no mar! / Aliás… / Tem um lugar que eu queria convidar você para conhecer. / Se tiver interesse, pegue o navio em Porto Maré ou em Baía Bela. / Conto os detalhes quando a gente se encontrar. Estou esperando! / … … … … … … … … … … … Clique!
+@SSTidalRooms_Text_TakeRestOnBed
+Tem uma cama aqui… Vamos descansar.
+@SSTidalRooms_Text_ColtonIntro
+Vou muito de navio a Baía Bela. / É que adoro ver os Concursos.
+@SSTidalRooms_Text_ColtonDefeat
+Que luta agradável!
+@SSTidalRooms_Text_ColtonPostBattle
+Fico animada imaginando os Pokémon que vou ver no próximo Concurso. Que ansiedade boa!
+@SSTidalRooms_Text_MicahIntro
+Os seus amigos são fortes?
+@SSTidalRooms_Text_MicahDefeat
+Os seus amigos são fortes, de fato.
+@SSTidalRooms_Text_MicahPostBattle
+Amigo não precisa ser gente. Para mim, os Pokémon são amigos preciosos!
+@SSTidalRooms_Text_ThomasIntro
+Criança… Você bateu na porta?
+@SSTidalRooms_Text_ThomasDefeat
+Uma derrota se aceita sem pressa e sem pânico.
+@SSTidalRooms_Text_ThomasPostBattle
+Nunca perder a pose: essa é a regra de um cavalheiro.
+@SSTidalRooms_Text_JedIntro
+JED: Dá uma vergonhinha, mas… Vamos mostrar a força do nosso chamego!
+@SSTidalRooms_Text_JedDefeat
+JED: Ai, ai…
+@SSTidalRooms_Text_JedPostBattle
+JED: É a primeira vez que o nosso chamego não vence! Você deve ser um Treinador e tanto!
+@SSTidalRooms_Text_JedNotEnoughMons
+JED: Você só tem um Pokémon? Não é solitário demais?
+@SSTidalRooms_Text_LeaIntro
+LEA: Dá um pouco de vergonha, mas… Vamos mostrar a força do nosso chamego!
+@SSTidalRooms_Text_LeaDefeat
+LEA: Ah, puxa!
+@SSTidalRooms_Text_LeaPostBattle
+LEA: Não acredito! O nosso chamego falhou… Você deve ser um Treinador e tanto!
+@SSTidalRooms_Text_LeaNotEnoughMons
+LEA: Eu queria lutar… Mas você nem tem dois Pokémon…
+@SSTidalRooms_Text_GarretIntro
+Ah, chegou bem na hora. / Estou entediada, sabe? Pode me divertir.
+@SSTidalRooms_Text_GarretDefeat
+…Já chega.
+@SSTidalRooms_Text_GarretPostBattle
+Acho que vou pedir um iate ao papai. Um iate para mim e para os meus Pokémon!
+@SSTidalRooms_Text_NaomiIntro
+Ah, que Treinador mais fofo. Aceita um cafezinho? Ou prefere lutar?
+@SSTidalRooms_Text_NaomiDefeat
+Entendi. Você é do tipo agitado.
+@SSTidalRooms_Text_NaomiPostBattle
+Dar a volta ao mundo num navio de luxo tem o seu encanto… / Mas confesso que passear por Pindorama de navio também é uma delícia.
+@SSTidalRooms_Text_NotSuspiciousTakeThis
+Ahn… Oi! Eu… eu não estou fazendo nada de errado! Ahn… Pode ficar com isto! De graça! / É… Juro que não roubei de ninguém! Nunca faria isso! Está limpo! Pode usar!
+@SSTidalRooms_Text_ExplainSnatch
+Esse golpe rouba o efeito bom de certos golpes antes que o rival ou o aliado aproveite.
+@SSTidalCorridor_Text_ScottBattleFrontierInvite
+Olavo: Ora, oi, oi! {PLAYER}, {PLAYER}! / Surgiu um imprevisto e tenho que desembarcar, mas que bom ver você! / Parabéns, Campeão da Liga! / Tem um lugar para onde quero convidar gente como você. / É a… Fronteira de Batalha! / Como é lá? Você vai entender quando vir! / Já falei com o capitão do navio. / Da próxima vez que embarcar, vai poder ir até a Fronteira de Batalha. / Tá bom, {PLAYER}, espero você lá na Fronteira de Batalha!
+@SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage
+Este navio foi feito para vencer correnteza forte. / Desejamos uma boa viagem. Fique à vontade para explorar.
+@SSTidal_Text_HopeYouEnjoyVoyage
+Esperamos que aproveite a viagem no nosso navio.
+@SSTidal_Text_MadeLandInSlateport
+Chegamos a Porto Maré. Obrigado por viajar com a gente.
+@SSTidal_Text_MadeLandInLilycove
+Chegamos a Baía Bela. Obrigado por viajar com a gente.
+@SSTidalCorridor_Text_CanRestInCabin2
+Acho que ainda demora para chegar. / Se quiser, descanse na sua cabine. É a número 2. / A cama de lá é fofinha que só. Posso garantir!
+@SSTidalCorridor_Text_WeveArrived
+Chegamos!
+@SSTidalCorridor_Text_VisitOtherCabins
+Visite as outras cabines. Tem Treinador entediado doido por uma luta.
+@SSTidalCorridor_Text_EnjoyYourCruise
+Aproveite a viagem!
+@SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole
+O horizonte se estende pela escotilha.
+@SSTidalCorridor_Text_BrineyWelcomeAboard
+Seu Dorival: Bem-vindo a bordo, {PLAYER}! / Me fizeram capitão honorário do Pororoca! / Agora pode me chamar de Capitão Dorival! / Sabe, eu já tinha me aposentado, mas quando vi este navio… / Só digo uma coisa: acordou a minha alma de marinheiro!
+@SSTidalCorridor_Text_Peeko
+Pipa: Piu piu piuííí…
+@SSTidalCorridor_Text_Cabin1
+Cabine 1
+@SSTidalCorridor_Text_Cabin2
+Cabine 2
+@SSTidalCorridor_Text_Cabin3
+Cabine 3
+@SSTidalCorridor_Text_Cabin4
+Cabine 4
+@Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “O Mestre das Pegadinhas merece um abraço.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle7_Text_JoshuaIntro
+O Mestre das Pegadinhas sempre some que nem fumaça. Como ele faz isso?
+@Route110_TrickHousePuzzle7_Text_JoshuaDefeat
+Aiaiai! Você é forte demais! Como faz isso?
+@Route110_TrickHousePuzzle7_Text_JoshuaPostBattle
+Queria eu aparecer e sumir que nem fumaça.
+@Route110_TrickHousePuzzle7_Text_PatriciaIntro
+Rodar e rodar no mesmo lugar… Isso dá azar…
+@Route110_TrickHousePuzzle7_Text_PatriciaDefeat
+Derrotado! É mau sinal…
+@Route110_TrickHousePuzzle7_Text_PatriciaPostBattle
+Já dei mais de dez voltas no mesmo lugar… É azar puro…
+@Route110_TrickHousePuzzle7_Text_AlexisIntro
+Quem ganhar vai passar primeiro. É o que eu sinto.
+@Route110_TrickHousePuzzle7_Text_AlexisDefeat
+Ah! Então pode passar!
+@Route110_TrickHousePuzzle7_Text_AlexisPostBattle
+Você vai resolver todas as pegadinhas da casa. É o que eu sinto.
+@Route110_TrickHousePuzzle7_Text_MarielaIntro
+Hihihi, enfim chegou! Vamos direto ao ponto!
+@Route110_TrickHousePuzzle7_Text_MarielaDefeat
+Você ganha com uma calma!
+@Route110_TrickHousePuzzle7_Text_MarielaPostBattle
+Humpf! Não estou chateado! Eu, não!
+@Route110_TrickHousePuzzle7_Text_AlvaroIntro
+Fiquei só de olho vendo você chegar!
+@Route110_TrickHousePuzzle7_Text_AlvaroDefeat
+Este resultado eu não vi chegar…
+@Route110_TrickHousePuzzle7_Text_AlvaroPostBattle
+Bom, a gente escolheu um lugar esquisito para se conhecer. / De um esquisito para outro, boa sorte para nós!
+@Route110_TrickHousePuzzle7_Text_EverettIntro
+Que lugar apertado…
+@Route110_TrickHousePuzzle7_Text_EverettDefeat
+Ah, sim, forte você é.
+@Route110_TrickHousePuzzle7_Text_EverettPostBattle
+Eu queria trocar de lugar com você quando ganhasse, mas…
+@Route110_TrickHousePuzzle6_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “O Mestre das Pegadinhas é a minha vida.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle6_Text_SophiaIntro
+Quando ouvi falar de uma casa estranha, tive que vir ver.
+@Route110_TrickHousePuzzle6_Text_SophiaDefeat
+Descobri um Treinador forte!
+@Route110_TrickHousePuzzle6_Text_SophiaPostBattle
+Estou me divertindo muito explorando isto aqui. / É um desafio que vale repetir!
+@Route110_TrickHousePuzzle6_Text_BennyIntro
+Será que o meu Pokémon pássaro passa por cima da parede…?
+@Route110_TrickHousePuzzle6_Text_BennyDefeat
+Aaaah! Estraguei tudo!
+@Route110_TrickHousePuzzle6_Text_BennyPostBattle
+Hehehe… Acho que perdi porque tentei trapacear.
+@Route110_TrickHousePuzzle6_Text_SebastianIntro
+Estas portas giratórias estão me deixando tonto…
+@Route110_TrickHousePuzzle6_Text_SebastianDefeat
+Está tudo girando e girando. Não aguento mais…
+@Route110_TrickHousePuzzle6_Text_SebastianPostBattle
+Parece que você nem sente. Ou está disfarçando?
+@Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “O Mestre das Pegadinhas é cobiçado.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle3_Text_JustinIntro
+Eu sempre volto para este mesmo lugar!
+@Route110_TrickHousePuzzle3_Text_JustinDefeat
+Já estou sofrendo, e você ainda ganha de mim? Não é justo!
+@Route110_TrickHousePuzzle3_Text_JustinPostBattle
+Aqui só tem porta! É apertado e escuro demais! Socorro!
+@Route110_TrickHousePuzzle3_Text_MarthaIntro
+Não entendo o que acontece aqui. Está me dando uma tristeza…
+@Route110_TrickHousePuzzle3_Text_MarthaDefeat
+Você… Que maldade!
+@Route110_TrickHousePuzzle3_Text_MarthaPostBattle
+Eu sei que sou fraca! E não tenho senso de direção!
+@Route110_TrickHousePuzzle3_Text_AlanIntro
+Não entendo. Para que alguém quer uma casa tão esquisita?
+@Route110_TrickHousePuzzle3_Text_AlanDefeat
+Não entendo. Como foi que eu perdi?
+@Route110_TrickHousePuzzle3_Text_AlanPostBattle
+Não entendo. Quantas armadilhas tem nesta casa? / Talvez você é que descubra.
+@PlayersHouse_2F_Text_ClockIsStopped
+O relógio está parado… / Melhor acertar a hora e dar corda!
+@PlayersHouse_2F_Text_HowDoYouLikeYourRoom
+Mainha: {PLAYER}, gostou do quarto novo? / Que bom! Está tudo arrumadinho! / Lá embaixo também já terminaram a mudança. / Pokémon de mudança é uma mão na roda! / Ah, dá uma olhada na mesa para ver se não falta nada.
+@PlayersHouse_2F_Text_Notebook
+{PLAYER} abriu o caderno. / Regra número 1 da aventura: abra o menu com START. / Regra número 2 da aventura: guarde o progresso em Salvar. / O resto das páginas está em branco…
+@Common_Text_LookCloserAtMap
+{PLAYER} olhou de perto o mapa de Pindorama.
+@PlayersHouse_2F_Text_ItsAGameCube
+É um Nintendo GameCube. / Tem um Game Boy Advance ligado nele, servindo de controle.
+@Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “O Mestre das Pegadinhas é bacana.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle4_Text_CoraIntro
+Pensar nisto dá muito trabalho. Eu só queria lutar!
+@Route110_TrickHousePuzzle4_Text_CoraDefeat
+Mesmo perdendo, o que eu mais gosto é de lutar!
+@Route110_TrickHousePuzzle4_Text_CoraPostBattle
+Não concorda? Onde tiver Treinador, a gente vai.
+@Route110_TrickHousePuzzle4_Text_YujiIntro
+Heh! Pedregulho destes eu empurro com um dedo!
+@Route110_TrickHousePuzzle4_Text_YujiDefeat
+Empurrar pedra eu sei, mas não resolvo o quebra-cabeça…
+@Route110_TrickHousePuzzle4_Text_YujiPostBattle
+Não basta ter músculo… Tem que usar a cabeça!
+@Route110_TrickHousePuzzle4_Text_PaulaIntro
+A Casa da Pegadinha está ficando mais difícil, não é?
+@Route110_TrickHousePuzzle4_Text_PaulaDefeat
+Aaai!
+@Route110_TrickHousePuzzle4_Text_PaulaPostBattle
+Alguém já chegou até o fim?
+@Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “O Mestre das Pegadinhas é esperto.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle2_Text_TedIntro
+Qual botão fecha qual buraco?
+@Route110_TrickHousePuzzle2_Text_TedDefeat
+Depois desta luta estou mais confuso ainda!
+@Route110_TrickHousePuzzle2_Text_TedPostBattle
+Dá para você apertar todos os botões para mim?
+@Route110_TrickHousePuzzle2_Text_PaulIntro
+Ah! É o seu segundo desafio na Casa da Pegadinha!
+@Route110_TrickHousePuzzle2_Text_PaulDefeat
+Você é bom de luta também?
+@Route110_TrickHousePuzzle2_Text_PaulPostBattle
+O Mestre das Pegadinhas montou tudo nesta casa sozinho.
+@Route110_TrickHousePuzzle2_Text_GeorgiaIntro
+Um dia quero ter o meu próprio Ginásio. Por isso estudo armadilhas.
+@Route110_TrickHousePuzzle2_Text_GeorgiaDefeat
+Estudei pouco de luta!
+@Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle
+Você é forte, né? Vai ver que dá até para Líder de Ginásio!
+@Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “Eu amo o Mestre das Pegadinhas.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle8_Text_VincentIntro
+Pouco Treinador chegou até aqui.
+@Route110_TrickHousePuzzle8_Text_VincentDefeat
+Então você deve ser forte também…
+@Route110_TrickHousePuzzle8_Text_VincentPostBattle
+Você venceu o Campeão da Liga Pokémon? Aí é demais!
+@Route110_TrickHousePuzzle8_Text_KeiraIntro
+Sinta-se com sorte por lutar comigo!
+@Route110_TrickHousePuzzle8_Text_KeiraDefeat
+Está errado! Eu não posso perder!
+@Route110_TrickHousePuzzle8_Text_KeiraPostBattle
+É um milagre você ter me vencido. Pode se gabar.
+@Route110_TrickHousePuzzle8_Text_LeroyIntro
+Você também vem encarando a Casa da Pegadinha.
+@Route110_TrickHousePuzzle8_Text_LeroyDefeat
+Entendi… Você tem um estilo extraordinário.
+@Route110_TrickHousePuzzle8_Text_LeroyPostBattle
+O Mestre das Pegadinhas deve gostar de ver alguém como você.
+@Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened
+{PLAYER} escreveu o código secreto na porta. / “O Mestre das Pegadinhas é fabuloso.” … … … … … … … … / A tranca abriu com um clique!
+@Route110_TrickHousePuzzle1_Text_SallyIntro
+Vou abrir caminho até a vitória com o Corte que acabamos de aprender!
+@Route110_TrickHousePuzzle1_Text_SallyDefeat
+Para que tanta seriedade?
+@Route110_TrickHousePuzzle1_Text_SallyPostBattle
+Nunca me canso de cortar mato!
+@Route110_TrickHousePuzzle1_Text_EddieIntro
+Entrei nesta casa esquisita por engano…
+@Route110_TrickHousePuzzle1_Text_EddieDefeat
+E ainda por cima perdi…
+@Route110_TrickHousePuzzle1_Text_EddiePostBattle
+Perdi o caminho, perdi a luta e agora estou mais perdido ainda… Não consigo sair…
+@Route110_TrickHousePuzzle1_Text_RobinIntro
+Quem será o Mestre das Pegadinhas?
+@Route110_TrickHousePuzzle1_Text_RobinDefeat
+Perdi porque estava perdido em pensamentos!
+@Route110_TrickHousePuzzle1_Text_RobinPostBattle
+Você é forte! Afinal, quem é você?
+@Route104_Text_DadPokenavCall
+… … … … … … … … … … … Bip! / Painho: Ah, {PLAYER}? / … … … … … … Onde você está? Estou ouvindo um vento danado aí. / O Seu Rocha, da Mandacaru, me falou do seu PokéNav, então resolvi ligar. / Pela voz, você está bem. Para mim é o que importa. / Se cuide. / … … … … … … … … … … … Clique!
+@Route104_Text_RegisteredDadInPokenav
+Painho foi registrado no PokéNav.
+@Route120_Text_CiroMegaAnel
+Ciro: Tem mais uma coisa. / Nas minhas andanças atrás de pedras, achei um anel que brilha quando um Pokémon confia no Treinador. / Ele combina mais com você do que comigo. E leve esta pedra junto: é do seu primeiro parceiro.
+@Route120_Text_CiroMegaComoUsar
+Ciro: Quando o seu parceiro chegar à forma final, dê a pedra para ele segurar. / Na luta, aperte START antes de escolher o golpe. Isso é a Megaevolução!
+@AbandonedShip_HiddenFloorCorridors_Text_Rm1DoorIsLocked
+A porta está trancada. / Está escrito “Sala 1” nela.
+@AbandonedShip_HiddenFloorCorridors_Text_Rm2DoorIsLocked
+A porta está trancada. / Está escrito “Sala 2” nela.
+@AbandonedShip_HiddenFloorCorridors_Text_Rm4DoorIsLocked
+A porta está trancada. / Está escrito “Sala 4” nela.
+@AbandonedShip_HiddenFloorCorridors_Text_Rm6DoorIsLocked
+A porta está trancada. / Está escrito “Sala 6” nela.
+@AbandonedShip_HiddenFloorCorridors_Text_InsertedKey
+{PLAYER} pôs a chave e girou. / A chave ficou presa, mas a porta abriu.
+@MirageTower_4F_Text_TakeRootFossil
+Você achou o Fóssil Raiz. / Se tirar o fóssil daqui, o chão em volta deve desabar… / Pegar o Fóssil Raiz mesmo assim?
+@MirageTower_4F_Text_LeftRootFossilAlone
+{PLAYER} deixou o Fóssil Raiz onde estava.
+@MirageTower_4F_Text_TakeClawFossil
+Você achou o Fóssil Garra. / Se tirar o fóssil daqui, o chão em volta deve desabar… / Pegar o Fóssil Garra mesmo assim?
+@MirageTower_4F_Text_LeaveClawFossilAlone
+{PLAYER} deixou o Fóssil Garra onde estava.
+@SSTidalLowerDeck_Text_PhillipIntro
+Aaargh! Cansei de limpar este navio enorme! / Vamos fazer uma luta rápida!
+@SSTidalLowerDeck_Text_PhillipDefeat
+Maninho, perdi!
+@SSTidalLowerDeck_Text_PhillipPostBattle
+Nós somos os Irmãos Faxina! / O mais velho joga o sabão, e o mais novo esfrega!
+@SSTidalLowerDeck_Text_LeonardPostBattle
+Nós somos os Irmãos Faxina! / O mais velho joga o sabão, e o mais novo esfrega!
+@SSTidalLowerDeck_Text_LeonardIntro
+Este é o fundo do casco. Tem bastante espaço. Dá para lutar aqui.
+@SSTidalLowerDeck_Text_LeonardDefeat
+Mano, perdi!
+@MauvilleCity_PokemonCenter_2F_Text_Youngster
+Sabia que dá para lutar com amigos no Coliseu daqui? / Eles põem o seu resultado na parede para todo mundo ver. / Dá vergonha se você perde mais do que ganha…
+@MossdeepCity_PokemonCenter_2F_Text_Woman5
+Se eu ganhar um monte de lutas e mostrar que sou boa, talvez eu ganhe um fã-clube!
+@InsideOfTruck_Text_BoxPrintedWithMonLogo
+A caixa tem o logotipo de um Pokémon. / É de uma empresa de mudanças com Pokémon.
+@DesertUnderpass_Text_FoundRootFossil
+{PLAYER} achou o Fóssil Raiz.
+@DesertUnderpass_Text_FoundClawFossil
+{PLAYER} achou o Fóssil Garra.
+@FarawayIsland_Interior_Text_TheFeelingOfBeingWatchedFaded
+A sensação de ser observado sumiu…

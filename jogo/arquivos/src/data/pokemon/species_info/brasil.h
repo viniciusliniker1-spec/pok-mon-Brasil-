@@ -1,0 +1,508 @@
+// Pokémon Brasil: espécies próprias
+[SPECIES_PINHAPIO] =
+{
+    .baseHP        = 50,
+    .baseAttack    = 60,
+    .baseDefense   = 58,
+    .baseSpAttack  = 42,
+    .baseSpDefense = 58,
+    .baseSpeed     = 50,
+    .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
+    .catchRate = 45,
+    .expYield = 62,
+    .evYield_Attack = 1,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+    .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_BATTLE_ARMOR },
+    .bodyColor = BODY_COLOR_BLUE,
+    .noFlip = FALSE,
+    .speciesName = _("Pinhapio"),
+    .cryId = CRY_TAILLOW, // provisório
+    .natDexNum = NATIONAL_DEX_PINHAPIO,
+    .categoryName = _("Broto"),
+    .height = 4,
+    .weight = 42,
+    .description = COMPOUND_STRING(
+        "Usa meia casca de semente de\n"
+        "araucária como capacete. Quando\n"
+        "fica bravo, ergue as asas e o broto\n"
+        "de sua cabeça se agita."),
+    .pokemonScale = 366,
+    .pokemonOffset = 14,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Pinhapio,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Pinhapio, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Pinhapio,
+    .shinyPalette = gMonShinyPalette_Pinhapio,
+    .iconSprite = gMonIcon_Pinhapio,
+    .iconPalIndex = 4,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Taillow)
+    SHADOW(0, 13, SHADOW_SIZE_S)
+    .levelUpLearnset = sPinhapioLevelUpLearnset,
+    .teachableLearnset = sRowletTeachableLearnset, // provisório
+    .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_GRALPINHA}),
+},
+
+[SPECIES_GRALPINHA] =
+{
+    .baseHP        = 65,
+    .baseAttack    = 78,
+    .baseDefense   = 72,
+    .baseSpAttack  = 52,
+    .baseSpDefense = 68,
+    .baseSpeed     = 70,
+    .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
+    .catchRate = 45,
+    .expYield = 142,
+    .evYield_Attack = 2,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+    .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_BATTLE_ARMOR },
+    .bodyColor = BODY_COLOR_BLUE,
+    .noFlip = FALSE,
+    .speciesName = _("Gralpinha"),
+    .cryId = CRY_SWELLOW, // provisório
+    .natDexNum = NATIONAL_DEX_GRALPINHA,
+    .categoryName = _("Semeador"),
+    .height = 9,
+    .weight = 184,
+    .description = COMPOUND_STRING(
+        "Enterra sementes por toda a mata e\n"
+        "esquece onde deixou metade delas.\n"
+        "Florestas inteiras nasceram dessa\n"
+        "sua falta de memória."),
+    .pokemonScale = 300,
+    .pokemonOffset = 6,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Gralpinha,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Gralpinha, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Gralpinha,
+    .shinyPalette = gMonShinyPalette_Gralpinha,
+    .iconSprite = gMonIcon_Gralpinha,
+    .iconPalIndex = 3,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Taillow)
+    SHADOW(0, 13, SHADOW_SIZE_M)
+    .levelUpLearnset = sGralpinhaLevelUpLearnset,
+    .teachableLearnset = sDartrixTeachableLearnset, // provisório
+    .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_GRALHUCA}),
+},
+
+[SPECIES_GRALHUCA] =
+{
+    .baseHP        = 85,
+    .baseAttack    = 110,
+    .baseDefense   = 105,
+    .baseSpAttack  = 65,
+    .baseSpDefense = 90,
+    .baseSpeed     = 75,
+    .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
+    .catchRate = 45,
+    .expYield = 265,
+    .evYield_Attack = 3,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
+    .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_BATTLE_ARMOR },
+    .bodyColor = BODY_COLOR_BLUE,
+    .noFlip = FALSE,
+    .speciesName = _("Gralhuca"),
+    .cryId = CRY_STARAPTOR, // provisório
+    .natDexNum = NATIONAL_DEX_GRALHUCA,
+    .categoryName = _("Araucária"),
+    .height = 19,
+    .weight = 985,
+    .description = COMPOUND_STRING(
+        "Guarda as matas frias do Sul. Sua\n"
+        "armadura de pinha resiste a golpes\n"
+        "de machado, e novas árvores brotam\n"
+        "por onde ela caminha."),
+    .pokemonScale = 256,
+    .pokemonOffset = 0,
+    .trainerScale = 300,
+    .trainerOffset = 3,
+    .frontPic = gMonFrontPic_Gralhuca,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Gralhuca, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Gralhuca,
+    .shinyPalette = gMonShinyPalette_Gralhuca,
+    .iconSprite = gMonIcon_Gralhuca,
+    .iconPalIndex = 3,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Swellow)
+    SHADOW(0, 13, SHADOW_SIZE_L)
+    .formSpeciesIdTable = sGralhucaFormSpeciesIdTable,
+    .formChangeTable = sGralhucaFormChangeTable,
+    .levelUpLearnset = sGralhucaLevelUpLearnset,
+    .teachableLearnset = sDecidueyeTeachableLearnset, // provisório
+},
+
+[SPECIES_FILHONCA] =
+{
+    .baseHP        = 48,
+    .baseAttack    = 68,
+    .baseDefense   = 45,
+    .baseSpAttack  = 50,
+    .baseSpDefense = 40,
+    .baseSpeed     = 67,
+    .types = MON_TYPES(TYPE_FIRE),
+    .catchRate = 45,
+    .expYield = 62,
+    .evYield_Attack = 1,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+    .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
+    .bodyColor = BODY_COLOR_YELLOW,
+    .noFlip = FALSE,
+    .speciesName = _("Filhonça"),
+    .cryId = CRY_LITTEN, // provisório
+    .natDexNum = NATIONAL_DEX_FILHONCA,
+    .categoryName = _("Filhote"),
+    .height = 5,
+    .weight = 76,
+    .description = COMPOUND_STRING(
+        "Treina socos contra troncos desde\n"
+        "que abre os olhos. A faixa em sua\n"
+        "testa esquenta quando ele encontra\n"
+        "um rival à altura."),
+    .pokemonScale = 366,
+    .pokemonOffset = 14,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Filhonca,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Filhonca, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Filhonca,
+    .shinyPalette = gMonShinyPalette_Filhonca,
+    .iconSprite = gMonIcon_Filhonca,
+    .iconPalIndex = 5,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Persian)
+    SHADOW(0, 13, SHADOW_SIZE_S)
+    .levelUpLearnset = sFilhoncaLevelUpLearnset,
+    .teachableLearnset = sLittenTeachableLearnset, // provisório
+    .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BRASONCA}),
+},
+
+[SPECIES_BRASONCA] =
+{
+    .baseHP        = 63,
+    .baseAttack    = 88,
+    .baseDefense   = 58,
+    .baseSpAttack  = 60,
+    .baseSpDefense = 50,
+    .baseSpeed     = 86,
+    .types = MON_TYPES(TYPE_FIRE, TYPE_FIGHTING),
+    .catchRate = 45,
+    .expYield = 142,
+    .evYield_Speed = 2,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+    .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
+    .bodyColor = BODY_COLOR_YELLOW,
+    .noFlip = FALSE,
+    .speciesName = _("Brasonça"),
+    .cryId = CRY_TORRACAT, // provisório
+    .natDexNum = NATIONAL_DEX_BRASONCA,
+    .categoryName = _("Emboscada"),
+    .height = 12,
+    .weight = 412,
+    .description = COMPOUND_STRING(
+        "Cobre o rosto para esconder a luz\n"
+        "das brasas e caça em silêncio. As\n"
+        "manchas de seu pelo acendem um\n"
+        "instante antes do ataque."),
+    .pokemonScale = 300,
+    .pokemonOffset = 6,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Brasonca,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Brasonca, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Brasonca,
+    .shinyPalette = gMonShinyPalette_Brasonca,
+    .iconSprite = gMonIcon_Brasonca,
+    .iconPalIndex = 5,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Persian)
+    SHADOW(0, 13, SHADOW_SIZE_M)
+    .levelUpLearnset = sBrasoncaLevelUpLearnset,
+    .teachableLearnset = sTorracatTeachableLearnset, // provisório
+    .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_ONCALOR}),
+},
+
+[SPECIES_ONCALOR] =
+{
+    .baseHP        = 80,
+    .baseAttack    = 125,
+    .baseDefense   = 75,
+    .baseSpAttack  = 75,
+    .baseSpDefense = 70,
+    .baseSpeed     = 105,
+    .types = MON_TYPES(TYPE_FIRE, TYPE_FIGHTING),
+    .catchRate = 45,
+    .expYield = 265,
+    .evYield_Attack = 3,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+    .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
+    .bodyColor = BODY_COLOR_YELLOW,
+    .noFlip = FALSE,
+    .speciesName = _("Onçalor"),
+    .cryId = CRY_INCINEROAR, // provisório
+    .natDexNum = NATIONAL_DEX_ONCALOR,
+    .categoryName = _("Onça Brasa"),
+    .height = 20,
+    .weight = 1240,
+    .description = COMPOUND_STRING(
+        "O rugido de Onçalor aquece o ar do\n"
+        "Pantanal. Ele só usa toda a força\n"
+        "de suas garras contra quem ameaça\n"
+        "os mais fracos."),
+    .pokemonScale = 256,
+    .pokemonOffset = 0,
+    .trainerScale = 300,
+    .trainerOffset = 3,
+    .frontPic = gMonFrontPic_Oncalor,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Oncalor, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Oncalor,
+    .shinyPalette = gMonShinyPalette_Oncalor,
+    .iconSprite = gMonIcon_Oncalor,
+    .iconPalIndex = 5,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Persian)
+    SHADOW(0, 13, SHADOW_SIZE_L)
+    .formSpeciesIdTable = sOncalorFormSpeciesIdTable,
+    .formChangeTable = sOncalorFormChangeTable,
+    .levelUpLearnset = sOncalorLevelUpLearnset,
+    .teachableLearnset = sIncineroarTeachableLearnset, // provisório
+},
+
+[SPECIES_MANGUECO] =
+{
+    .baseHP        = 50,
+    .baseAttack    = 48,
+    .baseDefense   = 62,
+    .baseSpAttack  = 65,
+    .baseSpDefense = 50,
+    .baseSpeed     = 43,
+    .types = MON_TYPES(TYPE_WATER),
+    .catchRate = 45,
+    .expYield = 62,
+    .evYield_SpAttack = 1,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+    .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_PUNK_ROCK },
+    .bodyColor = BODY_COLOR_BLUE,
+    .noFlip = TRUE,
+    .speciesName = _("Mangueco"),
+    .cryId = CRY_KRABBY, // provisório
+    .natDexNum = NATIONAL_DEX_MANGUECO,
+    .categoryName = _("Mangue"),
+    .height = 3,
+    .weight = 58,
+    .description = COMPOUND_STRING(
+        "Vive na lama do mangue. A antena em\n"
+        "sua cabeça capta ritmos distantes,\n"
+        "e ele batuca com as garras para\n"
+        "acompanhar."),
+    .pokemonScale = 366,
+    .pokemonOffset = 14,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Mangueco,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Mangueco, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Mangueco,
+    .shinyPalette = gMonShinyPalette_Mangueco,
+    .iconSprite = gMonIcon_Mangueco,
+    .iconPalIndex = 5,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Krabby)
+    SHADOW(0, 13, SHADOW_SIZE_S)
+    .levelUpLearnset = sManguecoLevelUpLearnset,
+    .teachableLearnset = sMudkipTeachableLearnset, // provisório
+    .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_PARABOLEJO}),
+},
+
+[SPECIES_PARABOLEJO] =
+{
+    .baseHP        = 65,
+    .baseAttack    = 58,
+    .baseDefense   = 80,
+    .baseSpAttack  = 83,
+    .baseSpDefense = 64,
+    .baseSpeed     = 55,
+    .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
+    .catchRate = 45,
+    .expYield = 142,
+    .evYield_SpAttack = 2,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+    .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_PUNK_ROCK },
+    .bodyColor = BODY_COLOR_BLUE,
+    .noFlip = TRUE,
+    .speciesName = _("Parabolejo"),
+    .cryId = CRY_KINGLER, // provisório
+    .natDexNum = NATIONAL_DEX_PARABOLEJO,
+    .categoryName = _("Antena"),
+    .height = 8,
+    .weight = 265,
+    .description = COMPOUND_STRING(
+        "Finca suas antenas na lama para\n"
+        "captar sons do mundo inteiro. Os\n"
+        "sinais que recebe viram descargas\n"
+        "elétricas."),
+    .pokemonScale = 300,
+    .pokemonOffset = 6,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Parabolejo,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Parabolejo, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Parabolejo,
+    .shinyPalette = gMonShinyPalette_Parabolejo,
+    .iconSprite = gMonIcon_Parabolejo,
+    .iconPalIndex = 5,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Krabby)
+    SHADOW(0, 13, SHADOW_SIZE_M)
+    .levelUpLearnset = sParabolejoLevelUpLearnset,
+    .teachableLearnset = sMarshtompTeachableLearnset, // provisório
+    .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MANGUEBIT}),
+},
+
+[SPECIES_MANGUEBIT] =
+{
+    .baseHP        = 82,
+    .baseAttack    = 72,
+    .baseDefense   = 105,
+    .baseSpAttack  = 116,
+    .baseSpDefense = 85,
+    .baseSpeed     = 70,
+    .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
+    .catchRate = 45,
+    .expYield = 265,
+    .evYield_SpAttack = 3,
+    .genderRatio = PERCENT_FEMALE(12.5),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_SLOW,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+    .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_PUNK_ROCK },
+    .bodyColor = BODY_COLOR_BLUE,
+    .noFlip = TRUE,
+    .speciesName = _("Manguebit"),
+    .cryId = CRY_CLAWITZER, // provisório
+    .natDexNum = NATIONAL_DEX_MANGUEBIT,
+    .categoryName = _("Batuque"),
+    .height = 16,
+    .weight = 1420,
+    .description = COMPOUND_STRING(
+        "O tambor em sua garra ecoa como a\n"
+        "tempestade. Quando ele toca, todo o\n"
+        "manguezal treme e os raios caem no\n"
+        "ritmo da batida."),
+    .pokemonScale = 256,
+    .pokemonOffset = 0,
+    .trainerScale = 300,
+    .trainerOffset = 3,
+    .frontPic = gMonFrontPic_Manguebit,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Manguebit, 
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Manguebit,
+    .shinyPalette = gMonShinyPalette_Manguebit,
+    .iconSprite = gMonIcon_Manguebit,
+    .iconPalIndex = 3,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Kingler)
+    SHADOW(0, 13, SHADOW_SIZE_L)
+    .formSpeciesIdTable = sManguebitFormSpeciesIdTable,
+    .formChangeTable = sManguebitFormChangeTable,
+    .levelUpLearnset = sManguebitLevelUpLearnset,
+    .teachableLearnset = sSwampertTeachableLearnset, // provisório
+},
+

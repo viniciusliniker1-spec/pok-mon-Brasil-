@@ -1,0 +1,2290 @@
+@Route102_Text_CalvinIntro
+Se tem Pokémon com você, então é Treinador de verdade! Não pode recusar o meu desafio!
+@Route102_Text_CalvinDefeated
+Ai, perdi… Devia ter treinado mais o meu…
+@Route102_Text_CalvinPostBattle
+Escuta aqui! Se você é forte, tinha que avisar antes!
+@Route102_Text_CalvinRegister
+Estou dando duro desde que vi você. / Quero lutar de novo. Me registra no seu PokéNav?
+@Route102_Text_CalvinRegisterShort
+Quero lutar de novo. Me registra no seu PokéNav?
+@Route102_Text_CalvinRematchIntro
+Desde que perdi para você, treinei feito doido. Não pode recusar o meu desafio!
+@Route102_Text_CalvinRematchDefeated
+Ai, perdi… Será que eu treino errado?
+@Route102_Text_CalvinRematchPostBattle
+Se você vai ficar mais forte, eu também vou.
+@Route102_Text_AllenIntro
+Virou Treinador agora? Então somos dois novatos!
+@Route102_Text_AllenDefeated
+Só chamei você porque achei que ganhava…
+@Route102_Text_AllenPostBattle
+Ainda não ganhei nenhuma… Tomara que seja logo…
+@Route102_Text_RickIntro
+Haha! Os nossos olhos se cruzaram! Lá vai o meu Pokémon Inseto!
+@Route102_Text_RickDefeated
+Ui! Fui de lona!
+@Route102_Text_RickPostBattle
+Cruzou o olhar com um Treinador, tem que lutar! É regra!
+@Route102_Text_TianaIntro
+Vou ganhar sem parar até virar o melhor Treinador. / Me ajuda na carreira!
+@Route102_Text_TianaDefeated
+Quem ganhou carreira foi você…
+@Route102_Text_TianaPostBattle
+Para continuar ganhando, vou ter que pegar mais Pokémon.
+@Route103_Text_DaisyIntro
+Sentiu o nosso perfume que acalma a alma?
+@Route103_Text_DaisyDefeated
+O nosso aroma não pegou você…
+@Route103_Text_DaisyPostBattle
+Aromaterapia é curar a cabeça com cheiro bom. Minha avó já fazia com capim-santo.
+@Route103_Text_AmyIntro
+AMY: Eu sou a Amy. E esta é a minha irmãzinha Liv. A gente luta junto!
+@Route103_Text_AmyRematchIntro
+AMY: Eu sou a Amy. E esta é a minha irmãzinha Liv. A gente luta junto!
+@Route103_Text_AmyDefeated
+AMY: Xi, perdemos.
+@Route103_Text_AmyPostBattle
+AMY: Contra dois Treinadores tem que pensar em um monte de coisa.
+@Route103_Text_AmyRematchPostBattle
+AMY: Contra dois Treinadores tem que pensar em um monte de coisa.
+@Route103_Text_AmyNotEnoughPokemon
+AMY: Xi, você só tem um Pokémon. Assim não dá para lutar.
+@Route103_Text_AmyRematchNotEnoughPokemon
+AMY: Xi, você só tem um Pokémon. Assim não dá para lutar.
+@Route103_Text_LivIntro
+LIV: A gente luta como um time só.
+@Route103_Text_LivRematchIntro
+LIV: A gente luta como um time só.
+@Route103_Text_LivDefeated
+LIV: Ah, perdemos, mana…
+@Route103_Text_LivPostBattle
+LIV: A gente combina direitinho, eu e a minha irmã… / Mas perdeu mesmo assim…
+@Route103_Text_AmyLivRegister
+LIV: A gente é bem melhor que isso… Verdade! Da próxima vez você vai ver!
+@Route103_Text_LivNotEnoughPokemon
+LIV: Para lutar com a gente tem que ter dois Pokémon! Senão não vale!
+@Route103_Text_LivRematchNotEnoughPokemon
+LIV: Para lutar com a gente tem que ter dois Pokémon! Senão não vale!
+@Route103_Text_AmyRematchDefeated
+AMY: Ah, não! Perdemos de novo…
+@Route103_Text_LivRematchDefeated
+LIV: Aaah, perdemos de novo… Mana…
+@Route103_Text_LivRematchPostBattle
+LIV: A gente combina direitinho, eu e a minha irmã… / Por que será que perdemos de novo?
+@Route103_Text_AndrewIntro
+Argh! A minha linha embolou toda! Estou ficando irritado! Pronto! Luta comigo!
+@Route103_Text_AndrewDefeated
+Argh! Perdi! Agora irritei mais ainda!
+@Route103_Text_AndrewPostBattle
+Argh, ainda estou fervendo… Grrrr…
+@Route103_Text_MiguelIntro
+O meu Pokémon é uma gracinha! Não tenha vergonha: eu mostro!
+@Route103_Text_MiguelDefeated
+Ai, meu Deus! O meu bebê!
+@Route103_Text_MiguelPostBattle
+O meu Pokémon é uma gracinha até desmaiado!
+@Route103_Text_MiguelRegister
+Vou chamar você outra vez para ver a gracinha do meu Pokémon!
+@Route103_Text_MiguelRematchIntro
+Oi, você! O meu Pokémon está mais fofo ainda!
+@Route103_Text_MiguelRematchDefeated
+Ai! O meu bebê!
+@Route103_Text_MiguelRematchPostBattle
+Quanto mais tempo junto, mais fofo o meu Pokémon fica.
+@Route103_Text_PeteIntro
+Essa distância? Dá para ir a nado, ué!
+@Route103_Text_PeteDefeated
+Opa, essa foi boa!
+@Route103_Text_PetePostBattle
+Ah, agora entendi você. / Com um Pokémon de confiança assim, eu também ia Surfar nele!
+@Route103_Text_IsabelleIntro
+Olha para onde vai! A gente vai bater!
+@Route103_Text_IsabelleDefeated
+Aaaai…
+@Route109_Text_RickyDefeated
+Aaaai…
+@Route111_Text_HaydenDefeat
+Aaaai…
+@Route103_Text_IsabellePostBattle
+Nado mal, então estava treinando… Desculpa quase trombar em você.
+@Route103_Text_RhettIntro
+Eita! Como você entrou num lugar tão apertado?
+@Route103_Text_RhettDefeated
+Eita! Você toca o terror!
+@Route103_Text_RhettPostBattle
+Você gosta de lugar apertado assim?
+@Route103_Text_MarcosIntro
+Foi o choro da minha guitarra que trouxe você?
+@Route103_Text_MarcosDefeated
+O meu show solo foi por água abaixo…
+@Route103_Text_MarcosPostBattle
+Eu tocava num canto sem ninguém, mas juntou um monte de fã. / He, vai ver que viro profissional.
+@Route104_Text_GinaIntro
+GINA: Beleza, vamos lutar com os Pokémon!
+@Route104_Text_GinaDefeat
+GINA: Perder me deixa triste!
+@Route104_Text_GinaPostBattle
+GINA: Você é forte! A gente tem que treinar muito mais!
+@Route104_Text_GinaNotEnoughMons
+GINA: Ué? Só um Pokémon? Então a gente não luta com você. / Um só fica sozinho. Não é legal.
+@Route104_Text_MiaIntro
+MIA: Somos gêmeas, então a gente luta junto.
+@Route104_Text_MiaDefeat
+MIA: Lutamos juntas e perdemos juntas…
+@Route104_Text_MiaPostBattle
+MIA: A gente vai treinar mais e ficar forte que nem você.
+@Route104_Text_MiaNotEnoughMons
+MIA: Quer lutar com a gente? / Sem dois Pokémon, nem pensar. Somos fortes demais para você!
+@Route104_Text_IvanIntro
+Para que esconder? Eu sou o mestre dos Pokémon de Água! / Hein? Você não me conhece?
+@Route104_Text_IvanDefeat
+Achava que eu era bom, modéstia à parte. Pelo jeito, não… Affe…
+@Route104_Text_IvanPostBattle
+Fiquei tanto tempo na pescaria que esqueci de criar os meus Pokémon…
+@Route104_Text_BillyIntro
+Deixar pegada na areia é divertido demais!
+@Route104_Text_BillyDefeat
+Aaah! Entrou areia no meu tênis! Está tudo arranhando!
+@Route104_Text_BillyPostBattle
+Quero deixar pegada na areia toda, mas ela some rapidinho…
+@Route104_Text_HaleyIntro
+Luto… ou não luto? / Tá bom, vai, eu luto!
+@Route104_Text_HaleyDefeat
+Não devia ter lutado…
+@Route104_Text_HaleyPostBattle
+Se você deixa os outros escolherem por você, vai se arrepender, dê no que der.
+@Route104_Text_HaleyRegister1
+Você é forte, mas será que registro você no PokéNav? Melhor não… / Tá bom, vai, eu registro!
+@Route104_Text_HaleyRegister2
+Você é forte, mas será que registro você no PokéNav? Melhor não… / Tá bom, vai, eu registro!
+@Route104_Text_HaleyRematchIntro
+Vem, luta comigo!
+@Route104_Text_HaleyRematchDefeat
+Ah… Achei que dava para ganhar…
+@Route104_Text_HaleyPostRematch
+Fui eu que quis lutar, então aceito a derrota numa boa. / Mas ainda estou com raiva!
+@Route104_Text_WinstonIntro
+Ah, claro, aceito o desafio. Eu tenho muito dinheiro.
+@Route104_Text_WinstonDefeat
+Por que não consegui ganhar?
+@Route104_Text_WinstonPostBattle
+Tem coisa que dinheiro não compra. É o caso dos Pokémon…
+@Route104_Text_WinstonRegister1
+Hum? Ah, você arrumou um PokéNav. / Registro com prazer. Afinal, tenho dinheiro de sobra.
+@Route104_Text_WinstonRegister2
+Hum? Ah, você arrumou um PokéNav. / Registro com prazer. Afinal, tenho dinheiro de sobra.
+@Route104_Text_WinstonRematchIntro
+Depois que perdi para você, aprendi um bocado sobre Pokémon.
+@Route104_Text_WinstonRematchDefeat
+Perdi de novo? Por que não consegui ganhar?
+@Route104_Text_WinstonPostRematch
+Sou podre de rico, mas não ganho uma luta… / É fundo este mundo dos Pokémon…
+@Route104_Text_CindyIntro
+Era o destino a gente se encontrar. Aceita uma luta?
+@Route104_Text_CindyDefeat
+Ai, minha nossa!
+@Route104_Text_CindyPostBattle
+Todo “oi” é o começo de um “tchau”. Tomara que a gente se veja outra vez.
+@Route104_Text_CindyPostRematch
+Todo “oi” é o começo de um “tchau”. Tomara que a gente se veja outra vez.
+@Route104_Text_CindyRegister1
+Oi, outra vez você. / Parece que o destino nos junta. Vamos nos registrar no PokéNav.
+@Route104_Text_CindyRegister2
+A gente precisa comemorar tanta coincidência. / Vamos nos registrar no PokéNav.
+@Route104_Text_CindyRematchIntro
+Oi, outra vez você. Aceita uma luta?
+@Route104_Text_CindyRematchDefeat
+Ai, ai… Fiz o que pude…
+@Route104_Text_DarianIntro
+Pesquei um Pokémon com cara de brabo! / Tem alguma coisa mágica nele! É forte, sim senhor!
+@Route104_Text_DarianDefeat
+Mas que…
+@Route104_Text_DarianPostBattle
+Ô, Magikarp, de mágico você só tem o nome, hein?
+@Route105_Text_FosterIntro
+Dizem que tem uma pedra mística por aqui. Você sabe de alguma coisa?
+@Route105_Text_FosterDefeated
+Pensei tanto na pedra que o meu Pokémon ficou fraco…
+@Route105_Text_FosterPostBattle
+Passo horas e horas olhando uma pedra bonita sem enjoar.
+@Route105_Text_LuisIntro
+Ufa! Quando vi você, achei que era criança se afogando. / Parece que está tudo bem. Então, que tal uma luta?
+@Route105_Text_LuisDefeated
+Glub… Glub…
+@Route105_Text_LuisPostBattle
+Quem está se afogando deve acenar com um braço para a praia.
+@Route105_Text_DominikIntro
+Nadar neste marzão azul… Não tem coisa melhor!
+@Route105_Text_DominikDefeated
+Perdi… Agora fiquei azul de tristeza…
+@Route105_Text_DominikPostBattle
+Por que o mar é azul? / Aprendi no Museu de Porto Maré, mas esqueci.
+@Route105_Text_BeverlyIntro
+O corpo fica leve na água. Parece até que emagreci!
+@Route105_Text_BeverlyDefeated
+Estou boiando…
+@Route105_Text_PostBattle
+Na água, o peso cai para um décimo. / Então o meu seria… Opa! Não conto o meu peso para você!
+@Route105_Text_ImaniIntro
+O céu azul, este marzão… Que paz…
+@Route105_Text_ImaniDefeated
+Perdi enquanto descansava!
+@Route105_Text_ImaniPostBattle
+Quero que digam que é gostoso ficar perto de mim. Hihi.
+@Route105_Text_AndresIntro
+Tenho certeza de que o mar esconde segredos da gente.
+@Route105_Text_AndresDefeated
+É… Não sirvo para luta…
+@Route105_Text_AndresPostBattle
+Deve ter muito segredo para descobrir nos mares do mundo. / Vou achar todos!
+@Route105_Text_AndresRegister
+Hein? Sou tão fraca, e você ainda quer me registrar no PokéNav?
+@Route105_Text_AndresRematchIntro
+Já falei que sou fraca… Quer lutar mesmo?
+@Route105_Text_AndresRematchDefeated
+É… Eu sabia que não ia ganhar.
+@Route105_Text_AndresRematchPostBattle
+Posso ser fraca na luta, mas na vontade de explorar ninguém me ganha. / Vou viajar pelos mares do mundo todo!
+@Route105_Text_JosueIntro
+Cansei de nadar. Não tenho costume. / Preciso de uma luta para mudar de ares!
+@Route105_Text_JosueDefeated
+Perdi porque lutei no mar.
+@Route105_Text_JosuePostBattle
+É, comigo o céu combina muito mais que o mar.
+@Route106_Text_ElliotIntro
+Você prefere pescar no mar ou no rio?
+@Route106_Text_ElliotDefeated
+Que nem pesca em alto-mar: perdi bonito!
+@Route106_Text_ElliotPostBattle
+Pescar é bom demais, no mar ou no rio. Concorda comigo, né?
+@Route106_Text_ElliotRegister
+Pescar é ótimo, mas lutar também é. Se não se importa, a gente se vê de novo?
+@Route106_Text_ElliotRematchIntro
+Pesquei um monte de Pokémon. Vou mostrar uma luta de respeito!
+@Route106_Text_ElliotRematchDefeated
+Perdi bonito de novo!
+@Route106_Text_ElliotRematchPostBattle
+Ganhando ou perdendo, Pokémon é bom demais! Concorda comigo, né?
+@Route106_Text_NedIntro
+Como o pessoal faz quando dá vontade de ir ao banheiro? / E se um peixão morde a isca na hora? Não posso ir…
+@Route106_Text_NedDefeated
+Perdi porque estou segurando a vontade…
+@Route106_Text_NedPostBattle
+Ai, não! Estou sentindo que vem um peixão!
+@Route106_Text_DouglasIntro
+Hahaha! Correndo eu sou ruim, mas na água ninguém me pega!
+@Route106_Text_DouglasDefeated
+Desisto!
+@Route119_Text_KentDefeat
+Desisto!
+@Route106_Text_DouglasPostBattle
+Numa corrida a nado eu não perdia…
+@Route106_Text_KylaIntro
+O mar é o meu quintal. Não vou dar moleza só porque você é criança!
+@Route106_Text_KylaDefeated
+Por acaso você me deu moleza?
+@Route106_Text_KylaPostBattle
+Boiar no embalo da onda… É bom demais! Por que não experimenta?
+@Route107_Text_DarrinIntro
+Uaaah… / Acho que peguei no sono boiando.
+@Route107_Text_DarrinDefeated
+Ahaha, perdi… Vou tirar um cochilo, acho…
+@Route107_Text_DarrinPostBattle
+Boiar no balanço do mar é igual dormir numa rede.
+@Route107_Text_TonyIntro
+O mar é como o meu quintal. Vamos lutar!
+@Route107_Text_TonyDefeated
+Perdi jogando em casa… Estou passado!
+@Route107_Text_TonyPostBattle
+Nado pelo mar com o peito cheio de sonho… / É uma música! Bom, vou nadar mais um pouco.
+@Route107_Text_TonyRegister
+Você me deixou de queixo caído! Olha, para não me esquecer…
+@Route107_Text_TonyRematchIntro
+De tanto nadar neste marzão, o meu Pokémon ficou mais forte!
+@Route107_Text_TonyRematchDefeated
+Que susto! / O meu Pokémon ficou forte, mas eu continuei fraco como Treinador!
+@Route107_Text_TonyRematchPostBattle
+O que se aprende na luta deixa a gente mais forte. Foi a onda que me ensinou.
+@Route107_Text_DeniseIntro
+Conhece um lugarzinho chamado Ilha da Jangada?
+@Route107_Text_DeniseDefeated
+Que ódio!
+@Route107_Text_DenisePostBattle
+Tem uma expressão esquisita na moda lá no salão da Ilha da Jangada.
+@Route107_Text_BethIntro
+Queria lutar comigo? Claro, eu topo!
+@Route107_Text_BethDefeated
+Não estou à sua altura.
+@Route107_Text_BethPostBattle
+Acho que você ainda vai melhorar muito. Eu também vou atrás!
+@Route107_Text_LisaIntro
+LISA: Nós dois, irmã e irmão, desafiamos você!
+@Route107_Text_LisaDefeated
+LISA: Demais. Você é forte num outro nível.
+@Route107_Text_LisaPostBattle
+LISA: Você tem amigos que iriam à praia com você?
+@Route107_Text_LisaNotEnoughPokemon
+LISA: Se quiser lutar com a gente, traga mais Pokémon.
+@Route107_Text_RayIntro
+RAY: A gente vive lutando, eu e a minha irmã. / Eu sempre perco, mas de dois a gente ganha de você!
+@Route107_Text_RayDefeated
+RAY: Uau, você está acima do nosso nível!
+@Route107_Text_RayPostBattle
+RAY: Foi a minha irmã que me deu este Pokémon. Criei ele, e agora é o meu grande parceiro!
+@Route107_Text_RayNotEnoughPokemon
+RAY: Se quiser lutar com a gente, vai buscar mais Pokémon!
+@Route107_Text_CamronIntro
+Estou no meio de um triatlo, e nem perto de cansar!
+@Route107_Text_CamronDefeated
+Essa me acabou…
+@Route107_Text_CamronPostBattle
+Ainda faltam a natação e a corrida depois disto. / Será que eu aguento?
+@Route108_Text_JeromeIntro
+O meu sonho é nadar os sete mares!
+@Route108_Text_JeromeDefeated
+Assim não vou nadar mar nenhum…
+@Route108_Text_JeromePostBattle
+Brincar com Pokémon do mar é uma das delícias de nadar!
+@Route108_Text_MatthewIntro
+Ô de bordo! Você também vai ao Navio Abandonado?
+@Route108_Text_MatthewDefeated
+Estou afundando! Glub… Glub…
+@Route108_Text_MatthewPostBattle
+Tem gente que até entra naquele Navio Abandonado.
+@Route108_Text_TaraIntro
+O mentiroso do meu namorado disse que fico linda de biquíni…
+@Route108_Text_TaraDefeated
+Ah, puxa!
+@Route108_Text_TaraPostBattle
+Mesmo sendo mentira, adoro ouvir que estou linda… A gente é complicada…
+@Route108_Text_MissyIntro
+Eu amo o mar! Nadando, esqueço de tudo quanto é problema!
+@Route108_Text_MissyDefeated
+Quando perco uma luta, fico toda estressada!
+@Route108_Text_MissyPostBattle
+Tire o estresse nadando! Faz muito bem!
+@Route108_Text_CoryIntro
+Eu amo Pokémon de Água. E amo os outros também!
+@Route108_Text_CoryDefeated
+Buááá! Perdi! Buááá! Buááá!
+@Route108_Text_CoryPostBattle
+Gritar me faz bem! Levanta o astral!
+@Route108_Text_CoryRegister
+Também amo Treinador forte! Me registra no seu PokéNav!
+@Route108_Text_CoryRematchIntro
+Ganhando ou perdendo, amo lutar no mar!
+@Route108_Text_CoryRematchDefeated
+Buááá! Perdi de novo! Buááá! Buááá!
+@Route108_Text_CoryRematchPostBattle
+Quando a coisa apertar, experimente gritar para o mar!
+@Route108_Text_CarolinaIntro
+Tenho muito orgulho dos meus Pokémon. Vamos mostrar uma luta veloz!
+@Route108_Text_CarolinaDefeated
+Isso não foi nada fofo.
+@Route108_Text_CarolinaPostBattle
+Já que estou no mar, bem que eu poria um maiô rosa de babado…
+@Route109_Text_DavidIntro
+Rá! Olha este abdome! Isto sim é tanquinho!
+@Route109_Text_DavidDefeated
+Aiá! Deu ruim!
+@Route109_Text_DavidPostBattle
+Rá! / O meu tanquinho não tem nada a ver com luta de Pokémon!
+@Route109_Text_AliceIntro
+Você passou protetor solar direitinho?
+@Route109_Text_AliceDefeated
+Ai, ai, ai!
+@Route115_Text_KoichiDefeat
+Ai, ai, ai!
+@Route109_Text_AlicePostBattle
+A bochecha é a que mais queima!
+@Route109_Text_HueyIntro
+Já joguei âncora em porto do mundo todo, mas Porto Maré é o melhor.
+@Route109_Text_HueyDefeated
+Melhor é você!
+@Route109_Text_HueyPostBattle
+No melhor porto estava o melhor Treinador…
+@Route109_Text_EdmondIntro
+Ugggh… Luta? Comigo?
+@Route109_Text_EdmondDefeated
+Uff… Aaaaai… Ugggh…
+@Route109_Text_EdmondPostBattle
+Eu sou mais forte que isso! É que estou enjoado que só! / Sou marinheiro, mas…
+@Route109_Text_RickyIntro
+Que sede… Um Refrigerante lá na Barraca da Praia caía bem…
+@Route109_Text_RickyPostBattle
+Estou morta de fome… A minha boia parece uma rosquinha gigante…
+@Route109_Text_RickyRegister
+Luta comigo outra vez quando eu não estiver com sede?
+@Route109_Text_RickyRematchIntro
+Estou com fome, mas ainda dá para uma luta!
+@Route109_Text_RickyRematchDefeated
+Perdi… Foi por causa da fome…
+@Route109_Text_RickyRematchPostBattle
+Comida na praia parece que fica mais gostosa.
+@Route109_Text_LolaIntro
+Guarda-sol não parece uma flor gigante?
+@Route109_Text_LolaDefeated
+Mamãe!
+@Route109_Text_LolaRematchDefeated
+Mamãe!
+@Route109_Text_LolaPostBattle
+Vista do céu, a praia parece um jardim enorme!
+@Route109_Text_LolaRegister
+Eu? Estou aqui todo dia!
+@Route109_Text_LolaRematchIntro
+Não perco mais para você! É para isso que tenho a minha boia!
+@Route109_Text_LolaRematchPostBattle
+Com a boia, eu e o meu Pokémon ficamos muito mais fofos!
+@Route109_Text_AustinaIntro
+Não sei nadar sem boia, mas em Pokémon eu não perco!
+@Route109_Text_AustinaDefeated
+Será que perdi por causa da boia?
+@Route109_Text_AustinaPostBattle
+A minha boia é moda. Não saio sem ela.
+@Route109_Text_GwenIntro
+Oi, Treinador grande. Luta comigo?
+@Route109_Text_GwenDefeated
+Nossa, você é forte.
+@Route109_Text_GwenPostBattle
+Como você ficou tão forte assim?
+@Route109_Text_CarterIntro
+Hahaha! O cara aqui vai pegar um peixão!
+@Route109_Text_CarterDefeated
+O cara aqui acabou de perder um…
+@Route109_Text_CarterPostBattle
+O cara acha que você é um peixão. Quer dizer, ainda vai ser!
+@Route109_Text_PaulIntro
+PAUL: Ih, cortou o clima. / Queria que não atrapalhassem o nosso momento.
+@Route109_Text_PaulDefeated
+PAUL: Bom, eu desisto.
+@Route109_Text_PaulPostBattle
+PAUL: Olha, não conte que estamos aqui. Este é o nosso mundinho a dois!
+@Route109_Text_PaulNotEnoughPokemon
+PAUL: A gente se ama demais. Por isso os nossos Pokémon lutam juntos.
+@Route109_Text_MelIntro
+MEL: A gente está, tipo, muito apaixonado. O nosso amor esquenta Pindorama inteira!
+@Route109_Text_MelDefeated
+MEL: Perdemos, e a culpa é minha! O Paul vai me odiar!
+@Route109_Text_MelPostBattle
+MEL: Ô, Paul, você está bravo comigo? Não fica bravo, vai.
+@Route109_Text_MelNotEnoughPokemon
+MEL: É, tipo, amor de verdade. Por isso os nossos Pokémon lutam juntos.
+@Route109_Text_ChandlerIntro
+Tchanã! Viu? A minha boia é redonda!
+@Route109_Text_ChandlerDefeated
+Ai, ai! Que pena!
+@Route109_Text_ChandlerPostBattle
+E eu ainda mostrei a minha boia redonda…
+@Route109_Text_HaileyIntro
+Não sei nadar, então finjo que nado.
+@Route109_Text_HaileyDefeated
+Eu sabia! Não achava que a gente ia ganhar.
+@Route109_Text_HaileyPostBattle
+Quando eu aprender a nadar, acho que o meu Pokémon vai ficar mais forte.
+@Route109_Text_ElijahIntro
+Para um cara machão como eu, este Pokémon é o par perfeito!
+@Route109_Text_ElijahDefeated
+Sou bacana até perdendo, né?
+@Route109_Text_ElijahPostBattle
+Para um cara machão como eu, um porto é o cenário perfeito! / Acho que vou para Porto Maré.
+@Route110_Text_JacobIntro
+Opa! Cuidado! Pelo jeito, você não tem costume de correr de bicicleta.
+@Route110_Text_JacobDefeated
+Opa! O meu freio falhou!
+@Route110_Text_JacobPostBattle
+Pneu furado e freio ruim machucam gente! Confira a sua bicicleta!
+@Route110_Text_AnthonyIntro
+E aí! Consegue acompanhar o meu ritmo?
+@Route110_Text_AnthonyDefeated
+Capotei!
+@Route110_Text_AnthonyPostBattle
+Só velocidade não ganha luta. Preciso repensar isso…
+@Route110_Text_BenjaminIntro
+Não se apavore se a bicicleta correr demais!
+@Route110_Text_BenjaminDefeated
+Não devia me apavorar em luta de Pokémon…
+@Route110_Text_BenjaminPostBattle
+Não precisa se apavorar nem estressar. Vai com calma. Tem tempo.
+@Route110_Text_BenjaminRematchPostBattle
+Não precisa se apavorar nem estressar. Vai com calma. Tem tempo.
+@Route110_Text_BenjaminRegister
+Vou seguir pedalando sem estresse. Se topar, me dá um grito.
+@Route110_Text_BenjaminRematchIntro
+Não está rápido demais, não? Calma, vamos lutar.
+@Route110_Text_BenjaminRematchDefeated
+Não me apavorei e perdi do mesmo jeito…
+@Route110_Text_AbigailIntro
+O triatlo é duro demais. / Tem que fazer as três provas: natação, ciclismo e corrida.
+@Route110_Text_AbigailDefeated
+Luta de Pokémon também é dura!
+@Route110_Text_AbigailPostBattle
+Estou só o pó, preciso de uma pausa. Descansar direito é importante.
+@Route110_Text_AbigailRegister
+Sabe que gostei de você? Vamos fazer uma revanche na ciclovia.
+@Route110_Text_AbigailRematchIntro
+Não é bacana lutar pedalando?
+@Route110_Text_AbigailRematchDefeated
+Uau… Como você consegue ser tão forte?
+@Route110_Text_AbigailRematchPostBattle
+Estava atrás de recorde? / Desculpa se segurei você!
+@Route110_Text_JasmineIntro
+Pedalei sem parar. As minhas coxas viraram pedra!
+@Route110_Text_JasmineDefeated
+Tenho medo de cãibra…
+@Route110_Text_JasminePostBattle
+Ah, você tem Insígnias? Por isso é tão forte!
+@Route110_Text_EdwardIntro
+Já previ as suas intenções! É impossível eu perder!
+@Route110_Text_EdwardDefeated
+Não previ a minha própria derrota!
+@Route110_Text_EdwardPostBattle
+Vejo o seu futuro… / Hmm… Vejo uma luz brilhante…
+@Route110_Text_JaclynIntro
+Ahahaha! Vou deslumbrar você com as minhas maravilhas!
+@Route110_Text_JaclynDefeated
+Perdi que foi uma maravilha!
+@Route110_Text_JaclynPostBattle
+Você só ganhou por milagre! Isso, milagre! Não pense que vai ganhar sempre!
+@Route110_Text_EdwinIntro
+Posso ver os seus Pokémon? Só uma olhadinha, por favor?
+@Route110_Text_EdwinDefeated
+Eu queria completar a minha coleção…
+@Route110_Text_EdwinPostBattle
+Quando vejo um Pokémon que não conheço, o meu coração de colecionador pega fogo!
+@Route110_Text_EdwinRegister
+Também gosto de colecionar contato no PokéNav…
+@Route110_Text_EdwinRematchIntro
+Oi, pegou algum Pokémon novo? / Posso ver? Só uma olhadinha, por favor?
+@Route110_Text_EdwinRematchDefeated
+Os seus Pokémon… Que inveja.
+@Route110_Text_EdwinRematchPostBattle
+Ah, como eu queria ter todos os Pokémon raros!
+@Route110_Text_DaleIntro
+Ei! Não chega assim por trás de mim!
+@Route110_Text_DaleDefeated
+Perdi! Droga!
+@Route110_Text_DalePostBattle
+Pescar é concentração. O olho não sai da boia.
+@Route110_Text_IsabelIntro
+Ahahaha! Vou a qualquer lugar para exibir o meu lindo Pokémon.
+@Route110_Text_IsabelDefeated
+Ai, ai, assim não dá.
+@Route110_Text_IsabelRematchDefeated
+Ai, ai, assim não dá.
+@Route110_Text_IsabelPostBattle
+Em vez de lutar, acho que devia exibir o meu Pokémon no Fã-Clube.
+@Route110_Text_IsabelRegister
+Isso não foi nem perto do que o meu Pokémon merece. / Você vai ser a minha plateia sempre que der!
+@Route110_Text_IsabelRematchIntro
+Ahahaha! Exibo o meu Pokémon quantas vezes você quiser!
+@Route110_Text_IsabelRematchPostBattle
+Acho que nunca vou parar de exibir o meu Pokémon. / Mas de lutar eu também gosto!
+@Route110_Text_TimmyIntro
+Achei uns Pokémon irados no mato aqui perto!
+@Route110_Text_TimmyDefeated
+Ser irado não basta para ganhar…
+@Route110_Text_TimmyPostBattle
+É difícil lutar com Pokémon recém-capturado.
+@Route110_Text_AlyssaIntro
+Caí da ciclovia… / Vou curar a vergonha lutando com você!
+@Route110_Text_AlyssaDefeated
+Opa! Acabei perdendo!
+@Route110_Text_AlyssaPostBattle
+Cair… Perder… Que humilhação!
+@Route110_Text_JosephIntro
+Beleza! É acelerador no fundo! Quem não entra no ritmo fica para trás!
+@Route110_Text_JosephDefeated
+No ritmo você entrou mesmo…
+@Route110_Text_JosephPostBattle
+Isto não me derruba! Perder me fez um homem melhor!
+@Route110_Text_KalebIntro
+Quando Pokémon fofos se ajudam… Não existe cena mais linda!
+@Route110_Text_KalebDefeated
+Você não tem coração?
+@Route110_Text_KalebPostBattle
+Tudo bem, minhas lindezas, vocês fizeram o que deu.
+@Route111_Text_DrewIntro
+Olha só! Esses Óculos de Areia ficaram bem em você. Mas em mim ficam melhor. / Vamos decidir na luta!
+@Route111_Text_DrewDefeat
+Não via nada dos lados por causa dos Óculos de Areia.
+@Route111_Text_DrewPostBattle
+Com os Óculos de Areia dá para passar pela tempestade. Fico feliz com isso!
+@Route111_Text_HeidiIntro
+Estou fazendo piquenique no deserto. / Aqui sempre aparece um Treinador, então ainda dá para lutar!
+@Route111_Text_HeidiDefeat
+Aaah! Que maldade!
+@Route111_Text_HeidiPostBattle
+Na tempestade de areia, cuidado com o PS do Pokémon. / Se não olhar, ele desmaia!
+@Route111_Text_BeauIntro
+Com estes Óculos de Areia eu me sinto super-herói. Agora ninguém me ganha!
+@Route111_Text_BeauDefeat
+Só com vontade não dá para ganhar…
+@Route111_Text_BeauPostBattle
+Um dia vou ser herói de verdade. Vou dar duro para eu e o meu Pokémon ficarmos fortes.
+@Route111_Text_BeckyIntro
+Ouvi dizer que tem fóssil no deserto. Onde será?
+@Route111_Text_BeckyDefeat
+Fiquei devendo…
+@Route111_Text_BeckyPostBattle
+Se tem fóssil no deserto, é porque aqui já foi mar.
+@Route111_Text_DustyIntro
+Há trinta anos procuro ruínas antigas! E ainda me desafiam?
+@Route111_Text_DustyDefeat
+Procurei ruína, mas não procurei Pokémon forte.
+@Route111_Text_DustyPostBattle
+Há trinta anos procuro ruínas antigas! / Não, espera, eram quarenta? Quanto era mesmo?
+@Route111_Text_DustyRegister
+Pokémon forte eu não procurei. / Mas, não sei por quê, gosto muito de PokéNav.
+@Route111_Text_DustyRematchIntro
+Há trinta anos procuro ruínas antigas! / Não, espera, eram quarenta? Bom, vai me desafiar?
+@Route111_Text_DustyRematchDefeat
+Não achei ruína e nem Pokémon forte…
+@Route111_Text_DustyPostRematch
+Há trinta anos procuro ruínas antigas! / Não, espera, eram quarenta? / Hmm… Pode até ser cinquenta… Há quanto tempo estou nisso?
+@Route111_Text_TravisIntro
+Estou com a corda toda! E o meu Pokémon também!
+@Route111_Text_TravisDefeat
+O meu Pokémon ficou sem corda…
+@Route111_Text_TravisPostBattle
+Quando vejo um Treinador com a corda toda, não consigo parar de olhar.
+@Route111_Text_IreneIntro
+Não sei aonde você vai, mas quer lutar?
+@Route111_Text_IreneDefeat
+Nossa, você é bom que dá raiva!
+@Route111_Text_IrenePostBattle
+Pensei em ir ao Morro da Chaminé, mas a vista daqui também é linda.
+@Route111_Text_DaisukeIntro
+Para treinar, desafio todo mundo que encontro!
+@Route111_Text_DaisukeDefeat
+Arrego! Desisto!
+@Route111_Text_DaisukePostBattle
+Só me resta treinar até vencer gente forte como você.
+@Route111_Text_WiltonIntro
+Mostre quanto você fortaleceu os seus Pokémon.
+@Route111_Text_WiltonDefeat
+Estou vendo: fortaleceu bastante.
+@Route111_Text_WiltonPostBattle
+Pokémon e Treinador aprendem muito lutando. / O importante é não desistir, nem perdendo.
+@Route111_Text_WiltonRegister
+Há muito que aprender com o seu treino. / Peço uma revanche, se lhe convier.
+@Route111_Text_WiltonRematchIntro
+Treinamos aqui para subir de nível. Fique e treine com a gente!
+@Route111_Text_WiltonRematchDefeat
+Opa, você é bom!
+@Route111_Text_WiltonPostRematch
+Forte assim, devia mirar a Liga Pokémon.
+@Route111_Text_BrookeIntro
+Nossa, os seus Pokémon têm cara de atores sérios. Tenho que pedir uma apresentação.
+@Route111_Text_BrookeDefeat
+Não é só pose, eles são fortes mesmo!
+@Route111_Text_BrookePostBattle
+Achei que criava os meus Pokémon direitinho, mas ainda falta muito.
+@Route111_Text_BrookeRegister
+Queria ser amiga de mais gente forte como você!
+@Route111_Text_BrookeRematchIntro
+O Pokémon fica forte ou fraco conforme os golpes que você ensina. / Que golpes os seus sabem?
+@Route111_Text_BrookeRematchDefeat
+Você ensinou golpes bons!
+@Route111_Text_BrookePostRematch
+Acho que devia ter segurado a evolução até eles aprenderem golpes melhores…
+@Route111_Text_CeliaIntro
+Não devia ter vindo fazer piquenique num lugar destes!
+@Route111_Text_CeliaDefeat
+Aaah! Não devia ter vindo mesmo!
+@Route111_Text_CeliaPostBattle
+Com uma tempestade destas não dá para pôr a toalha, nem de Óculos de Areia…
+@Route111_Text_BryanIntro
+Quanta força você tem? Vamos revelar esse segredo!
+@Route111_Text_BryanDefeat
+Oh! A sua força! Está envolta em mistério!
+@Route111_Text_BryanPostBattle
+Este deserto guarda mistérios debaixo da areia!
+@Route111_Text_BrandenIntro
+Dou um pedaço do meu sanduíche se você perder.
+@Route111_Text_BrandenDefeat
+Tsc! Achei que um sanduíche bastava de suborno…
+@Route111_Text_BrandenPostBattle
+O meu Sandshrew adora comer os meus sanduíches.
+@Route111_Text_TyronIntro
+Este é o meu tipo favorito de Pokémon!
+@Route111_Text_TyronDefeat
+Espera! Você olhou direito para o meu Pokémon?
+@Route111_Text_TyronPostBattle
+Na luta, o que eu gosto é de exibir o meu Pokémon. / Aposto que todo mundo sente isso!
+@Route111_Text_CelinaIntro
+Mostre como se põe um pouco de emoção na minha vida.
+@Route111_Text_CelinaDefeat
+Oh… Céus… Foi emoção demais.
+@Route111_Text_CelinaPostBattle
+O meu coração ainda está disparado. Você é um Treinador e tanto.
+@Route111_Text_HaydenIntro
+Com a fome que estou, não tem pena de ninguém!
+@Route111_Text_HaydenPostBattle
+A minha barriga está roncando! Acho que vou assar umas frutas…
+@Route111_Text_BiancaIntro
+Veio de Nova Faísca? Então deve estar com muita energia!
+@Route111_Text_BiancaDefeat
+Ai, ai, ai! Foi demais para mim!
+@Route111_Text_BiancaPostBattle
+Este caminho aqui… Você ainda tem muito chão pela frente.
+@Route112_Text_BriceIntro
+Hahahaha! Que tal uma luta? Eu e você! Hahahaha!
+@Route112_Text_BriceDefeat
+Perdi! Hahahaha!
+@Route112_Text_BricePostBattle
+Hahahaha! Entrou alguma coisa no meu nariz! Hahaha-ATCHIM!
+@Route112_Text_TrentIntro
+As minhas pernas são duras de tanto subir e descer morro. / Não vão dobrar fácil, não!
+@Route112_Text_TrentDefeat
+Ai! Deu cãibra na perna!
+@Route112_Text_TrentPostBattle
+Experimente subir estas trilhas com uma mochila de não sei quantos quilos nas costas. / Isso, sim, põe o corpo em forma.
+@Route112_Text_TrentRegister
+Ai, deu cãibra na perna. Pega uma faixa na minha mochila? / Não, isso é o meu PokéNav! Tá bom, eu registro você.
+@Route112_Text_TrentRematchIntro
+Mantenho a forma fazendo trilha. Força eu tenho de sobra!
+@Route112_Text_TrentRematchDefeat
+Perdi na força?
+@Route112_Text_TrentRematchPostBattle
+Dizem que tem Treinador muito forte no alto do Morro da Chaminé. / Vou subir lá e desafiar todo mundo!
+@Route112_Text_LarryIntro
+Eu sou forte. Não vou chorar se perder.
+@Route112_Text_LarryDefeat
+Buááááá!
+@Route112_Text_LarryPostBattle
+Não estou chorando de saudade da mamãe! Snif…
+@Route112_Text_CarolIntro
+Em piquenique tem que ter cantoria! Vem, canta comigo!
+@Route112_Text_CarolDefeat
+Nossa, você é muito forte!
+@Route112_Text_CarolPostBattle
+Não importa se você canta bem ou luta bem. / Ganha quem se diverte mais!
+@Route112_Text_BryantIntro
+Peguei uns Pokémon quentes na Trilha do Fogo! Olha só!
+@Route112_Text_BryantDefeat
+Que viagem cheia de solavanco!
+@Route112_Text_BryantPostBattle
+Gostei do seu jeito de lutar. Tem um charme.
+@Route112_Text_ShaylaIntro
+Ah, que Treinador mais fofo! Por favor, quero uma luta romântica! Até que sou boa!
+@Route112_Text_ShaylaDefeat
+Nossa, como você é forte! Levei um susto!
+@Route112_Text_ShaylaPostBattle
+Está sem tempo agora? Pensei numa revanche já… Mas tudo bem se estiver ocupado.
+@Route113_Text_JaylenIntro
+Adivinha por que aqui é tão fresquinho?
+@Route113_Text_JaylenDefeat
+Eca! Que fedor!
+@Route113_Text_JaylenPostBattle
+A cinza do vulcão tapa o sol, então não esquenta muito. / Para mim é ótimo: não aguento calor!
+@Route113_Text_DillonIntro
+O vulcão em erupção é a prova de que a terra está viva.
+@Route113_Text_DillonDefeat
+Você é forte à beça!
+@Route113_Text_DillonPostBattle
+Ai! Aiii! Não enxergo! Entrou cinza no meu olho! / Entendeu? É a cinza das horas… / Tá bom, essa foi ruim, desculpa…
+@Route113_Text_MadelineIntro
+Uso esta sombrinha para proteger o meu querido Numel desta cinza nojenta.
+@Route113_Text_MadelineDefeat
+Uff, uff… Estou exausta…
+@Route113_Text_MadelinePostBattle
+Você é ótimo nisso. Confesso que me impressionou!
+@Route113_Text_MadelineRegister
+Vem cá, entra debaixo da sombrinha. Vou registrar você no PokéNav.
+@Route113_Text_MadelineRematchIntro
+Ah, olá, há quanto tempo! Aceita um convite para lutar?
+@Route113_Text_MadelineRematchDefeat
+Ah, que maravilha!
+@Route113_Text_MadelinePostRematch
+Você continua ótimo nisso. Confesso que me impressionou!
+@Route113_Text_LaoIntro
+Do meio da cinza eu salto! Rá! Eu te desafio!
+@Route113_Text_LaoRematchIntro
+Do meio da cinza eu salto! Rá! Eu te desafio!
+@Route113_Text_LaoDefeat
+Com honra aceito a derrota!
+@Route113_Text_LaoRematchDefeat
+Com honra aceito a derrota!
+@Route113_Text_LaoPostBattle
+Preciso aperfeiçoar a arte de me esconder. Adeus.
+@Route113_Text_LaoRegister
+Iááá! Veja a antiga técnica ninja de registro no PokéNav!
+@Route113_Text_LaoPostRematch
+O meu esconderijo era perfeito, mas a luta ainda é verde… / Adeus.
+@Route113_Text_LungIntro
+Valeu por me achar! Mas a gente ainda tem que lutar!
+@Route113_Text_LungDefeat
+Vou usar o meu ninjútsu: “Manto de Cinza Giratório”! / …O quê? Já acabou?
+@Route113_Text_LungPostBattle
+Sabe o que é ruim em se esconder? Se ninguém aparece, dá solidão.
+@Route113_Text_ToriIntro
+TORI: A gente junta cinza, nós duas. E luta também.
+@Route113_Text_ToriDefeat
+TORI: Perdemos… Que chato. Vou juntar mais cinza.
+@Route113_Text_ToriPostBattle
+TORI: Quanta cinza a gente tem? Tomara que dê para uma Flauta Branca.
+@Route113_Text_ToriNotEnoughMons
+TORI: A gente só luta de dois contra dois. Senão perde!
+@Route113_Text_TiaIntro
+TIA: A gente junta cinza, nós duas. E luta também.
+@Route113_Text_TiaDefeat
+TIA: Não ganhamos… Que chato. Vou juntar mais cinza.
+@Route113_Text_TiaPostBattle
+TIA: A gente tem um monte de cinza! Acho que dá para uma Flauta Branca!
+@Route113_Text_TiaNotEnoughMons
+TIA: A gente só luta de dois contra dois. Senão não ganha!
+@Route113_Text_CobyIntro
+Pff, com estas asas eu mando você longe num peteleco!
+@Route113_Text_CobyDefeat
+A… O quê?
+@Route113_Text_CobyPostBattle
+Nem sei o que dizer quando perco tão fácil…
+@Route113_Text_SophieIntro
+Este calorzinho me dá sono. Luta comigo para eu não dormir.
+@Route113_Text_SophieDefeat
+Isto é um sonho. Só pode ser…
+@Route113_Text_SophiePostBattle
+Perder me esquenta a cabeça… Vou dormir aqui mesmo! Zzz!
+@Route113_Text_LawrenceIntro
+Por acaso você estava juntando cinza do vulcão?
+@Route113_Text_LawrenceDefeat
+Hehehe. Perdemos limpinho.
+@Route113_Text_LawrencePostBattle
+Acho que também vou me esconder debaixo da cinza.
+@Route113_Text_WyattIntro
+V-você quer lutar comigo? Mesmo eu tendo acabado de pegar o meu Pokémon?
+@Route113_Text_WyattDefeat
+V-você ficou feliz de ganhar? Mesmo sendo só de mim?
+@Route113_Text_WyattPostBattle
+Ah, agora quer dar uma palavrinha com quem perdeu? / Que pessoa mais bacana, hein? Humpf!
+@Route114_Text_LennyIntro
+Ô de casaaa! / … … / Aqui não tem eco, então você tinha que responder “Ô de casaaa”!
+@Route114_Text_LennyDefeat
+Ô de casaaa!
+@Route114_Text_LennyPostBattle
+Quando eu era pequeno, achava que tinha alguém me imitando e gritando de volta: “Ô de casaaa”.
+@Route114_Text_LucasIntro
+Sem preparo, ninguém devia subir a serra!
+@Route114_Text_LucasDefeat
+A serra não perdoa…
+@Route114_Text_LucasPostBattle
+No inverno, a serra vira um perigo, com geada e neblina.
+@Route114_Text_ShaneIntro
+Acampar é bom demais! Dá para pescar, assar milho e contar história de assombração! / Mas o melhor são as lutas de Pokémon!
+@Route114_Text_ShaneDefeat
+Forte demais!
+@Route114_Text_ShanePostBattle
+Acho ótimo poder acampar com os meus Pokémon.
+@Route114_Text_NancyIntro
+Depois de comer tem que gastar. Vamos lutar!
+@Route114_Text_NancyDefeat
+Ah, não!
+@Route114_Text_NancyPostBattle
+Acabei de comer bem. Está batendo um sono…
+@Route114_Text_SteveIntro
+Hihihihihi… Quer lutar com o meu Pokémon?
+@Route114_Text_SteveDefeat
+O m-meu Pokémon…
+@Route114_Text_StevePostBattle
+Um corpão todo caroçudo e duro, chifres enormes, presas ferozes… / Hihihihi… Queria um Pokémon assim…
+@Route114_Text_SteveRegister
+Não esqueça o que você fez comigo! Vou dar um jeito de você nunca esquecer!
+@Route114_Text_SteveRematchIntro
+Hihihihihi… Vem, luta com o meu Pokémon…
+@Route114_Text_SteveRematchDefeat
+Que sorte poder ver os seus Pokémon…
+@Route114_Text_StevePostRematch
+Hihihihihi… / Quando vejo Pokémon lutando, fico todo arrepiado…
+@Route114_Text_BernieIntro
+Se for acender fogueira, deixe água por perto.
+@Route114_Text_BernieDefeat
+Valeu por apagar o meu fogo!
+@Route114_Text_BerniePostBattle
+Na mata, todo cuidado com fogo é pouco. / Nunca duvide da força dele.
+@Route114_Text_BerniePostRematch
+Na mata, todo cuidado com fogo é pouco. / Nunca duvide da força dele.
+@Route114_Text_BernieRegister
+Você acendeu o meu espírito. Vamos nos registrar!
+@Route114_Text_BernieRematchIntro
+Aprendeu a deixar água perto da fogueira?
+@Route114_Text_BernieRematchDefeat
+Acho que me molharam antes de eu pegar fogo.
+@Route114_Text_ClaudeIntro
+Se fosse pescaria, você não teria chance. Então manda os seus Pokémon!
+@Route114_Text_ClaudeDefeat
+Se fosse pescaria, eu ganhava…
+@Route114_Text_ClaudePostBattle
+Acho que vou tentar um peixão na Cachoeira dos Meteoros. / Tem que ter alguma coisa lá. Eu sinto.
+@Route114_Text_NolanIntro
+Gosto de pescar. Mas também gosto de lutar! / Se me desafiam, eu vou, mesmo no meio da pescaria.
+@Route114_Text_NolanDefeat
+Gosto de lutar, mas isso não quer dizer que eu seja bom…
+@Route114_Text_NolanPostBattle
+Desta vez vai! / Eu sempre penso isso. Por isso não largo a pesca nem os Pokémon.
+@Route114_Text_TyraIntro
+TYRA: Ah, claro. Estou com vontade. Vou ensinar um pouco sobre Pokémon.
+@Route114_Text_TyraDefeat
+TYRA: Que jeito incrível de lutar!
+@Route114_Text_TyraPostBattle
+TYRA: Eu estava ensinando a Ivy, minha caloura, sobre Pokémon.
+@Route114_Text_TyraNotEnoughMons
+TYRA: Hihi… Para lutar com a gente, um Pokémon só não basta!
+@Route114_Text_IvyIntro
+IVY: Quem ensinou você sobre Pokémon?
+@Route114_Text_IvyDefeat
+IVY: Que jeito incrível de lutar!
+@Route114_Text_IvyPostBattle
+IVY: Comecei a treinar porque a Tyra, minha veterana, me ensinou!
+@Route114_Text_IvyNotEnoughMons
+IVY: Você só tem um Pokémon? Acho que ele deve se sentir sozinho.
+@Route114_Text_KaiIntro
+Peguei um peixão! Enorme, juro para você!
+@Route114_Text_KaiDefeat
+Como é que pode? O meu perdeu no tamanho?
+@Route114_Text_KaiPostBattle
+Beleza! Então vou pescar um maior!
+@Route114_Text_CharlotteIntro
+Eu não sou só um rostinho bonito!
+@Route114_Text_CharlotteDefeat
+Isso não teve nada de fofo!
+@Route114_Text_CharlottePostBattle
+Não quero Pokémon que seja só fofo. / Adoro os fofos que têm umas manias!
+@Route114_Text_AngelinaIntro
+Você já evoluiu bastante os seus Pokémon?
+@Route114_Text_AngelinaDefeat
+Ah, entendi. É bom saber.
+@Route114_Text_AngelinaPostBattle
+Tem Pokémon que muda tanto quando evolui que dá até susto!
+@Route115_Text_TimothyIntro
+Hum… Você parece ter talento… Deixe-me fazer companhia!
+@Route115_Text_TimothyDefeat
+Você é bem mais forte do que imaginei!
+@Route115_Text_TimothyPostBattle
+Ninguém nasce gênio. Tudo depende do esforço! É nisso que acredito…
+@Route115_Text_TimothyRegister
+Hmm… Fazia tempo que eu não perdia tão feio. / Se me permitir, gostaria de outra oportunidade de lutar.
+@Route115_Text_TimothyRematchIntro
+Hum… Como sempre, a sua agilidade fala por si. Venha, faça-me companhia!
+@Route115_Text_TimothyRematchDefeat
+Forte como sempre!
+@Route115_Text_TimothyPostRematch
+Tudo é questão de esforço! / Perdi porque ainda não me esforcei o bastante!
+@Route115_Text_KoichiIntro
+Você! / O meu Machop! / Exige uma luta!
+@Route115_Text_KoichiPostBattle
+A minha turma de Machop! / Enquanto eles buscarem força, eu cresço junto!
+@Route115_Text_NobIntro
+O meu maior talento é quebrar tijolo com a testa!
+@Route115_Text_NobDefeat
+Aaaaargh! Quebrou foi a minha cabeça!
+@Route115_Text_NobPostBattle
+Ando ensinando karatê aos meus Pokémon. / Pelo jeito vão ficar bem melhores que eu. Que alegria!
+@Route115_Text_NobRegister
+Você me impressionou! Quero revanche depois que eu refizer o meu treino!
+@Route115_Text_NobRematchIntro
+Depois daquela derrota, treinamos pesado. Vem, dá uma revanche!
+@Route115_Text_NobRematchDefeat
+Aaaargh! Perdemos de novo!
+@Route115_Text_NobPostRematch
+O meu Pokémon vai ficar mais forte! Vou dobrar o treino!
+@Route115_Text_CyndyIntro
+Esta praia é o meu lugar secreto de treino! Não venha atrapalhar!
+@Route115_Text_CyndyDefeat
+Ainda não treinei o bastante!
+@Route115_Text_CyndyPostBattle
+A areia amortece o impacto e evita machucado. É o lugar perfeito para treinar.
+@Route115_Text_CyndyRegister
+Tá bom, pode vir aqui quando quiser. Em troca, quero lutar com você outra vez.
+@Route115_Text_CyndyRematchIntro
+Beleza, vamos começar essa luta!
+@Route115_Text_CyndyRematchDefeat
+Eu até sei lutar, mas o meu Pokémon…
+@Route115_Text_CyndyPostRematch
+Mesmo perdendo eu me divirto. Deve ser porque amo Pokémon.
+@Route115_Text_HectorIntro
+Eu tenho um Pokémon raro! Quer que eu mostre?
+@Route115_Text_HectorDefeat
+Você… Você quer o meu Pokémon, não quer?
+@Route115_Text_HectorPostBattle
+Eu tenho este Pokémon raro. Só isso já me deixa feliz.
+@Route115_Text_KyraIntro
+Vou lutar correndo! Tenta me acompanhar!
+@Route115_Text_KyraDefeat
+Uff, uff…
+@Route115_Text_KyraPostBattle
+Foi um erro tentar lutar correndo! / Vou dar uma corrida para me acalmar…
+@Route115_Text_JaidenIntro
+Toma essa! Ultra-ataque ninja Pokémon!
+@Route115_Text_JaidenDefeat
+Aaah! A nossa estratégia falhou!
+@Route115_Text_JaidenPostBattle
+Mas os meus Pokémon foram ultra, não foram?
+@Route115_Text_HeleneIntro
+Os meus Pokémon têm força de faixa preta!
+@Route115_Text_HeleneDefeat
+Que humilhação!
+@Route115_Text_HelenePostBattle
+É raro eu achar alguém melhor que eu… / Já sei! Você é Líder de Ginásio, não é?
+@Route115_Text_AlixIntro
+Os nossos olhos se cruzaram! Agora não tem fuga!
+@Route115_Text_AlixDefeat
+Argh! Nada mal!
+@Route115_Text_AlixPostBattle
+Bom, paciência. Acho que vou de Teleporte para casa.
+@Route115_Text_MarleneIntro
+Você atrapalhou a minha meditação… Vai pagar por isso.
+@Route115_Text_MarleneDefeat
+Você quebrou a minha concentração!
+@Route115_Text_MarlenePostBattle
+Eu meditava com os meus Pokémon. Mas este lugar não tem sossego…
+@Route116_Text_ClarkIntro
+Se o túnel não atravessa, eu passo por cima do morro.
+@Route116_Text_ClarkDefeat
+Uff… Uff… Perder cansa…
+@Route116_Text_ClarkPostBattle
+Não ter túnel não é problema. Para um trilheiro, morro é estrada!
+@Route116_Text_JoeyIntro
+Os meus Pokémon mandam! Olha só!
+@Route116_Text_JoeyDefeat
+Ai! Ralei! Tenho que pôr um curativo!
+@Route116_Text_JoeyPostBattle
+Curativo é sinal de valentia! Ganhei mais um!
+@Route116_Text_JoseIntro
+Os meus Pokémon Inseto são fortes! Vamos lutar!
+@Route116_Text_JoseDefeat
+Perdi! Achei que já tinha ganhado!
+@Route116_Text_JosePostBattle
+Pokémon Inseto evolui rápido. Por isso fica forte rápido também.
+@Route116_Text_JaniceIntro
+Vou mostrar como o meu Pokémon fofo é forte!
+@Route116_Text_JaniceDefeat
+Você está um degrau acima de mim…
+@Route116_Text_JanicePostBattle
+Pokémon com fofura e força: esse é o ideal, eu acho.
+@Route116_Text_JerryIntro
+A gente aprende um monte de coisa na Escola de Treinadores. / Quero testar de verdade!
+@Route116_Text_JerryDefeat
+Fiz corpo mole na escola… Por isso perdi.
+@Route116_Text_JerryPostBattle
+Vou ter que refazer umas aulas na Escola de Treinadores. Senão a Aurora fica uma fera.
+@Route116_Text_JerryPostRematch
+Vou ter que refazer umas aulas na Escola de Treinadores. Senão a Aurora fica uma fera.
+@Route116_Text_JerryRegister1
+Aprendi na Escola que o PokéNav registra Treinadores. / Não entendi direito, então posso testar?
+@Route116_Text_JerryRegister2
+Aprendi na Escola que o PokéNav registra Treinadores. / Não entendi direito, então posso testar?
+@Route116_Text_JerryRematchIntro
+Estudei a sério na Escola de Treinadores. Não vou perder que nem da última vez.
+@Route116_Text_JerryRematchDefeat
+Ué? Mas eu estudei direitinho.
+@Route116_Text_KarenIntro
+Estudo na escola e estudo no caminho de casa também!
+@Route116_Text_KarenDefeat
+Não acredito… eu perdi?
+@Route116_Text_KarenPostBattle
+Aaah, assim nunca vou ser uma Treinadora elegante como a Aurora!
+@Route116_Text_KarenRegister1
+Uau! Isso aí é um PokéNav? Também tenho! Me registra, por favor!
+@Route116_Text_KarenRegister2
+Uau! Isso aí é um PokéNav? Também tenho! Me registra, por favor!
+@Route116_Text_KarenRematchIntro
+Estudei um monte desde que vi você. Tem que ver o resultado!
+@Route116_Text_KarenRematchDefeat
+Não acredito… perdi de novo?
+@Route116_Text_KarenPostRematch
+Você venceu a Aurora? Então não posso com você. Por enquanto.
+@Route116_Text_SarahIntro
+Fique sabendo que nunca perdi para ninguém em nada.
+@Route116_Text_SarahDefeat
+Minha nossa! Esta é uma experiência nova para mim.
+@Route116_Text_SarahPostBattle
+A minha vida de luxo me dá tudo o que eu quiser. / Mas, quando se trata de Pokémon, a minha riqueza não vale nada.
+@Route116_Text_DawsonIntro
+Quando você vir o pelo maravilhoso do meu Pokémon, vai ficar sem ação!
+@Route116_Text_DawsonDefeat
+Ai, bebê, diz que não é verdade!
+@Route116_Text_DawsonPostBattle
+Ah, não, não, não! Você despenteou o meu Pokémon! E o meu cabelo também! Vou ter que ligar para o salão!
+@Route116_Text_DevanIntro
+A gente vai fazer o chão tremer!
+@Route116_Text_DevanDefeat
+Ai, ai, ai! Não deu nem para o começo!
+@Route116_Text_DevanPostBattle
+Eu devia experimentar tipos diferentes. É isso que vou fazer.
+@Route116_Text_JohnsonIntro
+Aqui não tem saída. Estou no tédio, vamos lutar?
+@Route116_Text_JohnsonDefeat
+Foi divertido mesmo perdendo.
+@Route116_Text_JohnsonPostBattle
+Quer ficar aqui e me fazer companhia?
+@Route117_Text_IsaacIntro
+Escuta, você lutaria com os Pokémon que estou criando?
+@Route117_Text_IsaacDefeat
+Os seus foram muito bem criados…
+@Route117_Text_IsaacPostBattle
+Pokémon não é só força. / Lapidar o jeitinho único de cada um também é uma forma de curtir.
+@Route117_Text_IsaacRegister
+Vou dobrar o meu treino. Você vem dar uma olhada na gente?
+@Route117_Text_IsaacRematchIntro
+Os Pokémon que estou criando vão muito bem, como antes.
+@Route117_Text_IsaacRematchDefeat
+Você sabe criar direitinho. Devia trabalhar na Creche…
+@Route117_Text_IsaacPostRematch
+Os seus Pokémon estão crescendo bem! Devia inscrever eles nos Concursos.
+@Route117_Text_LydiaIntro
+Por favor, deixe-me avaliar se você criou bem os seus Pokémon.
+@Route117_Text_LydiaDefeat
+Sim, estão crescendo bem.
+@Route117_Text_LydiaPostBattle
+Experimente criar prestando mais atenção ao jeito de cada um.
+@Route117_Text_LydiaRegister
+Que bom conhecer um Treinador excelente como você. Espero que a gente se veja de novo.
+@Route117_Text_LydiaRematchIntro
+Deixe-me avaliar outra vez se você criou bem os seus Pokémon.
+@Route117_Text_LydiaRematchDefeat
+Estão crescendo que é uma beleza.
+@Route117_Text_LydiaPostRematch
+Parece que cada Pokémon gosta de um tipo de {POKEBLOCK}, conforme a natureza dele.
+@Route117_Text_DylanIntro
+Estou no meio de um triatlo, mas e daí? Vamos lutar!
+@Route117_Text_DylanDefeat
+Fiquei sem energia!
+@Route117_Text_DylanPostBattle
+Acho que estraguei tudo… / Devo ter caído para último durante essa luta…
+@Route117_Text_DylanRegister
+Pokémon também tem que ser forte? Queria que você me treinasse!
+@Route117_Text_DylanRematchIntro
+Estou bem no meio do triatlo, mas com folga na frente. Vamos fazer uma luta rápida!
+@Route117_Text_DylanRematchDefeat
+Fiquei sem energia de novo!
+@Route117_Text_DylanPostRematch
+Fui o melhor na natação e no ciclismo, mas com Pokémon ainda não tenho essa confiança.
+@Route117_Text_MariaIntro
+Treino para o triatlo com os meus Pokémon, então confio na minha velocidade.
+@Route117_Text_MariaDefeat
+Acho que preciso treinar mais.
+@Route117_Text_MariaRematchDefeat
+Acho que preciso treinar mais.
+@Route117_Text_MariaPostBattle
+Treino só vale se for sempre. / Beleza! Volto a treinar! Amanhã!
+@Route117_Text_MariaRegister
+Parece que você treina direitinho… Se quiser, luto com você depois!
+@Route117_Text_MariaRematchIntro
+Está mantendo o treino? Eu estou! Vou mostrar a prova!
+@Route117_Text_MariaPostRematch
+Amanhã volto a treinar. A gente luta de novo um dia desses!
+@Route117_Text_DerekIntro
+Já fui caçador de insetos. Agora sou maníaco por insetos! / Mas o meu amor por Pokémon não mudou!
+@Route117_Text_DerekDefeat
+A minha ruindade também não mudou…
+@Route117_Text_DerekPostBattle
+Só segui o coração, e agora me chamam de maníaco… / Bom, sou especialista em Pokémon Inseto, então é justo.
+@Route117_Text_AnnaIntro
+ANNA: Estou com a minha caloura. Tenho que fazer bonito!
+@Route117_Text_AnnaDefeat
+ANNA: Estou com a minha caloura! Me deixa ganhar!
+@Route117_Text_AnnaPostBattle
+ANNA: Os seus Pokémon combinam bem. / Eu diria que só perdem para os nossos!
+@Route117_Text_AnnaPostRematch
+ANNA: Os seus Pokémon combinam bem. / Eu diria que só perdem para os nossos!
+@Route117_Text_AnnaAndMegRegister
+ANNA: Não vamos deixar barato! Você volta, né?
+@Route117_Text_AnnaNotEnoughMons
+ANNA: Se quiser lutar com a gente, traga dois Pokémon.
+@Route117_Text_AnnaRematchNotEnoughMons
+ANNA: Se quiser lutar com a gente, traga dois Pokémon.
+@Route117_Text_MegIntro
+MEG: Vou me juntar com a minha superveterana e vencer você!
+@Route117_Text_MegDefeat
+MEG: Ah, não! Desculpa, Anna! Eu decepcionei você…
+@Route117_Text_MegPostBattle
+MEG: Eu atrapalhei a Anna… Se não fosse por mim, ela ganhava!
+@Route117_Text_MegNotEnoughMons
+MEG: Você só tem um Pokémon? Então não dá. / A gente quer uma luta de dois contra dois.
+@Route117_Text_MegRematchNotEnoughMons
+MEG: Você só tem um Pokémon? Então não dá. / A gente quer uma luta de dois contra dois.
+@Route117_Text_AnnaRematchIntro
+ANNA: Não posso ficar perdendo na frente da minha caloura, né?
+@Route117_Text_AnnaRematchDefeat
+ANNA: Não consegui entrar no ritmo.
+@Route117_Text_MegRematchIntro
+MEG: Vou me juntar com a minha veterana, e desta vez a gente ganha!
+@Route117_Text_MegRematchDefeat
+MEG: Forte demais!
+@Route117_Text_MegPostRematch
+MEG: Lutei junto com a minha veterana, mas perdemos… / Que desânimo…
+@Route117_Text_MelinaIntro
+Não é gostoso? Lutar olhando flor bonita?
+@Route117_Text_MelinaDefeat
+Nossa, impressionante!
+@Route117_Text_MelinaPostBattle
+É uma delícia correr olhando as flores.
+@Route117_Text_BrandiIntro
+Vou mostrar o poder escondido num Pokémon Psíquico!
+@Route117_Text_BrandiDefeat
+Espantoso!
+@Route117_Text_BrandiPostBattle
+Pokémon Psíquico é complexo. Você devia pegar alguns.
+@Route117_Text_AishaIntro
+Concentração na vitória. É assim que eu luto!
+@Route117_Text_AishaDefeat
+Não perco tempo com raiva de derrota. Prefiro treinar.
+@Route117_Text_AishaPostBattle
+Acho que quem tem medo de perder perde mais.
+@Route118_Text_RoseIntro
+O perfume das flores tem um poder mágico. Limpa o corpo e a alma.
+@Route118_Text_RoseDefeat
+Ai, ai. Parece que perdi.
+@Route118_Text_RosePostBattle
+Flor, Pokémon… Amo tudo que cheira bem. / Coisa fedida… dispenso.
+@Route118_Text_RoseRegister
+Snif… Esse cheiro… é um PokéNav! Vamos nos registrar!
+@Route118_Text_RoseRematchIntro
+Foi o perfume doce que trouxe você?
+@Route118_Text_RoseRematchDefeat
+O poder do aroma… Parece que não adiantou muito.
+@Route118_Text_RosePostRematch
+Quem usa bem um aroma doce atrai Pokémon.
+@Route118_Text_PerryIntro
+Pokémon pássaro voando elegante no céu… Não tem nada melhor!
+@Route118_Text_PerryDefeat
+Urgh… Caí…
+@Route118_Text_PerryPostBattle
+Os seus Pokémon são ótimos. Vou ter que treinar melhor os meus.
+@Route118_Text_ChesterIntro
+Voem! Meus Pokémon pássaros!
+@Route118_Text_ChesterDefeat
+É, voaram mesmo…
+@Route118_Text_ChesterPostBattle
+Se ficassem mais fortes, voariam mais livres…
+@Route118_Text_BarnyIntro
+Sou pescador, mas também Treinador. Crio os Pokémon que pesco.
+@Route118_Text_BarnyDefeat
+Achava que o meu treino ia bem…
+@Route118_Text_BarnyPostBattle
+Treinar enquanto pesco não me fez ganhar… / Será que eu fazia tudo pela metade?
+@Route118_Text_WadeIntro
+Para o pescador, o que importa é o equipamento. / Mas para o Treinador são os Pokémon e o coração!
+@Route118_Text_WadeDefeat
+Perdi no coração?
+@Route118_Text_WadePostBattle
+Pensando bem, pescar é uma luta entre o pescador e o Pokémon.
+@Route118_Text_DaltonIntro
+Deixe a minha melodia embalar a sua alma!
+@Route118_Text_DaltonDefeat
+Lá-lalalá…
+@Route118_Text_DaltonRematchDefeat
+Lá-lalalá…
+@Route118_Text_DaltonPostBattle
+Guitarra nem sempre precisa ser barulhenta… / Dá para tirar dela esta melodia que toca o coração…
+@Route118_Text_DaltonRegister
+Quando eu compuser melodias melhores, você vem ouvir, tá?
+@Route118_Text_DaltonRematchIntro
+Uma melodia minha e do meu Pokémon… Vamos levá-la até a sua alma.
+@Route118_Text_DaltonPostRematch
+Quando eu toco, a emoção devia chegar a você pela guitarra…
+@Route118_Text_DeandreIntro
+Vai, vai, vai! Pokémon 1, 2 e 3!
+@Route118_Text_DeandreDefeat
+Responde, Pokémon! Tudo bem aí? Pokémon 1, 2 e 3?!
+@Route118_Text_DeandrePostBattle
+Não é irado eu ter um esquadrão Pokémon? / Pode me copiar, eu deixo!
+@Route119_Text_BrentIntro
+Nós somos o Círculo da Mímica! A gente imita o que você faz!
+@Route119_Text_BrentDefeat
+Opa! Perdi!
+@Route119_Text_BrentPostBattle
+O que tem de bom em imitar? / Hihihi… Você nunca vai entender…
+@Route119_Text_DonaldIntro
+Enfim nos encontramos! Os meus Pokémon Inseto vão fazer companhia!
+@Route119_Text_DonaldDefeat
+Quem dera a gente nunca tivesse se encontrado…
+@Route119_Text_DonaldPostBattle
+Quero imitar você mais um pouco. Dá para andar logo?
+@Route119_Text_TaylorIntro
+Se você dá um passo, a gente dá um passo. / Se você vira à direita, a gente vira também…
+@Route119_Text_TaylorDefeat
+Mas, se você ganha, eu perco…
+@Route119_Text_TaylorPostBattle
+Não dá para imitar a sua vitória. É impossível… Que raiva…
+@Route119_Text_DougIntro
+É, você enfim me pegou! Ou estava fugindo de mim?
+@Route119_Text_DougDefeat
+Opa, que luta boa!
+@Route119_Text_DougPostBattle
+Nós somos o Círculo da Mímica! Espero que tenha gostado do número.
+@Route119_Text_GregIntro
+Você não sabe quem eu sou, né? / E eu não sei quem você é. Então vamos lutar!
+@Route119_Text_GregDefeat
+Você é bem forte!
+@Route119_Text_GregPostBattle
+Até você ir embora, vamos imitar cada passo seu.
+@Route119_Text_KentIntro
+O Círculo da Mímica foi criado por gente que gosta de imitar. / Encontrou, começou a luta!
+@Route119_Text_KentPostBattle
+Não quer entrar no nosso Círculo da Mímica?
+@Route119_Text_JacksonIntro
+Quem tem o saber e a técnica para sobreviver? / Os Guardas Pokémon, claro!
+@Route119_Text_JacksonDefeat
+Faltou saber mais sobre Pokémon…
+@Route119_Text_JacksonPostBattle
+Largar a cidade e acordar o espírito da mata! / Essa é a nossa visão.
+@Route119_Text_JacksonRegister
+Espero que me dê revanche sem rir do que não sei.
+@Route119_Text_JacksonRematchIntro
+Vou recuperar o espírito da mata vivendo junto dos Pokémon.
+@Route119_Text_JacksonRematchDefeat
+Você continua forte!
+@Route119_Text_JacksonPostRematch
+Acredite nos seus Pokémon. Acredite em você. / O caminho vai aparecer.
+@Route119_Text_CatherineIntro
+Ora! Olha só você. / Para quem está numa aventura, leva pouca coisa.
+@Route119_Text_CatherineDefeat
+Quem não se prepara sofre acidente!
+@Route119_Text_CatherinePostBattle
+Leva pouca coisa, mas tem tudo de que precisa. / Está em dia na cabeça e no corpo.
+@Route119_Text_CatherineRegister
+Você tem PokéNav? Todo Treinador precisa de um. / Ah, tem! Então vamos nos registrar!
+@Route119_Text_CatherineRematchIntro
+Como vai a viagem com os seus Pokémon?
+@Route119_Text_CatherineRematchDefeat
+Ainda me falta alguma coisa…
+@Route119_Text_CatherinePostRematch
+Assim como você confia nos seus Pokémon, eles confiam em você.
+@Route119_Text_HughIntro
+O céu imenso guarda mil promessas! / Nada se compara à alegria de voar!
+@Route119_Text_HughDefeat
+Fui ao chão!
+@Route119_Text_HughPostBattle
+Os meus Pokémon pássaros realizaram o meu sonho de voar!
+@Route119_Text_PhilIntro
+Vou mostrar do que eu e os meus Pokémon pássaros somos capazes!
+@Route119_Text_PhilDefeat
+Não fomos capazes…
+@Route119_Text_PhilPostBattle
+Desde pequeno eu admiro os Pokémon pássaros…
+@Route119_Text_YasuIntro
+Espreitar na sombra e viver no escuro… Este é o meu destino. / Surjo para desafiar você!
+@Route119_Text_YasuDefeat
+Aceito a derrota!
+@Route119_Text_YasuPostBattle
+Quem perde a luta volta quieto para a sombra. Isso também é destino…
+@Route119_Text_TakashiIntro
+Se baixar a guarda, vai doer!
+@Route119_Text_TakashiDefeat
+Você é melhor do que eu esperava!
+@Route119_Text_TakashiPostBattle
+O meu ataque surpresa falhou…
+@Route119_Text_HideoIntro
+Para esconder uma árvore, use uma floresta!
+@Route119_Text_HideoDefeat
+Curvo-me diante da sua superioridade.
+@Route119_Text_HideoPostBattle
+Para esconder uma árvore, use uma floresta! Para esconder um Pokémon, use um Pokémon! / Não tem nenhum sentido profundo nisso.
+@Route119_Text_ChrisIntro
+Falou comigo… Então quer me desafiar! / Claro! Vou testar os Pokémon que peguei surfando!
+@Route119_Text_ChrisDefeat
+Não faço ideia do que é preciso para ganhar.
+@Route119_Text_ChrisPostBattle
+Surfar no meu Pokémon… / Depois pescar nas costas dele… / É um luxo que não dá para explicar!
+@Route119_Text_FabianIntro
+Solta o som da guitarra! A vitória é minha na marra! É hoje que a gente brilha, uô, yeah!
+@Route119_Text_FabianDefeat
+Você mostrou quem é que manda! Perdeu feio a minha banda, ah, não!
+@Route119_Text_FabianPostBattle
+Solta outra vez a guitarra! Me deixa! Dessa derrota eu guardo queixa!
+@Route119_Text_DaytonIntro
+Hohoho! Gosto de Treinador criança! Vamos fazer uma boa luta!
+@Route119_Text_DaytonDefeat
+Você é incrível! Hohoho!
+@Route119_Text_DaytonPostBattle
+Hohoho! Vou tentar ter a mesma energia de vocês!
+@Route119_Text_RachelIntro
+Onde e quando for, estou sempre com a minha sombrinha.
+@Route119_Text_RachelDefeat
+Ah, mas… Isso não é justo.
+@Route119_Text_RachelPostBattle
+Quer saber se a sombrinha pesa? A sua mochila tem muito mais tralha do que tudo que carrego.
+@Route120_Text_ColinIntro
+Você tem algum golpe que acerte Pokémon voando?
+@Route120_Text_ColinDefeat
+Você voou acima de mim!
+@Route120_Text_ColinPostBattle
+O golpe Voar é prático, não acha? / Enquanto o Pokémon voa, quase nenhum golpe acerta.
+@Route120_Text_RobertIntro
+O meu Pokémon é forte! E o seu?
+@Route120_Text_RobertDefeat
+Os seus eram mais fortes…
+@Route120_Text_RobertPostBattle
+Pokémon que cresce sempre é Pokémon de confiança.
+@Route120_Text_RobertRematchIntro
+Pokémon que cresce sempre é Pokémon de confiança.
+@Route120_Text_RobertRegister
+Dá para ver que você vai melhorar. Quero registrar você no meu PokéNav!
+@Route120_Text_RobertRematchDefeat
+Os seus Pokémon são fortes de verdade.
+@Route120_Text_RobertPostRematch
+Os meus Pokémon estão ficando fortes. Eu também tenho que ficar.
+@Route120_Text_LorenzoIntro
+Vou ver se os seus Pokémon aguentam a vida ao ar livre.
+@Route120_Text_LorenzoDefeat
+Com Pokémon fortes assim, você nunca vai precisar de resgate!
+@Route120_Text_LorenzoPostBattle
+Viajar com os Pokémon para onde o coração mandar… Essa é a alegria de ser Treinador.
+@Route120_Text_JennaIntro
+E o seu preparo físico? Sem preparo, na hora do aperto a coisa fica feia.
+@Route120_Text_JennaDefeat
+Estou em plena forma, mas…
+@Route120_Text_JennaPostBattle
+Treino físico faz parte da minha rotina. Sempre corro com os meus Pokémon.
+@Route120_Text_JeffreyIntro
+… … … … … … … … … … … … Quer lutar?
+@Route120_Text_JeffreyDefeat
+Perdi…
+@Route125_Text_SharonDefeat
+Perdi…
+@Route120_Text_JeffreyPostBattle
+… … … … … … … … … … … … Vou me esforçar mais…
+@Route120_Text_JeffreyRegister
+… … … … … … … … … … … … Você tem PokéNav…?
+@Route120_Text_JeffreyRematchIntro
+… … … … … … … … … … … … Quer lutar de novo?
+@Route120_Text_JeffreyRematchDefeat
+… … … … … … Perdi de novo…
+@Route120_Text_JeffreyPostRematch
+… … … … … … … … … … … … Vou me esforçar mais… Pelos meus preciosos Pokémon Inseto…
+@Route120_Text_JenniferIntro
+Pokémon têm muitas habilidades especiais. Para ser um Treinador de primeira, estude cada uma.
+@Route120_Text_JenniferDefeat
+Dá para ver que você pensa.
+@Route120_Text_JenniferPostBattle
+As habilidades dos Pokémon mudam o jeito de lutar.
+@Route120_Text_ChipIntro
+Quem é você? / Por acaso procura as ruínas antigas que, segundo a lenda, talvez existam?
+@Route120_Text_ChipDefeat
+Que derrota vergonhosa…
+@Route120_Text_ChipPostBattle
+Aquela pedra gigante… Quero crer que guarde ruínas antigas. Mas não vejo entrada.
+@Route120_Text_ClarissaIntro
+Por que estou de sombrinha? / Eu conto se você ganhar de mim.
+@Route120_Text_ClarissaDefeat
+Sombrinha não protege de ataque de Pokémon…
+@Route120_Text_ClarissaPostBattle
+Acho que sol forte não faz bem ao meu Pokémon. Então protejo ele com a sombrinha.
+@Route120_Text_AngelicaIntro
+Eu, o Pokémon e a sombrinha… / Se faltar um dos três, acaba a beleza do quadro.
+@Route120_Text_AngelicaDefeat
+Você acabou com a minha beleza…
+@Route120_Text_AngelicaPostBattle
+Sombrinha não combina nada com você. / Ora, uma coisa destas só ia atrapalhar.
+@Route120_Text_KeigoIntro
+Vou imitar os movimentos dos Pokémon e criar novas técnicas ninja.
+@Route120_Text_KeigoDefeat
+Criar novas técnicas ninja ainda é um sonho distante…
+@Route120_Text_KeigoPostBattle
+Talvez eu devesse ser aprendiz de um mestre ninja.
+@Route120_Text_RileyIntro
+Nós, ninjas, nos escondemos debaixo da capa de camuflagem. Aposto que você não me viu!
+@Route120_Text_RileyDefeat
+Perdi! Devia camuflar a minha vergonha!
+@Route120_Text_RileyPostBattle
+As nossas capas de camuflagem são todas feitas à mão.
+@Route120_Text_CallieIntro
+Se não prestar atenção, pode se machucar!
+@Route120_Text_CallieDefeat
+Ai! Quem se machucou fui eu.
+@Route120_Text_CalliePostBattle
+Será que… devo evoluir os meus Pokémon? É que são tão fofos assim.
+@Route120_Text_LeonelIntro
+Os Pokémon do seu time… são de tipos diferentes?
+@Route120_Text_LeonelDefeat
+Agora vi o seu método em ação!
+@Route120_Text_LeonelPostBattle
+Acho demais você ser tão forte lutando com os Pokémon de que gosta.
+@Route121_Text_VanessaIntro
+Quer brincar com o meu Pokémon lindinho?
+@Route121_Text_VanessaDefeat
+Não era disso que eu falava!
+@Route121_Text_VanessaPostBattle
+Vou a um Concurso em Baía Bela. / O meu Pokémon deve ganhar fácil na classe Mestre.
+@Route121_Text_WalterIntro
+Com os meus Pokémon viajei pelos quatro cantos do mundo. / Pode-se dizer que confio no meu talento.
+@Route121_Text_WalterRematchIntro
+Com os meus Pokémon viajei pelos quatro cantos do mundo. / Pode-se dizer que confio no meu talento.
+@Route121_Text_WalterDefeat
+Ah, bem jogado.
+@Route121_Text_WalterRematchDefeat
+Ah, bem jogado.
+@Route121_Text_WalterPostBattle
+Gostaria de dar mais uma volta ao mundo com os meus Pokémon.
+@Route121_Text_WalterRegister
+O seu talento é notável. Permita-me registrar você como lembrança.
+@Route121_Text_WalterPostRematch
+Você e os seus Pokémon… / Seriam considerados fortes até no estrangeiro.
+@Route121_Text_TammyIntro
+Há poderes no mundo que a gente não entende…
+@Route121_Text_TammyDefeat
+Eu perdi…
+@Route121_Text_TammyPostBattle
+Monte das Almas… Há um poder misterioso agindo ali…
+@Route121_Text_KateIntro
+KATE: Juntas não temos medo! Vamos mostrar como somos fortes!
+@Route121_Text_KateDefeat
+KATE: Fiz feio na frente da minha caloura…
+@Route121_Text_KatePostBattle
+KATE: Quando alguém conta comigo, me dá vontade de fazer bonito…
+@Route121_Text_KateNotEnoughMons
+KATE: Se você só tem um Pokémon, a gente não pode lutar. / Seria covardia.
+@Route121_Text_JoyIntro
+JOY: Juntas não temos medo! Vamos mostrar como somos fortes!
+@Route121_Text_JoyDefeat
+JOY: Me perdoa, Kate!
+@Route121_Text_JoyPostBattle
+JOY: Hehehe, vou ter que treinar de novo com a Kate, a minha veterana.
+@Route121_Text_JoyNotEnoughMons
+JOY: Para desafiar a gente, você precisa de pelo menos dois Pokémon!
+@Route121_Text_JessicaIntro
+Pare! Olhe bem para o meu precioso Pokémon!
+@Route121_Text_JessicaDefeat
+Ah, como se atreve! Não leve tão a sério!
+@Route121_Text_JessicaPostBattle
+Acho que vou pegar mais Pokémon na Zona Safári.
+@Route121_Text_JessicaPostRematch
+Acho que vou pegar mais Pokémon na Zona Safári.
+@Route121_Text_JessicaRegister
+Desta vez eu dei moleza! Da próxima não vai ser assim!
+@Route121_Text_JessicaRematchIntro
+O meu precioso Pokémon cresceu! Olhe bem!
+@Route121_Text_JessicaRematchDefeat
+Ah, como se atreve! Continua sem dar moleza!
+@Route121_Text_CristinIntro
+Tenho uma rotina: vencer cinco Treinadores por dia. Adivinha? Você é o número cinco!
+@Route121_Text_CristinDefeat
+Não! Que horror!
+@Route121_Text_CristinPostBattle
+Não esperava perder tão fácil… Da próxima eu ganho!
+@Route121_Text_CristinRegister
+Foi humilhação total! Não vou esquecer você… Passa esse PokéNav!
+@Route121_Text_CristinRematchIntro
+Tenho uma rotina nova: vencer dez Treinadores por dia. Adivinha? Você é o número dez!
+@Route121_Text_CristinRematchDefeat
+Espera! Que maldade! Exijo revanche!
+@Route121_Text_CristinPostRematch
+Alguém de quem não consigo ganhar… Snif… Não acredito que isto está acontecendo…
+@Route121_Text_CaleIntro
+Não vê que estou cheia de sacola? / E mesmo assim insiste em lutar?
+@Route121_Text_CaleDefeat
+Claro que perdi! Estou com as duas mãos ocupadas!
+@Route121_Text_CalePostBattle
+Comprei coisa demais no Shopping Baía Bela. / Fica subindo a estrada. Queria uma mochila que nem a sua.
+@Route121_Text_MylesIntro
+Não tem nada que eu ame mais do que ver os Pokémon dos outros!
+@Route121_Text_MylesDefeat
+Superdemais!
+@Route121_Text_MylesPostBattle
+Os seus Pokémon são ótimos! Como você cria?
+@Route121_Text_PatIntro
+Quero que todo mundo veja os Pokémon que criei!
+@Route121_Text_PatDefeat
+Uau! Espetacular!
+@Route121_Text_PatPostBattle
+Crio todos com o mesmo carinho. Não tenho favorito.
+@Route121_Text_MarcelIntro
+Os meus Pokémon nunca perderam! Mais uma vitória e eu os inscrevo nos Concursos.
+@Route121_Text_MarcelDefeat
+Ué, o que aconteceu aqui?
+@Route121_Text_MarcelPostBattle
+Acho que preciso treinar mais a turma antes de entrar num Concurso.
+@Route123_Text_WendyIntro
+Quer saber o tamanho da sua força? Eu sou o teste!
+@Route123_Text_WendyDefeat
+Você passou com louvor!
+@Route123_Text_WendyPostBattle
+Vencer até a mim… A sua força é maravilhosa!
+@Route123_Text_BraxtonIntro
+Parece que você tem uma bela coleção de Insígnias. / Deixe eu ver se é digno delas!
+@Route123_Text_BraxtonDefeat
+Ah, é digno sim!
+@Route123_Text_BraxtonPostBattle
+Nessa luta você honrou as suas Insígnias!
+@Route123_Text_VioletIntro
+Dizem que os bons momentos têm cheiro bom.
+@Route123_Text_VioletDefeat
+Ah… Sinto o cheiro amargo da tristeza…
+@Route123_Text_VioletPostBattle
+O jardim do Mestre das Frutas é cheio de perfumes que levantam o astral.
+@Route123_Text_CameronIntro
+Ser médium é questão de força de vontade. / Decidi que não perco para ninguém. É isso que me faz forte!
+@Route123_Text_CameronDefeat
+Que tristeza…
+@Route123_Text_CameronRematchDefeat
+Que tristeza…
+@Route123_Text_CameronPostBattle
+Ser médium é questão de força de vontade. Achei que não perderia para você…
+@Route123_Text_CameronRegister
+Eu sinto! Nós vamos lutar de novo! Só não sei se ganho… / Deixe eu ver o seu PokéNav.
+@Route123_Text_CameronRematchIntro
+Pus na cabeça que não perco mais. É isso que me faz forte!
+@Route123_Text_CameronPostRematch
+Devia treinar no Monte das Almas… Assim nunca vou vencer você…
+@Route123_Text_JackiIntro
+Não se anime tanto se o seu Pokémon ganhar poder psíquico. / É preciso refinar esse poder para ele servir.
+@Route123_Text_JackiDefeat
+Fui dominado!
+@Route123_Text_JackiPostBattle
+Todo mundo tem poder psíquico. A gente só esqueceu como usar.
+@Route123_Text_JackiRegister
+Gostaria de enfrentar você de novo. Pode ser?
+@Route123_Text_JackiRematchIntro
+Já despertou o poder psíquico aí dentro?
+@Route123_Text_JackiRematchDefeat
+Assombroso!
+@Route123_Text_JackiPostRematch
+O seu poder com os Pokémon… Isso também pode ser poder psíquico.
+@Route123_Text_MiuIntro
+MIU: Oi, Treinador. Tomara que os seus Pokémon não chorem quando perderem.
+@Route123_Text_MiuDefeat
+MIU: Xi, perdemos.
+@Route123_Text_MiuPostBattle
+MIU: Treinador, os seus Pokémon são fortes porque vocês são amigos.
+@Route123_Text_MiuNotEnoughMons
+MIU: Sem dois Pokémon não tem graça lutar.
+@Route123_Text_YukiIntro
+YUKI: Beleza! A gente vai ganhar dos Pokémon do Treinador!
+@Route123_Text_YukiDefeat
+YUKI: Xi, perdemos.
+@Route123_Text_YukiPostBattle
+YUKI: Por que você é tão forte? A gente nunca tinha perdido.
+@Route123_Text_YukiNotEnoughMons
+YUKI: Sem dois Pokémon não tem graça lutar.
+@Route123_Text_KindraIntro
+Monte das Almas… Onde dormem os espíritos dos Pokémon… Os seus vão dormir também?
+@Route123_Text_KindraDefeat
+Quanta vitalidade…
+@Route123_Text_KindraPostBattle
+Monte das Almas… Onde dormem os espíritos dos Pokémon… / Aqui deve transbordar um poder que acalma as almas…
+@Route123_Text_FernandoIntro
+Vou apagar você enquanto rasgo este solo!
+@Route123_Text_FernandoDefeat
+Ei, espera! Eu ainda estava na introdução!
+@Route123_Text_FernandoPostBattle
+Você é firme como uma rocha. Queria compor uma música sobre você.
+@Route123_Text_FernandoRegister
+Da próxima vez, escuta a música inteira, tá?
+@Route123_Text_FernandoRematchIntro
+É hoje! Vou apagar você antes de terminar de cantar a minha música!
+@Route123_Text_FernandoRematchDefeat
+Ei, espera! Nem cheguei no refrão!
+@Route123_Text_FernandoPostRematch
+Achei que você ia se encantar tanto com a música que perderia.
+@Route123_Text_DavisIntro
+Este é o meu Pokémon Inseto irado! Foi o meu irmão que pegou para mim.
+@Route123_Text_DavisDefeat
+Buááá! Malvadeza!
+@Route123_Text_DavisPostBattle
+Não conta para o meu irmão que perdi. É segredo!
+@Route123_Text_JazmynIntro
+A minha confiança vai subir se eu vencer alguém que é forte de cara!
+@Route123_Text_JazmynDefeat
+Lá se foi a minha confiança…
+@Route123_Text_JazmynPostBattle
+Dizem que não se julga ninguém pela aparência. / Mas muitas vezes a cara não mente…
+@Route123_Text_FrederickIntro
+Olá, criança! Tem um tempinho?
+@Route123_Text_FrederickDefeat
+Ah, que criança capaz! Deixe eu ajudar na sua mesada.
+@Route123_Text_FrederickPostBattle
+Ajudar na mesada? O prêmio da luta não bastou?
+@Route123_Text_AlbertoIntro
+Olha, eu sou louco por Pokémon pássaro! / Pássaro é bacana! Não tem nada melhor!
+@Route123_Text_AlbertoDefeat
+Até perdendo, Pokémon pássaro é bacana!
+@Route123_Text_AlbertoPostBattle
+Eu junto as penas que caem nas lutas. / Vou fazer um cocar com elas.
+@Route123_Text_EdIntro
+Quando não tem Treinador por perto, deixo os meus Pokémon lutarem entre si e fico olhando.
+@Route123_Text_EdDefeat
+Até que gostei dos seus Pokémon.
+@Route123_Text_EdPostBattle
+Hehe, vou roubar as suas ideias de luta! Acho que vou melhorar com elas.
+@Route123_Text_JonasIntro
+Armei uma emboscada, e um Treinador caiu na minha armadilha!
+@Route123_Text_JonasDefeat
+Se você não perde, qual é a graça de brincar de ninja?
+@Route123_Text_JonasPostBattle
+Da próxima vez vou emboscar um Treinador com cara de fraco.
+@Route123_Text_KayleyIntro
+Acabei de comprar esta sombrinha. A minha fofura deve ter subido um terço!
+@Route123_Text_KayleyDefeat
+Você é umas cinco vezes melhor que eu!
+@Route123_Text_KayleyPostBattle
+Saber usar acessório é o segredo do charme na moda.
+@Route124_Text_SpencerIntro
+Ei, está perdido no mar? / Se vencer os meus Pokémon, posso ser o seu guia.
+@Route124_Text_SpencerDefeat
+Perdi o rumo na luta!
+@Route124_Text_SpencerPostBattle
+Muita gente perde o rumo no mar. / Se for o seu caso, olhe o Mapa do PokéNav.
+@Route124_Text_RolandIntro
+Hum! Vai montado no Pokémon em vez de nadar… / Que inveja!
+@Route124_Text_RolandDefeat
+Ah! Não consigo…
+@Route124_Text_RolandPostBattle
+Estou ficando com frio… Passei tempo demais na água… / Queria ir montada num Pokémon que nem você…
+@Route124_Text_JennyIntro
+É só ficar boiando no mar que os Pokémon vêm brincar.
+@Route124_Text_JennyDefeat
+Ah, puxa. Acabei perdendo.
+@Route124_Text_JennyPostBattle
+Nadando, percebi que uns Pokémon atacam e outros só olham. / Acho que cada um tem o seu jeito.
+@Route124_Text_JennyRegister
+É só um capricho meu, mas acho que vou pedir para você me registrar no PokéNav.
+@Route124_Text_JennyRematchIntro
+É só ficar boiando no mar que os Treinadores vêm desafiar!
+@Route124_Text_JennyRematchDefeat
+Que estranho… Perdi de novo…
+@Route124_Text_JennyPostRematch
+Não tem nada a ver, mas acho que vou visitar a Casa da Pegadinha.
+@Route124_Text_GraceIntro
+Estou enjoando de nadar… Que tal uma luta?
+@Route124_Text_GraceDefeat
+Não fazia ideia de que você era tão forte!
+@Route124_Text_GracePostBattle
+Foi todo esse esforço que deixou você tão forte.
+@Route124_Text_ChadIntro
+Hihihihi… Mergulho bem fundo para me esconder a fundo. Nas profundezas ninguém me ganha!
+@Route124_Text_ChadDefeat
+Glub, glub, glub… Estou afundando…
+@Route124_Text_ChadPostBattle
+Sei de fonte segura que tem um ponto de Mergulho por aqui. / Me dá vontade de ir ao fundo de novo…
+@Route124_Text_LilaIntro
+LILA: Ai, ai… / Estou aqui no mar, e quem está comigo? O meu irmãozinho! / Vamos lutar para eu não pensar nisso!
+@Route124_Text_LilaDefeat
+LILA: Roy! Perdemos por sua culpa! Você me paga depois!
+@Route124_Text_LilaPostBattle
+LILA: Ai, ai… / Quem dera em vez do meu irmãozinho fosse um namorado bacana…
+@Route124_Text_LilaNotEnoughMons
+LILA: Quer lutar com a gente? Só se tiver dois Pokémon.
+@Route124_Text_LilaRematchNotEnoughMons
+LILA: Quer lutar com a gente? Só se tiver dois Pokémon.
+@Route124_Text_RoyIntro
+ROY: A minha irmã é forte pra caramba! / Não vá chorar quando perder!
+@Route124_Text_RoyDefeat
+ROY: Xi… A minha irmã vai me dar bronca…
+@Route124_Text_RoyPostBattle
+ROY: A minha irmã fica muito assustadora quando está brava. / É por isso que não tem namorado.
+@Route124_Text_LilaRoyRegister
+ROY: Luta com a gente de novo? Mas pega leve da próxima, tá?
+@Route124_Text_RoyNotEnoughMons
+ROY: Queria lutar com a gente? Então traz dois Pokémon.
+@Route124_Text_RoyRematchNotEnoughMons
+ROY: Queria lutar com a gente? Então traz dois Pokémon.
+@Route124_Text_LilaRematchIntro
+LILA: Ai, ai… / Estou aqui no mar, e quem está comigo? O meu irmãozinho! / Ah, oi, quanto tempo! Vamos lutar para eu não ficar remoendo!
+@Route124_Text_LilaRematchDefeat
+LILA: Roy! Perdemos de novo por sua culpa! / Mais tarde a gente vai treinar!
+@Route124_Text_LilaPostRematch
+LILA: Ai, ai… / Com um namorado bacana, a gente venceria qualquer um com combinações lindas…
+@Route124_Text_RoyRematchIntro
+ROY: Se a gente perder, sobra para mim. Vou com tudo!
+@Route124_Text_RoyRematchDefeat
+ROY: Xi… A minha irmã vai me dar bronca de novo.
+@Route124_Text_RoyPostRematch
+ROY: A minha irmã fica muito assustadora quando está brava. / Depois ela vai me fazer treinar até cansar…
+@Route124_Text_DeclanIntro
+Aqui estou eu, nadando sozinho neste marzão lindo. / Só tem um nome para isso: tristeza!
+@Route124_Text_DeclanDefeat
+Estou azul de tristeza. Azul que nem o céu…
+@Route124_Text_DeclanPostBattle
+Eu devia puxar conversa com as nadadoras e convidar para nadar.
+@Route124_Text_IsabellaIntro
+Não vou perder para um Treinador surfista.
+@Route124_Text_IsabellaDefeat
+É suor no meu olho! Não estou chorando!
+@Route124_Text_IsabellaPostBattle
+Por aqui dá para achar uns cacos coloridos bem bonitos.
+@Route125_Text_NolenIntro
+Ouvi você chegando, então fiquei esperando!
+@Route125_Text_NolenDefeat
+Eu me rendo!
+@Route125_Text_NolenPostBattle
+O som corre mais rápido na água do que no ar.
+@Route125_Text_StanIntro
+Ei, você aí! Olha só a doçura do meu Pokémon!
+@Route125_Text_StanDefeat
+Fiquei me debatendo…
+@Route125_Text_StanPostBattle
+O charme do Horsea me pegou de jeito, então comecei a nadar também.
+@Route125_Text_TanyaIntro
+Cansei de nadar. Topa uma luta comigo?
+@Route125_Text_TanyaDefeat
+Você é demais para mim!
+@Route125_Text_TanyaPostBattle
+Ufa… Para que lado fica Lança Céu?
+@Route125_Text_SharonIntro
+Que tal encarar os Pokémon de Água que eu criei?
+@Route125_Text_SharonPostBattle
+A sua força… É de verdade. Estou admirada!
+@Route125_Text_ErnestIntro
+Ô de bordo! Sou um marujo forte e parrudo! Encarei todos os mares!
+@Route125_Text_ErnestDefeat
+Grrroaar! Não consegui ganhar!
+@Route125_Text_ErnestPostBattle
+A maré sobe e desce dentro da Gruta da Maré. / Aliás, da maré alta até a baixa são umas seis horas. Sabia?
+@Route125_Text_ErnestRegister
+Me registra no seu PokéNav que eu conto uma coisa boa.
+@Route125_Text_ErnestRematchIntro
+Já passou da hora do troco! Vem, vamos lutar!
+@Route125_Text_ErnestRematchDefeat
+Não consegui! Não consegui mesmo!
+@Route125_Text_ErnestRematchPostBattle
+A Gruta da Maré… / Tem lugar que só dá para alcançar conforme a maré sobe ou desce. / Da maré alta até a baixa são umas seis horas. Não esqueça!
+@Route125_Text_KimIntro
+KIM: Me contaram que mora um velhinho engraçado na Gruta da Maré. Você também vai ver ele?
+@Route125_Text_KimDefeat
+KIM: Achei que a gente ia ganhar.
+@Route125_Text_KimPostBattle
+KIM: Mora um velhinho engraçado na Gruta da Maré, né? / Vamos lá ver ele, Iris!
+@Route125_Text_KimNotEnoughMons
+KIM: Não, não, não! Sem dois Pokémon não dá!
+@Route125_Text_IrisIntro
+IRIS: Kim, você me explica o que a gente veio procurar aqui?
+@Route125_Text_IrisDefeat
+IRIS: Ah, foi quase.
+@Route125_Text_IrisPostBattle
+IRIS: Kim, a gente vai mesmo entrar na Gruta da Maré? Vai molhar tudo.
+@Route125_Text_IrisNotEnoughMons
+IRIS: Ah, a gente nunca faria uma luta de dois contra um.
+@Route125_Text_PresleyIntro
+Por que um passarinheiro como eu viria para o mar?
+@Route125_Text_PresleyDefeat
+Tá bom. Eu conto por que estou aqui.
+@Route125_Text_PresleyPostBattle
+Pus uma mensagem numa garrafa e joguei no mar. / Aposto que uma nadadora vai achar!
+@Route125_Text_AuronIntro
+Ei! Foi você que jogou lixo no mar?
+@Route125_Text_AuronDefeat
+Ah, não foi você que jogou lixo no mar.
+@Route125_Text_AuronPostBattle
+Achei uma garrafa feia boiando nas ondas. / Me dá raiva ver gente sujando o mar!
+@Route126_Text_BarryIntro
+Nadar exercita o corpo inteiro! Você fica em forma!
+@Route126_Text_BarryDefeat
+Eu admito! Você ganhou!
+@Route126_Text_BarryPostBattle
+Graças à natação de todo dia… Olha! Aprecie este físico!
+@Route126_Text_DeanIntro
+Este paredão branco de pedra é a cidade de Lagoa Funda.
+@Route126_Text_DeanDefeat
+Acabaram comigo?
+@Route126_Text_DeanPostBattle
+Não acho a entrada de Lagoa Funda. Onde será que fica?
+@Route126_Text_NikkiIntro
+Hihihihi! Eu sou uma sereia!
+@Route126_Text_NikkiDefeat
+A minha fantasia estourou que nem bolha! Blub, blub, blub…
+@Route126_Text_NikkiPostBattle
+Você me deu uma surra… Quero sumir numa onda de desespero…
+@Route126_Text_BrendaIntro
+Oi, criança! Quer lutar comigo?
+@Route126_Text_BrendaDefeat
+Ah, nãããão!
+@Route126_Text_BrendaPostBattle
+Adoro brincar com os Pokémon no mar assim!
+@Route126_Text_PabloIntro
+Olha este corpo esculpido! Sou mais definido que um faixa preta!
+@Route126_Text_PabloDefeat
+Opa! Forte demais! Nada mal! Nada mal mesmo!
+@Route126_Text_PabloPostBattle
+Perder para você me acordou! Vou treinar mais, eu e os meus Pokémon!
+@Route126_Text_PabloRegister
+É, você não é nada mal! Quero lutar mais com você!
+@Route126_Text_PabloRematchIntro
+Olha este corpo malhado! Estou mais em forma que um nadador!
+@Route126_Text_PabloRematchDefeat
+Opa! Forte demais mesmo! Nada mal! Nada mal mesmo!
+@Route126_Text_PabloPostRematch
+Vou treinar mais ainda! Você me anima demais! Tem que voltar aqui!
+@Route126_Text_LeonardoIntro
+Ano passado eu nem sabia nadar, e hoje nado direitinho. / Acho que agora dou conta de qualquer coisa.
+@Route126_Text_LeonardoDefeat
+Puxa, ficar me achando não me ajudou em nada.
+@Route126_Text_LeonardoPostBattle
+Quem pratica melhora. / Você é jovem. Não tenha medo de experimentar de tudo!
+@Route126_Text_IsobelIntro
+Água do mar no nariz não é horrível?
+@Route126_Text_IsobelDefeat
+Ack! Ora, seu… Glub!
+@Route126_Text_IsobelPostBattle
+Uh, engoli água! É amarga! É salgada!!
+@Route126_Text_SiennaIntro
+Estou pondo o coração inteiro nisto!
+@Route126_Text_SiennaDefeat
+Você tinha mais coração!
+@Route126_Text_SiennaPostBattle
+Preciso esfriar a cabeça… Acho que vou dar um mergulho.
+@Route127_Text_CamdenIntro
+Está na sua cara. Você quer me desafiar.
+@Route127_Text_CamdenDefeat
+Aiaiaiaiai…
+@Route127_Text_CamdenPostBattle
+Uma luta bem lutada me deixa leve e em paz.
+@Route127_Text_DonnyIntro
+Você tem um rival para quem detesta perder?
+@Route127_Text_DonnyDefeat
+Aaargh! Detesto perder!
+@Route127_Text_DonnyPostBattle
+Ter rival não dá aquela vontade de melhorar sempre?
+@Route127_Text_JonahIntro
+Com a pesca alcancei a serenidade… / Permita-me demonstrar…
+@Route127_Text_JonahDefeat
+Embora eu tenha perdido, o meu coração segue calmo…
+@Route127_Text_JonahPostBattle
+Não importa se não pesco nada. A linha continua na água…
+@Route127_Text_HenryIntro
+Opa! Não me diga que fisguei um Pokémon surfista?
+@Route127_Text_HenryDefeat
+Não dou conta!
+@Route127_Text_HenryPostBattle
+Ia dar trabalho fisgar o seu Pokémon fortão!
+@Route127_Text_RogerIntro
+Ora, ora! É a luta de um fã de Pokémon contra um fanático por pesca!
+@Route127_Text_RogerDefeat
+Não! A minha linha embolou toda! Acabou a festa!
+@Route127_Text_RogerPostBattle
+A minha linha está dançando! É o forró do nó! Hahaha!
+@Route127_Text_AidanIntro
+Pokémon pássaro tem vista ótima. Enxerga a presa lá do alto.
+@Route127_Text_AidanDefeat
+Ufa… Desisto.
+@Route127_Text_AidanPostBattle
+Este mar é cheio de pontos de mergulho. / Do céu dá para ver fácil, porque a água é mais escura.
+@Route127_Text_KojiIntro
+Corra descalço. Isso engrossa a sola do pé!
+@Route127_Text_KojiDefeat
+Aiiii! Entrou pedrinha debaixo da unha!
+@Route127_Text_KojiPostBattle
+Andar descalço é uma delícia. Mas o seu Tênis de Corrida é bacana também.
+@Route127_Text_KojiRegister
+É isto que faço com quem me vence! Tomara que a gente repita.
+@Route127_Text_KojiRematchIntro
+Continuo correndo descalço todo dia. A minha sola é dura!
+@Route127_Text_KojiRematchDefeat
+Aiiii! As pedrinhas entraram no meu pé!
+@Route127_Text_KojiPostRematch
+Quer ficar descalço um pouco? Aí eu experimento o seu Tênis de Corrida.
+@Route127_Text_AthenaIntro
+Vamos fazer uma luta calma e bem pensada.
+@Route127_Text_AthenaDefeat
+Você nem me deu tempo de montar estratégia.
+@Route127_Text_AthenaPostBattle
+No meio do azul do mar e do céu, parece que o tempo anda devagar.
+@Route128_Text_IsaiahIntro
+O Planalto ainda está longe…
+@Route128_Text_IsaiahDefeat
+A minha primeira vitória também parece longe…
+@Route128_Text_IsaiahPostBattle
+A minha vida toda foi perder, mas eu sou brasileiro: não desisto nunca!
+@Route128_Text_IsaiahRegister
+Sei que ainda não sou bom, mas acho que um dia eu ganho. / Me registra no seu PokéNav, por favor.
+@Route128_Text_IsaiahRematchIntro
+Ainda estou bem. Vou nadando até o Planalto.
+@Route128_Text_IsaiahRematchDefeat
+Ainda não senti o gosto da primeira vitória…
+@Route128_Text_IsaiahPostRematch
+Um dia chego ao Planalto, e um dia eu ganho lá…
+@Route128_Text_KatelynIntro
+No triatlo você nada, pedala e depois corre uma maratona. / É uma prova duríssima, de três etapas.
+@Route128_Text_KatelynDefeat
+Luta de Pokémon também é duríssima…
+@Route128_Text_KatelynPostBattle
+Agora vem a bicicleta, mas… Estou quase jogando a toalha…
+@Route128_Text_KatelynRegister
+Bom, vamos tirar proveito disto. Quero uma revanche um dia desses.
+@Route128_Text_KatelynRematchIntro
+O triatlo é longo. Mas o caminho até virar Campeão também é longo e duro.
+@Route128_Text_KatelynRematchDefeat
+Luta de Pokémon é mesmo dura e não perdoa…
+@Route128_Text_KatelynPostRematch
+Pense bem antes de encarar a Estrada da Vitória.
+@Route128_Text_AlexaIntro
+A gente deu tão duro para desafiar a Liga Pokémon… / Não dá para perder agora!
+@Route128_Text_AlexaDefeat
+Ah! Como isso foi acontecer?!
+@Route128_Text_AlexaPostBattle
+Depois de tudo que fiz para chegar aqui, não desisto por um tropeço.
+@Route128_Text_RubenIntro
+Não existe Treinador mais forte que eu!
+@Route128_Text_RubenDefeat
+Não pode ser!
+@Route128_Text_RubenPostBattle
+Acho que não existe Treinador mais forte que você!
+@Route128_Text_WayneIntro
+Quero ir ao Planalto, então peguei um Pokémon que sabe Cachoeira, para subir as quedas.
+@Route128_Text_WayneDefeat
+Fui por água abaixo!
+@Route128_Text_WaynePostBattle
+Aaah, puxa! / O meu Pokémon sabe Cachoeira, mas eu não tenho a Insígnia de Lagoa Funda!
+@Route128_Text_HarrisonIntro
+Você tem cara de brabo. Será que eu ganho?
+@Route128_Text_HarrisonDefeat
+Ai! Acho que era impossível ganhar.
+@Route128_Text_HarrisonPostBattle
+Perto do Planalto está cheio de Treinador forte. / Será que é demais para mim?
+@Route128_Text_CarleeIntro
+Parece que o sol é mais forte por aqui.
+@Route128_Text_CarleeDefeat
+Não enxerguei direito por causa do sol.
+@Route128_Text_CarleePostBattle
+Tenho que voltar logo. Preciso passar mais protetor solar.
+@Route129_Text_ChaseIntro
+É o meu primeiro triatlo. Estou uma pilha de nervos!
+@Route129_Text_ChaseDefeat
+Grrroaar! Não consegui ganhar!
+@Route129_Text_ChasePostBattle
+Nervoso assim, não vou conseguir dar tudo de mim.
+@Route129_Text_AllisonIntro
+Estou no meio de um triatlo, mas claro, por que não lutar?
+@Route129_Text_AllisonDefeat
+Tinha certeza de que ia ganhar!
+@Route129_Text_AllisonPostBattle
+Sabe o que o triatlo tem de melhor? / Testar o limite da sua força contra a natureza!
+@Route129_Text_ReedIntro
+Opa, opa! Simbora lutar!
+@Route129_Text_ReedDefeat
+Perdi, perdi. Pronto, acabou!
+@Route129_Text_ReedPostBattle
+Quem perde não leva nada. Hora de ir para casa.
+@Route129_Text_TishaIntro
+Para que a pressa? Vamos devagarinho.
+@Route129_Text_TishaDefeat
+Ai, ai. Queria descansar mais um pouco…
+@Route129_Text_TishaPostBattle
+Não é chato errar por causa da pressa? / Por isso eu faço tudo devagar.
+@Route129_Text_ClarenceIntro
+Surfar não é tão fácil quanto parece, né?
+@Route129_Text_ClarenceDefeat
+Ganhar é que não é fácil.
+@Route129_Text_ClarencePostBattle
+Está de olho na Liga Pokémon? Força aí!
+@Route130_Text_RodneyIntro
+Que surpresa! Não esperava ver Treinador em alto-mar. / Acho que a gente devia lutar!
+@Route130_Text_RodneyDefeat
+Esta criança é forte pra caramba…
+@Route130_Text_RodneyPostBattle
+Você tem o olhar de quem passou por provas duras e venceu. Combina com você!
+@Route130_Text_KatieIntro
+No azul profundo do mar, o meu coração partido se consola com as ondas.
+@Route130_Text_KatieDefeat
+Como este marzão azul, o mundo dos Pokémon é mais fundo do que se imagina.
+@Route130_Text_KatiePostBattle
+As crianças do mundo inteiro sonham em ser Campeãs um dia.
+@Route130_Text_SantiagoIntro
+Boiar em alto-mar assim… Dá uma paz.
+@Route130_Text_SantiagoDefeat
+Eu precisava de um pouco menos de paz!
+@Route130_Text_SantiagoPostBattle
+Nadar e lutar assim… Sou um homem feliz…
+@Route131_Text_RichardIntro
+O mar está cheio de Pokémon. Não é fácil nadar, não.
+@Route131_Text_RichardDefeat
+Pokémon criado por Treinador é forte de verdade…
+@Route131_Text_RichardPostBattle
+Uff… Uff… Estou acabado… / Ir é fácil. Difícil é voltar. / Será que vou ter força para o caminho de volta?
+@Route131_Text_HermanIntro
+O mar… O mar… O mar… Mar até onde a vista alcança! Não aguento mais ver mar!
+@Route131_Text_HermanDefeat
+Affe!
+@Route131_Text_HermanPostBattle
+Enjoei do mar, mas tenho que nadar. / Nasci nadador! É isso que eu sou.
+@Route131_Text_SusieIntro
+Ei, meu bem, espera! A gente devia lutar, eu e você!
+@Route131_Text_SusieDefeat
+Você é mais forte do que parece!
+@Route131_Text_SusiePostBattle
+Viu um cara ali reclamando que enjoou do mar? / É só conversa. Ele é perdidamente apaixonado pelo mar!
+@Route131_Text_KaraIntro
+Por que os homens gostam tanto de maiô? / Ficam todos me olhando!
+@Route131_Text_KaraDefeat
+Não dá pé para mim!
+@Route131_Text_KaraPostBattle
+Vai ver que não é o maiô que eles olham. Deve ser a minha beleza!
+@Route131_Text_ReliIntro
+RELI: Vamos trabalhar juntos, de irmã para irmão, contra você!
+@Route131_Text_ReliDefeat
+RELI: Não ganhamos nem trabalhando juntos…
+@Route131_Text_ReliPostBattle
+RELI: O povo de Palafita vive com o rio, o mar e os Pokémon desde que nasce.
+@Route131_Text_ReliNotEnoughMons
+RELI: Você não tem dois Pokémon? Então a luta não tem graça.
+@Route131_Text_IanIntro
+IAN: Vou dar o meu melhor junto com a minha irmã!
+@Route131_Text_IanDefeat
+IAN: Dei o meu melhor com a minha irmã, mas não ganhamos…
+@Route131_Text_IanPostBattle
+IAN: Sabe que Palafita é uma vila em cima da água? / Então, onde tem mar, tem um pedaço de Palafita!
+@Route131_Text_IanNotEnoughMons
+IAN: Se você tiver dois Pokémon, a gente encara!
+@Route131_Text_TaliaIntro
+Se você me vencer, dou uma informação ótima!
+@Route131_Text_TaliaDefeat
+Ué? Eu perdi?
+@Route131_Text_TaliaPostBattle
+Tem um lugar estranho aqui perto. Tem uma torre enorme lá. Por que não vai ver?
+@Route131_Text_KevinIntro
+O povo de Palafita é da paz. / Nunca fica bravo. Eu também não.
+@Route131_Text_KevinDefeat
+Opa!
+@Route131_Text_KevinPostBattle
+Tsc! …Ah, espera. Não estou bravo. Juro! / Mas, rapaz, você é forte! Hahaha!
+@Route132_Text_GilbertIntro
+Quando criança eu vivia gripado, mas fiquei saudável depois que comecei a nadar.
+@Route132_Text_GilbertDefeat
+Quero mais força…
+@Route132_Text_GilbertPostBattle
+Treinador anda por campo e serra, então deve ter saúde também.
+@Route132_Text_DanaIntro
+Evito nadar onde a correnteza é forte demais.
+@Route132_Text_DanaDefeat
+Ah, não, por favor!
+@Route132_Text_DanaPostBattle
+Se a correnteza me levar, não vou saber nem onde estou…
+@Route132_Text_RonaldIntro
+Ganhar ou perder, só tentando para saber!
+@Route132_Text_RonaldDefeat
+Aaah! Naufraguei na derrota!
+@Route132_Text_RonaldPostBattle
+Nunca luto quando sei que vou ganhar. Gosto de lutar no fio da navalha!
+@Route132_Text_KiyoIntro
+Penso em Pokémon 24 horas por dia. Como é que você ia me vencer?
+@Route132_Text_KiyoDefeat
+Perdi. Reconheço a derrota.
+@Route132_Text_KiyoPostBattle
+Urggh… Você é fanático por Pokémon, não é? / Deve pensar neles 24 horas por dia, não é?
+@Route132_Text_MakaylaIntro
+Estou sempre com o meu marido, mas ganho até sem ele.
+@Route132_Text_MakaylaDefeat
+Ah, acho que não dei conta.
+@Route132_Text_MakaylaPostBattle
+Aquele rapaz ali é a cara do meu marido quando moço. / Estou até corada!
+@Route132_Text_JonathanIntro
+Alguém está me olhando sem parar. É você?
+@Route132_Text_JonathanDefeat
+Uau! É forte mesmo!
+@Route132_Text_JonathanPostBattle
+Não me sai da cabeça que tem alguém me olhando. / Não consigo me concentrar!
+@Route132_Text_PaxtonIntro
+Onde será que se meteu a minha mulher? Estou sempre com ela. Será que ganho sozinho?
+@Route132_Text_PaxtonDefeat
+Ah, pelo visto não consegui mesmo ganhar sozinho.
+@Route132_Text_PaxtonPostBattle
+A minha mulher deve estar me procurando. Vou já atrás dela.
+@Route132_Text_DarcyIntro
+Gostava de treinar sozinho aqui. Que chato vir essa gente toda!
+@Route132_Text_DarcyDefeat
+Tá bom! Não reclamo mais das outras pessoas.
+@Route132_Text_DarcyPostBattle
+Acho que posso fazer dupla com aquele velhinho e desafiar o outro time.
+@Route133_Text_FranklinIntro
+A correnteza trouxe você também? É o destino. Vamos lutar!
+@Route133_Text_FranklinDefeat
+Forte! Até demais!
+@Route133_Text_FranklinPostBattle
+Só a minha sorte para um Treinador forte vir parar aqui… Devo estar com urucubaca…
+@Route133_Text_DebraIntro
+A minha vida foi só desgraça… Me jogaram fora, e a maré me trouxe até aqui…
+@Route133_Text_DebraDefeat
+Mais uma derrota…
+@Route133_Text_DebraPostBattle
+Viver à deriva… Não quero mais isso!
+@Route133_Text_LindaIntro
+Bem-vindo! Eu estava à sua espera!
+@Route133_Text_LindaDefeat
+Não! Por favor!
+@Route133_Text_LindaPostBattle
+Uma criança Treinadora e forte… Que irritante!
+@Route133_Text_WarrenIntro
+Quero ganhar como todo mundo, mas não vou criar Pokémon como todo mundo.
+@Route133_Text_WarrenDefeat
+Droga! O meu jeito ainda é muito frouxo!
+@Route133_Text_WarrenPostBattle
+É muito mais legal fazer do meu jeito do que ser igual aos outros. É óbvio!
+@Route133_Text_BeckIntro
+Vim até aqui com os meus Pokémon pássaros.
+@Route133_Text_BeckDefeat
+Você… Você é bacana de cair o queixo!
+@Route133_Text_BeckPostBattle
+Queria voltar a Seringal, mas também peguei gosto por este lugar.
+@Route133_Text_MollieIntro
+Já devo ter lutado milhares de vezes. Perdi a conta.
+@Route133_Text_MollieDefeat
+Já posso ter perdido mil vezes, mas a derrota ainda dói.
+@Route133_Text_MolliePostBattle
+Continue assim, jovem. Um dia vai ser como eu e o meu marido.
+@Route133_Text_ConorIntro
+Os jovens só vão com a maré. Andam sem rumo.
+@Route133_Text_ConorDefeat
+Você sabe bem aonde vai.
+@Route133_Text_ConorPostBattle
+Não deixe ninguém tirar você do caminho. Não perca o rumo quando crescer.
+@Route134_Text_JackIntro
+Até Pokémon que sabe nadar é levado por esta correnteza.
+@Route134_Text_JackDefeat
+Aiaiaiaiai!
+@Route134_Text_JackPostBattle
+Acho que os Pokémon gostam da água ligeira daqui.
+@Route134_Text_LaurelIntro
+Os meus Luvdisc querem uma luta divertida. Vem com a gente?
+@Route134_Text_LaurelDefeat
+Opsi!
+@Route134_Text_LaurelPostBattle
+Tem um colecionador que procura as escamas dos Luvdisc.
+@Route134_Text_AlexIntro
+Certinho! Chega de descanso, turma! Hora da luta!
+@Route134_Text_AlexDefeat
+Cansados de novo…
+@Route134_Text_AlexPostBattle
+Os meus Pokémon pássaros cansam rápido depois de um voo longo…
+@Route134_Text_HitoshiIntro
+Você é Treinador. Não precisa de palavras. Lutemos agora.
+@Route134_Text_HitoshiDefeat
+… … … … … … … … … … … …
+@Route134_Text_HitoshiPostBattle
+Eu desafiei e eu perdi. Estou coberto de vergonha…
+@Route134_Text_AaronIntro
+A maré brava deste lugar nos deixa mais fortes do que nunca.
+@Route134_Text_AaronDefeat
+Reconheço a derrota de bom grado.
+@Route134_Text_AaronPostBattle
+Vamos voltar a treinar na Cachoeira dos Meteoros. / Se quiser, vá também. Vai deixar você mais forte, com certeza!
+@Route134_Text_KelvinIntro
+O n-nosso barco! A maré levou!
+@Route134_Text_KelvinDefeat
+Aiaiaiaiai! Para, por favor! Por favor!
+@Route134_Text_KelvinPostBattle
+Se não dá para Surfar, como a gente volta para casa? / Sei que até Pokémon desmaiado consegue Surfar, mas não acho certo.
+@Route134_Text_MarleyIntro
+Será que os seus Pokémon escapam dos nossos ataques relâmpago?
+@Route134_Text_MarleyDefeat
+Não sabia que existia essa técnica! Você nos venceu por completo.
+@Route134_Text_MarleyPostBattle
+Não perdi a paixão pela velocidade. Vou me esforçar mais.
+@Route134_Text_ReynaIntro
+O meu Pokémon não cai fácil!
+@Route134_Text_ReynaDefeat
+Está brincando! Me explica como eu perdi!
+@Route134_Text_ReynaPostBattle
+Haha! Ganhou mesmo! / Vou me reerguer enfrentando os Treinadores que aparecerem!
+@Route134_Text_HudsonIntro
+Escuta, você viu outro marinheiro por aqui?
+@Route134_Text_HudsonDefeat
+Olha, isso é que é luta!
+@Route134_Text_HudsonPostBattle
+O nosso barco foi levado pela maré. / O meu parceiro é medroso, então estou preocupado com ele.
+@VSSeeker_Text_BatteryNotChargedNeedXSteps
+A bateria não tem carga suficiente. / Passos que faltam para a carga completa: {STR_VAR_1}{PAUSE_UNTIL_PRESS}
+@VSSeeker_Text_NoTrainersWithinRange
+Não há Treinadores por perto que possam lutar… / O Chama-Rival foi desligado.{PAUSE_UNTIL_PRESS}
+@VSSeeker_Text_TrainersNotReady
+Os outros Treinadores não parecem prontos para lutar. / Vamos esperar um pouco.{PAUSE_UNTIL_PRESS}

@@ -1,7 +1,14 @@
-Base: rh-hideout/pokeemerald-expansion, commit 09791b20.
+# Como reconstruir o jogo
 
-`codigo.patch` tem só as nossas mudanças de código e texto. A base do jogo não está aqui de propósito.
-Para reconstruir: clone a base nesse commit, aplique o patch, copie `arte/iniciais/sprites/*` para `graphics/pokemon/`,
-as paletas de `arte/jogador` para `graphics/object_events/palettes/` e `graphics/trainers/palettes/`, e redesenhe
-ã/õ/Ã/Õ nas fontes `graphics/fonts/latin*.png` com a função de `ferramentas/ptbr.py` (os caminhos no topo dos scripts são desta sessão).
-Depois, `make -j4`.
+Base: [rh-hideout/pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion), commit `09791b20`. Créditos do motor à equipe RHH e aos projetos pret/pokeemerald.
+A base e a ROM não estão aqui de propósito: este repositório é público e guarda só o que é nosso.
+
+- `mudancas.json`: só as linhas novas do nosso jogo (código e textos em português).
+- `arquivos/`: arquivos feitos por nós (sprites, dados das espécies, mapas).
+
+1. Clone a base nesse commit.
+2. `python3 ferramentas/aplicar.py CAMINHO_DA_BASE .`
+3. As imagens de interface redesenhadas (fontes com ã/õ, rótulos em português, título) saem dos scripts `ferramentas/ptbr.py`, `rot.py`, `selos.py`; a lista está em `mudancas.json`, na chave `arte_redesenhada_por_script`. Os caminhos no topo dos scripts são desta sessão.
+4. `make -j4` (ou `make release`).
+
+`ferramentas/bot.py` + `h2.c` jogam sozinhos num emulador (libmgba) e servem de teste.

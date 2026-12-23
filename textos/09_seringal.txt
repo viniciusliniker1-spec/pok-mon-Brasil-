@@ -1,0 +1,954 @@
+@FortreeCity_Text_SawGiganticPokemonInSky
+Ninguém acredita em mim, mas eu vi uma serpente enorme feita de nuvem! / Ela foi se contorcendo pelo céu, para os lados da Rota 131. / Aliás… Snif… Você está com cheiro de fumaça. / Andou mexendo com vulcão?
+@FortreeCity_Text_SomethingBlockingGym
+Quero ir ao Ginásio, mas alguma coisa barra o caminho. / E olha que eu treinei tanto na Rota 120…
+@FortreeCity_Text_ThisTimeIllBeatWinona
+Trouxe o Pokémon que é o meu orgulho. Desta vez eu ganho da Iracema!
+@FortreeCity_Text_TreesGrowByDrinkingRainwater
+A terra bebe a chuva, e a árvore bebe da terra… / Seringal só existe porque aqui tem água e chão.
+@FortreeCity_Text_EveryoneHealthyAndLively
+Aqui a gente mora em cima das árvores. / Deve ser por isso que todo mundo é forte e bem-disposto. / Até eu me sinto trinta anos mais novo!
+@FortreeCity_Text_BugPokemonComeThroughWindow
+Morar em árvore é bom. / Mas às vezes entra Pokémon Inseto pela janela. Que susto!
+@FortreeCity_Text_PokemonThatEvolveWhenTraded
+Tem Pokémon que evolui quando é trocado! Foi o que me contaram.
+@FortreeCity_Text_SomethingUnseeable
+Tem alguma coisa invisível no caminho.
+@FortreeCity_Text_UnseeableUseDevonScope
+Tem alguma coisa invisível no caminho. / Quer usar o Visor Mandacaru?
+@FortreeCity_Text_UsedDevonScopePokemonFled
+{PLAYER} usou o Visor Mandacaru. / Um Pokémon invisível apareceu! / Assustado, ele fugiu!
+@FortreeCity_Text_CitySign
+Seringal / “A cidade na copa das árvores.”
+@FortreeCity_Text_GymSign
+Ginásio Pokémon de Seringal|Líder: Iracema / “A que voa mais alto do que a sumaúma.”
+@FortreeCity_Gym_Text_GymGuideAdvice
+E aí, {PLAYER}, futuro Campeão! / A Iracema, de Seringal, é mestra dos Voadores. / Ela espera lá no fundo, atrás das portas giratórias. / Bata asas e vá com fé!
+@FortreeCity_Gym_Text_GymGuidePostVictory
+Conseguiu! Você decolou!
+@FortreeCity_Gym_Text_JaredIntro
+Contemple a elegância dos Pokémon Voadores!
+@FortreeCity_Gym_Text_JaredDefeat
+Você… é forte…
+@FortreeCity_Gym_Text_JaredPostBattle
+Treinador esperto se vira com qualquer imprevisto. / Você tem cabeça para chegar até a nossa Líder?
+@FortreeCity_Gym_Text_EdwardoIntro
+Quem ama Pokémon Voador sonha com este Ginásio. / Eu sou daqui, não posso perder!
+@FortreeCity_Gym_Text_EdwardoDefeat
+Foi peso demais para mim…
+@FortreeCity_Gym_Text_EdwardoPostBattle
+O mundo é grande, e tem muita gente forte. / Vou treinar mais e mais.
+@FortreeCity_Gym_Text_FlintIntro
+A Líder Iracema nem precisa se incomodar! / Para você, eu já basto!
+@FortreeCity_Gym_Text_FlintDefeat
+Iracema, eu… perdi!
+@FortreeCity_Gym_Text_FlintPostBattle
+A Iracema é linda e forte. É a melhor Líder! / Ai, corei…
+@FortreeCity_Gym_Text_AshleyIntro
+A Iracema me treinou em pessoa! Você não me vence fácil!
+@FortreeCity_Gym_Text_AshleyDefeat
+Fui vencido…
+@FortreeCity_Gym_Text_AshleyPostBattle
+Graças à Iracema, o povo de Seringal vive sem medo.
+@FortreeCity_Gym_Text_HumbertoIntro
+Quando a Iracema luta, o rosto dela brilha… / Eu não vou deixar você ver isso!
+@FortreeCity_Gym_Text_HumbertoDefeat
+Urgh! Não consegui segurar você.
+@FortreeCity_Gym_Text_HumbertoPostBattle
+Cuidado! Se ficar olhando para a Iracema, vai se esborrachar no chão!
+@FortreeCity_Gym_Text_DariusIntro
+Há todo tipo de Pokémon Voador. / Você sabia disso, né?
+@FortreeCity_Gym_Text_DariusDefeat
+Pelo visto, você sabe das coisas!
+@FortreeCity_Gym_Text_DariusPostBattle
+Você me venceu, está bem. Mas abra o olho! Os Pokémon da Iracema não brincam em serviço.
+@FortreeCity_Gym_Text_WinonaIntro
+Eu sou Iracema, Líder do Ginásio de Seringal. / Meu avô tirava leite da seringueira sem matar a árvore. Minha avó conhecia cada canto de pássaro. / Eu voo por esta mata para que ninguém a derrube. / Veja a dança dos meus Pokémon!
+@FortreeCity_Gym_Text_WinonaDefeat
+Nunca vi alguém voar com os seus Pokémon melhor do que eu… / Pelo seu valor, aceite esta Insígnia.
+@FortreeCity_Gym_Text_ReceivedFeatherBadge
+{PLAYER} recebeu de Iracema a Insígnia Pena.
+@FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis
+Com a Insígnia Pena, os Pokémon até o nível 70 lhe obedecem, mesmo os trocados. / E dá para usar Voar fora da batalha. / E isto… é um presente meu.
+@FortreeCity_Gym_Text_ExplainAerialAce
+A MT40 ensina Ás dos Ares. / É tão rápido que ninguém escapa. / … … … … … …
+@FortreeCity_Gym_Text_RegisteredWinona
+A Líder Iracema agora está no PokéNav.
+@FortreeCity_Gym_Text_WinonaPostBattle
+Mesmo tendo perdido, sigo com os meus Voadores.
+@FortreeCity_Gym_Text_GymStatue
+Ginásio Pokémon de Seringal
+@FortreeCity_Gym_Text_GymStatueCertified
+Ginásio Pokémon de Seringal / Treinadores reconhecidos por Iracema:|{PLAYER}
+@FortreeCity_Gym_Text_WinonaPreRematch
+Iracema: A gente nasce preso ao chão. / Mas quem se dedica cria asas! / Você chegou ao ponto mais alto: é Campeão. / Mostre-me a sua força em pleno voo!
+@FortreeCity_Gym_Text_WinonaRematchDefeat
+Não alcancei a sua altura de novo…
+@FortreeCity_Gym_Text_WinonaPostRematch
+Iracema: Perdi, mas as asas do meu coração estão inteiras. / Vou subir de novo, e de novo. / Pode ter certeza!
+@FortreeCity_Gym_Text_WinonaRematchNeedTwoMons
+Iracema: A gente nasce preso ao chão. / Mas quem se dedica cria asas! / Você chegou ao ponto mais alto: é Campeão. / Mostre-me a sua força em pleno voo! / Ah, não… Você só tem um Pokémon? / Volte com pelo menos dois.
+@FortreeCity_House1_Text_YouWillTradeWontYou
+Uaaaaa! Eu preciso! Preciso de um {STR_VAR_1}! Faço qualquer negócio! / …É… Você ouviu? O grito do meu coração? / Depois dessa, você troca o seu {STR_VAR_1} pelo meu {STR_VAR_2}, né?
+@FortreeCity_House1_Text_MonYouTakeCare
+Aí, sim! / {STR_VAR_1}, bem-vindo! {STR_VAR_2}, se cuide!
+@FortreeCity_House1_Text_ThisIsntAMon
+Hum, acho que não. Isso não é um {STR_VAR_1}.
+@FortreeCity_House1_Text_YouWontTradeMe
+Não? Não troca? Nem depois de eu abrir o coração?
+@FortreeCity_House1_Text_GoingToMakeVolbeatStrong
+Vou deixar o meu Pokémon novo fortíssimo! / Faça o mesmo com o seu!
+@FortreeCity_House1_Text_TradingMemoriesWithOthers
+Trocar Pokémon é… / como trocar lembranças com alguém.
+@FortreeCity_House1_Text_Zigzagoon
+Zigzagoon: Gumomó?
+@FortreeCity_House2_Text_HiddenPowersArousedByNature
+Gente… Pokémon… / A natureza desperta o poder escondido de cada um…
+@FortreeCity_House2_Text_CoinInWhichHand
+Deixe esta velha ver se o seu poder já despertou… / Tenho uma moeda na mão. / Diga lá: está na direita ou na esquerda?
+@FortreeCity_House2_Text_CorrectTryAgainWhichHand
+Isso! Acertou! / Outra vez. / A moeda está na direita ou na esquerda?
+@FortreeCity_House2_Text_CorrectTryAgainWhichHand2
+Isso! Acertou! / Outra vez. / A moeda está na direita ou na esquerda?
+@FortreeCity_House2_Text_YourHiddenPowerHasAwoken
+Que maravilha! O seu poder despertou! / Tome, desperte também o dos seus Pokémon.
+@FortreeCity_House2_Text_ExplainHiddenPower
+Poder Oculto muda conforme o Pokémon.
+@FortreeCity_House2_Text_YouGuessedWrong
+Ih, que pena. Errou.
+@FortreeCity_House3_Text_MetStevenHadAmazingPokemon
+Falando em Pokédex, lembrei de uma coisa. / Conheci um Treinador, o Ciro, quando eu procurava pedras raras. / Rapaz, que Pokémon ele tinha! / Raros e fortes de dar medo! / Vai ver é mais forte até do que a nossa Líder…
+@FortreeCity_House3_Text_OhYouHavePokedex
+O que é isso aí? / … … … … … … / Ah, chama Pokédex? Que massa!
+@FortreeCity_House4_Text_BringsWorldCloserTogether
+Com Pokémon, a gente faz mais amigos. / E o mundo vai ficando pertinho. Acho lindo!
+@FortreeCity_House4_Text_GoBirdPokemon
+Vai, meu passarinho!
+@FortreeCity_House4_Text_AskedWingullToRunErrand
+Hehe, mandei o meu Wingull levar um recado.
+@FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb
+Que bom, voltou! / Ué? O que é isto no bico? / Uma Erva Mental? Deve ter achado por aí. / Eu não sou Treinador. Pode ficar.
+@FortreeCity_House4_Text_FriendsFarAwayThanksToWingull
+Graças ao meu Wingull, tenho amigos bem longe.
+@FortreeCity_House4_Text_Wingull
+Wingull: Pihiôô!
+@FortreeCity_House5_Text_TreeHousesAreGreat
+As casas na árvore de Seringal são demais! / É a melhor cidade para viver com Pokémon.
+@FortreeCity_House5_Text_AdaptedToNature
+A gente e os Pokémon nos adaptamos à mata. / Não é a mata que tem que se adaptar à gente.
+@FortreeCity_House5_Text_Zigzagoon
+Zigzagoon: Bufuu!
+@FortreeCity_DecorationShop_Text_MerchandiseSentToPC
+O que você compra aqui vai para o seu PC. / Queria que me entregassem em casa desse jeito também!
+@FortreeCity_DecorationShop_Text_BuyingDeskForDolls
+Vou comprar uma mesa bonita para pôr os meus bonecos. / Senão eles se sujam na minha Base Secreta.
+@FortreeCity_Mart_Text_SuperRepelBetter
+O Super Repelente dura muito. / É bem melhor do que o comum.
+@FortreeCity_Mart_Text_StockUpOnItems
+Sempre compro mais do que preciso. / O seguro morreu de velho!
+@FortreeCity_Mart_Text_RareCandyMakesMonGrow
+O Doce Raro faz o Pokémon subir um nível na hora.
+@FortreeCity_PokemonCenter_1F_Text_GoToSafariZone
+Escute, você está preenchendo uma Pokédex? / Hum… Vá à Zona Safári. É o meu conselho.
+@FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat
+Já foi ao Canto dos Dados? / Ele mistura as informações dos Treinadores. / Não sei como funciona, mas é massa!
+@FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav
+Uau, você tem um PokéNav igual ao meu! / Já conhece a Chamada? / Dá para falar com quem está registrado, a qualquer hora. / Também mostra quem quer revanche. / Essa Mandacaru sabe o que faz!
+@MtPyre_1F_Text_TakeThisForYourOwnGood
+Tem todo tipo de alma vagando pelo Monte das Almas… / Nunca se sabe. Leve isto, para a sua proteção.
+@MtPyre_1F_Text_ExplainCleanseTag
+Ponha esse Patuá num Pokémon. / Ele espanta os selvagens.
+@MtPyre_1F_Text_ComeToPayRespects
+Veio visitar os Pokémon que se foram? / Você deve gostar muito dos seus.
+@MtPyre_1F_Text_RestingPlaceOfZigzagoon
+Aqui descansa o meu Zigzagoon. Era o meu companheiro…
+@MtPyre_2F_Text_MemoriesOfSkitty
+A minha Skitty… Só de lembrar, os olhos se enchem.
+@MtPyre_2F_Text_TumbledFromFloorAbove
+Ai, ui… Tem buraco no chão. / Não vi e caí do andar de cima.
+@MtPyre_2F_Text_MarkIntro
+Ei! Procurando Pokémon? Eu cheguei primeiro! Que falta de educação!
+@MtPyre_2F_Text_MarkDefeat
+Aaaaai! Desculpa, desculpa!
+@MtPyre_2F_Text_MarkPostBattle
+Quase ninguém vem aqui. Achei que ia ter Pokémon raro.
+@MtPyre_2F_Text_LukeIntro
+Lucas: Viemos fazer um teste de coragem. / Hehe, se eu mostrar que sou corajoso, ela se apaixona! / Já sei! Vou acabar com você na frente dela!
+@MtPyre_2F_Text_LukeDefeat
+Lucas: Opa!
+@MtPyre_2F_Text_LukePostBattle
+Lucas: A gente perdeu, mas tudo bem! Estou do seu lado, amor!
+@MtPyre_2F_Text_LukeNotEnoughMons
+Lucas: Quer lutar comigo? Traga mais Pokémon. / Senão, como eu me mostro para a minha namorada?
+@MtPyre_2F_Text_DezIntro
+Déia: Vim fazer um teste de coragem com o meu namorado. / Estou com medo, mas ele está aqui. / Já sei! Ele vai ganhar de você e ficar lindo!
+@MtPyre_2F_Text_DezDefeat
+Déia: Buááá! Que medo!
+@MtPyre_2F_Text_DezPostBattle
+Déia: Com amor, ninguém liga para derrota!
+@MtPyre_2F_Text_DezNotEnoughMons
+Déia: Para desafiar a gente, traga pelo menos dois Pokémon. / O meu namorado é forte!
+@MtPyre_2F_Text_LeahIntro
+Nunca vi você por aqui… Vá embora antes que algo aconteça!
+@MtPyre_2F_Text_LeahDefeat
+Hum… Você é resistente.
+@MtPyre_2F_Text_LeahPostBattle
+A minha família cuida deste lugar desde a minha bisavó. / É meu dever proteger este monte…
+@MtPyre_2F_Text_ZanderIntro
+Aaaaaai! Que medo!
+@MtPyre_2F_Text_ZanderDefeat
+Nãããão! Perdi a cabeça!
+@MtPyre_2F_Text_ZanderPostBattle
+Tudo que se mexe me assusta… / Eu não devia ter vindo treinar aqui…
+@MtPyre_3F_Text_WilliamIntro
+O ar daqui aumentou o meu poder psíquico! / E uma criança sonha em me vencer?
+@MtPyre_3F_Text_WilliamDefeat
+Que pena de mim…
+@MtPyre_3F_Text_WilliamPostBattle
+O meu poder cresceu muito, eu juro, mas…
+@MtPyre_3F_Text_KaylaIntro
+Ahahaha! / Isto aqui não é lugar de criança!
+@MtPyre_3F_Text_KaylaDefeat
+Perdi bonito…
+@MtPyre_3F_Text_KaylaPostBattle
+Quer dizer que ainda falta treino… / Vou até o topo… Força, eu!
+@MtPyre_3F_Text_GabrielleIntro
+Por que você veio aqui?
+@MtPyre_3F_Text_GabrielleDefeat
+Que incrível! Você é especial.
+@MtPyre_3F_Text_GabriellePostBattle
+Os Pokémon que já se foram. Os que estão com você agora. / E os que você ainda vai conhecer… / Todos merecem o mesmo carinho. Lembre-se disso.
+@MtPyre_3F_Text_GabrielleRegister
+Quero ver os seus Pokémon quando crescerem mais… / Deixe-me ver o seu PokéNav.
+@MtPyre_3F_Text_GabrielleRematchIntro
+Ah, é você… / Veio me mostrar como eles cresceram?
+@MtPyre_3F_Text_GabrielleRematchDefeat
+Que incrível! Você é mesmo especial.
+@MtPyre_3F_Text_GabriellePostRematch
+Os Pokémon que já se foram. Os que estão com você agora. / E os que você ainda vai conhecer… / Todos merecem o mesmo carinho. Vejo que você não esqueceu.
+@MtPyre_5F_Text_AtsushiIntro
+Mestre… Olhe por mim!
+@MtPyre_5F_Text_AtsushiDefeat
+Mestre… Me perdoe!
+@MtPyre_5F_Text_AtsushiPostBattle
+Enquanto eu não melhorar, o meu mestre, que descansa aqui, não vai ter paz…
+@MtPyre_4F_Text_TashaIntro
+Eu amo tudo que dá medo… Parece doença… / Aqui… eu me arrepio inteirinha…
+@MtPyre_4F_Text_TashaDefeat
+Perder… não gosto…
+@MtPyre_4F_Text_TashaPostBattle
+Quero ver assombração… Não consigo ir embora… / Fique… Fique aqui comigo…
+@MtPyre_6F_Text_ValerieIntro
+Aqui… uma força estranha entra em mim…
+@MtPyre_6F_Text_ValerieDefeat
+A força está indo embora…
+@MtPyre_6F_Text_ValeriePostBattle
+Talvez ela venha dos Pokémon que dormem aqui…
+@MtPyre_6F_Text_ValerieRegister
+Hehehe… Perdi, mas eu tenho um dom… / Sem tocar no seu PokéNav… Shazam!
+@MtPyre_6F_Text_ValerieRematchIntro
+Atrás de você… O que é aquilo…
+@MtPyre_6F_Text_ValerieRematchDefeat
+Alguma coisa sumiu…
+@MtPyre_6F_Text_ValeriePostRematch
+Os Pokémon que descansam aqui… às vezes brincam…
+@MtPyre_6F_Text_CedricIntro
+Você se perdeu? Não tema, estou aqui!
+@MtPyre_6F_Text_CedricDefeat
+Não estava perdido?
+@MtPyre_6F_Text_CedricPostBattle
+Achei que Treinador perdido ficava nervoso e era fácil de vencer. / Foi golpe baixo. Não faço mais…
+@MtPyre_Summit_Text_Grunt1Intro
+Droga! A Coivara chegou antes! / Não podemos ficar para trás!
+@MtPyre_Summit_Text_Grunt1Defeat
+Achei que você fosse alguém da Coivara…
+@MtPyre_Summit_Text_Grunt1PostBattle
+Está bem, você é forte… Mas nós somos muitos!
+@MtPyre_Summit_Text_Grunt2Intro
+Rá! Que azar o seu! / Se chegasse antes, só enfrentava os moles da Coivara. / Agora vai ter que encarar a gente!
+@MtPyre_Summit_Text_Grunt2Defeat
+Urgh… Eu devia ter deixado você brigar com a Coivara primeiro…
+@MtPyre_Summit_Text_Grunt2PostBattle
+Você não sabe de nada! Por que se mete?
+@MtPyre_Summit_Text_Grunt3Intro
+Você… Estava no Morro da Chaminé. / Se não é de nenhum dos lados, o que faz aqui?
+@MtPyre_Summit_Text_Grunt3Defeat
+Vá implicar com a Coivara…
+@MtPyre_Summit_Text_Grunt3PostBattle
+Heh, não importa! Ganhamos tempo! / O Doutor já deve ter pegado o que queria!
+@MtPyre_Summit_Text_Grunt4Intro
+Ah, já sei! Você tentou entrar para a Coivara e não deixaram! / Pois na Progresso S.A. também não tem vaga!
+@MtPyre_Summit_Text_Grunt4Defeat
+Se quiser muito, deixe um currículo…
+@MtPyre_Summit_Text_Grunt4PostBattle
+Nós e o Doutor somos uma equipe de alto desempenho.
+@MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo
+Valério: O Brasa chegou primeiro, mas nós também temos o que viemos buscar. / A Esfera Vermelha do Monte das Almas agora é minha! / Hehehe… Com ela, a dona das águas vai trabalhar para mim! / Muito bem, equipe! Retirada!
+@MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis
+Ai, não… Isto não podia acontecer… / Não foi só a Azul: levaram também a Esfera Vermelha… / As duas nunca deviam ser separadas. / O que esses homens querem com elas? / … … … … … … / Ah, sim. Foi a Coivara que levou a Azul, não foi? / Na pressa, deixaram isto cair. / Não faço ideia do que seja. / Fique com ele. Talvez lhe sirva.
+@MtPyre_Summit_Text_OrbsHaveBeenTaken
+As Esferas que aqueles homens levaram… / nunca deviam ser separadas. Tenho medo do que vem por aí…
+@MtPyre_Summit_Text_GroudonKyogreAwakened
+Minha Nossa Senhora… / Acordaram o Curupyro e a Iarapema? / Dizem que foram as Esferas que acalmaram os dois, no tempo dos antigos. / Dizem também que as Esferas têm um dono. / Só que ninguém sabe quem é. / Pode ser gente, pode ser Pokémon… Ninguém sabe.
+@MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs
+Os dois homens vieram devolver as Esferas. / Chegaram de cabeça baixa. / Talvez ainda haja jeito para eles…
+@MtPyre_Summit_Text_SuperAncientPokemonTaughtUs
+A mata, a água e o céu… / É isso que são os Pokémon das lendas… / Assim como nós, o mundo também está vivo… / Foi o que eles nos ensinaram…
+@MtPyre_Summit_Text_WillYouHearOutMyTale
+No Monte das Almas, a gente acalma os espíritos dos Pokémon que se foram… / Daqui se vê Pindorama inteira… / Será por acaso que você veio? / Quer ouvir uma história? Os antigos contavam à beira do fogo…
+@MtPyre_Summit_Text_GroudonKyogreTale
+Foi há muito, muito tempo… / O Curupyro, guardião da mata, e a Iarapema, mãe das águas, viviam em paz… / Até que os homens tomaram dela os rios e dele as árvores. / Cada um culpou o outro. E começou a briga. / A mata virou brasa, e o rio virou mar. / Então a Esfera Azul e a Esfera Vermelha brilharam. / Os dois ouviram, naquela luz, a voz da terra. E dormiram. / Ele, dentro da montanha. Ela, no fundo do mar…
+@MtPyre_Summit_Text_WellThatTooIsFine
+Entendo… Também não faz mal…
+@MtPyre_Summit_Text_MaxieSilence
+Brasa: {PLAYER}… / … … … … … …
+@MtPyre_Summit_Text_HearTheNewLegendOfHoenn
+O meu papel é passar adiante as histórias de Pindorama. / E o que aconteceu na Lagoa Funda mudou uma delas… / Tem tempo para ouvir a história nova?
+@MtPyre_Summit_Text_HoennTrioTale
+Foi há muito, muito tempo… / O Curupyro, guardião da mata, e a Iarapema, mãe das águas, começaram a brigar. / A mata virou brasa, e o rio virou mar. / A briga não tinha fim. / Então, do meio da tempestade, desceu Aeroará, a serpente dos rios voadores. / Ela lembrou aos dois: sem mata não há chuva, e sem chuva não há mata. / Quem lhe abriu o caminho foi uma criança da Vila Cafundó. / E, feito o serviço, a serpente voltou para o céu…
+@LilycoveCity_Text_MayShoppingLetsBattle
+{RIVAL}: Ué, {PLAYER}! Também veio às compras? / Comprei um monte de bonecos e pôsteres. / Claro que também capturei muito Pokémon e cuidei bem deles! / Quero saber é se você está cuidando dos seus. / Vamos lutar, que eu descubro na hora!
+@LilycoveCity_Text_MayNotRaisingPokemon
+{RIVAL}: Ué, por quê? Não treinou os seus Pokémon? / Que feio, hein…
+@LilycoveCity_Text_MayBattleMe
+{RIVAL}: Vamos lutar! Quero ver os seus Pokémon!
+@LilycoveCity_Text_MayWontBeBeaten
+{RIVAL}: Os meus Pokémon não vão perder para os seus!
+@LilycoveCity_Text_MayDefeat
+… … … … … … / Lembrei da nossa luta na Rota 103. / Foi ali que tudo começou, né?
+@LilycoveCity_Text_MayGoingBackToLittleroot
+{RIVAL}: Estou pensando em voltar para a Vila Cafundó. / A minha Pokédex está bonita, quero mostrar ao professor.
+@LilycoveCity_Text_MayYouGoingToCollectBadges
+E você, {PLAYER}? / Vai juntar todas as Insígnias e encarar a Liga? / Enquanto isso, eu vou completar a Pokédex. Vou terminar antes de você! / Até mais!
+@LilycoveCity_Text_MayYouGoingToPokemonLeague
+E você, {PLAYER}? / Vai encarar a Liga? / Ou vai completar a Pokédex? / Posso ter perdido na luta, mas na Pokédex eu ganho! / Até mais!
+@LilycoveCity_Text_MayYouGoingToBattleFrontier
+E você, {PLAYER}? / Vai à Fronteira de Batalha? / Ou vai completar a Pokédex? / Posso ter perdido na luta, mas na Pokédex eu ganho! / Até mais!
+@LilycoveCity_Text_BrendanShoppingLetsBattle
+{RIVAL}: Opa, {PLAYER}! / Vim buscar umas coisas para o professor. Não, não é boneco! / Quanto tempo, hein? / Vamos ver quem criou melhor os seus Pokémon?
+@LilycoveCity_Text_BrendanNoConfidence
+{RIVAL}: O que foi? Faltou confiança?
+@LilycoveCity_Text_BrendanBattleMe
+{RIVAL}: Vamos ver quem criou melhor os seus Pokémon?
+@LilycoveCity_Text_BrendanWontBeBeaten
+{RIVAL}: Ah, para você eu não perco, {PLAYER}!
+@LilycoveCity_Text_BrendanDefeat
+Hunf… Você treinou demais. / Isso dói. Eu comecei antes de você…
+@LilycoveCity_Text_BrendanGoingBackToLittleroot
+{RIVAL}: Vou voltar para a Vila Cafundó. / A Pokédex está tomando forma, quero mostrar ao professor.
+@LilycoveCity_Text_BrendanYouGoingToCollectBadges
+E você, {PLAYER}? / Vai juntar todas as Insígnias e encarar a Liga? / Acho que eu também vou… / Enfim, força aí!
+@LilycoveCity_Text_BrendanYouGoingToPokemonLeague
+E você, {PLAYER}? / Com essa força, vai encarar a Liga? / Heh, se eu treinar mais um pouco, passo você! / Enfim, força aí!
+@LilycoveCity_Text_BrendanYouGoingToBattleFrontier
+E você, {PLAYER}? / Vai à Fronteira de Batalha? / Ou vai completar a Pokédex? / Com essa força, eu iria à Fronteira. / Heh, se eu treinar mais um pouco, passo você! / Enfim, força aí!
+@LilycoveCity_Text_MovedLootIntoHideoutToday
+Hehehe… / Hoje levamos mais material para a filial secreta… / Q-quem é você?! Eu estava falando sozinho!
+@LilycoveCity_Text_ChanceToDoBigThings
+Sou só estagiário, não sei o que o Doutor planeja… / Mas na Progresso S.A. a gente cresce junto! / Q-quem é você?! Eu estava falando sozinho!
+@LilycoveCity_Text_DontGoNearCaveInCove
+Ei, você! / Não chegue perto da gruta da baía! / Por quê? Porque é propriedade particular! Desde ontem!
+@LilycoveCity_Text_IfWorldBecomesOurs
+Se o mundo for da Progresso S.A., os Pokémon também vão ser felizes. Mediante assinatura.
+@LilycoveCity_Text_WailmerLeapOutOfWater
+Isso! Wailmer! Salte da água!
+@LilycoveCity_Text_GetLostMessingUpTraining
+Hã? O que você quer? / Está atrapalhando o treinamento. Dá licença?
+@LilycoveCity_Text_ContestHallInTown
+Aqui na cidade tem um Teatro de Concursos! / Vem Pokémon bem cuidado do país inteiro. / Que emoção!
+@LilycoveCity_Text_StrangeCaveInCove
+Já viu aquela gruta esquisita, no canto da baía?
+@LilycoveCity_Text_GoingToMoveDeleterForHMs
+Vou ensinar golpes novos ao meu Pokémon para o Concurso. / Primeiro, o Apagador de Golpes vai tirar as MOs dele.
+@LilycoveCity_Text_ImFromKanto
+Eu vim lá de Kanto. / Pindorama é linda, com tanta água e tanto verde! / Hã? Peraí… / Será que aqui há Pokémon que não existem em nenhum outro lugar?
+@LilycoveCity_Text_TeamAquaBeenTrainingWailmer
+A Progresso S.A. está treinando os Wailmer na baía. / E nós, marinheiros, não conseguimos sair com os barcos!
+@LilycoveCity_Text_SomeonePuntedTeamAquaOut
+Ei, sabia? / Alguém botou a Progresso S.A. para correr! / Os Wailmer saíram da baía, e a gente já pode navegar!
+@LilycoveCity_Text_SomeoneStoleMyPokemon
+Eu cochilava na pousada, ouvindo as ondas… / Quando levaram o meu Pokémon! / Quem foi? Foi a Progresso S.A.? Foi?
+@LilycoveCity_Text_MissingPokemonCameBack
+O meu Pokémon… voltou, e eu nem percebi!
+@LilycoveCity_Text_ImArtDealer
+Eu sou marchand. / Compro e vendo obras de arte, quadros principalmente. / Dizem que o museu daqui tem peças magníficas…
+@LilycoveCity_Text_SeaRemainsForeverYoung
+A gente fica velho e enrugado, mas o mar continua novinho… / Hohoho…
+@LilycoveCity_Text_SixtyYearsAgoHusbandProposed
+Foi aqui que o meu marido me pediu em casamento, há sessenta anos. O mar continua lindo. / Hihihi…
+@LilycoveCity_Text_TeamAquaRenovatedCavern
+Hum, conhece a gruta esquisita da baía? / Era natural, mas a tal Progresso S.A. chegou e fez uma reforma. / O anúncio deles diz “amigos da natureza”! / Pois sim. O que dizem e o que fazem não combina em nada!
+@LilycoveCity_Text_TeamAquaLotGoneForGood
+A gruta da baía… / Demorei a notar, mas está vazia. / Aquele pessoal da Progresso S.A. foi embora de vez.
+@LilycoveCity_Text_CitySign
+Baía Bela / “Onde a terra termina e o mar começa.”
+@LilycoveCity_Text_ContestHallSign
+Teatro de Concursos Pokémon / “Aqui brilham as estrelas!”
+@LilycoveCity_Text_MotelSign
+Pousada Baía Bela / “Quem vem uma vez sempre volta.”
+@LilycoveCity_Text_MuseumSign
+Museu de Baía Bela / “Em cartaz: obras-primas Pokémon!”
+@LilycoveCity_Text_MuseumSignPlayersExhibit
+Museu de Baía Bela / “Em cartaz: a coleção Pokémon de {PLAYER}!”
+@LilycoveCity_Text_HarborSignUnderConstruction
+Cais de Baía Bela / “O navio Pororoca está em obras em Porto Maré. Em breve, a primeira viagem.”
+@LilycoveCity_Text_HarborSign
+Cais de Baía Bela / “Faça um belo passeio no navio Pororoca.”
+@LilycoveCity_Text_TrainerFanClubSign
+Fã-Clube dos Treinadores / A placa está toda rabiscada com nomes de Treinadores…
+@LilycoveCity_Text_DepartmentStoreSign
+Shopping Baía Bela / “Tem de tudo e mais um pouco!”
+@LilycoveCity_Text_MoveDeletersHouseSign
+Casa do Apagador de Golpes / “Apagam-se golpes indesejados.”
+@LilycoveCity_Text_DoYouKnowAboutBerryBlender
+Você conhece o Liquidificador de Frutas?
+@LilycoveCity_Text_FasterSpinBetterPokeblocks
+Quanto mais gente ajuda, mais rápido ele gira. / E, quanto mais rápido, melhor sai o {POKEBLOCK}.
+@LilycoveCity_Text_ExplainBerryBlender
+Serve para fazer um docinho chamado {POKEBLOCK}. / Com um bom {POKEBLOCK}, o Pokémon fica muito mais bonito.
+@LilycoveCity_Text_HeardTowerCalledSkyPillar
+Dizem que há uma torre no meio do mar. / O nome é Pilar do Céu.
+@LilycoveCity_Text_SawTallTowerOnRoute131
+Vi uma torre altíssima lá pela Rota 131. / Será que é…?
+@LilycoveCity_Text_JustArrivedAndSawRarePokemon
+Viemos passar a lua de mel aqui. / E vimos um Pokémon Dragão voando lá no alto! / Em Pindorama tem Pokémon assim?
+@LilycoveCity_Text_HoneymoonVowToSeeRarePokemon
+Na lua de mel, prometemos ver o máximo de Pokémon raros. / E já vimos um logo na chegada! / É felicidade demais!
+@LilycoveCity_Harbor_Text_FerryUnavailable
+Pois não? Procura um navio? / Desculpe, ainda não há viagens…
+@LilycoveCity_Harbor_Text_MayISeeYourTicket
+Olá, vai embarcar? Posso ver a sua passagem?
+@LilycoveCity_Harbor_Text_NoTicket
+{PLAYER} não tem a passagem… / Sinto muito. / Sem passagem, não posso deixar embarcar.
+@LilycoveCity_Harbor_Text_FlashTicketWhereTo
+{PLAYER} mostrou a passagem. / Perfeito! É só isso! / Para onde deseja ir?
+@LilycoveCity_Harbor_Text_SailAnotherTime
+Volte quando quiser navegar!
+@LilycoveCity_Harbor_Text_SlateportItIs
+Porto Maré, então!
+@LilycoveCity_Harbor_Text_BattleFrontierItIs
+Fronteira de Batalha, então!
+@LilycoveCity_Harbor_Text_PleaseBoard
+Embarque e aguarde a partida, por favor.
+@LilycoveCity_Harbor_Text_WhereWouldYouLikeToGo
+Então, para onde deseja ir?
+@LilycoveCity_Harbor_Text_SailorFerryUnavailable
+Até o navio ficar pronto, marinheiro não tem o que fazer… / Tomara que o pessoal do estaleiro ande logo.
+@LilycoveCity_Harbor_Text_SailorFerryAvailable
+O navio Pororoca enfim está navegando! / O pessoal do estaleiro ralou. / Agora é a minha vez de trabalhar!
+@LilycoveCity_CoveLilyMotel_1F_Text_GuestsDoubledByMascot
+Hum, então usaram Pokémon e dobraram os hóspedes? / Será que ponho um Pokémon fofo de mascote na pousada?
+@LilycoveCity_CoveLilyMotel_1F_Text_NoGuestsWithTeamAqua
+Ai, desculpe! Eu estava vidrado na TV! / Desde que a Progresso S.A. chegou, os turistas sumiram.
+@LilycoveCity_CoveLilyMotel_1F_Text_CantSeeTheTV
+Ei, sai da frente! Não consigo ver a novela!
+@LilycoveCity_CoveLilyMotel_1F_Text_MonFoundLostItem
+Incrível! Um Pokémon achou uma coisa perdida? / Com um desses aqui, a gente achava tudo que os hóspedes esquecem…
+@LilycoveCity_CoveLilyMotel_1F_Text_HeardAquaHideoutBusted
+Ai, desculpe! Eu estava vidrado na TV! / Alguém acabou com a filial da Progresso S.A.! / Graças a isso, um grupo grande fez reserva. / Era uma empresa de… é… jogos?
+@LilycoveCity_CoveLilyMotel_1F_Text_HouseSittingMonCaughtBurglar
+Incrível! Um Pokémon tomava conta da casa e pegou o ladrão? / Com um segurança desses, a pousada ficava uma fortaleza.
+@LilycoveCity_CoveLilyMotel_1F_Text_BetterGetWorkingOnGuestsDinner
+Ai, desculpe! Eu estava vidrado na TV! / Ah, sim. Chegou um grupo grande agora há pouco. / Acho que eles fazem jogos. / Ih, tenho que fazer a janta!
+@LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex
+Eu invento jogos! / Ah, é? Você está preenchendo a Pokédex? / É difícil, mas não desista. / Quando completar, venha me mostrar!
+@LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis
+Uau! Que coisa linda! / A Pokédex está completinha! Você ama Pokémon mesmo! / Fiquei de queixo caído! / Tome isto, em homenagem ao seu feito!
+@LilycoveCity_CoveLilyMotel_2F_Text_ImTheProgrammer
+Eu? Está falando comigo? Eu sou o programador. / Será que as máquinas do fliperama daqui são boas?
+@LilycoveCity_CoveLilyMotel_2F_Text_ImTheGraphicArtist
+Eu faço os desenhos! Os Pokémon de Pindorama não são os mais interessantes?
+@LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute
+Sabe o que é bom? Batalha na praia, com o pé na areia! / E em dupla, contra gêmeas, é mais emocionante ainda!
+@LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart
+A brisa do mar faz cócegas no coração. Que delícia!
+@LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy
+Nunca se sabe quando vão desafiar a gente. / Por isso não saio sem o meu videogame portátil.
+@LilycoveCity_CoveLilyMotel_2F_Text_SnoozingPreferBattles
+Olavo: … … … … … … Zzz… / … … Hã?! Ah, desculpe, cochilei! / Vim ver esses tais Concursos. / É bonito, admito, mas… / Eu sou das antigas: gosto é de batalha! / Mas isso sou eu. / {PLAYER}, aproveite tudo: Ginásios, Concursos, Tendas…
+@LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy
+Olavo: Para ganhar um Concurso, também precisa de tática. / Isso também faz o Treinador crescer.
+@LilycoveCity_House1_Text_PokemonPartnersNotTools
+Pokémon é companheiro, não é ferramenta. / Pena que tem gente que não entende isso…
+@LilycoveCity_House1_Text_Kecleon
+Kecleon: Rurorô?
+@LilycoveCity_House2_Text_NotAwakeYetHaveThis
+Hã? Quê? O que foi? / Ainda nem acordei… Pode ficar com isto…
+@LilycoveCity_House2_Text_SleepIsEssential
+Uaaah… / Dormir é o melhor remédio… Durma e sare…
+@LilycoveCity_House3_Text_LearnFromMasterOfPokeblocks
+Minha nossa! Viajando sem companhia, com essa idade? Que coragem! / Os meus filhos deviam aprender com você! / Eu? Sou a rainha do {POKEBLOCK}! / Quando capricho, sai cada docinho! / Quer aprender comigo?
+@LilycoveCity_House3_Text_OhAreYouSure
+Ah? Tem certeza? / Não queira fazer tudo sozinho, meu bem!
+@LilycoveCity_House3_Text_ExplainPokeblocks
+Que bom! Escute direitinho, que a receita é comprida! / Pronto? / Todo {POKEBLOCK} tem uma nota de textura. / Quanto menor a nota, melhor! Não esqueça! / Um {POKEBLOCK} bom tem textura baixa e nível alto. / E o Pokémon consegue comer mais dos bons. / Agora, o segredo: / use frutas diferentes, uma de cada. / Não economize na fruta! / E tem mais: / quanto mais gente bate junto, melhor fica. / Por isso, chame os amigos para a cozinha! / É tudo o que você precisa saber. / Se todo mundo tivesse um Pokémon querido, um bom doce e a família por perto, o mundo era outro. / Força, meu bem!
+@LilycoveCity_House3_Text_HappyToHaveQuadruplets
+Quando a minha mulher teve quadrigêmeos, quase desmaiei. / Hoje, ver os quatro brincando é a minha alegria.
+@LilycoveCity_House3_Text_GoingToWinMultiBattles
+A gente está fazendo uma batalha em grupo, mas quem vai ganhar sou eu!
+@LilycoveCity_House3_Text_LikeMixingAtRecordCorner
+A gente adora o Canto dos Dados. / Mas o que é que ele mistura?
+@LilycoveCity_House3_Text_MakePokeblocksWithBerryBlender
+A gente vai fazer um super {POKEBLOCK} no Liquidificador!
+@LilycoveCity_House3_Text_GoingToEnterContest
+Quero mostrar como o meu Pokémon é valente. Vamos todos a um Concurso!
+@LilycoveCity_House4_Text_MysteriesAtBottomOfSea
+Os maiores mistérios do planeta estão no fundo do mar. / Foi o que me disseram, mas sei lá…
+@LilycoveCity_House4_Text_UnderwaterTrenchMossdeepSootopolis
+Entre Lança Céu e a Lagoa Funda, tem uma fossa bem funda. / Pelo menos foi o que me contaram.
+@LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove
+É… Ah, sim, eu sou o Apagador de Golpes. / Faço o Pokémon esquecer um golpe. / Quer que eu apague algum?
+@LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget
+Qual Pokémon vai esquecer?
+@LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten
+Qual golpe ele vai esquecer?
+@LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove
+{STR_VAR_1} só sabe um golpe. Não dá para apagar…
+@LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten
+Hum! {STR_VAR_2}, de {STR_VAR_1}? É esse mesmo?
+@LilycoveCity_MoveDeletersHouse_Text_MonHasForgottenMove
+Deu certinho! / {STR_VAR_1} esqueceu {STR_VAR_2} completamente.
+@LilycoveCity_MoveDeletersHouse_Text_ComeAgain
+Volte se precisar apagar mais algum.
+@LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves
+Quê? Ovo não sabe golpe nenhum!
+@LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf
+Hum! / Parece que {STR_VAR_1} não quer esquecer Surfar.
+@LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon
+Quantos Pokémon será que existem no mundo? / Queria atravessar o mar e trocar com gente de longe.
+@LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels
+Dizem que tem uns bandidos por aí roubando Pokémon e meteorito.
+@LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels
+Aqueles bandidos que roubavam Pokémon e meteorito… / Nunca mais os vi.
+@LilycoveCity_PokemonTrainerFanClub_Text_OhWowItsPlayer
+Uau! É {PLAYER}!
+@LilycoveCity_PokemonTrainerFanClub_Text_HeardAboutYouImYourFan
+Eu ouvi as notícias! Você é forte mesmo! / Aqui a gente discute quem é o melhor Treinador. / Quando ouvi falar de você, virei fã na hora! / Continue enfrentando os fortes. / Assim, todo mundo aqui vai ver como você é demais! / Estou na sua torcida, {PLAYER}!
+@LilycoveCity_PokemonTrainerFanClub_Text_YoureOneWeWantToWin
+E aí, {PLAYER}! É para você que a gente torce!
+@LilycoveCity_PokemonTrainerFanClub_Text_OthersDontKnowYoureTheBest
+Os outros não sabem que você é o melhor dos melhores! / Não é, {PLAYER}? Mostre a sua raça!
+@LilycoveCity_PokemonTrainerFanClub_Text_TrainersPowerIsOutOfTheOrdinary
+Odeio dizer isto, mas o Treinador do momento é {STR_VAR_1}, sem dúvida! / É uma força fora do comum.
+@LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsBestNoOneWantsToListen
+Droga… Eu digo que {STR_VAR_1} é o melhor… / Mas ninguém me ouve…
+@LilycoveCity_PokemonTrainerFanClub_Text_HearingAboutToughNewTrainer
+Dizem que tem um Treinador novo e forte por aí. / Parece que vence até Líder de Ginásio! / Você sabe quem é?
+@LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou
+Ah! {PLAYER}! / Vai com tudo! Estou torcendo por você!
+@LilycoveCity_PokemonTrainerFanClub_Text_BrawlyNoImYourFan
+Ai, ai… Mestre Dendê… / Ah, não! Peraí! Não é isso! / Eu sou seu fã até o fim! / Me encha de orgulho! Vai!
+@LilycoveCity_PokemonTrainerFanClub_Text_ICantHelpLikingBrawly
+Não adianta, eu só consigo gostar do Mestre Dendê…
+@LilycoveCity_PokemonTrainerFanClub_Text_NobodyUnderstandsBrawly
+Ninguém entende o charme do Mestre Dendê… / Não me importa! / Nem que seja só eu, vou torcer por ele!
+@LilycoveCity_PokemonTrainerFanClub_Text_MyFavoriteTrainerIsBrawly
+Digam o que disserem, o meu preferido é o Mestre Dendê, da Ilha da Jangada!
+@LilycoveCity_PokemonTrainerFanClub_Text_YouveSurpassedYourFather
+Você superou o seu pai em tudo! / Se eu estou dizendo, pode acreditar!
+@LilycoveCity_PokemonTrainerFanClub_Text_YourFatherNeverGaveUpSoKeepOnBattling
+Nem na pior hora o seu pai desistia. / Disso eu sei. / Você também não desiste, mesmo quando perde! Continue lutando!
+@LilycoveCity_PokemonTrainerFanClub_Text_LongWayToGoComparedToNorman
+O Bento luta com mais força e mais presença do que você. / Podem dizer que você é forte… / Mas falta muito para chegar ao seu pai.
+@LilycoveCity_PokemonTrainerFanClub_Text_YouAndNormanAreDifferent
+Você começa a ter o mesmo respeito que o Bento impõe. / Mas ainda há uma diferença. / Qual? Isso você tem que descobrir.
+@LilycoveCity_PokemonTrainerFanClub_Text_WeDiscussStrongestTrainers
+Aqui todo mundo é louco por batalha. / A gente discute quem é o Treinador mais forte. / Se você ficar famoso, a gente pode virar seu fã!
+@LilycoveCity_PokemonTrainerFanClub_Text_OhWoweeItsPlayer
+Ai, meu Deus! É {PLAYER}! De verdade! / Aperta a minha mão, vai, aperta!
+@LilycoveCity_PokemonTrainerFanClub_Text_AlwaysCheerForYou
+Vou torcer sempre por você, {PLAYER}! Sempre, sempre! / Não quero ver você perder nunca! / Porque eu sei que você é muito, muito forte!
+@LilycoveCity_PokemonTrainerFanClub_Text_EveryoneThinksTrainerIsCool
+{STR_VAR_1} é tão legal… / Todo mundo acha, né? Né?
+@LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsReallyCoolItsJustMe
+{STR_VAR_1} é demais, não acha? / Nem que seja só eu, vou torcer até o fim.
+@LilycoveCity_PokemonTrainerFanClub_Text_WishThereWasTrainerLikeThat
+O meu Treinador preferido é… / legal… / forte… / e muito gente boa… / Queria que existisse alguém assim…
+@LilycoveCity_PokemonTrainerFanClub_Text_WantToBeStrongLikeYou
+Uau! É {PLAYER}! Que irado! / Quando eu crescer, quero ser forte que nem você!
+@LilycoveCity_PokemonTrainerFanClub_Text_OnlyOneWhoCheersForYou
+Nem que seja só eu… / É só por você que eu torço, {PLAYER}! / Porque eu acredito em você!
+@LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsWickedlyCool
+{STR_VAR_1} é irado demais… Queria apertar a mão do meu ídolo.
+@LilycoveCity_PokemonTrainerFanClub_Text_NeverGoingToStopBeingTrainersFan
+Nem que seja só eu… / Nunca vou deixar de ser fã de {STR_VAR_1}! / Dizem que {STR_VAR_1} nunca perde!
+@LilycoveCity_PokemonTrainerFanClub_Text_YoureAmazingAfterAll
+{PLAYER}! Você é mesmo incrível! / Desde que bati o olho, eu soube. / Meus olhos não me enganam.
+@LilycoveCity_PokemonTrainerFanClub_Text_ImInYourCorner
+Esqueça os outros. Eu estou com você! / É só ir lá e lutar como sempre.
+@LilycoveCity_PokemonTrainerFanClub_Text_ThinkTrainerIsNumberOne
+Você até que é um bom Treinador. / Mas, para mim, {STR_VAR_1} é o número um. / É só a minha opinião.
+@LilycoveCity_PokemonTrainerFanClub_Text_YoureMaybeStrongerThanTrainer
+Nossa, você é forte. Talvez até mais do que {STR_VAR_1}. / Mas {STR_VAR_1} precisa de mim. / Se eu não torcer, quem vai?
+@LilycoveCity_PokemonTrainerFanClub_Text_YouChangedMyMind
+Mudei de ideia! Você é forte mesmo! / Me conte como ficou assim!
+@LilycoveCity_PokemonTrainerFanClub_Text_YouBattleAttractivelyInToughSituation
+Quanto mais difícil, mais bonito você luta. / Mal posso esperar pela próxima!
+@LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsStandout
+Entre os Treinadores do momento, {STR_VAR_1} se destaca. / Você vai bem, mas não é do mesmo nível.
+@LilycoveCity_PokemonTrainerFanClub_Text_NoOneCanKnockYouButTrainerStronger
+Você é tão popular… / É forte e cuida bem dos Pokémon. Não há o que falar. / Mas eu acredito em {STR_VAR_1}. / É mais forte, com certeza!
+@LilycoveCity_PokemonTrainerFanClub_Text_YouImpressive
+Você… / Impressionante!
+@LilycoveCity_PokemonTrainerFanClub_Text_OnlyIRecognizeYourTrueWorth
+O seu valor, basta que eu reconheça. / Os outros jamais entenderão a força que pulsa aí dentro.
+@LilycoveCity_PokemonTrainerFanClub_Text_HaventRealizedPotential
+Sim, vejo força nos seus olhos. / Mas! / Você ainda não despertou por completo.
+@LilycoveCity_PokemonTrainerFanClub_Text_YourePowerfulButNotTrueStrength
+É verdade que você é muito forte. / Mas! Eu percebo… / Essa ainda não é a verdadeira força! / A verdadeira força é…! … … / Na verdade, eu também não sei.
+@LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum
+Bem-vindo ao Museu de Baía Bela. / Aprecie com calma a nossa coleção de arte Pokémon.
+@LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings
+Eu sou o curador deste museu. / Alegra-me ver alguém tão jovem por aqui. / Já viu os nossos quadros?
+@LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime
+Ah, então não vou atrapalhar. Fique à vontade.
+@LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings
+Oh? Vejo que é Treinador. / Também gosta de quadros?
+@LilycoveCity_LilycoveMuseum_1F_Text_HonoredYoudVisitInSpiteOfThat
+Entendo… / Fico honrado com a visita mesmo assim.
+@LilycoveCity_LilycoveMuseum_1F_Text_ExcellentCanYouComeWithMe
+Que ótimo! Gosta de quadros! / Então, pode vir comigo?
+@LilycoveCity_LilycoveMuseum_1F_Text_VeryOldPainting
+É um quadro muito antigo. A tinta está descascando.
+@LilycoveCity_LilycoveMuseum_1F_Text_OddLandscapeFantasticScenery
+É uma paisagem esquisita, que parece um sonho.
+@LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman
+É o retrato de uma mulher sorrindo, com um Pokémon no colo.
+@LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon
+É o quadro de um Pokémon das lendas. / O pintor imaginou tudo.
+@LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon
+É um quadro de Pokémon de Planta balançando ao vento. / Parecem gostar da brisa.
+@LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBerries
+É um quadro de frutas de dar água na boca. / Dá até fome!
+@LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica
+É a réplica de uma escultura famosa. / Mostra um antigo Pokémon Voador.
+@LilycoveCity_LilycoveMuseum_1F_Text_BigPokeBallCarvedFromStone
+É uma grande Poké Bola esculpida em pedra-sabão. / Parece que era usada nas festas de antigamente.
+@LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText
+É uma placa de pedra enorme, com Pokémon e letras miúdas numa língua que ninguém mais lê.
+@LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence
+Hummm… Que obras magníficas…
+@LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts
+Batalha é bom, está certo. / Mas não se pode esquecer da arte.
+@LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration
+Este museu tem quadros fantásticos. / E o curador é uma pessoa maravilhosa. / Para nós, artistas, é uma inspiração.
+@LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty
+Que moça bonita! Parece a mamãe!
+@LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable
+Que Pokémon fofo! Igual ao nosso menino!
+@LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings
+Disseram que chegaram quadros novos. / Vim correndo! / Estão no segundo andar?
+@LilycoveCity_LilycoveMuseum_1F_Text_CuratorHasBeenCheerful
+O curador anda tão alegre… / Aposto que aconteceu alguma coisa boa.
+@LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings
+Venho ver grandes quadros e aprender com eles. / Meu sonho é ter uma obra minha aqui.
+@LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination
+O museu virou ponto turístico. / É ótimo para Baía Bela… Não, para Pindorama inteira! / Dizem que um só Treinador conseguiu todos os quadros lá de cima.
+@LilycoveCity_LilycoveMuseum_2F_Text_ThisIsExhibitHall
+Esta é a nossa sala especial.
+@LilycoveCity_LilycoveMuseum_2F_Text_ExplainExhibitHall
+Como pode ver, não há nenhum quadro aqui. / Nesta sala, não quero arte clássica. / Os clássicos já estão no térreo. / Quero algo bem diferente. / Arte não é só coisa velha e famosa! / Quero encher esta sala de… / obras modernas, com Pokémon que pareçam saltar da tela!
+@LilycoveCity_LilycoveMuseum_2F_Text_PleaseObtainPaintingsForExhibit
+Perdão, eu me empolguei. / Bem, você é jovem e viaja muito… / Deve encontrar obras vivas de Pokémon por aí. / Se vir um quadro assim, poderia pedir ao artista para expô-lo aqui?
+@LilycoveCity_LilycoveMuseum_2F_Text_WishToFillExhibit
+Quero encher esta sala de quadros modernos e cheios de vida.
+@LilycoveCity_LilycoveMuseum_2F_Text_ThanksAddedNewPainting
+Graças a você, temos um quadro novo! / Dizem que é o seu Pokémon. Que magnífico! / Muito, muito obrigado!
+@LilycoveCity_LilycoveMuseum_2F_Text_ItsYouPlayer
+Ah! É você! {PLAYER}!
+@LilycoveCity_LilycoveMuseum_2F_Text_PaintingsAttractedMoreGuests
+Não é maravilhosa esta coleção? / Cada quadro é perfeito! / Eles trouxeram muito mais visitantes. / Obrigado, {PLAYER}! É um sonho realizado!
+@LilycoveCity_LilycoveMuseum_2F_Text_TokenOfGratitude
+É só uma lembrança da minha gratidão.
+@LilycoveCity_LilycoveMuseum_2F_Text_KeepThisForYou
+Vou guardar para você até a próxima vez.
+@LilycoveCity_LilycoveMuseum_2F_Text_HonorToHaveYouVisit
+Ah, que bom ver você, {PLAYER}! / É uma honra receber a sua visita. / Fique à vontade.
+@LilycoveCity_LilycoveMuseum_2F_Text_ItsPinkPictureFrame
+É uma moldura com enfeites cor-de-rosa.
+@LilycoveCity_LilycoveMuseum_2F_Text_ItsYellowPictureFrame
+É uma moldura com enfeites amarelos.
+@LilycoveCity_LilycoveMuseum_2F_Text_ItsBluePictureFrame
+É uma moldura com enfeites azuis.
+@LilycoveCity_LilycoveMuseum_2F_Text_ItsRedPictureFrame
+É uma moldura com enfeites vermelhos.
+@LilycoveCity_LilycoveMuseum_2F_Text_ItsGreenPictureFrame
+É uma moldura com enfeites verdes.
+@LilycoveCity_LilycoveMuseum_2F_Text_ItsPaintingOfPokemon
+É um quadro de um Pokémon.
+@LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsSurprisedMe
+Fazia tempo que eu não vinha. Que surpresa, estes quadros novos! / Queria um do meu Pokémon também.
+@LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsRatherAmusing
+Ora… Então é aqui que ficam os tais quadros. / De fato, são bem divertidos.
+@LilycoveCity_LilycoveMuseum_2F_Text_ThesePaintingsOfYourPokemon
+Uau, é mesmo? São os seus Pokémon! / Deve ser a maior alegria de um Treinador, né?
+@LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore
+Bem-vindo ao Shopping Baía Bela!
+@LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings
+Toda vez que venho ao shopping, saio cheia de sacolas!
+@LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture
+Hoje a minha mãe vai me comprar uns móveis lindos.
+@LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill
+Vou comprar um presente para o meu Azumarill. Ele ganhou um Concurso!
+@LilycoveCity_DepartmentStore_1F_Text_Azumarill
+Azumarill: Maririruu!
+@LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign
+Térreo: Atendimento e Loteria / 2o andar: Treinadores / 3o andar: Batalha / 4o andar: Máquinas Técnicas / 5o andar: Bonecos Pokémon / Terraço
+@LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun
+Comunicação sem fio é divertido, né? / Dá para fazer coisas que antes não dava. / Dá até para trocar com quem você não conseguia. / Que emoção!
+@LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm
+Quero contar para todo mundo como é boa a comunicação sem fio.
+@LilycoveCity_DepartmentStore_2F_Text_LearnToUseItemsProperly
+Aprenda a usar os itens direito. É o básico.
+@LilycoveCity_DepartmentStore_2F_Text_GoodGiftForHusband
+Meu marido está me esperando em casa. O que levo de presente?
+@LilycoveCity_DepartmentStore_2F_Text_StockUpOnItems
+Vou fazer uma longa viagem. Preciso me abastecer.
+@LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon
+Para fortalecer Pokémon rápido, nada como um item. / Proteína sobe o Ataque, e Cálcio, o Ataque Especial.
+@LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance
+Quero um Pokémon mais resistente. / Subo a Defesa com Ferro ou a Defesa Especial com Zinco?
+@LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon
+Dei um Carbo ao meu Pokémon, e ele ficou mais rápido.
+@LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM
+Hum… / Um golpe de ataque… ou de defesa… / Como é difícil escolher uma MT…
+@LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs
+Há tantas MTs diferentes! / Li num catálogo que são cinquenta.
+@LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves
+Eu queria todas as MTs. Mas cada Pokémon só aprende quatro golpes.
+@LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls
+Quanto boneco fofo! / Vou comprar para mim, e não só para as crianças.
+@LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon
+Sou criança demais para ter Pokémon. Vou levar um boneco fofo.
+@LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere
+Quanto tapete bonito! / Qual eu levo? Acho que todos…
+@LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather
+Acho que fecharam o terraço por causa do temporal.
+@LilycoveCity_DepartmentStoreRooftop_Text_SetDatesForClearOutSales
+Não tem dia certo para a liquidação? / Eu vejo TV, mas nunca passa a propaganda.
+@LilycoveCity_DepartmentStoreRooftop_Text_BeenWaitingForClearOutSale
+Isso! Esperei tanto por esta liquidação! / Tem coisa que só vende aqui. Vou encher a sacola!
+@LilycoveCity_DepartmentStoreRooftop_Text_BoneDryThirsty
+Ai… Que sede!
+@LilycoveCity_DepartmentStoreRooftop_Text_WhichDrinkWouldYouLike
+É uma máquina de bebidas. Qual você quer?
+@LilycoveCity_DepartmentStoreRooftop_Text_CanOfDrinkDroppedDown
+Clang! / Caiu uma lata de {STR_VAR_1}.
+@LilycoveCity_DepartmentStoreRooftop_Text_ExtraCanOfDrinkDroppedDown
+Clang! / Que sorte! Caiu mais uma lata de {STR_VAR_1}!
+@LilycoveCity_DepartmentStoreRooftop_Text_NotEnoughMoney
+O dinheiro não dá…
+@LilycoveCity_DepartmentStoreRooftop_Text_DecidedAgainstBuyingDrink
+Desistiu de comprar.
+@LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase
+Eba! / A moça da recepção me deu um porta-{POKEBLOCK}!
+@LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries
+Faça {POKEBLOCK} e guarde aí. / Na hora de fazer, cada um põe uma fruta diferente.
+@LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint
+Parabéns! / Pintei um quadro para comemorar a vitória do seu Pokémon… / Ele foi tão bem que me inspirou! Olhe só!
+@LilycoveCity_ContestLobby_Text_ShouldITakePaintingToMuseum
+O que achou? Eu gostei do resultado, e você? / Não faria feio num museu. / Hã? Tem um museu procurando quadros? / Será que eu levo lá?
+@LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum
+Sério? Então vou levar agora mesmo! / E vou dar um título bem bonito. / Tomara que gostem! / Depois passe lá para ver se aceitaram. Obrigado!
+@LilycoveCity_ContestLobby_Text_TakeMementoOfPainting
+Ah, é mesmo! / Fique com isto, de lembrança do quadro.
+@LilycoveCity_ContestLobby_Text_ReceivedARibbon
+{PLAYER} recebeu uma Fita.
+@LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon
+{PLAYER} pôs a Fita em {STR_VAR_1}.
+@LilycoveCity_ContestLobby_Text_OkaySeeYou
+Certo, até mais!
+@LilycoveCity_ContestLobby_Text_TakeHomeButIdLikeToTakeToMuseum
+Ah… Então vou levar para casa… / Mas eu queria tanto levar ao museu… Posso?
+@LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs
+Está bem, fazer o quê? Vou pendurar na minha sala. / Da próxima vez eu capricho mais. Até!
+@LilycoveCity_ContestLobby_Text_MasterRankHereICome
+Ufa… Concurso Mestre, aqui vou eu! / O mundo vai saber que o meu Pokémon é a coisa mais fofa que existe! Hehehe.
+@LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere
+Aqui se vê todo tipo de Pokémon. / Por isso passo todo dia, na minha caminhada.
+@LilycoveCity_ContestLobby_Text_ContestFeastForEyes
+Um Concurso é uma festa para os olhos! / Quanto Pokémon pedindo para ser pintado!
+@LilycoveCity_ContestLobby_Text_ToughContestIsExtreme
+O Concurso de Garra é radical, mano! / Aqueles músculos… Aquele suor… Eu desmaio!
+@LilycoveCity_ContestLobby_Text_LavishedCareOnMon
+Cuidei deste Pokémon todo santo dia. / Ele está no ponto. Hoje a vitória é minha!
+@LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily
+Fiz {POKEBLOCK} com a família toda. Ficou ótimo! / Com mais gente, sai mais lisinho.
+@LilycoveCity_ContestHall_Text_TodayWonSmartnessContest
+Este Pokémon já ganhou o Concurso de Beleza. / E hoje ganhou o de Esperteza! / Até eu me assusto comigo…
+@LilycoveCity_ContestHall_Text_EnteredBunchOfContests
+Já entrei em vários Concursos e fui pegando o jeito. / No de Estilo, golpe com estilo agrada. / Já golpe fofo ou esperto não agrada muito.
+@LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks
+O rapaz que ganhou tinha um monte de {POKEBLOCK} diferentes. / Será que com tudo aquilo dá para ganhar?
+@LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous
+Uau, que lugar enorme! / Que tensão! Não é como os teatros do interior.
+@LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal
+Apresentador: Pokémon espertos e Treinadores, prontos?! / Deem o melhor de vocês! Que comece o show!
+@LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest
+Jurado: Está gostando do Concurso? / Volte com três amigos, e todos podem participar!
+@LilycoveCity_ContestHall_Text_EnteredWrongContest
+Ai, ai, ai… Entrei no Concurso errado. / Pus este brutamontes no de Esperteza… / Vamos, faça uma Quebra-Pedra bem inteligente!
+@LilycoveCity_ContestHall_Text_RaisedMonToBeSmart
+Levei anos, e toda a minha sabedoria, para criar este Pokémon. / Não vai perder para nenhum franguinho. / Está vendo, minha velha?
+@LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext
+É agora! / Se o próximo golpe for esperto, a plateia vem abaixo!
+@LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife
+Ai, não! / O golpe do meu Zubat é tão fofo que usei várias vezes! / E essa gente não gostou!
+@LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa
+Uhuuu! Lindo! Vai, vovô!
+@LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves
+Mesmo com Pokémon iguais, cada Treinador usa golpes diferentes. / É como na batalha: cada um tem o seu jeito.
+@LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers
+Os Pokémon parecem mais espertos do que os Treinadores. Bem mais.
+@LilycoveCity_ContestHall_Text_StillLoveSmartnessContests
+No fim das contas, eu gosto mesmo é do Concurso de Esperteza. / Aquele verde inteligente… É tão… legal.
+@LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest
+Apresentador: Também vai entrar no de Beleza? Boa sorte!
+@LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty
+Jurado: Ah, que Pokémon lindos! / Quase esqueci de dar as notas!
+@LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty
+Um Pokémon tão lindo… não há outro igual. / Todos vão olhar só para a minha beleza.
+@LilycoveCity_ContestHall_Text_OverdidGrooming
+Buááá! / Escovei o meu Pokémon com tanto capricho… / Exagerei… O pelo ficou todo arrepiado… / E agora?
+@LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam
+Este Raio Aurora brilha tanto que o jurado não vai enxergar nada! / Ué, peraí… Aí não adianta!
+@LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe
+Este Pokémon é a minha cara quando moça. / Falei isso, e o meu marido cuspiu o café. / Eu disse alguma coisa engraçada?
+@LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy
+Ganhar o Concurso de Beleza me deixa feliz. Mais do que o normal, digamos.
+@LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon
+Uahahaha! / Olhe só quanto Pokémon bonito! Eu adoro um brilho!
+@LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone
+Só beleza não ganha. / Tem que deixar o pelo brilhando que nem o do meu.
+@LilycoveCity_ContestHall_Text_InTheMiddleOfContest
+Apresentador: Opa! Estamos no meio do Concurso! / Inscreva-se na recepção e volte, tá?
+@LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals
+Jurado: Que gracinha! Que fofura! / Minha nossa! Que esguichinho mais adorável!
+@LilycoveCity_ContestHall_Text_MyAzurillWasDistracted
+Ah, não… A minha Azurill se distraiu com outro Pokémon.
+@LilycoveCity_ContestHall_Text_NeverWonBattleButContest
+O meu Pokémon nunca ganhou uma batalha. Mas, no Concurso, sai de baixo!
+@LilycoveCity_ContestHall_Text_PetalDanceIsMarvel
+A Dança das Pétalas do meu Pokémon é uma maravilha. / Não deixo ninguém atrapalhar.
+@LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter
+Os Pokémon de todos são fofos. / Mas, quando o meu fizer charme… / vai ganhar de lavada.
+@LilycoveCity_ContestHall_Text_MyChildIsInContest
+A minha filha está neste Concurso.
+@LilycoveCity_ContestHall_Text_ComeOnDear
+Vai, filha! O seu Pokémon é o melhor!
+@LilycoveCity_ContestHall_Text_ThatGirlThereIsCutest
+Aquela menina ali é a mais bonitinha. / Como? O que julgam é o Pokémon?
+@LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn
+Ai, vendo tanto Pokémon fofo, quero um só meu! / Vou lá capturar!
+@LilycoveCity_ContestHall_Text_BeautyContestStage
+Palco da Beleza / Encante-se!
+@LilycoveCity_ContestHall_Text_CuteContestStage
+Palco da Fofura / Derreta-se!
+@LilycoveCity_ContestHall_Text_SmartContestStage
+Palco da Esperteza / Admire-se!
+@AquaHideout_1F_Text_OurBossIsSnatchingSomething
+Quê? Quê? O que quer com a Progresso S.A.? / O Doutor não está! Foi pegar uma coisa importante! / … … Aonde ele foi? / Hahaha! Acha que eu ia contar?
+@AquaHideout_1F_Text_WhereMightMagmaHideoutBe
+Quê? Quê? Você é da Coivara? / Dizem que eles querem acordar um Pokémon poderoso no esconderijo deles. / Mas onde é o esconderijo?
+@AquaHideout_1F_Text_BossWentToJackASubmarine
+Quê? Quê? O que quer com a Progresso S.A.? / O Doutor não está! Foi pegar um submarino… emprestado! / … … Aonde ele foi? / Hahaha! Acha que eu ia contar?
+@AquaHideout_1F_Text_BossIsOnRoute122
+Quê? Quê? O que quer com a Progresso S.A.? / O Doutor não está! Está a caminho do Monte das Almas, na Rota 122! / … … Fazer o quê? / Hahaha! Acha que eu ia contar?
+@AquaHideout_1F_Text_TeamMagmaAtMtChimney
+Quê? Quê? Você é da Coivara? / Dizem que eles procuram um Pokémon poderoso no Morro da Chaminé. / Que Pokémon será esse?
+@AquaHideout_1F_Text_BossIsInSlateportCity
+Quê? Quê? O que quer com a Progresso S.A.? / O Doutor não está! Está a caminho de Porto Maré! / … … Fazer o quê? / Hahaha! Acha que eu ia contar?
+@AquaHideout_1F_Text_Grunt1Intro
+Ai, ai, ai! Pessoa suspeita à vista!
+@AquaHideout_1F_Text_Grunt1Defeat
+Grrrr… Perdi!
+@AquaHideout_1F_Text_Grunt1PostBattle
+Perdi pela empresa. Mas cumpri a minha meta…
+@AquaHideout_B1F_Text_Grunt2Intro
+Se quer saber o segredo da filial, tem que me vencer!
+@AquaHideout_B1F_Text_Grunt2Defeat
+Não consigo ganhar nunca…
+@AquaHideout_B1F_Text_Grunt2PostBattle
+O segredo da filial? / Digamos que… há um submarino lá no fundo! / Mas, a esta hora… Hihihi…
+@AquaHideout_B1F_Text_Grunt3Intro
+Combustível, ok! Lanchinho de bordo, ok! / Só falta nocautear um enxerido!
+@AquaHideout_B1F_Text_Grunt3Defeat
+Que surra eu levei!
+@AquaHideout_B1F_Text_Grunt3PostBattle
+Hunf! Estava tudo previsto! / A minha função era só atrasar você!
+@AquaHideout_B1F_Text_Grunt5Intro
+Uaaah… Ficar de vigia é um tédio. Vamos lutar.
+@AquaHideout_B1F_Text_Grunt5Defeat
+Uaaah… Ih, perdi…
+@AquaHideout_B1F_Text_Grunt5PostBattle
+Se correr demais, os outros funcionários pegam você.
+@AquaHideout_B1F_Text_Grunt7Intro
+Ei! Você aí! / Qual uniforme é mais bonito? O da Progresso S.A. ou o da Coivara?
+@AquaHideout_B1F_Text_Grunt7Defeat
+Perdi com estilo…
+@AquaHideout_B1F_Text_Grunt7PostBattle
+Com um uniforme bonito, até derrota fica elegante, não acha?
+@AquaHideout_B2F_Text_MattIntro
+Hehehe… / Já chegou? A gente subestimou você! / Mas acaba aqui! / Eu sou o Turbina, gerente de operações. Não sou estagiário, não! / Nada de enrolação: vou passar por cima de você!
+@AquaHideout_B2F_Text_MattDefeat
+Hehehe… Eu também perdi…
+@AquaHideout_B2F_Text_OurBossGotThroughHisPreparations
+Hehehe! / Enquanto eu brincava com você, o Doutor terminou os preparativos!
+@AquaHideout_B2F_Text_MattPostBattle
+Hehehe! / O Doutor já foi para uma caverna no fundo do mar! / Se quiser ir atrás, procure no marzão depois de Baía Bela. / Mas será que vai achar? Hehehe!
+@AquaHideout_B2F_Text_Grunt4Intro
+Hahaha, cansei de esperar! Você me deve uma batalha!
+@AquaHideout_B2F_Text_Grunt4Defeat
+Cansei de esperar… e perdi…
+@AquaHideout_B2F_Text_Grunt4PostBattle
+Doutor… Será que fui bem?
+@AquaHideout_B2F_Text_Grunt6Intro
+Os painéis de teletransporte são o nosso orgulho! / Você nem sabe mais onde está, né? / A gente cansa o inimigo e depois acaba com ele! É o plano!
+@AquaHideout_B2F_Text_Grunt6Defeat
+Qual é a sua? Você não se cansa nunca!
+@AquaHideout_B2F_Text_Grunt6PostBattle
+Ah, é… Não lembro onde pus a Bola Mestra. / Se eu perder aquilo, o Doutor desconta do meu salário…
+@AquaHideout_B2F_Text_Grunt8Intro
+No meu primeiro dia, tive que decorar todos estes painéis.
+@AquaHideout_B2F_Text_Grunt8Defeat
+Eu estava pensando nos painéis…
+@AquaHideout_B2F_Text_Grunt8PostBattle
+Preciso aprender a lutar melhor…
+@Route124_Text_HuntersHouse
+Casa do Mergulhador
+@Route124_DivingTreasureHuntersHouse_Text_Greeting
+Eu sou o caçador de tesouros! / Mergulho até o fundo do mar para pegar riquezas esquecidas!
+@Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards
+Me diga, você viu algum caco de cerâmica antiga?
+@Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards
+Você não tem nenhum tesouro… / Se achar um caco, como o Caco Vermelho, troque comigo!
+@Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou
+Ei! Isso… isso é um caco! É o que eu procuro! / Rapaz, troque comigo! Dou uma coisa boa!
+@Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade
+O que você quer trocar?
+@Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone
+Então você troca {STR_VAR_1} por {STR_VAR_2}?
+@Route124_DivingTreasureHuntersHouse_Text_ItsADeal
+Negócio fechado! Use bem!
+@Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse
+Quer trocar mais alguma coisa?
+@Route124_DivingTreasureHuntersHouse_Text_BagFull
+Ih, a sua mochila está cheia. Esvazie um pouco!
+@Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind
+Não? Que pena. Se mudar de ideia, volte.
+@Route128_Text_ArchieWhatHappened
+Valério: O que houve… Que cena horrível é esta… / Será que eu… errei a conta?
+@Route128_Text_ArchieIOnlyWanted
+Eu… eu só queria…
+@Route128_Text_MaxieDoYouUnderstandNow
+Brasa: Agora você entende, Valério? / Viu no que deu o seu sonho? / Depressa! Temos que fazer alguma coisa antes que seja tarde demais!
+@Route128_Text_MaxieResposibilityFallsToArchieAndMe
+Brasa: {PLAYER}, não diga nada. / Eu sei que não tenho moral para criticar o Valério… / Fui eu quem acendeu o primeiro fósforo. / Mas não podemos ficar parados olhando. / A culpa é de nós dois. E somos nós que temos que consertar…
+@Route128_Text_MaxieThisDefiesBelief
+Brasa: É inacreditável… / Aqueles dois… / A força deles virou o mundo de ponta-cabeça…
+@Route128_Text_StevenWhatIsHappening
+Ciro: {PLAYER}! O que está acontecendo?
+@Route128_Text_StevenWholeWorldWillDrown
+Isto é terrível… / Primeiro, o calor de rachar. Agora, este dilúvio. / Se não parar, Pindorama… Não, o mundo inteiro vai para o fundo. / Essa nuvem está se espalhando a partir da Lagoa Funda… / O que será que está acontecendo lá? / Não adianta discutir aqui. A resposta está na Lagoa Funda…
+@Route128_Text_StevenImGoingToSootopolis
+{PLAYER}… Não sei o que você pretende, mas não faça nenhuma loucura. / Certo. Eu vou para a Lagoa Funda.

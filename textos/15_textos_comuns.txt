@@ -1,0 +1,690 @@
+@Text_Bookshelf
+Está cheio de livros sobre Pokémon.
+@Text_ATownMap
+Um mapa da cidade.
+@Text_PokeMartShelf
+Uau! Quanta coisa de Pokémon!
+@Text_DishesPlatesNeatlyLinedUp
+A louça está toda arrumadinha.
+@Text_Kitchen
+Que cheiro bom! Alguém andou cozinhando aqui.
+@Text_Dresser
+É uma cômoda bem feita. Cabe muita coisa.
+@Text_Snacks
+Tem um monte de petiscos aqui.
+@Text_PokemartSign
+Tudo o que você precisa! PokéMercado
+@Text_PokecenterSign
+Cure os seus Pokémon! Centro Pokémon
+@Text_Indigo_UltimateGoal
+PLANALTO ÍNDIGO / O objetivo final dos Treinadores! Sede da Liga Pokémon
+@Text_Indigo_HighestAuthority
+PLANALTO ÍNDIGO / A autoridade máxima dos Pokémon! Sede da Liga Pokémon
+@Text_Food
+Deve estar cheia de coisa gostosa.
+@Text_Blueprints
+É algum tipo de projeto, cheio de desenhos e anotações.
+@Text_Painting
+É um quadro bonito de um Pokémon. Parece bem feliz.
+@Text_PowerPlantMachine
+Que máquina será esta? Melhor não mexer!
+@Text_Telephone
+É um telefone. Melhor não usar.
+@Text_Computer
+Só palavra difícil e número que não faz sentido…
+@Text_AdvertisingPoster
+É um cartaz de propaganda de todo tipo de produto.
+@Text_TastyFood
+Ah, que cheiro bom! Deu até fome!
+@Text_TrashBin
+Aqui dentro… … / Não tem nada!
+@Text_Cup
+É uma caneca com a marca Pokémon.
+@Text_PolishedWindow
+A janela está limpinha.
+@Text_BeautifulSkyWindow
+Do lado de fora da janela… / O céu está lindo demais.
+@Text_BlinkingLights
+Luzes de várias cores piscam sem parar.
+@Text_NeatlyLinedUpTools
+As ferramentas estão bem arrumadas.
+@Text_ImpressiveMachine
+É alguma máquina. Impressiona, viu?
+@Text_VideoGame
+É o videogame mais novo! Parece divertido!
+@Text_Burglary
+Dá para ver que passou ladrão por aqui…
+@Text_PlayerFacingTVScreen
+Tem um Pokémon na TV! Parece que está se divertindo.
+@BerryTree_Text_BerryLeftUnpicked_Mutation
+{PLAYER} deixou {STR_VAR_1} e {STR_VAR_3} no pé.
+@BerryTree_Text_BerryPocketFull_Mutation
+O bolso de frutas está cheio. / Não deu para levar {STR_VAR_1} e {STR_VAR_3}.
+@BerryTree_Text_PickedTheBerry_Mutation
+{PLAYER} colheu {STR_VAR_2} {STR_VAR_1} e {STR_VAR_3}.
+@BerryTree_Text_PutAwayBerry_Mutation
+{PLAYER} guardou {STR_VAR_1} e {STR_VAR_3} no bolso de frutas. / A terra voltou a ficar fofa.
+@BerryTree_Text_WantToMulch
+É terra fofa e boa. Quer pôr adubo?
+@BerryTree_Text_ScatteredMulch
+{PLAYER} espalhou {STR_VAR_1} na terra fofa.
+@BerryTree_Text_WeedIsGrowing
+Está nascendo mato aqui. Quer arrancar?
+@BerryTree_Text_PulledOutTheWeed
+{PLAYER} arrancou o mato!
+@BerryTree_Text_APokemonAppeared
+Um Pokémon apareceu!
+@Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon
+Eu cuido da Creche. / Ajudo a cuidar dos Pokémon dos Treinadores. / Se quiser que eu crie o seu, fale com a minha mulher.
+@Route117_Text_DoYouWantEgg
+Ah, é você! / A gente estava cuidando do seu Pokémon e levou um susto danado! / Ele estava com um Ovo! / Não sabemos de onde veio, mas estava com ele. / Você quer o Ovo, não quer?
+@Route117_Text_YourMonIsDoingFine
+Ah, é você! Que bom ver você. {STR_VAR_1} vai muito bem.
+@Route117_Text_IllKeepIt
+Então eu fico com ele. Obrigado!
+@Route117_Text_YouHaveNoRoomForIt
+Você não tem espaço… Volte quando tiver.
+@Route117_Text_ReceivedEgg
+{PLAYER} recebeu o Ovo do homem da Creche.
+@Route117_Text_TakeGoodCareOfIt
+Cuide bem dele.
+@Route117_Text_FriendlyWithOtherTrainersMon
+Aliás, parece que {STR_VAR_1} fez amizade com {STR_VAR_3}, de {STR_VAR_2}. / Acho até que vi os dois trocando uma carta.
+@Route117_Text_SeeWifeIfYouWantToPickUpMon
+Se quiser buscar o seu Pokémon, fale com a minha mulher.
+@Route117_Text_YourMonsAreDoingFine
+Ah, é você! {STR_VAR_1} e {STR_VAR_2} vão muito bem.
+@Route117_Text_IWillKeepDoYouWantIt
+Olha que eu fico mesmo. Você quer o Ovo, não quer?
+@Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon
+Eu sou a dona da Creche. / A gente cria Pokémon para você. / Quer deixar um com a gente?
+@Route117_PokemonDayCare_Text_WhichMonShouldWeRaise
+Qual Pokémon a gente vai criar?
+@Route117_PokemonDayCare_Text_WellRaiseYourMon
+Pronto, vamos cuidar de {STR_VAR_1} por um tempo. / Volte para buscar depois.
+@Route117_PokemonDayCare_Text_WeCanRaiseOneMore
+A gente pode cuidar de dois. Quer deixar mais um?
+@Route117_PokemonDayCare_Text_HusbandWasLookingForYou
+O meu marido estava procurando você.
+@Route117_PokemonDayCare_Text_FineThenComeAgain
+Ah, tudo bem. Volte sempre.
+@Route117_PokemonDayCare_Text_NotEnoughMoney
+Você não tem dinheiro suficiente…
+@Route117_PokemonDayCare_Text_TakeOtherOneBackToo
+Vai levar o outro também?
+@Route117_PokemonDayCare_Text_ComeAgain
+Tudo bem. Volte sempre.
+@Route117_PokemonDayCare_Text_GoodToSeeYou
+Ah, é você! Que bom ver você. Os seus Pokémon só podem estar bem!
+@Route117_PokemonDayCare_Text_YourMonHasGrownXLevels
+{STR_VAR_1} subiu {STR_VAR_2} níveis.
+@Route117_PokemonDayCare_Text_YourTeamIsFull
+A sua equipe está cheia. Abra espaço e volte aqui.
+@Route117_PokemonDayCare_Text_TakeBackWhichMon
+Qual Pokémon você vai levar?
+@Route117_PokemonDayCare_Text_ItWillCostX
+Para levar {STR_VAR_1} de volta, são ¥{STR_VAR_2}.
+@Route117_PokemonDayCare_Text_HeresYourMon
+Perfeito! Aqui está o seu Pokémon.
+@Route117_PokemonDayCare_Text_TookBackMon
+{PLAYER} pegou {STR_VAR_1} de volta na Creche.
+@Route117_PokemonDayCare_Text_YouHaveJustOneMon
+Ué? Mas você só tem um Pokémon. / Volte outra hora.
+@Route117_PokemonDayCare_Text_TakeYourMonBack
+Vai levar o seu Pokémon de volta?
+@Route117_PokemonDayCare_Text_WhatWillYouBattleWith
+Se deixar esse Pokémon comigo, com quem você vai lutar? / Volte outra hora.
+@Text_EggHatchHuh
+Hein?
+@Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne
+Hein? Calma lá. / Se deixar esse comigo, você fica com um só. / É melhor pegar mais alguns antes, viu?
+@SafariZone_Text_WouldYouLikeToExit
+Quer sair da Zona Safári agora?
+@SafariZone_Text_TimesUp
+Dim-dom! Acabou o tempo! O seu Safári terminou.
+@SafariZone_Text_OutOfBalls
+Acabaram as Bolas Safári. O seu Safári terminou.
+@SafariZone_Text_PlacePokeblockOnFeeder
+Quer pôr um {POKEBLOCK} no comedouro?
+@SafariZone_Text_PokeblockStillHere
+O {STR_VAR_1} que você deixou ainda está aqui.
+@SafariZone_Text_PokeblockWasPlaced
+{STR_VAR_1} foi para o comedouro.
+@Route121_SafariZoneEntrance_Text_WelcomeToSafariZone
+Bem-vindo à Zona Safári! / Aqui você vê muitos Pokémon raros em Pindorama. / E vê todos eles soltos, no ambiente deles. / E tem mais: abrimos os portões para os Treinadores. / Pode pegar Pokémon e levar para casa! / Entre e aproveite a Zona Safári!
+@Route121_SafariZoneEntrance_Text_WelcomeFirstTime
+Bem-vindo à Zona Safári! É a sua primeira vez aqui?
+@Route121_SafariZoneEntrance_Text_ComeInAndEnjoy
+Entre e aproveite a Zona Safári!
+@Route121_SafariZoneEntrance_Text_FirstTimeInfo
+Ao entrar na Zona Safári, você recebe 30 Bolas Safári para pegar Pokémon. / O Safári acaba quando as bolas terminam ou quando você anda 500 passos. / Entre e aproveite a Zona Safári!
+@Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay
+Bem-vindo à Zona Safári! / Pegue o que conseguir por apenas ¥500! Quer participar do Safári?
+@Route121_SafariZoneEntrance_Text_PlayAnotherTime
+Tudo bem. Fica para a próxima!
+@Route121_SafariZoneEntrance_Text_NotEnoughMoney
+Você não tem dinheiro suficiente. Desculpe.
+@Route121_SafariZoneEntrance_Text_ThatWillBe500Please
+São ¥500, por favor.
+@Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls
+Aqui estão as suas Bolas Safári.
+@Route121_SafariZoneEntrance_Text_Received30SafariBalls
+{PLAYER} recebeu 30 Bolas Safári.
+@Route121_SafariZoneEntrance_Text_PleaseEnjoyYourself
+A gente avisa quando acabar. / Até lá, divirta-se! Boa aventura!
+@Route121_SafariZoneEntrance_Text_PCIsFull
+Com licença! As caixas do seu PC estão cheias.
+@Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase
+Com licença! Parece que você está sem Porta-{POKEBLOCK}. / O Safári rende muito mais com {POKEBLOCK}. / Volte com um Porta-{POKEBLOCK}. / Você consegue um no Teatro de Concursos de Baía Bela.
+@SafariZone_South_Text_StillHaveTimeExit
+Ainda tem tempo. Quer sair da Zona Safári agora?
+@SafariZone_South_Text_EnjoyTheRestOfYourAdventure
+Aproveite o resto da aventura!
+@SafariZone_South_Text_ExitEarlyThankYouForPlaying
+Tudo bem. / Vou recolher as Bolas Safári que sobraram. / Obrigada por participar. Volte sempre!
+@SafariZone_South_Text_GoodLuck
+Boa sorte! / Se precisar de algo, é só falar comigo!
+@SafariZone_South_Text_Boy
+Sabia? / Se puser um {POKEBLOCK} naquela caixa quadrada, os Pokémon se juntam em volta.
+@SafariZone_South_Text_Man
+Queria ir mais longe, mas esqueci a bicicleta. / Algo me diz que tem Pokémon raro lá no fundo.
+@SafariZone_Southwest_Text_Woman
+Às vezes jogo um {POKEBLOCK} e o Pokémon nem liga. / Será que eles têm gosto diferente para comida?
+@SafariZone_Northwest_Text_Man
+Arf… Arf… Eu… consegui chegar… mas… / Estou acabado… Não tenho força nem para pegar Pokémon…
+@SafariZone_North_Text_Fisherman
+Vim atrás de Pokémon de Água que não se vê em Pindorama. / Sabe onde fica o lago?
+@SafariZone_North_Text_Man
+Vou pegar um monte de Pokémon raro aqui e trocar com os meus amigos!
+@SafariZone_South_Text_Youngster
+Pus um {POKEBLOCK} no comedouro, mas parece que sumiu. / Acho que algum Pokémon comeu sem eu notar.
+@Route121_SafariZoneEntrance_Text_TrainerTip
+DICA DA ZONA SAFÁRI! / Jogue {POKEBLOCK} para os Pokémon selvagens fugirem menos.
+@SafariZone_Southwest_Text_RestHouseSign
+“Descanse os seus pés.” CASA DE REPOUSO
+@SafariZone_RestHouse_Text_Youngster
+Não tenho nenhum {POKEBLOCK}, mas peguei bastante Pokémon. / Chegar mais perto antes de jogar a Bola Safári aumenta a chance.
+@SafariZone_RestHouse_Text_PsychicM
+Com {POKEBLOCK}, os Pokémon demoram mais para fugir. / Não adianta muito dar {POKEBLOCK} para os que já não fogem fácil.
+@SafariZone_RestHouse_Text_FatMan
+Pondo um {POKEBLOCK} no comedouro, os Pokémon vêm. / Acho que cada {POKEBLOCK} atrai Pokémon de natureza parecida.
+@SafariZone_South_Text_AreaOffLimits1
+Esta área ainda está em obras. Não pode entrar, desculpe!
+@SafariZone_South_Text_AreaOffLimits2
+Esta área ainda está em obras. Não pode entrar, desculpe!
+@SafariZone_Southeast_Text_ExpansionIsFinished
+A ampliação da Zona Safári já terminou. / Esperamos que goste da área nova.
+@SafariZone_Southeast_Text_LittleGirl
+Uau! Eba! Nunca vi nenhum destes Pokémon!
+@SafariZone_Southeast_Text_FatMan
+Os Pokémon desta área são todos novidade para mim. / E eu posso pegar! Que máximo!
+@SafariZone_Southeast_Text_RichBoy
+Os Pokémon daqui parecem vir de fora de Pindorama.
+@SafariZone_Northeast_Text_Boy
+Só me restam umas duas Bolas Safári. / Está difícil decidir o que eu pego.
+@SafariZone_Northeast_Text_Woman
+Me disseram que dá para ver Pokémon raros aqui. Onde será que eles estão?
+@SafariZone_Northeast_Text_Girl
+Ah, puxa! Não consigo pegar nada! / Se eu não pegar nenhum, joguei fora o dinheiro da entrada!
+@MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce
+Este golpe só pode ser aprendido uma vez. Tudo bem?
+@MoveTutor_Text_SwaggerTeach
+Heh! O meu Pokémon é o maior! Não tem outro igual! / Eu estava me gabando assim, todo cheio de si, quando o Presidente me deu uma bronca. / Perdi a pose na hora. / Se quiser, ensino o golpe Arrogância para um Pokémon seu.
+@MoveTutor_Text_SwaggerDeclined
+O quê, não? Cadê a animação?
+@MoveTutor_Text_SwaggerWhichMon
+Beleza, qual Pokémon quer aprender Arrogância?
+@MoveTutor_Text_SwaggerTaught
+De agora em diante vou elogiar o meu Pokémon sem me gabar.
+@MoveTutor_Text_RolloutTeach
+Sabia que daqui dá para ir bem longe naquela direção sem fazer curva? / Acho que dava até para ir rolando. / Será que o seu Pokémon quer rolar também? / Posso ensinar o golpe Rolamento, se quiser.
+@MoveTutor_Text_RolloutDeclined
+Não precisa ter vergonha. Vamos rolar!
+@MoveTutor_Text_RolloutWhichMon
+Hehe, claro! Ia ser ótimo se o Pokémon parecesse comigo.
+@MoveTutor_Text_RolloutTaught
+Rolar na grama me deixa feliz. Vem, vamos rolar!
+@MoveTutor_Text_FuryCutterTeach
+Tem um golpe que fica mais forte quando você repete ele. / É do tipo Inseto, e é bacana demais. / Chama Corte Furioso. Quer que eu ensine para um Pokémon?
+@MoveTutor_Text_FuryCutterDeclined
+A gente não está na mesma sintonia.
+@MoveTutor_Text_FuryCutterWhichMon
+Eba! Mostre qual Pokémon vai aprender.
+@MoveTutor_Text_FuryCutterTaught
+Fico arrepiado vendo se o golpe acerta várias vezes seguidas!
+@MoveTutor_MimicTeach
+Ah, meu jovem! / Também sou jovem, mas imito o jeito de falar dos velhinhos da cidade. / O que me diz, meu jovem? Aceita que eu ensine o golpe Mímica?
+@MoveTutor_MimicDeclined
+Ah, puxa! Eu queria ensinar Mímica para o seu Pokémon!
+@MoveTutor_Text_MimicWhichMon
+Hohoho! Pois vou ensinar! Mostre o Pokémon, meu jovem.
+@MoveTutor_Text_MimicTaught
+Mímica é um golpe muito profundo. / Será que você faz tão bem quanto eu…?
+@MoveTutor_Text_MetronomeTeach
+Eu quero um monte de coisa! Mas gastei a mesada… / Não seria bom ter um feitiço para fazer dinheiro aparecer balançando o dedo? / Se quiser, ensino o golpe Metrônomo ao seu Pokémon. / Dinheiro não aparece, mas ele balança o dedo. Quer?
+@MoveTutor_Text_MetronomeDeclined
+Tá bom. Se mudar de ideia, estou aqui.
+@MoveTutor_Text_MetronomeWhichMon
+Tá bom! Eu ensino! Para qual Pokémon?
+@MoveTutor_Text_MetronomeTaught
+Quando o Pokémon balança o dedo feito um Metrônomo, acontece um monte de coisa boa. / Não ia ser bom se a gente pudesse usar também?
+@MoveTutor_Text_SleepTalkTeach
+Humpf! A minha mulher usa Poder Oculto para não dormir. / Ela devia tirar uma soneca como eu e Falar Dormindo. / Posso ensinar o seu Pokémon a Falar Dormindo. Quer?
+@MoveTutor_Text_SleepTalkDeclined
+Ah, está bem. Você também quer ficar acordado com Poder Oculto…
+@MoveTutor_Text_SleepTalkWhichMon
+Ah, que criança educada! Para qual Pokémon eu ensino?
+@MoveTutor_Text_SleepTalkTaught
+Nunca acertei o truque da moeda da minha mulher. / Ficaria feliz se acertasse nem que fosse dormindo…
+@MoveTutor_Text_SubstituteTeach
+Quando vejo o mundão aqui de cima do telhado… / Penso como seria bom se houvesse mais de uma de mim, para viver várias vidas. / Claro que não dá. Hihi… / Já sei! Quer que um Pokémon seu aprenda Substituto?
+@MoveTutor_Text_SubstituteDeclined
+Ah, não? / Com esse golpe o Pokémon faz uma cópia dele mesmo, sabia?
+@MoveTutor_Text_SubstituteWhichMon
+Hihi… Para qual Pokémon eu ensino Substituto?
+@MoveTutor_Text_SubstituteTaught
+A gente tem que aproveitar a vida ao máximo! / Espero que você também aproveite!
+@MoveTutor_Text_DynamicPunchTeach
+Não aguento mais! / É caso perdido! / Uso Pokémon de Luta, então não ganho no Ginásio de Lança Céu nem me esforçando! / Argh! Soco! Soco! Soco! Soco! / O quê? Não me olhe assim! Só estou socando o chão! / Ou quer que eu ensine Soco Dinâmico ao seu Pokémon?
+@MoveTutor_Text_DynamicPunchDeclined
+Droga! Até você zomba de mim? Soco! Soco! Soco!
+@MoveTutor_Text_DynamicPunchWhichMon
+Quê? Você quer? Que pessoa boa! Para qual Pokémon eu ensino?
+@MoveTutor_Text_DynamicPunchTaught
+Quero que você ganhe no Ginásio de Lança Céu com esse Soco Dinâmico!
+@MoveTutor_Text_DoubleEdgeTeach
+Ai, ai… / O Líder de Lagoa Funda é admirável demais. / Só que por isso tenho muita rival querendo a atenção dele. / O charme dele é uma Faca de 2 Gumes. Ele nem olhou para mim. / Por favor, deixe eu ensinar Faca de 2 Gumes ao seu Pokémon!
+@MoveTutor_Text_DoubleEdgeDeclined
+Ah… Até você me rejeitou…
+@MoveTutor_Text_DoubleEdgeWhichMon
+Certo, para qual Pokémon eu ensino Faca de 2 Gumes?
+@MoveTutor_Text_DoubleEdgeTaught
+Não vou mais viver de amor! Vou ficar é forte!
+@MoveTutor_Text_ExplosionTeach
+Não pretendo ficar parado neste fim de mundo para sempre. / Pode anotar: vou para a cidade grande e vou estourar. / Sério, vai ser uma Explosão de sucesso! / Já que ouviu isso, ensino Explosão ao seu Pokémon com prazer!
+@MoveTutor_Text_ExplosionDeclined
+Ah! Está recusando só porque eu moro na roça?
+@MoveTutor_Text_ExplosionWhichMon
+Beleza! Vai ser Explosão! Qual Pokémon quer explodir?
+@MoveTutor_Text_ExplosionTaught
+Faz tempo que ensino Explosão, mas a minha própria nunca veio… / Vai ver que, no fundo, eu quero mesmo é ficar aqui…
+@PetalburgCity_Gym_Text_GiveEnigmaBerry
+Painho: Oi, {PLAYER}! / Ganhei uma fruta muito rara. Quero que fique com você.
+@Route104_Text_PlantBerriesInSoilTakeThis
+Se vir fruta crescendo em terra fofa, pode pegar. / Mas plante outra no lugar. É o mínimo de educação. / Tome, vou dividir esta com você.
+@Route104_Text_TrainersOftenMakeMonHoldBerries
+Pelo jeito, você é Treinador, não é? / Treinador costuma dar fruta para o Pokémon segurar. / Plantar ou usar, aí é com você.
+@Route111_Text_WateredPlantsEveryDayTakeBerry
+Reguei as plantas todo dia. Deram um monte de flores. / E deram um monte de frutas também. / Tome! Pode ficar com esta!
+@Route111_Text_GoingToTryToMakeDifferentColorBerries
+Vou me esforçar para fazer frutas de várias cores. / Espero que você se esforce também!
+@Route111_Text_WhatColorBerriesToLookForToday
+De que cor vai ser a fruta que eu vou procurar hoje?
+@Route114_Text_LoveUsingBerryCrushShareBerry
+Adoro a máquina de amassar frutas, por isso junto um monte. / Se quiser, divido uma com você.
+@Route114_Text_TryBerryCrushWithFriends
+Experimente a máquina de amassar frutas com os seus amigos.
+@Route114_Text_FunToThinkAboutBerries
+Qual fruta plantar? Usar ou guardar? / É gostoso ficar pensando nisso.
+@Route120_Text_BerriesExpressionOfLoveIsntIt
+As frutas crescem tomando sol. / A gente ajuda regando direitinho. / É uma forma de carinho, não acha?
+@Route120_Text_YesYouUnderstand
+Isso, isso. Você me entende. / Leve esta.
+@Route120_Text_MakeYourOwnImpressions
+Ah… Mas cada um tem que tirar as suas conclusões… / Pode ficar com esta.
+@Route120_Text_BerryIsRareRaiseItWithCare
+Acho que essa fruta é rara. Cuide dela com carinho.
+@Route120_Text_IllGetMoreBerriesFromBerryMaster
+Vou pedir mais frutas ao Mestre das Frutas.
+@LilycoveCity_Text_BerrySuitsYou
+No fim das contas… / Assim como o terno combina comigo, a brisa combina com o mar. / E com você, o que combina é uma fruta… / Por que será?
+@LilycoveCity_Text_BecauseYoureTrainer
+No fim das contas… / É porque você é Treinador!
+@LilycoveCity_Text_PokeblocksSuitPokemon
+No fim das contas… / Assim como a elegância combina comigo, {POKEBLOCK} combina com Pokémon.
+@Route123_BerryMastersHouse_Text_YoureDeservingOfBerry
+Pode me chamar de Mestre das Frutas. / Sonho em encher o mundo de flores, por isso planto frutas e distribuo para todos. / Você merece uma!
+@Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother
+Para que miséria? Leve mais uma!
+@Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop
+Não deixe de visitar a floricultura Pétala Bonita, perto de Pedra Grande. / Que as flores tomem o mundo!
+@Route123_BerryMastersHouse_Text_DoneForToday
+Por hoje chega. Volte outro dia. / Que as flores tomem o mundo!
+@Route123_BerryMastersHouse_Text_HeardAGoodSayingLately
+O jeito que o meu marido cuida das frutas é o melhor do mundo. / Que orgulho eu tenho dele. / Por falar nisso, criança, ouviu algum ditado bom ultimamente?
+@Route123_BerryMastersHouse_Text_InspirationalTakeThis
+Ah! Que ditado notável! Inspira a gente! / Quero que fique com isto.
+@Route123_BerryMastersHouse_Text_GoodSayingTakeThis
+Ah! É um bom ditado. Você é uma figura. / Quero que fique com isto.
+@Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife
+Os nossos quatro netos ainda vão ser melhores que o meu marido. / A alegria nunca sai da minha vida!
+@Route123_BerryMastersHouse_Text_Ah
+Ah…
+@Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop
+Olá! / Esta é a floricultura Pétala Bonita. Espalhando flores pelo mundo!
+@Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries
+{PLAYER}, quer aprender sobre as frutas?
+@Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries
+Como você se chama? / {PLAYER}. Que nome bonito. / {PLAYER}, quer aprender sobre as frutas?
+@Route104_PrettyPetalFlowerShop_Text_BerriesExplanation
+As frutas dão em árvores que só crescem em terra fofa. / Se pegar alguma, plante outra no mesmo lugar. / Logo ela brota, cresce, dá flor e depois dá fruta de novo. / Quero ver o mundo inteiro cheio de flores bonitas. É o meu sonho. / Me ajude, {PLAYER}. Plante frutas e traga mais flores para o mundo.
+@Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness
+As flores fazem tão bem à gente, não é?
+@Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis
+Olá! / Quanto mais atenção você dá às flores, mais bonitas elas ficam. / Você vai gostar de cuidar delas, tenho certeza. Pode ficar com isto.
+@Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation
+Enquanto as plantas crescem, regue com o Regador Wailmer. / Ah, mais uma coisa. / Se não colher, as frutas caem no chão. Mas elas brotam de novo. / Não é incrível? É como se tivessem vontade de viver.
+@Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers
+Quero ser igual às minhas irmãs. Também planto flores! / Tome! É para você!
+@Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries
+Dá para plantar a fruta ou dar para um Pokémon segurar. / Mas agora tem uma máquina que mistura frutas e faz doce para Pokémon. / Eu também queria um docinho.
+@SootopolisCity_Text_NameIsKiriHaveOneOfThese
+Oi, como você se chama? / … … …  … … …  … … … Ah. Que legal! / Eu me chamo Kiri. / Mamãe e papai me deram esse nome para eu crescer com saúde e bom coração. / Pode ficar com um destes.
+@SootopolisCity_Text_GiveYouThisBerryToo
+A Kiri dá esta fruta também! Eu gosto muito dela!
+@SootopolisCity_Text_WhatKindOfWishInYourName
+Que desejo será que tem no seu nome?
+@SootopolisCity_Text_LikeSeasonBornIn
+Primavera, verão, outono e inverno. / Quem nasce na primavera gosta da primavera, e quem nasce no verão gosta do verão?
+@SootopolisCity_Text_ThenILoveAutumn
+Então, como a Kiri nasceu no outono, eu amo o outono! / De qual estação você gosta?
+@SootopolisCity_Text_OhDoesntMatter
+Ah… Não importa… / Tem tanta coisa que eu quero saber…
+@gText_PkmnTransferredSomeonesPC
+{STR_VAR_2} foi para o PC de alguém. / Ficou na caixa “{STR_VAR_1}”.
+@gText_PkmnTransferredLanettesPC
+{STR_VAR_2} foi para o PC do Bill. / PC da Janete. / Ficou na caixa “{STR_VAR_1}”.
+@gText_PkmnTransferredSomeonesPCBoxFull
+A caixa “{STR_VAR_3}” do PC de alguém está cheia. / {STR_VAR_2} foi para a caixa “{STR_VAR_1}”.
+@gText_PkmnTransferredLanettesPCBoxFull
+A caixa “{STR_VAR_3}” do PC do Bill está cheia. / O PC da Janete está cheio. / {STR_VAR_2} foi para a caixa “{STR_VAR_1}”.
+@gText_PkmnSentToPCAfterCatch
+{STR_VAR_2} foi para o PC. / Ficou na caixa “{STR_VAR_1}”.
+@gText_PlayerObtainedTheMon
+{PLAYER} obteve {STR_VAR_1}!
+@gText_NoMoreRoomForPokemon
+Não há mais espaço para Pokémon! / As caixas estão cheias e não cabe mais nenhum!
+@gText_NicknameThisPokemon
+Quer dar um apelido para {STR_VAR_1}?
+@Text_BootUpPC
+{PLAYER} ligou o PC.
+@SecretBase_Text_BootUpPC
+{PLAYER} ligou o PC.
+@gText_WhichPCShouldBeAccessed
+Qual PC deseja acessar?
+@gText_AccessedSomeonesPC
+Você acessou o PC de alguém.
+@gText_StorageSystemOpened
+Sistema de Armazenamento Pokémon aberto.
+@gText_AccessedPlayersPC
+Você acessou o PC de {PLAYER}.
+@gText_AccessedLanettesPC
+Você acessou o PC da Janete.
+@gText_AccessedBillsPC
+Você acessou o PC do Bill.
+@gText_WantToUseSurf
+A água é de um azul profundo… Quer Surfar?
+@gText_PlayerUsedSurf
+{STR_VAR_1} usou Surfar!
+@Text_CurrentTooFast
+A correnteza é forte demais! Não dá para Surfar aqui…
+@LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket
+Esta é a Loteria Pokémon. / Todo cliente do Shopping tira um bilhete por dia. / Se o número bater com o ID de um Pokémon seu, você ganha um prêmio fabuloso. / Quer tirar um bilhete?
+@LilycoveCity_DepartmentStore_1F_Text_ComeBackTomorrow
+Volte amanhã, por favor.
+@LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain
+Volte sempre.
+@LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2
+Volte sempre.
+@LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket
+Escolha um bilhete. …{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}
+@LilycoveCity_DepartmentStore_1F_Text_TicketNumberIsXPleaseWait
+O número do bilhete é {STR_VAR_1}. / Vou conferir se bate com o ID de algum Pokémon seu. Aguarde, por favor.
+@LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPartyMon
+Parabéns! / O ID de {STR_VAR_1}, da sua equipe, bate com o número do bilhete!
+@LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPCMon
+Parabéns! / O ID de {STR_VAR_1}, que está no seu PC, bate com o número do bilhete!
+@LilycoveCity_DepartmentStore_1F_Text_NoNumbersMatched
+Sinto muito. Nenhum número bateu.
+@LilycoveCity_DepartmentStore_1F_Text_TwoDigitsMatched
+Dois números bateram: é o terceiro prêmio! Você ganhou {STR_VAR_1}!
+@LilycoveCity_DepartmentStore_1F_Text_ThreeDigitsMatched
+Três números bateram: é o segundo prêmio! Você ganhou {STR_VAR_1}!
+@LilycoveCity_DepartmentStore_1F_Text_FourDigitsMatched
+Quatro números bateram: é o primeiro prêmio! Você ganhou {STR_VAR_1}!
+@LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched
+Minha nossa, os cinco números bateram! / Você tirou a sorte grande! Ganhou {STR_VAR_1}!
+@LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis
+Ué? Parece que você não tem espaço. / Abra espaço na mochila e me avise.
+@LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding
+{PLAYER}? Eu estava esperando você. / Este é o prêmio que guardamos.
+@ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere
+Vai até o fundo da gruta? / Que tal me trazer Sal da Maré e Conchas da Maré? / Se trouxer os ingredientes, faço uma coisa boa para você.
+@ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells
+Traga quatro Sais da Maré e quatro Conchas da Maré e eu faço um Sino de Concha… / Dá para achar esses ingredientes todo dia.
+@ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell
+Opa! Sal da Maré e Concha da Maré! E tem bastante! / Quer que eu faça um Sino de Concha com eles?
+@ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway
+Então tá! Vou fazer o Sino de Concha agora mesmo. / … … … … … … … … … … … … … … … … / Pronto! Feito!
+@ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell
+Dê para um Pokémon segurar. Ele vai adorar, com certeza. / O som do Sino de Concha… É uma beleza! / Dá para achar os ingredientes todo dia, então posso fazer mais.
+@ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell
+Ah… É mesmo…? Eu queria fazer um Sino de Concha…
+@ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag
+Não tem espaço na sua mochila. / Abra espaço e volte para buscar o Sino de Concha.
+@ShoalCave_Text_WasShoalSaltNowNothing
+Havia Sal da Maré aqui, mas agora não tem nada.
+@ShoalCave_Text_WasShoallShellNowNothing
+Havia uma Concha da Maré aqui, mas agora não tem nada.
+@gText_AbnormalWeatherEnded_Rain
+Parece que o temporal parou…
+@gText_AbnormalWeatherEnded_Sun
+Parece que o sol forte diminuiu…
+@ProfileMan_Text_CollectTrainerProfiles
+Olá, Treinador! Que sorriso maravilhoso! / Tenho um passatempo: coleciono perfis de Treinadores.
+@ProfileMan_Text_MayISeeYourProfile
+E então? Posso ver o seu perfil?
+@ProfileMan_Text_EasyChatExplanation
+Você faz o seu perfil juntando quatro palavras ou frases. / Vou mostrar um exemplo com quatro pedaços de texto. / Dá para trocar cada pedaço por outro, do jeito que quiser. / Tem um monte de textos para usar. / Eles ficam em grupos, como Pokémon, vida e passatempos, para facilitar. / Primeiro, escolha o grupo para ver a lista de opções. / Depois, escolha a que você quer. / Repita com os outros pedaços e o seu perfil está pronto.
+@ProfileMan_Text_LetsSeeItThen
+Isso! Obrigado! Então vamos ver.
+@ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile
+Ah, não, sério? / Imagino que alguém como você teria um perfil maravilhoso…
+@ProfileMan_Text_NotIntoItRightNow
+Ah? Não está com vontade agora? / Tudo bem, qualquer hora serve!
+@ProfileMan_Text_YouHaveWonderfulSmile
+Olá, Treinador! Que sorriso maravilhoso!
+@ProfileMan_Text_MayISeeYourNewProfile
+Posso ver o seu perfil novo?
+@ProfileMan_Text_EvenBetterThanLastProfile
+Isso! Obrigado! / Tomara que seja ainda melhor que o de antes.
+@ProfileMan_Text_LikeProfileWayItIs
+Ah, você gosta do perfil do jeito que está. / Eu entendo, ele é ótimo assim mesmo.
+@ProfileMan_Text_FantasticProfile
+F-fantástico! / O seu perfil é maravilhoso! Diz tudo sobre você. / Quem ouvir vai se encantar! / Obrigado!
+@ProfileMan_Text_YouKnowSecretSaying
+Ah? Você conhece a frase secreta! / Então agora você faz parte do Clube do Evento Misterioso!
+@MoveRelearner_Text_WouldLearnNewMoves
+Oi, eu relembro golpes. Quer aprender golpes novos?
+@MoveRelearner_Text_LevelUpMoves
+Por nível
+@MoveRelearner_Text_EggMoves
+De Ovo
+@MoveRelearner_Text_TMMoves
+De MT
+@MoveRelearner_Text_TutormoveMoves
+De tutor
+@MoveRelearner_Text_SeeYa
+Tchau!
+@MoveRelearner_Text_AnythingElse
+Posso fazer mais alguma coisa?
+@MoveRelearner_Text_ChoosePkmn
+Escolha o seu Pokémon.
+@MoveRelearner_Text_HaveNoPkmn
+Você não tem Pokémon.
+@MoveRelearner_Text_CantTeachMoveToEgg
+Desculpe… Um Ovo não aprende golpes.
+@MoveRelearner_Text_CantTeachMoveToPkmn
+Desculpe… / Parece que não tenho nenhum golpe para ensinar a esse Pokémon.
+@MoveRelearner_Text_LevelUpMoveLWR
+golpe por nível
+@MoveRelearner_Text_EggMoveLWR
+golpe de Ovo
+@MoveRelearner_Text_TMMoveLWR
+golpe de MT
+@MoveRelearner_Text_TutorMoveLWR
+golpe de tutor
+@MoveRelearner_Text_MoveLWR
+golpe
+@MoveRelearner_Text_WhichXmoveShouldTeach
+Qual {STR_VAR_3} devo ensinar?
+@MoveRelearner_Text_ThankYouComeAgain
+Obrigado pela visita. Volte sempre!
+@Text_PictureBookShelf
+Tem uma coleção de livros ilustrados de Pokémon.
+@Text_BookShelf
+Está cheia de livros de todo tipo.
+@Text_PokemonCenterBookShelf
+Revistas de Pokémon! Amigo Pokémon… / Manual Pokémon… Pokémon Fofos…
+@Text_Vase
+Este vaso parece caro… Você olhou lá dentro… / Mas estava vazio.
+@Text_EmptyTrashCan
+Está vazio.
+@Text_ShopShelf
+As prateleiras estão cheias de produtos de Pokémon.
+@Text_Blueprint
+Algum tipo de projeto? É complicado demais!
+@SecretBase_Text_TreeCanBeClimbed
+Se caíssem uns cipós, daria para subir nesta árvore.
+@SecretBase_Text_TreeUseSecretPower
+Se caíssem uns cipós, daria para subir nesta árvore. / Usar Poder Secreto?
+@SecretBase_Text_VineDroppedDown
+Caiu um cipó grosso!
+@SecretBase_Text_ClumpOfGrass
+Se este mato saísse da frente, talvez desse para entrar.
+@SecretBase_Text_ClumpUseSecretPower
+Se este mato saísse da frente, talvez desse para entrar. / Usar Poder Secreto?
+@SecretBase_Text_DiscoveredSmallEntrance
+Você achou uma entradinha!
+@SecretBase_Text_AllDecorationsWillBeReturned
+Toda a decoração da sua Base Secreta vai voltar para o PC. / Tudo bem?
+@SecretBase_Text_WantToRegisterSecretBase
+Quer registrar a Base Secreta de {STR_VAR_1}?
+@SecretBase_Text_AlreadyRegisteredDelete
+Estes dados já estão registrados. Quer apagar?
+@SecretBase_Text_TooManyBasesDeleteSome
+Dá para registrar até 10 lugares. / Apague um para registrar outro.
+@SecretBase_Text_RegistrationCompleted
+Registro concluído.
+@SecretBase_Text_DataUnregistered
+O registro foi apagado.
+@SecretBase_Text_WhatWouldYouLikeToDo
+O que deseja fazer?
+@SecretBase_Text_RegistryInfo
+Uma Base Secreta registrada só some se o dono mudar ela de lugar. / Se for apagada da lista, outra pode ficar no lugar dela. / Dá para registrar até dez Bases Secretas.
+@SecretBase_Text_BattleTowerShield
+Um escudo {STR_VAR_2} por vencer {STR_VAR_1} vezes seguidas na Torre de Batalha.
+@SecretBase_Text_ToyTV
+Uma TV de brinquedo bem realista. Engana qualquer um.
+@SecretBase_Text_SeedotTV
+Uma TV de brinquedo em forma de Seedot. Parece que vai sair rolando…
+@SecretBase_Text_SkittyTV
+Uma TV de brinquedo em forma de Skitty. Parece que vai sair passeando…
+@SecretBase_Text_WouldYouLikeToMoveBases
+Você só pode ter uma Base Secreta. / Quer se mudar da Base Secreta perto de {STR_VAR_1}?
+@SecretBase_Text_MovingCompletedUseSecretPower
+Mudança concluída. / Quer usar Poder Secreto?
+@ApricornTree_Text_Intro
+É um pé de Apricorn!
+@ApricornTree_Text_Empty
+Não tem nenhum Apricorn…
+@ApricornTree_Text_WantToPick
+…Tem {STR_VAR_2} {STR_VAR_1}! Quer colher {STR_VAR_1}?
+@ApricornTree_Text_PickedTheApricorn
+{PLAYER} obteve {STR_VAR_2} {STR_VAR_1}.
+@ApricornTree_Text_PutAwayApricorn
+{PLAYER} guardou {STR_VAR_1} no bolso {STR_VAR_3} da mochila.
+@ApricornTree_Text_PocketFull
+O bolso {STR_VAR_3} da mochila está cheio. / {PLAYER} desistiu de {STR_VAR_1}…
+@ApricornTree_Text_ApricornLeftUnpicked
+{PLAYER} desistiu de {STR_VAR_1}…
+@sText_NotFoundNearby
+Não foi encontrado por perto. Tente em outra área!
+@sText_TryMovingSlower
+O Pokémon fugiu! Tente andar mais devagar.
+@sText_PokemonGotAway
+O Pokémon fugiu!
+@sText_LostSignal
+Nenhuma reação. O sinal se perdeu!
+@sText_TooDark
+Está escuro demais para procurar Pokémon!
+@Text_WouldYouLikeToMixRecords
+Quer misturar registros com outros Treinadores?
+@Text_WeHopeToSeeYouAgain
+Esperamos ver você de novo!
+@Questionnaire_Text_FillOut
+Tem um questionário aqui. Quer responder?
+@Questionnaire_Text_ThankYou
+Obrigado por responder ao questionário. / A sua opinião vai nos ajudar.
+@Questionnaire_Text_YouKnowThoseWordsGift
+Ah, olá! Você conhece essas palavras? / Então deve conhecer o Presente Misterioso. / De agora em diante, você pode receber Presentes Misteriosos!
+@Questionnaire_Text_YouCanAccessMysteryGift
+Depois de salvar o jogo, você pode acessar o Presente Misterioso.
+@Questionnaire_Text_YouKnowThoseWordsEvent
+Ah, olá! Você conhece essas palavras? / Então deve conhecer o Evento Misterioso.
+@Questionnaire_Text_YouCanAccessMysteryEvent
+Depois de salvar o jogo, você pode acessar o Evento Misterioso.
+@MysteryGift_Text_TheresATicketForYou
+Obrigado por usar o Evento Misterioso. / Você deve ser {PLAYER}. Tem um bilhete aqui para você.
+@MysteryGift_Text_TryUsingItAtLilycovePort
+Parece que serve no porto de Baía Bela. / Por que não vai lá ver o que é?
+@GiddyText_SoPretty
+ que bonito!
+@GiddyText_SoDarling
+ que fofo!
+@GiddyText_SoRelaxed
+ que calmo!
+@GiddyText_SoSunny
+ que ensolarado!
+@GiddyText_SoDesirable
+ que desejável!
+@GiddyText_SoExciting
+ que emocionante!
+@GiddyText_SoAmusing
+ que divertido!
+@GiddyText_SoMagical
+ que mágico!
+@GiddyText_Is
+ é
+@GiddyText_DontYouAgree
+ Não acha?
+@GiddyText_ISoWantToGoOnAVacation
+Queria tanto viajar nas férias. Conhece algum lugar bom?
+@GiddyText_IBoughtCrayonsWith120Colors
+Comprei giz de cera de 120 cores! Não é o máximo?
+@GiddyText_WouldntItBeNiceIfWeCouldFloat
+Não seria bom flutuar numa nuvem de bolhas?
+@GiddyText_WhenYouWriteOnASandyBeach
+O que a gente escreve na areia o mar apaga. Me dá uma tristeza.
+@GiddyText_WhatsTheBottomOfTheSeaLike
+Como será o fundo do mar? Queria tanto ir, nem que fosse uma vez!
+@GiddyText_WhenYouSeeTheSettingSunDoesIt
+Quando vê o pôr do sol, dá vontade de voltar para casa?
+@GiddyText_LyingBackInTheGreenGrass
+Deitar na grama verdinha… Ah, que coisa boa!
+@GiddyText_SecretBasesAreSoWonderful
+Base Secreta é tão legal! Não sente a emoção?
+@gText_FollowerLovesYou
+{STR_VAR_1} olha para você com adoração!
+@gText_FollowerLostInThought
+{STR_VAR_1} parece perdido em pensamentos.
+@gText_WantsToFly
+{STR_VAR_1} olha para o céu, inquieto. / Quer usar Voar?
+@SecretBase_Text_SmallIndentInWall
+Tem uma reentrância na parede.
+@SecretBase_Text_IndentUseSecretPower
+Tem uma reentrância na parede. / Usar Poder Secreto?
+@SecretBase_Text_DiscoveredSmallCavern
+Você achou uma pequena caverna!
+@SecretBase_Text_WantToMakeYourSecretBaseHere
+Quer fazer a sua Base Secreta aqui?

@@ -1,55 +1,31 @@
-# Pokémon Brasil: mundo, personagens e história
+# Pokémon Brasil: mundo, personagens e história (como está no jogo)
 
-Proposta para aprovação. Todos os nomes são provisórios.
+O jogo usa a estrutura de eventos do Pokémon Emerald, com lugares, personagens, organizações, falas e lendas próprios.
 
-## O mundo: Pindorama
-Pindorama é o Brasil do mundo Pokémon, dividido em cinco regiões ligadas por estradas, balsas e um trem velho.
-
-| Região | Clima e cenário | Cidades | Cultura no jogo |
-|---|---|---|---|
-| **Serras e Litoral** (Sudeste) | Morros verdes, café, metrópole, praia | Vila Cafundó, Ouro Velho, Garoa, Baía Guaraná | Queijo, fogão a lenha, grafite, roda de samba |
-| **Araucárias** (Sul) | Frio, geada, pinheiros, cânions | Pinhal, Serra Branca | Chimarrão, festa da colheita, gralha que planta pinhão |
-| **Cerrado e Pantanal** (Centro-Oeste) | Chapadas, veredas, planície alagada | Cupim Alto, Porto Tuiuiú, Capital do Planalto | Comitivas, viola, pequi, arquitetura modernista |
-| **Sertão e Mar** (Nordeste) | Mangue, caatinga, falésias, dunas | Ladeira Grande, Manguetown, Pedra Pintada | Capoeira, maracatu, cordel, São João, bumba meu boi |
-| **Grande Floresta** (Norte) | Rios gigantes, igapó, monte acima das nuvens | Porto Açaí, Igarapé, Monte Alto | Barco como ônibus, mercado flutuante, lendas do rio |
-
-## Quem você é
-- **Cauê** ou **Jaci**, 12 anos. Morava na capital e se muda com a mãe para a casa da avó, em Vila Cafundó.
-- **Visual:** ele de boné, camiseta amarela, bermuda azul e chinelo; ela de cabelo cacheado, camisa amarela amarrada, short jeans e tênis. Os dois com mochila verde e fitinha no pulso.
-- **Professor Jacarandá:** estuda as lendas para descobrir quais são verdade. Resolve tudo com café.
-- **Caju, seu rival:** vizinho, falador, competitivo e leal. Quer ser o maior treinador e aparecer na TV.
-- **Vó Benzinha:** conhece as histórias antigas e sabe mais do que conta.
-
-## A ameaça: Progresso S.A.
-Empresa que promete "água e futuro para todos". Seu dono, **Doutor Valério**, descobriu que a chuva de Pindorama viaja pelo céu, da Grande Floresta até o Sul: são os **rios voadores**. Ele quer represar esse rio invisível e vender a chuva.
-
-Quem carrega a chuva é **Aeroará**, a serpente dos rios voadores (Água/Voador, lendária). Conforme a empresa a prende, cada região adoece de um jeito: seca, cheia, geada fora de hora, fogo.
-
-## Oito insígnias
-| # | Cidade | Líder | Tipo | Prova do ginásio |
+## Pindorama
+| Lugar | Original | | Lugar | Original |
 |---|---|---|---|---|
-| 1 | Ouro Velho | Dona Quitéria, garimpeira aposentada | Pedra | Labirinto de mina |
-| 2 | Garoa | Spray, grafiteira | Venenoso | Achar o caminho certo nos murais |
-| 3 | Baía Guaraná | Capitão Asa, voador de asa-delta | Voador | Correntes de vento |
-| 4 | Serra Branca | Gui Minuano | Gelo | Piso congelado |
-| 5 | Porto Tuiuiú | Tião da Comitiva | Terra | Guiar uma boiada |
-| 6 | Ladeira Grande | Mestra Ginga | Lutador | Ritmo do berimbau |
-| 7 | Manguetown | Chico Antena | Elétrico | Ligar os tambores |
-| 8 | Igarapé | Yara Sumaúma | Planta | Rio que sobe e desce |
+| Vila Cafundó | Littleroot | | Cinzal | Fallarbor |
+| Arraial do Meio | Oldale | | Águas Quentes | Lavaridge |
+| Ouro Velho | Petalburg | | Seringal | Fortree |
+| Pedra Grande | Rustboro | | Baía Bela | Lilycove |
+| Ilha da Jangada | Dewford | | Lança Céu | Mossdeep |
+| Porto Maré | Slateport | | Lagoa Funda | Sootopolis |
+| Nova Faísca | Mauville | | Palafita | Pacifidlog |
+| Brejo Verde | Verdanturf | | Planalto | Ever Grande |
 
-A **Liga** fica na Capital do Planalto.
+## Quem é quem
+- **Você:** boné, camiseta amarela e mochila verde, ou cabelo cacheado e camisa amarela amarrada. Mora com a **Mainha**; o **Painho (Bento)** é líder em Ouro Velho.
+- **Prof. Jacarandá**, que resolve tudo com café, e **Caju**, seu rival, que também é da família do professor.
+- **Tico**, menino tímido que vira grande treinador. **Seu Dorival** e a **Pipa** levam você de barco. **Ciro Rocha** entrega o Mega Anel.
 
-## A história em cinco atos
-1. **Pé na estrada.** Você chega a Vila Cafundó, salva o professor e ganha o inicial. O poço da vila secou.
-2. **A cidade grande.** A Progresso S.A. aparece como patrocinadora de tudo. Um engenheiro arrependido entrega um mapa.
-3. **O tempo endoidou.** Geada no Sul, cheia no Pantanal. Vó Benzinha revela a lenda de Aeroará.
-4. **O povo da festa.** No Nordeste, a seca ameaça cancelar o São João. As comunidades se unem, e Caju quebra a cara por confiar na empresa.
-5. **O rio do céu.** Subida ao Monte Alto, confronto com Valério e libertação de Aeroará. A chuva volta a cada cidade que você visitou.
+## Quem ameaça Pindorama
+- **Progresso S.A.** (Doutor Valério, Lucrécia, Turbina): quer represar e vender a água.
+- **Coivara** (Coronel Brasa, Tição, Labareda): quer abrir terra com fogo.
 
-**Depois do fim:** caça às lendas (boitatá, mapinguari, boto) e revanches na época das festas.
+## Lendas
+**Curupyro** (fogo e mata), **Iarapema** (águas), **Sacirol** (redemoinho) e **Aeroará**, a serpente dos rios voadores, que põe ordem na briga entre os dois primeiros.
 
-## Tom
-Humor de cidade do interior, carinho com cada lugar e nada de caricatura. Lendas e culturas tradicionais aparecem com respeito e com personagens próprios, não como enfeite.
-
-## Demo (primeira meta)
-Vila Cafundó → Rota 1 → Ouro Velho: 3 mapas externos, 12 a 15 Pokémon, 1 ginásio, primeira batalha contra Caju e o mistério do poço seco.
+## Insígnias e Liga
+Pedra (Aurora), Berimbau (Mestre Dendê), Dínamo (Seu Faísca), Fogueira (Jurema), Equilíbrio (Bento), Pena (Iracema), Mente (Cosme e Damião), Chuva (Januário).
+Elite dos 4: Ferrugem, Dandara, Catarina e Jaú. Campeão: Iberê.

@@ -1,0 +1,578 @@
+@MauvilleCity_Text_UncleHesTooPeppy
+Tio: Desde que ganhou o Pokémon, esse menino ficou cheio de vida… Até demais…
+@MauvilleCity_Text_WallyWantToChallengeGym
+Tico: Ah, tio, por favor! / Quero desafiar este Ginásio e ver o quanto melhorei. / Deixa, vai? Por favor?
+@MauvilleCity_Text_UncleYourePushingIt
+Tio: Calma aí, Tico. / Você ficou bem mais forte com os Pokémon, é verdade. / Mas já sair desafiando Ginásio não é demais?
+@MauvilleCity_Text_WallyWeCanBeatAnyone
+Tico: Não é, não! / Eu e o Ralts juntos ganhamos de qualquer um!
+@MauvilleCity_Text_WallyWillYouBattleMe
+Tico: Ah! Oi, {PLAYER}! / Fiquei bem mais forte desde aquele dia. / Quero mostrar isso para você e para o meu tio. / {PLAYER}, você luta comigo, por favor?
+@MauvilleCity_Text_WallyMyUncleWontKnowImStrong
+Tico: Ah… Se você não lutar, o meu tio nunca vai saber que eu fiquei forte.
+@MauvilleCity_Text_UncleCanYouBattleWally
+Tio: {PLAYER}, não é? Faça esse favor ao Tico: lute com ele só desta vez. / Do jeito que está, ele não vai ouvir mais ninguém.
+@MauvilleCity_Text_WallyPleaseBattleMe
+Tico: {PLAYER}, por favor! Lute comigo!
+@MauvilleCity_Text_WallyHereICome
+Tico: Obrigado, {PLAYER}! / Certo… Lá vou eu!
+@MauvilleCity_Text_WallyDefeat
+Tico: … … … … … … / … … … … … … / Eu perdi…
+@MauvilleCity_Text_WallyIllGoBackToVerdanturf
+Tico: Tio… Vou voltar para o Brejo Verde…
+@MauvilleCity_Text_ThankYouNotEnoughToBattle
+Obrigado, {PLAYER}. Ser Treinador é difícil, né? / Não basta ter Pokémon e mandar lutar. Tem muito mais do que isso.
+@MauvilleCity_Text_UncleNoNeedToBeDown
+Tio: Não fique assim, Tico. / Quem disse que você não pode ficar cada vez mais forte? / Venha, vamos para casa. Está todo mundo esperando.
+@MauvilleCity_Text_UncleVisitUsSometime
+Tio: {PLAYER}, só agora me caiu a ficha: foi você quem ajudou o Tico a capturar o primeiro Pokémon! / Apareça lá no Brejo Verde. O Tico vai adorar.
+@MauvilleCity_Text_WallyPokenavCall
+… … … … … …|… … … … … Bip! / Tico: Alô, {PLAYER}! / Liguei para contar que o meu tio me deu um PokéNav! / Agora a gente pode se falar sempre! / … … … … … …|… … … … … Clique!
+@MauvilleCity_Text_RegisteredWally
+Tico agora está no PokéNav.
+@MauvilleCity_Text_ScottYouDidntHoldBack
+Olavo: Hehe… Eu vi a partida! / Você é amigo daquele menino, o Tico, não é? / Mesmo assim jogou sério, e ganhou bonito. / Isso é que é respeito! É assim que se joga! / … … … … … … Estou na sua torcida!
+@MauvilleCity_Text_WattsonNeedFavorTakeKey
+Faísca: Ô, {PLAYER}! Está com energia de sobra! Que bom, uahahaha! / Já decidi! Preciso de um favor seu! / Debaixo de Nova Faísca há um lugar chamado Faísca Velha. / Vá até lá e desligue o gerador para mim. / Ele anda meio doido, e está ficando perigoso. / Tome, esta é a chave.
+@MauvilleCity_Text_WattsonWontBeChallenge
+Faísca: Fique tranquilo, para você é moleza. / A entrada fica pertinho da Rota 110, é só Surfar um pouco. / Confio em você! Uahahaha!
+@MauvilleCity_Text_WattsonThanksTakeTM
+Faísca: Uahahaha! / Eu sabia que podia contar com você, {PLAYER}! / Este é o meu agradecimento: a MT do Relâmpago! / Leve, você merece!
+@MauvilleCity_Text_WattsonYoungTakeCharge
+Faísca: Uahahaha! / Dá gosto ver a juventude arregaçar as mangas!
+@MauvilleCity_Text_NurseHurtMonBackToHealth
+Batalha de Pokémon é legal e tal… / Mas, se o seu se machucar, é você que tem que cuidar.
+@MauvilleCity_Text_AllSortsOfPeopleComeThrough
+As estradas daqui vão para os quatro cantos. / Por isso passa todo tipo de gente. É melhor que rodoviária!
+@MauvilleCity_Text_RydelVeryGenerous
+Já foi à loja do Zé Magrela? / Ele é o homem mais mão-aberta da cidade.
+@MauvilleCity_Text_PokemonCanJumpYouOnBike
+Nem de bicicleta você escapa dos Pokémon selvagens.
+@MauvilleCity_Text_CitySign
+Nova Faísca / “A cidade que nunca apaga a luz!”
+@MauvilleCity_Text_GymSign
+Ginásio Pokémon de Nova Faísca|Líder: Seu Faísca / “O velhinho mais elétrico do país!”
+@MauvilleCity_Text_BikeShopSign
+“Pedala que a vida melhora!”|Bicicletas Zé Magrela
+@MauvilleCity_Text_GameCornerSign
+“Diversão para todos!”|Fliperama Nova Faísca
+@MauvilleCity_Text_ExplainTV
+Oi, você vê TV? / Estrearam uns programas massa. / Outro dia, vi uns amigos meus na TV, do nada! / Às vezes filmam a gente sem avisar. / Queria tanto aparecer… / Sempre que vir uma TV, dê uma olhada!
+@MauvilleCity_Text_BeenCheckingOutTV
+Oi, você tem visto TV?
+@MauvilleCity_Gym_Text_GymGuideAdvice
+E aí, {PLAYER}, futuro Campeão! / O Seu Faísca, Líder daqui, usa Pokémon Elétricos. / Se for de Água, vai levar um choque! Bzzt! / E ele encheu o Ginásio de portas com interruptor. Velho doido! / Vai com fé!
+@MauvilleCity_Gym_Text_GymGuidePostVictory
+Eita, que energia! Você acendeu tudo!
+@MauvilleCity_Gym_Text_KirkIntro
+Minha alma elétrica vai estraçalhar os seus sonhos! Uou, uou, iêêê!
+@MauvilleCity_Gym_Text_KirkDefeat
+Foi plugado, foi no talo, foi elétrico, meu irmão!
+@MauvilleCity_Gym_Text_KirkPostBattle
+Pokémon e rock são a mesma coisa: puro coração, iêêê!
+@MauvilleCity_Gym_Text_ShawnIntro
+Eu treinei com o Seu Faísca! Não vou perder fácil!
+@MauvilleCity_Gym_Text_ShawnDefeat
+Puxaram a minha tomada…
+@MauvilleCity_Gym_Text_ShawnPostBattle
+O Seu Faísca está na ativa há tempo demais. / Já lutava antes de o seu pai nascer!
+@MauvilleCity_Gym_Text_BenIntro
+Este Ginásio tem quebra-cabeça! Não é divertido?
+@MauvilleCity_Gym_Text_BenDefeat
+Perder não tem graça…
+@MauvilleCity_Gym_Text_BenPostBattle
+O Seu Faísca adora aprontar com interruptor.
+@MauvilleCity_Gym_Text_VivianIntro
+O meu charme e os golpes dos meus Pokémon vão deixar você em choque!
+@MauvilleCity_Gym_Text_VivianDefeat
+Quem ficou em choque fui eu!
+@MauvilleCity_Gym_Text_VivianPostBattle
+Dizem que foi o Seu Faísca quem puxou o primeiro fio de luz da cidade. / Ele já treinava antes de todos nós. Sabe de tudo!
+@MauvilleCity_Gym_Text_AngeloIntro
+Adoro coisa que brilha!
+@MauvilleCity_Gym_Text_AngeloDefeat
+Ai… Os meus olhos…
+@MauvilleCity_Gym_Text_AngeloPostBattle
+A careca do Seu Faísca brilha tanto… Fico até feliz!
+@MauvilleCity_Gym_Text_WattsonIntro
+Desisti de reformar a cidade, desisti. / Agora passo o tempo inventando portas para o Ginásio. / Ué? O que você faz aqui? / Como? Passou por todas elas? / Uahahaha! Essa foi boa! / Então se segure, que eu, Seu Faísca, vou lhe dar um choque!
+@MauvilleCity_Gym_Text_WattsonDefeat
+Uahahaha! Está bem, perdi! / Fazia tempo que eu não me arrepiava assim! Leve a Insígnia!
+@MauvilleCity_Gym_Text_ReceivedDynamoBadge
+{PLAYER} recebeu do Seu Faísca a Insígnia Dínamo.
+@MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis
+Com a Insígnia Dínamo, dá para usar Quebra-Pedra fora da batalha. / E os seus Pokémon ficam um pouco mais rápidos. / Hum… Leve isto também!
+@MauvilleCity_Gym_Text_ExplainShockWave
+A MT34 ensina Onda de Choque. / É golpe de confiança: nunca erra! / … … … … … …
+@MauvilleCity_Gym_Text_RegisteredWattson
+O Líder Faísca agora está no PokéNav.
+@MauvilleCity_Gym_Text_WattsonPostBattle
+Ver um Treinador jovem e promissor me enche de esperança!
+@MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor
+Uahahaha! Vá em frente, juventude!
+@MauvilleCity_Gym_Text_GymStatue
+Ginásio Pokémon de Nova Faísca
+@MauvilleCity_Gym_Text_GymStatueCertified
+Ginásio Pokémon de Nova Faísca / Treinadores reconhecidos por Faísca:|{PLAYER}
+@MauvilleCity_Gym_Text_WattsonPreRematch
+Faísca: Ahá! Até que enfim! Já sei, você quer lutar! / Uahahaha! / Vai voar faísca! Depois não diga que não avisei!
+@MauvilleCity_Gym_Text_WattsonRematchDefeat
+Ufa… A pilha acabou…
+@MauvilleCity_Gym_Text_WattsonPostRematch
+Faísca: Vamos ter que recarregar as baterias. / Quando estivermos cheios, aceito outra. / Apareça, viu?
+@MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons
+Faísca: Ahá! Até que enfim! Já sei, você quer lutar! / Uahahaha! / Opa! Peraí! Você só tem um Pokémon! / Volte com dois ou mais, certo?
+@MauvilleCity_BikeShop_Text_RydelGreeting
+Ora, ora, o que temos aqui? Um freguês cheio de disposição! / Eu? Sou o Zé Magrela, dono desta loja.
+@MauvilleCity_BikeShop_Text_DidYouComeFromFarAway
+Zé Magrela: Esse seu tênis… Está um barro só. / Veio de longe?
+@MauvilleCity_BikeShop_Text_GuessYouDontNeedBike
+Zé Magrela: É mesmo? / Então acho que você não precisa de bicicleta.
+@MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne
+Zé Magrela: Hum, hum… … … / Veio lá da Vila Cafundó? A pé?! / Minha Nossa Senhora! É longe demais! / Com uma bicicleta minha, você ia a qualquer canto, com o vento na cara! / Quer saber? Eu lhe dou uma! / Ah, peraí! / Tem dois modelos: a de corrida e a de manobra! / A de corrida é para quem gosta de velocidade! / A de manobra é para quem gosta de fazer graça! / Eu sou um doce de pessoa, então pode escolher! / Qual vai ser?
+@MauvilleCity_BikeShop_Text_ChoseMachBike
+{PLAYER} escolheu a bicicleta de corrida.
+@MauvilleCity_BikeShop_Text_ChoseAcroBike
+{PLAYER} escolheu a bicicleta de manobra.
+@MauvilleCity_BikeShop_Text_ComeBackToSwitchBikes
+Zé Magrela: Se quiser trocar de modelo, é só vir aqui!
+@MauvilleCity_BikeShop_Text_WantToSwitchBikes
+Zé Magrela: Opa! Quer trocar de bicicleta?
+@MauvilleCity_BikeShop_Text_IllSwitchBikes
+Zé Magrela: Sem problema! Eu troco para você!
+@MauvilleCity_BikeShop_Text_ExchangedMachForAcro
+{PLAYER} trocou a bicicleta de corrida pela de manobra.
+@MauvilleCity_BikeShop_Text_ExchangedAcroForMach
+{PLAYER} trocou a bicicleta de manobra pela de corrida.
+@MauvilleCity_BikeShop_Text_HappyYouLikeIt
+Zé Magrela: Que bom! Fico feliz que tenha gostado!
+@MauvilleCity_BikeShop_Text_OhYourBikeIsInPC
+Ué? Cadê a bicicleta que eu lhe dei? / Ah, já sei, está guardada no PC. / Tire de lá e eu troco com prazer! / Que o vento sopre sempre a seu favor!
+@MauvilleCity_BikeShop_Text_HandbooksAreInBack
+Eu trabalho aqui e vou aprendendo sobre bicicletas. / Se quiser dicas, há uns manuais lá no fundo.
+@MauvilleCity_BikeShop_Text_MachHandbookWhichPage
+É o manual da bicicleta de corrida. / Qual página você quer ler?
+@MauvilleCity_BikeShop_Text_HowToRideMachBike
+A bicicleta anda na direção que você aperta no direcional. / Ela acelera aos poucos. / Para parar, solte o direcional. / Quer ler outra página?
+@MauvilleCity_BikeShop_Text_HowToTurnMachBike
+A bicicleta de corrida é veloz, mas demora a parar. / Fazer curva dá trabalho. / Solte o direcional um pouco antes da curva. / Quer ler outra página?
+@MauvilleCity_BikeShop_Text_SandySlopes
+Em Pindorama há ladeiras de areia fofa. / A pé, a gente escorrega. / Com a bicicleta de corrida, dá para subir no embalo. / Quer ler outra página?
+@MauvilleCity_BikeShop_Text_AcroHandbookWhichPage
+É o manual da bicicleta de manobra. / Qual página você quer ler?
+@MauvilleCity_BikeShop_Text_Wheelies
+Aperte o Botão B pedalando, e a roda da frente levanta. / Dá para andar assim com o direcional. / O nome é empinar. / Quer ler outra página?
+@MauvilleCity_BikeShop_Text_BunnyHops
+Segure o Botão B, e a bicicleta pula no lugar. / É o pulo do sapo. / Dá para andar pulando também. / Quer ler outra página?
+@MauvilleCity_BikeShop_Text_Jumps
+Aperte o Botão B e o direcional ao mesmo tempo para saltar. / Para o lado, você salta de lado. / Para trás, você vira no ar. / Quer ler outra página?
+@MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner
+Este é o Fliperama de Nova Faísca.
+@MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins
+Quer fichas para jogar? / Mas você não tem um Porta-Fichas.
+@MauvilleCity_GameCorner_Text_WereYouLookingForCoins
+Quer fichas? / São 50 fichas por ¥1000. Vai querer?
+@MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins
+Muito obrigada! Aqui estão as fichas!
+@MauvilleCity_GameCorner_Text_DontHaveEnoughMoney
+Hum… O dinheiro não dá…
+@MauvilleCity_GameCorner_Text_CoinCaseIsFull
+Ué? O seu Porta-Fichas está cheio.
+@MauvilleCity_GameCorner_Text_DontNeedCoinsThen
+Ah… Não precisa? Então boa viagem!
+@MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes
+Bem-vindo. / Aqui você troca fichas por prêmios.
+@MauvilleCity_GameCorner_Text_WhichPrize
+Qual prêmio você quer?
+@MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX
+Então é {STR_VAR_1} {STR_VAR_2}?
+@MauvilleCity_GameCorner_Text_SendToYourHomePC
+Obrigada! Vamos mandar para o PC da sua casa.
+@MauvilleCity_GameCorner_Text_NotEnoughCoins
+Você não tem fichas suficientes.
+@MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor
+Não há espaço para {STR_VAR_1}.
+@MauvilleCity_GameCorner_Text_OhIsThatSo
+Ah, é? Junte umas fichas e volte.
+@MauvilleCity_GameCorner_Text_SoYourChoiceIsX
+Então é {STR_VAR_1}?
+@MauvilleCity_GameCorner_Text_HereYouGo
+Aqui está!
+@MauvilleCity_GameCorner_Text_HereYouGo2
+Aqui está!
+@MauvilleCity_GameCorner_Text_CantCarryAnyMore
+Ih, você não consegue carregar mais.
+@MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne
+Dei bobeira e peguei dois bonecos iguais. / Quer um?
+@MauvilleCity_GameCorner_Text_YouWantItButNotNow
+Hã? Quer, mas não agora?
+@MauvilleCity_GameCorner_Text_DontBeNegative
+Ah, deixe disso! Pode ficar!
+@MauvilleCity_GameCorner_Text_CantWinJackpot
+Tem um prêmio que eu quero, mas nunca acerto a bolada.
+@MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor
+Ei, para brincar aqui, precisa de um Porta-Fichas. / Acho que a moça da casa ao lado tem um. Vá lá!
+@MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins
+Minha sorte já deu o que tinha que dar. Tome umas fichas!
+@MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone
+Nova Faísca tem de tudo para todos. / Para mim, tem o fliperama.
+@MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates
+Cada mesa de roleta tem um preço. / Confira as suas fichas antes de escolher.
+@MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime
+Aqui a gente perde a hora. Tenho que voltar ao trabalho…
+@MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay
+Sem ficha, ninguém joga.
+@MauvilleCity_GameCorner_Text_RouletteOnlyLuck
+Essa roleta… é fogo. / Ganhar ou perder, é pura sorte.
+@MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed
+Dá para usar até três fichas nas máquinas.
+@MauvilleCity_GameCorner_Text_DifficultToStopOn7
+É dificílimo parar bem no “7”. / Se cair “7” no bônus Hora do Giro, você ganha mais fichas.
+@MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo
+Vou lhe contar um segredo das máquinas. / Quanto mais raios você junta, mais chances de Hora do Giro. / Com as cinco chances… / Dá para ganhar quatro bônus e mais um bônus gigante. / São 660 fichas! Mas quem disse que é fácil?
+@MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase
+Sem Porta-Fichas, não dá para jogar.
+@MauvilleCity_House1_Text_ImRockSmashDudeTakeThis
+Uhuuu! / Me chamam de Cara da Pedra, mas acho pouco respeitoso. / Prefiro Doutor Pedreira! / Uhuuu! / Enfim, os seus Pokémon parecem fortes. / Gostei! Tome esta Máquina Oculta!
+@MauvilleCity_House1_Text_ExplainRockSmash
+Essa MO ensina Quebra-Pedra. / Tem pedra no meio do caminho? No meio do caminho tem uma pedra? / Use a MO e mande para longe! Uhuuu!
+@MauvilleCity_House1_Text_MonCanFlyOutOfSmashedRock
+Ah, e às vezes, quando a pedra quebra, sai um Pokémon de trás! / Uhuuu!
+@MauvilleCity_House2_Text_BuyHarborMailAtSlateport
+Se eu tivesse bicicleta, ia num pulo a Porto Maré fazer compras. / Lá tem a Carta do Porto, no PokéMercado…
+@MauvilleCity_House2_Text_TradeHarborMailForCoinCase
+Olha! Você tem uma Carta do Porto? Troca por um Porta-Fichas?
+@MauvilleCity_House2_Text_IllTradeYouCoinCase
+Que alegria! Tome o Porta-Fichas!
+@MauvilleCity_House2_Text_UseCoinCaseAtGameCorner
+Esse Porta-Fichas serve lá no fliperama.
+@MauvilleCity_House2_Text_ThatsDisappointing
+Ah, que pena. / Sem Porta-Fichas, ninguém joga no fliperama.
+@MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats
+Há itens que aumentam a força do Pokémon por um tempo. / Uns sobem o Ataque, outros, a Defesa… / Deve haver mais por aí.
+@MauvilleCity_Mart_Text_DecisionsDetermineBattle
+Usar um golpe ou usar um item… / É a decisão do Treinador que vira a batalha.
+@MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings
+Aquele homem ali fala cada coisa! / É um esquisito engraçado. Não vou esquecer nunca!
+@MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner
+No Canto dos Dados, a moda da Ilha da Jangada foi atualizada. / Agora está igual à do meu amigo!
+@MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun
+Abriu um tal de Canto dos Dados no andar de cima. / Não sei o que é, mas parece bom. Vou lá ver!
+@VerdanturfTown_Text_ManTryingToDigTunnel
+Meu pai que contou. / O túnel é cheio de Pokémon medrosos. / Se tem barulho, eles fazem o maior escarcéu. / Por isso pararam a obra. / Mas tem um moço cavando sozinho!
+@VerdanturfTown_Text_ManDugTunnelForLove
+Tinha um homem que cavou um túnel por amor. / Não entendi direito, mas achei lindo!
+@VerdanturfTown_Text_AirCleanHere
+O vento daqui nunca traz a cinza do vulcão. / O ar é limpo e gostoso. Faz bem até para quem tem a saúde fraca.
+@VerdanturfTown_Text_MakeBattleTentDebut
+Eu e o meu Pokémon estamos numa maré de vitórias. / Resolvi estrear na Tenda de Batalha daqui.
+@VerdanturfTown_Text_GuyTryingToBustThroughCave
+Viu a caverna ao lado do PokéMercado? / Tem um moço lá quebrando pedra para chegar ao outro lado. / Tomara que consiga… Pedra Grande ia ficar pertinho.
+@VerdanturfTown_Text_EasyToGetToRustboroNow
+A caverna ao lado do PokéMercado virou túnel! / Agora dá para ir a Pedra Grande comprar as novidades da Mandacaru.
+@VerdanturfTown_Text_TownSign
+Brejo Verde / “Onde o vento tem cheiro de capim e terra molhada.”
+@VerdanturfTown_Text_WandasHouse
+Casa da Vanda
+@VerdanturfTown_Text_BattleTentSign
+Tenda de Batalha do Brejo Verde / “Venha encher os olhos!”
+@VerdanturfTown_Text_RusturfTunnelSign
+Túnel da Esperança|“De Pedra Grande ao Brejo Verde” / “Obra suspensa.”
+@VerdanturfTown_BattleTentLobby_Text_MonsReluctantToUseDislikedMoves
+Pokémon que não gosta de um golpe usa de má vontade. / Não importa se ele é forte. / Um Pokémon gentil, por exemplo, não gosta de machucar os outros. / Se o seu não rende, talvez esteja fazendo o que não gosta.
+@VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry
+Minha irmã é um amor. Mas, quando fica brava, sai de baixo! / Aposto que Pokémon gentil bravo também dá medo!
+@VerdanturfTown_BattleTentLobby_Text_AttractionRunsDeep
+O que eu sinto pelo meu Pokémon… é tão profundo… / Ai! Você não viu nada, viu? Bom, deixe para lá. / Quer esta MT para o seu Pokémon?
+@VerdanturfTown_BattleTentLobby_Text_AttractionMutual
+O que eu sinto pelo meu Pokémon… Tenho certeza de que é recíproco! / Ele luta exatamente como eu quero!
+@VerdanturfTown_BattleTentLobby_Text_TaughtWhatKindsOfMoves
+Que golpes você ensinou aos seus Pokémon? / Acho bom ter um que cure ou proteja.
+@VerdanturfTown_BattleTentLobby_Text_ScottCanMeetToughTrainers
+Olavo: Opa, {PLAYER}! Sabia que ia encontrar você aqui. / Na Tenda de Batalha só tem casca-grossa. / Não importa a regra nem o jeito de lutar. / Dê o seu melhor, craque!
+@VerdanturfTown_BattleTentLobby_Text_ScottVisitRegularly
+Olavo: Venho sempre aqui, atrás de Treinador bom em qualquer campo.
+@VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague
+Lá longe, no alto do Planalto, fica a Liga Pokémon. / Quem chega lá é forte de meter medo.
+@VerdanturfTown_House_Text_DefeatEliteFourInARow
+Na Liga, a gente enfrenta a Elite dos Quatro sem descanso. / Perdeu para um, volta para o primeiro.
+@VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou
+Deixe-me ver o seu Pokémon. Vou dizer o quanto ele gosta de você. / Hum. Ele…
+@VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou
+Ele adora você. Mais amor do que isso não existe. Até eu fiquei feliz!
+@VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy
+Ele parece muito feliz. Gosta demais de você.
+@VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot
+Ele gosta bastante de você. Acho que quer um dengo.
+@VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou
+Ele está se acostumando. Já confia em você.
+@VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou
+Ele ainda não se acostumou. Nem gosta nem desgosta.
+@VerdanturfTown_FriendshipRatersHouse_Text_VeryWary
+Ele está desconfiado. Que olhar bravo… Não gosta muito de você, não.
+@VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou
+É difícil de dizer… / Ele não suporta você. Isso não aperta o seu coração?
+@VerdanturfTown_FriendshipRatersHouse_Text_Pikachu
+Pikachu: Pika pika!
+@VerdanturfTown_WandasHouse_Text_StrongerSpeech
+Tico: Perdi para você, {PLAYER}, mas não estou mais triste. / Agora eu tenho um sonho. Com o Ralts, vou desafiar os Ginásios e virar um grande Treinador. / Vou ficar mais forte do que você, pode esperar! / Aí a gente luta de novo!
+@VerdanturfTown_WandasHouse_Text_StrongerSpeechShort
+Tico: Vou ficar mais forte do que você, {PLAYER}, pode esperar! / Aí a gente luta de novo!
+@VerdanturfTown_WandasHouse_Text_WallysNextDoor
+Tio: Opa, {PLAYER}! O Tico está na casa ao lado. / Rapaz, preciso lhe contar. / O ar daqui está fazendo milagre com o Tico. / Ou talvez não seja o ar. Acho que são os Pokémon que dão esperança ao menino.
+@VerdanturfTown_WandasHouse_Text_WallySlippedOff
+O Tico foi embora… Saiu escondido, sozinho…
+@VerdanturfTown_WandasHouse_Text_WallyGoneThatFar
+Tio: É mesmo? O Tico foi tão longe, sozinho? / Tenho que tirar o chapéu. Puxou ao pai dele, meu irmão caçula.
+@VerdanturfTown_WandasHouse_Text_MeetWanda
+Vanda: E você é…? Ah, já sei! / É {PLAYER}, de quem o Tico tanto fala! / Eu sou prima dele. Prazer! / Ele está muito mais animado desde que chegou aqui.
+@VerdanturfTown_WandasHouse_Text_DontWorryAboutWally
+Vanda: Não se preocupe com o Tico. Vai dar tudo certo. / Conheço o meu priminho. E ele tem os Pokémon.
+@VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay
+Graças a você, vejo o meu amor todo dia. Se estou feliz? Estou nas nuvens!
+@VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendDriven
+O namorado da minha filha é um rapaz determinado. / Está cavando um túnel só para poder vê-la. / Ela fica preocupada e vive indo lá.
+@VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging
+É de cair o queixo! O namorado da minha filha cavou o túnel na mão! / Isso é que é amor!
+@VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally
+Se acontecer alguma coisa com o Tico, com que cara eu olho para os pais dele, em Ouro Velho?
+@VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande
+O Tico estava no Planalto? / Os pais dele, em Ouro Velho, vão cair para trás!
+@VerdanturfTown_Mart_Text_XSpecialIsCrucial
+Em batalha, reforço de Ataque Especial é essencial. / Dura só uma luta, mas ajuda demais.
+@VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent
+Não vendem nenhum manual para ganhar na Tenda de Batalha… / Vai ter que ser na raça mesmo.
+@VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon
+A Bola Ninho funciona melhor em Pokémon fraco. / Só vende aqui no Brejo Verde.
+@VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon
+Sem confiar no seu Pokémon, você não é Treinador de verdade. / Só vai até o fim quem acredita nele.
+@VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent
+O que traz alguém ao Brejo Verde? / A Tenda de Batalha, é claro! / Ou você veio ver alguém?
+@Route117_Text_DayCarePokemonHadNewMove
+Deixei o meu Pokémon na creche. / Quando voltei, ele sabia um golpe novo que eu nunca ensinei! Quase caí para trás.
+@Route117_Text_ArentTheseFlowersPretty
+E aí, gostou das flores? / Fui eu que plantei todas!
+@Route117_Text_AirIsTastyHere
+Que ar gostoso!
+@Route117_Text_RouteSignVerdanturf
+Rota 117|{LEFT_ARROW} Brejo Verde
+@Route117_Text_RouteSignMauville
+Rota 117|{RIGHT_ARROW} Nova Faísca
+@Route117_Text_DayCareSign
+Creche Pokémon / “Deixe o seu Pokémon com a gente.”
+@Route111_Text_BattleOurFamily
+Opa! Está viajando, é? / Que tal enfrentar a nossa família? Somos quatro, um atrás do outro!
+@Route111_Text_IsThatSo
+É mesmo? Se mudar de ideia, a casa está aberta!
+@Route111_Text_VictorIntro
+É assim que se fala! Gostei!
+@Route111_Text_VictorDefeat
+Eita! Você é mais forte do que eu esperava!
+@Route111_Text_VictorPostBattle
+Ô, gente! Achei um Treinador dos bons!
+@Route111_Text_VictoriaIntro
+Minha nossa! Que novinho! / Mas, se venceu o meu marido, deve ser bom mesmo. / Agora é comigo!
+@Route111_Text_VictoriaDefeat
+Meu Deus do céu! Que força!
+@Route111_Text_VictoriaPostBattle
+Tem um Treinador forte aqui! Forte mesmo!
+@Route111_Text_ViviIntro
+Mais forte que a mamãe? Uau! / Mas eu também sou! De verdade verdadeira!
+@Route111_Text_ViviDefeat
+Ué? Eu perdi?
+@Route111_Text_ViviPostBattle
+Que droga… / …Snif… Vó!
+@Route111_Text_VickyIntro
+Quem fez a minha netinha chorar?! / Vai levar uma chinelada! Prepare-se!
+@Route111_Text_VickyDefeat
+Aiaiai! É forte mesmo… A minha neta tinha razão…
+@Route111_Text_VickyPostBattle
+Se não estiver com pressa, entre. Acabei de passar um café.
+@Route111_Text_ToughToKeepWinningUpTheRanks
+Se não treinar mais, vai ficar difícil subir. / Dizem que a Elite dos Quatro é muito mais forte do que qualquer Líder.
+@Route111_Text_WinstrateFamilyDestroyedMe
+Desafiei a família Vitória, mas quatro lutas seguidas é osso… Me massacraram.
+@Route111_Text_RouteSignMauville
+Rota 111|{DOWN_ARROW} Nova Faísca
+@Route111_Text_WinstrateHouseSign
+“Família que luta unida permanece unida!”|Casa da família Vitória
+@Route111_Text_RouteSign112
+Rota 111|{LEFT_ARROW} Rota 112
+@Route111_Text_RouteSign113
+Rota 111|{LEFT_ARROW} Rota 113
+@Route111_Text_OldLadysRestStopSign
+Pousada da Vovó / “Entre e descanse os ossos.”
+@Route111_Text_TrainerTipsSpAtkSpDef
+Dica para Treinador / Uma das forças do Pokémon é o Ataque Especial. / Do outro lado, há a Defesa Especial.
+@Route111_Text_ShouldBeMirageTowerAroundHere
+Devia haver uma torre de areia por aqui. / Só que às vezes ela aparece, às vezes não. / Por isso a chamam de Torre da Miragem.
+@Route111_Text_MirageTowerClearlyVisible
+Estou vendo! A torre de areia! / A miragem está ali, clarinha! / Mas parece tão frágil… Pode desabar a qualquer hora… / Queria entrar, mas cadê a coragem?
+@Route111_Text_ThatWasShockingSandRainedDown
+Eita… Que susto! / Do nada, começou a chover areia aos montes! / Como era lá dentro? Tinha assombração?
+@Route111_Text_MirageTowerHasntBeenSeenSince
+Depois daquele dia, a torre nunca mais apareceu. / Vai ver era miragem mesmo…
+@Route111_Text_ClawFossilDisappeared
+O Fóssil Garra sumiu na areia…
+@Route111_Text_RootFossilDisappeared
+O Fóssil Raiz sumiu na areia…
+@Route111_Text_MauvilleUncleToldMeToTakeRockSmash
+Ah, não! / Meu tio, lá de Nova Faísca, falou para trazer Quebra-Pedra se eu viesse à Rota 111! / Ele mora em frente à loja de bicicletas.
+@Route111_Text_TrainerHillSign
+{RIGHT_ARROW} Entrada do Morro dos Treinadores / “Suba, se for capaz!”
+@Route111_OldLadysRestStop_Text_RestUpHere
+Ai, coitadinhos dos seus Pokémon! Estão cansados? / Descansem aqui, meu bem. Fiz bolo de fubá.
+@Route111_OldLadysRestStop_Text_TakeYourTimeRestUp
+Isso mesmo. Descanse sem pressa!
+@Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest
+Ai, ainda estão cansados? / Descansem mais um pouquinho. Ainda tem bolo.
+@Route111_OldLadysRestStop_Text_DontNeedToBeShy
+É mesmo? Não precisa de cerimônia, viu?
+@Route111_WinstrateFamilysHouse_Text_MySonIsStrongerThanYou
+Nunca vi alguém comandar Pokémon tão bem. / Mas fique sabendo: o meu filho é mais forte do que você. / Ele foi até desafiar a Liga!
+@Route111_WinstrateFamilysHouse_Text_LikeYouToHaveMachoBrace
+Usamos esta Munhequeira para treinar melhor os nossos Pokémon. / Você venceu todos nós, nem deve precisar. Mas faço questão: leve!
+@Route111_WinstrateFamilysHouse_Text_PassionateAboutBattles
+Quando o assunto é batalha, esta família pega fogo.
+@Route111_WinstrateFamilysHouse_Text_StrongerFamilyMembers
+A mamãe é mais forte que o papai. / Eu sou mais forte que a mamãe. / E a vovó é mais forte que eu! / Mas o meu irmão é mais forte ainda.
+@Route111_WinstrateFamilysHouse_Text_GrandsonStrong
+Não há dúvida: você é forte. / Mas, com o meu neto, você ia sair chorando. / Ele é o mais forte que esta família já viu. / A esta hora, deve estar desafiando o Campeão. / Conhecendo o meu neto, já deve ser ele o Campeão!
+@Route111_WinstrateFamilysHouse_Text_GrandsonStrongShort
+A esta hora, o meu neto deve estar desafiando o Campeão. / Conhecendo o meu neto, já deve ser ele o Campeão!
+@Route112_Text_LeaderGoingToAwakenThing
+Ô, compadre, o Coronel vai acordar aquele bicho mesmo?
+@Route112_Text_YeahWeNeedMeteorite
+Vai, uai. Mas precisa de um meteorito primeiro.
+@Route112_Text_OhThatsWhyCrewWentToFallarbor
+Ah, entendi. Por isso a turma toda foi para Cinzal.
+@Route112_Text_CantLetAnyonePassUntilTheyreBack
+Isso. E, até eles voltarem, aqui ninguém passa.
+@Route112_Text_NotEasyToGetBackToLavaridge
+Eu queria ir a Nova Faísca. Mas, se eu descer estes barrancos, como é que volto para Águas Quentes?
+@Route112_Text_MtChimneyCableCarSign
+Teleférico do Morro da Chaminé / “Pertinho, para {UP_ARROW}!”
+@Route112_Text_MtChimneySign
+Morro da Chaminé / “Para Águas Quentes ou para o topo, use o teleférico.”
+@Route112_Text_RouteSignLavaridge
+Rota 112|{LEFT_ARROW} Águas Quentes
+@Route113_Text_AshCanBeFashionedIntoGlass
+Hahaha! A tecnologia é uma beleza! / Até desta cinza de vulcão se faz vidro!
+@Route113_Text_FunWalkingThroughAsh
+É divertido andar na cinza. / Fica a marca dos pés, olhe só!
+@Route113_Text_RouteSign111
+Rota 113|{RIGHT_ARROW} Rota 111
+@Route113_Text_RouteSignFallarbor
+Rota 113|{LEFT_ARROW} Cinzal
+@Route113_Text_TrainerTipsRegisterKeyItems
+Dica para Treinador / Você pode registrar um item importante no botão Select. / Aí é só apertar Select para usar.
+@Route113_Text_GlassWorkshopSign
+Oficina de Vidro / “Da cinza do vulcão ao vidro na sua mão.”
+@Route113_GlassWorkshop_Text_GoCollectAshWithThis
+Aqui é tudo coberto de cinza, fuuu-fuuu! / Eu tenho um dom, fuuu-fuuu. / Transformo cinza em vidro, fuuu-fuuu. / Junte cinza com isto aqui, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_ExplainSootSack
+Leve o Saco de Cinza e ande onde tem cinza, fuuu-fuuu. / Ele vai enchendo sozinho, fuuu-fuuu. / Quando juntar bastante, venha me ver, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_LetsSeeCollectedAshes
+Juntou cinza, fuuu-fuuu? Deixe eu ver, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_NotEnoughAshNeedX
+Hummm… É pouco, fuuu-fuuu. Não dá para fazer vidro. / Vejamos… Faltam {STR_VAR_1} passos para uma Flauta Azul, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_WhichGlassItemWoudYouLike
+Opa! Quanta cinza, fuuu-fuuu! / Vou fazer uma peça para você, fuuu-fuuu! Qual vai ser?
+@Route113_GlassWorkshop_Text_IsThatTheItemForYou
+{STR_VAR_1}, fuuu-fuuu? É essa que você quer?
+@Route113_GlassWorkshop_Text_WhichWouldYouLike
+Qual vai ser, fuuu-fuuu?
+@Route113_GlassWorkshop_Text_IllMakeItemForYou
+Então é {STR_VAR_1}, fuuu-fuuu! / Certo! Espere só um pouquinho, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_NotEnoughAshToMakeItem
+{STR_VAR_1}, fuuu-fuuu? / Não tem cinza que chegue, fuuu-fuuu. / Vejamos… Faltam {STR_VAR_2} passos na cinza, fuuu-fuuu. / Quer outra peça, fuuu-fuuu?
+@Route113_GlassWorkshop_Text_AllThatAshButDontWantAnything
+Juntou tanta cinza e não quer nada, fuuu-fuuu?
+@Route113_GlassWorkshop_Text_IveFinishedGlassItem
+Ah, terminei: {STR_VAR_1}! Pode levar, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_NoRoomInBag
+Ih, a sua mochila está cheia, fuuu-fuuu. / Eu guardo. Volte depois, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_NoRoomInPC
+Ih, o seu PC está cheio, fuuu-fuuu. / Eu guardo. Volte depois, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_HaventGotYourSootSack
+Hã? Cadê o seu Saco de Cinza, fuuu-fuuu? / Sem ele não dá para juntar, fuuu-fuuu.
+@Route113_GlassWorkshop_Text_FunToBlowGlassFlute
+É gostoso tocar flauta de vidro enquanto o mestre fala. / Fuuu! Fuuu!
+@Route114_Text_AllMyMonDoesIsRoarTakeThis
+Meu Pokémon só sabe Rugir… Ninguém chega perto de mim… / Ai, ai… Leve esta MT daqui, por favor…
+@Route114_Text_ExplainRoar
+A MT05 ensina Rugido. Bota qualquer Pokémon para correr.
+@Route114_Text_Poochyena
+Au! Au-au!
+@Route114_Text_MeteorFallsSign
+Cachoeira dos Meteoros|Caminho para Pedra Grande
+@Route114_Text_FossilManiacsHouseSign
+Casa do Maníaco dos Fósseis / “Aceitam-se fósseis de coração!”
+@Route114_Text_LanettesHouse
+Casa da Janete
+@Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother
+Meu irmão é o Maníaco dos Fósseis… É gente boa, mas só pensa em fóssil… / E em buraco… Este aqui foi ele que cavou, sozinho… / Tome, para você Cavar também…
+@Route114_FossilManiacsHouse_Text_DigReturnsYouToEntrance
+Se um Pokémon Cavar numa caverna, você volta para a entrada…
+@Route114_FossilManiacsHouse_Text_RocksFillDisplayCase
+A vitrine está cheia de pedras esquisitas…
+@Route114_FossilManiacsHouse_Text_CrammedWithBooks
+“As camadas da terra”… “Como a chuva faz a paisagem”… “Pedra, solo e rocha”… / Está lotado de livros.
+@Route114_FossilManiacsTunnel_Text_LookInDesertForFossils
+Eu sou o Maníaco dos Fósseis… Sou gente boa… / Quer um fóssil? / Mas os daqui são todos meus… / Procure no deserto. Debaixo da areia e das pedras, pode haver algum…
+@Route114_FossilManiacsTunnel_Text_DevonCorpRevivingFossils
+Você achou um fóssil, não achou? Que lindo… / O que vai fazer com ele? / Ouvi dizer que a Mandacaru traz Pokémon de volta a partir de fósseis… / Eu amo os meus fósseis. Nunca faria isso…
+@Route114_FossilManiacsTunnel_Text_FossilsAreWonderful
+Fóssil é tão… lindo… Um sonho…
+@Route114_FossilManiacsTunnel_Text_NotSafeThatWay
+Ei… Por aí é perigoso… / Eu estava cavando, e a parede desabou… / Acho que tem uma caverna enorme lá embaixo… / Mas deixei para lá. Não deve ter fóssil…
+@Route114_LanettesHouse_Text_EverythingClutteredKeepThis
+Janete: Ah! {PLAYER}! / Desculpe a bagunça… Quando pesquiso, fico assim… / Que vergonha… Não conte a ninguém. Tome, em troca do segredo.
+@Route114_LanettesHouse_Text_OrganizeYourBoxes
+Posso dar uma dica sobre o Sistema de Caixas? / Organize as Caixas para saber onde está cada Pokémon.
+@Route114_LanettesHouse_Text_ResearchNotesPage1
+São as anotações da Janete sobre as Caixas. / Cada Caixa guarda 30 Pokémon. / Cada Treinador pode guardar 420 no PC. / Continuar lendo?
+@Route114_LanettesHouse_Text_ResearchNotesPage2
+Vai ter um sistema de marcas para organizar melhor. / O nome e o papel de parede da Caixa podem mudar, para agradar aos Pokémon. / Continuar lendo?
+@Route114_LanettesHouse_Text_ResearchNotesPage3
+O Pokémon capturado vai para a última Caixa aberta. / Se ela estiver cheia, vai para a seguinte. / Ou seja: abriu a Caixa, ela vira a escolhida.
+@Route114_LanettesHouse_Text_ClosedTheNotebook
+{PLAYER} fechou o caderno.
+@Route114_LanettesHouse_Text_EmailFromBill
+Há um e-mail no PC. / “… … … … … … / O seu Sistema de Caixas é mais prático do que o meu. / É divertido e útil. / Tenho orgulho de ter ajudado. / Continue pesquisando! / Bill … … … …”
+@Route118_Text_StevenQuestions
+Ciro: Oi, {PLAYER}! / Sou eu, o Ciro, da caverna da Ilha da Jangada! / Conheceu muitos Pokémon desde então? / Pindorama tem um Pokémon para cada chão, cada rio, cada festa. / Há quem crie só os preferidos. / Há quem queira conhecer todos. / E você, que Treinador quer ser? / Claro, isso é com você. / Se sentir cheiro de queimada no vento, tenha cuidado. Até mais!
+@Route118_Text_YouAgreeGoodRodIsGood
+Hum! Vara boa é boa mesmo! / Não acha?
+@Route118_Text_IdenticalMindsTakeThis
+Hum! Pensamos igual! / Hum! Fique com esta Vara Boa!
+@Route118_Text_TryYourLuckFishing
+Onde tem água, tem pescaria.
+@Route118_Text_DontYouLikeToFish
+Você não gosta de pescar?
+@Route118_Text_TryCatchingMonWithGoodRod
+Pegue todo tipo de Pokémon com a sua Vara Boa.
+@Route118_Text_CanCrossRiversWithSurf
+Mesmo sem barco, dá para atravessar rio e mar com um Pokémon que sabe Surfar. / Eles ajudam a gente em tanta coisa!
+@Route118_Text_RouteSignMauville
+Rota 118|{LEFT_ARROW} Nova Faísca
+@Route118_Text_RouteSign119
+Rota 118|{UP_ARROW} Rota 119
+@Route115_Text_NeverKnowWhenCavePokemonWillAppear
+Caverna não é que nem estrada. / Nunca se sabe quando vai pular um Pokémon. É puro suspense!
+@Route115_Text_RouteSignRustboro
+Rota 115|{DOWN_ARROW} Pedra Grande
+@Route115_Text_MeteorFallsSign
+Cachoeira dos Meteoros|Caminho para Cinzal
+@NewMauville_Entrance_Text_DoorIsLocked
+A porta está trancada.
+@NewMauville_Entrance_Text_UseBasementKey
+Usar a Chave do Porão?
+@NewMauville_Entrance_Text_UsedBasementKey
+{PLAYER} usou a Chave do Porão. / A porta abriu!
+@NewMauville_Inside_Text_GeneratorRadiatingHeat
+O gerador solta um calor que se sente de longe. / É melhor desligá-lo logo.
+@NewMauville_Inside_Text_GeneratorQuietedDown
+O gerador sossegou.
+@NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped
+{PLAYER} pisou no interruptor. / Clique… / … … … … … … … … / Parece que o gerador parou…

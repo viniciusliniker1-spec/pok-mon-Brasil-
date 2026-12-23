@@ -1,0 +1,318 @@
+@PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon
+Painho: Hum? / Ora, se não é {PLAYER}! Já acabou a mudança? / E veio até aqui a pé, sem ninguém? / Ah, entendi. Seu Pokémon veio junto. / Hum… Então você vai ser Treinador, igual ao seu pai. / Que notícia boa! Já estou ansioso para ver!
+@PetalburgCity_Gym_Text_WallyIdLikeAPokemon
+É… eu… queria ter um Pokémon, por favor…
+@PetalburgCity_Gym_Text_DadOhYoureWallyRight
+Painho: Hum? Você é… Ah, sim. É o Tico, não é?
+@PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon
+Tico: Eu vou morar com uns parentes no Brejo Verde. / Acho que vou ficar muito só, então queria levar um Pokémon comigo. / Mas eu nunca capturei nenhum. Nem sei como é…
+@PetalburgCity_Gym_Text_DadHmISee
+Painho: Hum. Entendi.
+@PetalburgCity_Gym_Text_DadPlayerGoWithWally
+Painho: {PLAYER}, você ouviu, não foi? / Vá com o Tico e cuide para que dê tudo certo.
+@PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon
+Tome, Tico. Eu lhe empresto o meu Pokémon. / Tico recebeu um Zigzagoon!
+@PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall
+Tico: Uau! Um Pokémon! / Painho: E leve também uma Poké Bola. Agora vá! / Tico recebeu uma Poké Bola!
+@PetalburgCity_Gym_Text_WallyOhWowThankYou
+Tico: Uau! Muito obrigado!
+@PetalburgCity_Gym_Text_WouldYouReallyComeWithMe
+{PLAYER}… Você vem comigo mesmo?
+@PetalburgCity_Gym_Text_DadSoDidItWorkOut
+Painho: E aí, deu certo?
+@PetalburgCity_Gym_Text_WallyThankYouBye
+Tico: Deu, sim! Aqui está o seu Pokémon. / {PLAYER}, obrigado por ir comigo. / Só consegui por causa de vocês dois. / Eu prometo que vou cuidar muito bem dele! / Ih, a minha mãe está esperando! Tchau, {PLAYER}!
+@PetalburgCity_Gym_Text_DadGoCollectBadges
+Painho: Pois bem… / {PLAYER}, se quer ficar forte, ouça o seu pai. / Vá a Pedra Grande, depois da mata. Lá, desafie a Líder Aurora. / Depois, siga pelos outros Ginásios e junte as Insígnias. / Eu também sou Líder. Um dia, a gente vai lutar, {PLAYER}. / Mas só quando você estiver no ponto.
+@PetalburgCity_Gym_Text_NormanGoToRustboro
+Painho: Hum? Não ia ao Ginásio de Pedra Grande? / Lutar com quem está verde não tem graça. / Volte quando tiver quatro Insígnias, {PLAYER}. Aí, sim, eu aceito o seu desafio.
+@PetalburgCity_Gym_Text_NormanGoToDewford
+Painho: Então você venceu a Líder de Pedra Grande. / Mas ainda tem muita gente mais forte por aí. / Do outro lado do mar, na Ilha da Jangada, vive o Mestre Dendê. Vá lá desafiá-lo.
+@PetalburgCity_Gym_Text_YouHaveGottenStronger
+Painho: Hum… Você ficou mais forte, {PLAYER}. / Dá para ver pelas Insígnias no peito.
+@PetalburgCity_Gym_Text_NormanIntro
+Painho: Hum… Quatro Insígnias, como a gente combinou. / Trato é trato. Vamos lutar. / {PLAYER}… Nem sei dizer a alegria de poder lutar de verdade com você. / Mas batalha é batalha! Como Líder, vou com tudo. / Venha com tudo também!
+@PetalburgCity_Gym_Text_NormanDefeat
+… / N-não acredito… {PLAYER}… Eu perdi? / Regra é regra! Tome, é sua.
+@PetalburgCity_Gym_Text_ReceivedBalanceBadge
+{PLAYER} recebeu de Painho a Insígnia Equilíbrio!
+@PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis
+Painho: Essa Insígnia aumenta a Defesa dos seus Pokémon. / E quem souber Surfar pode atravessar a água. / Leve isto também. Sei que vai usar bem.
+@PetalburgCity_Gym_Text_ExplainFacade
+Painho: A MT42 tem o golpe Fachada. / Ela dobra de força se o Pokémon estiver envenenado, paralisado ou queimado. / É fazer do limão uma limonada.
+@PetalburgCity_Gym_Text_DadHappyAndSad
+Painho: Como Líder, estou inconformado… / Como pai, estou feliz e com um nó na garganta. Vai entender…
+@PetalburgCity_Gym_Text_PleaseComeWithMe
+Ah, achei você, {PLAYER}! / Venha comigo, por favor. Quero lhe dar uma coisa.
+@PetalburgCity_Gym_Text_LetMeBorrowPlayer
+Bento, você não se importa, né? / Vou roubar {PLAYER} por um minutinho.
+@PetalburgCity_Gym_Text_DadGoingToKeepTraining
+Painho: {PLAYER}, vá ver a sua mãe de vez em quando. / Eu vou ficar aqui e treinar em dobro. Quero a minha revanche!
+@PetalburgCity_Gym_Text_DadNoAmountOfTrainingIsEnough
+Painho: E aí, {PLAYER}, como vão as coisas? / O mundo dos Pokémon não tem fundo. Quanto mais se treina, mais falta aprender.
+@PetalburgCity_Gym_Text_GymGuideAdvice
+E aí, {PLAYER}, futuro Campeão de Pindorama! / Aqui as portas se abrem quando você vence quem está na sala. / Opa, as daqui já estão abertas, não me ataque! / O pessoal deste Ginásio usa todo tipo de item. / A porta da esquerda leva à Sala da Velocidade. A da direita, à Sala da Precisão. / O nome fica na porta. Escolha com calma e mande ver!
+@PetalburgCity_Gym_Text_GymGuidePostVictory
+{PLAYER}! Caramba! Você venceu o próprio pai! / Essa vai para a resenha da semana inteira!
+@PetalburgCity_Gym_Text_RandallIntro
+Atacar antes do adversário… Só isso já é meia vitória, não acha?
+@PetalburgCity_Gym_Text_RandallDefeat
+Que batalha linda!
+@PetalburgCity_Gym_Text_RandallPostBattle
+Siga para a próxima sala. / À esquerda fica a Sala da Confusão. À direita, a Sala da Defesa.
+@PetalburgCity_Gym_Text_RandallPostBadge
+Ganhando ou perdendo, nunca se para de treinar. / Para mim, ser Líder é isso.
+@PetalburgCity_Gym_Text_ParkerIntro
+Esta é a Sala da Confusão. Vamos ver se você e seus Pokémon se entendem mesmo!
+@PetalburgCity_Gym_Text_ParkerDefeat
+Nem confusos vocês se separam… Que união!
+@PetalburgCity_Gym_Text_ParkerPostBattle
+A próxima é a Sala da Força. Será que você aguenta o tranco?
+@PetalburgCity_Gym_Text_ParkerPostBadge
+Depois que você venceu o nosso Líder, o treino ficou de matar.
+@PetalburgCity_Gym_Text_GeorgeIntro
+Quando você acha que ganhou, o adversário recupera todo o PS… / Já imaginou que raiva? Pois agora vai sentir!
+@PetalburgCity_Gym_Text_GeorgeDefeat
+Não deu tempo de curar… Que pancada!
+@PetalburgCity_Gym_Text_GeorgePostBattle
+Tinha que ser sangue do nosso Líder… / Não, espere! Habilidade vem é do suor. Faltou suor da minha parte. / Vá em frente! A próxima é a Sala do Golpe Único.
+@PetalburgCity_Gym_Text_GeorgePostBadge
+Vou continuar treinando. Um dia, serei Líder também.
+@PetalburgCity_Gym_Text_BerkeIntro
+Não vou pegar leve só porque o seu pai é o Líder. / Vou mostrar como dói um golpe crítico!
+@PetalburgCity_Gym_Text_BerkeDefeat
+Que força… Você é de verdade.
+@PetalburgCity_Gym_Text_BerkePostBattle
+Seu pai é forte demais, merece todo o respeito. / E vejo o mesmo brilho nos seus olhos. Façam uma batalha bonita!
+@PetalburgCity_Gym_Text_BerkePostBadge
+Desde que o seu pai virou Líder, os Treinadores de Ouro Velho melhoraram muito.
+@PetalburgCity_Gym_Text_MaryIntro
+Hihi… Esta é a Sala da Precisão. / Dá um desespero quando nenhum ataque erra, né?
+@PetalburgCity_Gym_Text_MaryDefeat
+Você é de outro nível…
+@PetalburgCity_Gym_Text_MaryPostBattle
+Tem gente mais forte esperando. / À esquerda, a Sala da Defesa. À direita, a Sala da Cura. / Nas duas, vão testar o seu ataque.
+@PetalburgCity_Gym_Text_MaryPostBadge
+Sabe o que um Treinador busca? Ser unha e carne com o seu Pokémon.
+@PetalburgCity_Gym_Text_AlexiaIntro
+Com a Defesa lá em cima, eu posso atacar sem medo.
+@PetalburgCity_Gym_Text_AlexiaDefeat
+Nossa defesa não segurou…
+@PetalburgCity_Gym_Text_AlexiaPostBattle
+Aprendi uma lição hoje. Pode seguir! / A porta da esquerda leva à Sala da Força. / A da direita, à Sala do Golpe Único. Nas duas só tem gente boa de ataque.
+@PetalburgCity_Gym_Text_AlexiaPostBadge
+Oi! Já experimentou Surfar?
+@PetalburgCity_Gym_Text_JodyIntro
+Nosso Líder mandou ir com tudo para cima de você. Até de você!
+@PetalburgCity_Gym_Text_JodyDefeat
+Mas… eu fui com tudo!
+@PetalburgCity_Gym_Text_JodyPostBattle
+Seu jeito de lutar… É igualzinho ao do seu pai. / Pode passar! O Líder está esperando!
+@PetalburgCity_Gym_Text_JodyPostBadge
+Deixar o Pokémon forte é bom. Mas sabe o que decide a luta? / O carinho que você tem por ele.
+@PetalburgCity_Gym_Text_DoorAppearsLocked
+A porta parece trancada…
+@PetalburgCity_Gym_Text_EnterSpeedRoom
+A placa diz “Sala da Velocidade”. / Quer entrar?
+@PetalburgCity_Gym_Text_DoorAppearsLocked2
+A porta parece trancada…
+@PetalburgCity_Gym_Text_EnterAccuracyRoom
+A placa diz “Sala da Precisão”. / Quer entrar?
+@PetalburgCity_Gym_Text_EnterConfusionRoom
+A placa diz “Sala da Confusão”. / Quer entrar?
+@PetalburgCity_Gym_Text_EnterDefenseRoom
+A placa diz “Sala da Defesa”. / Quer entrar?
+@PetalburgCity_Gym_Text_EnterRecoveryRoom
+A placa diz “Sala da Cura”. / Quer entrar?
+@PetalburgCity_Gym_Text_EnterStrengthRoom
+A placa diz “Sala da Força”. / Quer entrar?
+@PetalburgCity_Gym_Text_EnterOHKORoom
+A placa diz “Sala do Golpe Único”. / Quer entrar?
+@PetalburgCity_Gym_Text_EnterGymLeadersRoom
+“Sala do Líder. Venha ver com os próprios olhos que Pokémon esperam por você!” / Quer entrar?
+@PetalburgCity_Gym_Text_GymStatue
+Ginásio Pokémon de Ouro Velho
+@PetalburgCity_Gym_Text_GymStatueCertified
+Ginásio Pokémon de Ouro Velho / Treinadores reconhecidos por Bento:|{PLAYER}
+@PetalburgCity_Gym_Text_NormanPreRematch
+Painho: {PLAYER}… Eu sentia que você viria. / Nunca vou recusar um desafio seu. / Aqui dentro não importa se a gente é família. / …Aliás, importa, sim. Por isso mesmo a gente deve dar o melhor. Não é, {PLAYER}?
+@PetalburgCity_Gym_Text_NormanRematchDefeat
+É… Haha… Acho que me empolguei demais…
+@PetalburgCity_Gym_Text_NormanPostRematch
+Painho: {PLAYER}… Qual é o seu sonho? / O meu… Hahaha… O meu já se realizou.
+@PetalburgCity_Gym_Text_NormanRematchNeedTwoMons
+Painho: {PLAYER}… Eu sentia que você viria. / Nunca vou recusar um desafio seu. / Hum? Peraí. Você só tem um Pokémon em condições de lutar? / Volte com pelo menos dois.
+@PetalburgWoods_Text_NotAOneToBeFound
+Hummm… Nem sinal de nenhum…
+@PetalburgWoods_Text_HaveYouSeenShroomish
+Oi! Por acaso você viu um Shroomish por aqui? / Eu sou doido por esse Pokémon.
+@PetalburgWoods_Text_IWasGoingToAmbushYou
+Eu ia fazer uma tocaia, mas você resolveu passear na mata o dia todo! / Cansei de esperar. Então vai ser no grito mesmo!
+@PetalburgWoods_Text_HandOverThosePapers
+Ei, pesquisador da Mandacaru! / Passe para cá esses papéis!
+@PetalburgWoods_Text_YouHaveToHelpMe
+Aaaaai, meu Deus! / Você é Treinador, não é? Me ajude, por favor!
+@PetalburgWoods_Text_NoOneCrossesTeamAqua
+Hã? Vai defender esse aí? / Quem atravessa o caminho da Progresso S.A. não tem perdão, nem criança! / Venha, vamos resolver isso agora!
+@PetalburgWoods_Text_YoureKiddingMe
+Tá de sacanagem! Que força é essa?!
+@PetalburgWoods_Text_YouveGotSomeNerve
+Grrr… Tem que ter muita coragem para se meter com a Progresso S.A.! / Eu queria revanche, mas estou sem Pokémon… / Deixe estar. A empresa também tem negócios em Pedra Grande. / Por hoje você escapou!
+@PetalburgWoods_Text_ThatWasAwfullyClose
+Ufa… Essa foi por um triz! / Graças a você, eles não levaram os meus documentos. / Já sei! Fique com esta Grande Bola como agradecimento!
+@PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro
+Espere… Aquele sujeito disse que a Progresso S.A. tem negócios em Pedra Grande?
+@PetalburgWoods_Text_ICantBeWastingTime
+Ai, ai, ai! Isso é grave! Não posso perder tempo!
+@PetalburgWoods_Text_YoureLoadedWithItems
+Sua mochila está lotada. Não cabe nem esta Grande Bola.
+@PetalburgWoods_Text_GoBugPokemonTeam
+Capturei um montão de Pokémon! Vai, minha tropa de insetos!
+@PetalburgWoods_Text_ICouldntWin
+Com tanto Pokémon, e eu perdi…
+@PetalburgWoods_Text_ImOutOfPokeBalls
+Capturei tanto Pokémon que acabaram as Poké Bolas.
+@PetalburgWoods_Text_InstantlyPopularWithBugPokemon
+Leve um Pokémon Inseto para a escola e fique famoso na hora!
+@PetalburgWoods_Text_CantBePopularIfILose
+Se eu perder, ninguém me acha legal.
+@PetalburgWoods_Text_PeopleRespectYou
+Quem tem um Pokémon Inseto dos grandes é respeitado no recreio.
+@PetalburgWoods_Text_IWantRematch1
+Quando os meus insetos crescerem, quero revanche! / Vou registrar você no meu PokéNav!
+@PetalburgWoods_Text_IWantRematch2
+Quando os meus insetos crescerem, quero revanche! / Vou registrar você no meu PokéNav!
+@PetalburgWoods_Text_MyPokemonHaveGrown
+Meus insetos cresceram. Agora fico famoso de novo!
+@PetalburgWoods_Text_CantBePopularIfLose
+Se eu perder, ninguém me acha legal.
+@PetalburgWoods_Text_IveBeenTrainingHard
+Quem tem Pokémon forte fica famoso, né? Por isso treinei tanto.
+@PetalburgWoods_Text_StayOutOfTallGrass
+E aí! Seus Pokémon estão bem? / Se estiverem fracos, fique longe do mato alto.
+@PetalburgWoods_Text_HiddenItemsExplanation
+Às vezes tem coisa no chão que a gente não enxerga. / Por isso eu ando sempre de olho.
+@PetalburgWoods_Text_TryUsingThisItem
+Olha só! É a Insígnia do Ginásio de Pedra Grande! / Então você é Treinador. Experimente este item.
+@PetalburgWoods_Text_MiracleSeedExplanation
+É uma Semente Milagrosa. Quem a segura fica com os golpes de Planta mais fortes. / E tem muito mais item bom para Pokémon segurar por aí.
+@PetalburgWoods_Text_TrainerTipsExperience
+Dica para Treinador / Todo Pokémon que entra na batalha ganha Experiência. / Para treinar um fraquinho, coloque-o no começo da lista e troque logo que a luta começar. / Assim ele aprende sem apanhar.
+@PetalburgWoods_Text_TrainerTipsPP
+Dica para Treinador / Além dos Pontos de Saúde (PS), os Pokémon têm Pontos de Poder (PP), gastos a cada golpe. / Se os PP acabarem, leve-o a um Centro Pokémon.
+@Route104_Text_BrineyLivesInSeasideCottage
+Naquela casinha da praia mora o Seu Dorival. / Foi jangadeiro famoso, nunca teve medo de mar bravo.
+@Route104_Text_WhatsItLikeAtBottomOfSea
+O mar, né… / Como será lá no fundo?
+@Route104_Text_ThrowBallAtWeakenedPokemon
+Antes de jogar a Poké Bola, canse o Pokémon selvagem. / Fica mais fácil se ele estiver envenenado, queimado ou dormindo.
+@Route104_Text_OnlyThrowBallAtWildPokemon
+Pegar Pokémon dos outros é roubo! / Poké Bola é só para Pokémon selvagem.
+@Route104_Text_ImNotATrainer
+Eu, não! Não sou Treinador. / Mas é isso: quando dois Treinadores se olham, tem batalha. / Se não quiser lutar, passe longe dos olhos deles.
+@Route104_Text_LikeFillingMouthWithSeedsTakeThis
+Eu adoro encher a boca de semente de melancia e cuspir longe! / Tome, experimente também! / Um Pokémon aprende com isso um golpe que dispara sementes.
+@Route104_Text_TMsAreOneTimeUse
+Um conselho! / MT quer dizer Máquina Técnica. Ela ensina um golpe ao seu Pokémon. / Pense bem antes de trocar um golpe por outro!
+@Route104_Text_DontNeedThisTakeIt
+Esta floricultura começou a vender mudas. / Fiquei tão feliz que comprei demais. / Não preciso mais desta Erva Branca. Quer ficar com ela?
+@Route104_Text_FlowerShopSellingSaplings
+Esta floricultura começou a vender mudas. / Comprei tanto que nem sei onde plantar.
+@Route104_Text_MrBrineysCottage
+Casa do Seu Dorival
+@Route104_Text_RouteSignPetalburg
+Rota 104|{RIGHT_ARROW} Ouro Velho
+@Route104_Text_RouteSignRustboro
+Rota 104|{UP_ARROW} Pedra Grande
+@Route104_Text_PrettyPetalFlowShop
+Floricultura Flor do Ipê
+@Route104_Text_TrainerTipsDoubleBattles
+Dica para Treinador / Em Pindorama há duplas que desafiam para lutas de dois contra dois: as Batalhas em Dupla. / Nelas entram os dois primeiros Pokémon da sua lista. Preste atenção na ordem!
+@Route104_Text_MayWeShouldRegister
+{RIVAL}: Oi, {PLAYER}! / Olha, a Mandacaru instalou a Chamada no seu PokéNav! / Vamos trocar contato para se falar a qualquer hora.
+@Route104_Text_RegisteredMay
+{PLAYER} registrou {RIVAL} no PokéNav.
+@Route104_Text_MayHowsYourPokedex
+{RIVAL}: Ah, e a sua Pokédex, {PLAYER}, como vai?
+@Route104_Text_MayMinesDecentLetsBattle
+A minha está ficando bonita. Então… que tal uma batalha?
+@Route104_Text_MayHaventRaisedPokemon
+{RIVAL}: Ué, o que foi? / Não treinou os seus Pokémon? Assim não dá, hein!
+@Route104_Text_MayLetsBattle
+{RIVAL}: E aí? Vai uma batalha agora?
+@Route104_Text_MayIntro
+{RIVAL}: Você começou agora, {PLAYER}. Eu não posso perder!
+@Route104_Text_MayDefeat
+Vixe! Você está melhor do que eu pensava!
+@Route104_Text_MayPostBattle
+{RIVAL}: Dá para ver que você leva jeito. / Mas Pokémon não é só batalha. Olhe o Seu Dorival, que trata a Pipa como filha. / Amizade vale mais do que vitória.
+@Route104_Text_BrendanWeShouldRegister
+{RIVAL}: Opa, {PLAYER}! / Que chique, a Mandacaru instalou a Chamada no seu PokéNav! / Vamos trocar contato para não se perder.
+@Route104_Text_RegisteredBrendan
+{PLAYER} registrou {RIVAL} no PokéNav.
+@Route104_Text_BrendanHowsYourPokedex
+{RIVAL}: E a Pokédex, {PLAYER}? Já encheu alguma página?
+@Route104_Text_BrendanDoingGreatLetsBattle
+A minha vai de vento em popa! / Quer ver na prática? Bora lutar!
+@Route104_Text_BrendanNoConfidence
+{RIVAL}: O que foi? Está sem confiança nos seus Pokémon?
+@Route104_Text_BrendanLetsBattle
+{RIVAL}: E aí? Quer lutar comigo?
+@Route104_Text_BrendanIntro
+{RIVAL}: Sei que você começou agora, mas não vou pegar leve!
+@Route104_Text_BrendanDefeat
+Hum… Você manda bem.
+@Route104_Text_BrendanPostBattle
+{RIVAL}: Você está pegando o jeito. / Mas Pokémon não é só batalha. Olhe o Seu Dorival, que trata a Pipa como filha. / Amizade vale mais do que vitória.
+@Route104_MrBrineysHouse_Text_WaitUpPeeko
+Seu Dorival: Peraí, menina! Volte aqui, Pipa!
+@Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford
+Hum? É {PLAYER}! Você salvou a minha Pipa! Eu lhe devo a vida! / Como é? Quer navegar comigo? / Sei… / Tem uma carta para a Ilha da Jangada e um pacote para Porto Maré? / Que vida corrida, essa! / Pois veio à pessoa certa! Vamos à Ilha da Jangada!
+@Route104_MrBrineysHouse_Text_SetSailForDewford
+Seu Dorival: Rumo à Ilha da Jangada! / Içar a vela! Pipa, minha filha, o mar está para nós!
+@Route104_MrBrineysHouse_Text_DeclineDeliverySail
+Seu Dorival: Ah, é? As entregas podem esperar? / Então é só me chamar quando quiser navegar!
+@Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford
+Seu Dorival: Ó de casa! Já sei o que você quer! / Levar uma carta à Ilha da Jangada e um pacote a Porto Maré. / Deixe com este velho! Primeiro, a Ilha da Jangada.
+@Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford
+Seu Dorival: Ó de casa! Já sei o que você quer! / Levar um pacote ao Capitão Estrela, em Porto Maré. / Deixe com este velho! Primeiro, a Ilha da Jangada.
+@Route104_MrBrineysHouse_Text_WhereAreWeBound
+Seu Dorival: Ó de casa! Com você, vou para o mar a qualquer hora! / Então, para onde vamos?
+@Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail
+Seu Dorival: Está certo. A Pipa lhe deve a vida. / É só me chamar quando quiser navegar!
+@Route104_MrBrineysHouse_Text_Peeko
+Pipa: Pii piihiiôô!
+@PetalburgCity_House1_Text_TravelingIsWonderful
+Viajar é bom demais! / Quando moço, rodei este país de boleia, do mangue à serra!
+@PetalburgCity_House1_Text_GoOnAdventure
+Ai, ai… / Eu queria sair por aí com uns Pokémon… / Entrar no mato molhado… Subir serra… / Atravessar mar bravo… Se perder numa caverna… / E de noite, sentir saudade de casa… / Viajar deve ser uma maravilha!
+@PetalburgCity_House2_Text_NormanBecameGymLeader
+O Bento virou o Líder do Ginásio daqui. / Parece que mandou buscar a família lá de longe.
+@PetalburgCity_House2_Text_BattledNormanOnce
+Lutei com o Bento uma vez. Rapaz, ele é forte demais. / Sei lá, parece que nasceu para isso.
+@PetalburgCity_Mart_Text_WeakWillGrowStronger
+Pokémon fraco hoje é Pokémon forte amanhã. / O principal é amor!
+@PetalburgCity_Mart_Text_RepelIsUseful
+Já usou Repelente? Espanta os Pokémon selvagens, ótimo quando se está com pressa.
+@PetalburgCity_Mart_Text_TakeSomeAntidotesWithYou
+Está levando Antídoto? / Pokémon envenenado vai perdendo PS. Leve uns, é melhor prevenir.
+@PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem
+Esse sistema que guarda Pokémon no PC… / Quem inventou isso é um gênio!
+@PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP
+Meu Pokémon comeu uma Fruta Oran e recuperou o PS!
+@PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon
+Existem muitos tipos de Pokémon. / Cada tipo é forte contra uns e fraco contra outros. / Dependendo do tipo, a luta é moleza ou é osso.
+@PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType
+O seu Pinhapio, por exemplo, é de Planta e Voador. / É forte contra Água, Terra e Lutador. / Mas cuidado com Fogo e, principalmente, com Gelo.
+@PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType
+O seu Filhonça, por exemplo, é do tipo Fogo. / É forte contra Planta e Inseto. / Mas é fraco contra Água.
+@PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType
+O seu Mangueco, por exemplo, é do tipo Água. / É forte contra Fogo. / Mas é fraco contra Planta e Elétrico.
+@OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC
+Aquele PC ali no canto é para todo Treinador usar. / Ou seja, é para você também.
+@OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat
+Centro Pokémon é bom demais! / Atende todo mundo, quantas vezes precisar, e é tudo de graça. Orgulho nosso!
+@OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable
+O Clube Sem Fio, no segundo andar, foi inaugurado faz pouco. / Mas dizem que ainda está em obras.
+@OldaleTown_PokemonCenter_1F_Text_TradedInWirelessClub
+O Clube Sem Fio, no segundo andar, foi inaugurado faz pouco. / Já fiz uma troca lá!

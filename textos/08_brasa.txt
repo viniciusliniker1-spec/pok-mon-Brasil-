@@ -1,0 +1,734 @@
+@FallarborTown_Text_ShadyCharactersCozmosHome
+Tem coisa errada acontecendo, e eu não estou gostando! / Vi uns sujeitos esquisitos entrando e saindo da casa do Prof. Cosme Zito…
+@FallarborTown_Text_RegionKnownForMeteors
+Esta região é famosa pelos meteoros desde o tempo dos antigos. / Dizem que foi uma pedra do céu que abriu a Cachoeira dos Meteoros.
+@FallarborTown_Text_MyPreciousAzurill
+Olhe só! É a minha Azurill, minha preciosidade! / É lisinha, fofinha e macia!
+@FallarborTown_Text_Azurill
+Azurill: Rurrilúúú.
+@FallarborTown_Text_HaveYouChallengedFlannery
+Já desafiou a Jurema, Líder de Águas Quentes? / O avô dela era famoso, já foi da Elite dos Quatro. / Essa menina vai longe também.
+@FallarborTown_Text_BattleTentSign
+Tenda de Batalha de Cinzal / “Que se juntem os melhores times!”
+@FallarborTown_Text_TownSign
+Cinzal / “Da cinza também nasce roça.”
+@FallarborTown_Text_MoveTutorSign
+Casa do Professor de Golpes / “Ensinam-se golpes a Pokémon.”
+@FallarborTown_BattleTentLobby_Text_MakeThinkImJustKid
+Hehehe… / Vou me fazer de criancinha para todo mundo pegar leve. / Aí eu ganho de todos e levo o título!
+@FallarborTown_BattleTentLobby_Text_FallarborTentMyFavorite
+Cada cidade tem uma Tenda diferente. / A minha preferida é a de Cinzal. / Aqui o Treinador tem que confiar de verdade no Pokémon.
+@FallarborTown_BattleTentLobby_Text_CameToCampOut
+Falaram em tenda, e eu vim acampar. / Não sabia que as barracas de hoje eram tão chiques! / Já que estou aqui, vou tentar lutar!
+@FallarborTown_BattleTentLobby_Text_ScottLookingForSomeone
+Olavo: Oi, {PLAYER}! Você também veio à Tenda! / O pessoal daqui é sossegado, gente boa. / Mas eu procuro alguém com… como direi? / Fome de bola! / Se aparecesse um Treinador assim, na hora eu… / Opa! Deixe para lá! Continue treinando!
+@FallarborTown_BattleTentLobby_Text_ScottMakeChallenge
+Olavo: Não perca tempo comigo! Vá lá e lute!
+@FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow
+Prof. Zito: Ai… Eu fui muito bobo de contar à Coivara onde achar meteoritos… / Aquele da Cachoeira dos Meteoros… nunca mais vai ser meu…
+@FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt
+Ué? / Isso aí… / Será que… / É o meteorito que a Coivara levou! / Por favor, me dá? / De graça, não! Troco por esta MT!
+@FallarborTown_CozmosHouse_Text_PleaseUseThisTM
+Prof. Zito: Essa MT é a minha gratidão. Use bem!
+@FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch
+Prof. Zito: Nem acredito! Que alegria! / Vai ajudar demais a minha pesquisa!
+@FallarborTown_CozmosHouse_Text_CrushedWithDisappointment
+Prof. Zito: Ah… Fiquei arrasado…
+@FallarborTown_CozmosHouse_Text_MayIHaveMeteorite
+Prof. Zito: Por favor, me dá esse meteorito? / De graça, não! Troco por esta MT!
+@FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls
+O Prof. Zito foi à Cachoeira dos Meteoros, na Rota 114, com um pessoal da Coivara.
+@FallarborTown_CozmosHouse_Text_FeelSorryForCozmo
+Coitado do Prof. Zito… Está tão tristinho…
+@FallarborTown_CozmosHouse_Text_CozmoIsSoHappy
+Olhe o Prof. Zito, todo feliz! Que gracinha.
+@FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor
+Sou o Professor de Golpes. / Conheço todos os golpes que um Pokémon pode aprender. / Se quiser, ensino um ao seu. / Só cobro uma Escama Coração. Estou colecionando.
+@FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove
+Olha! Uma Escama Coração de verdade! / Já sei: quer que eu ensine um golpe?
+@FallarborTown_MoveRelearnersHouse_Text_TutorWhichMon
+Qual Pokémon vai ter aula?
+@FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove
+Qual golpe eu ensino?
+@FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon
+Desculpe… / Não tenho nenhum golpe para ensinar a ele.
+@FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale
+{PLAYER} entregou uma Escama Coração.
+@FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale
+Se precisar de um golpe, volte com uma Escama Coração.
+@FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg
+Hã? Não dá para ensinar golpe a um Ovo!
+@FallarborTown_Mart_Text_DecidingSkittyEvolve
+Não sei se faço a minha Skitty evoluir. / É só usar esta Pedra da Lua, mas que dúvida… / Ela vai ficar bem mais forte. / Só que vai ficar tão diferente…
+@FallarborTown_Mart_Text_Skitty
+Skitty: Miau?
+@FallarborTown_Mart_Text_SellNuggetIFound
+Achei esta Pepita por aí… Só serve para vender mesmo.
+@FallarborTown_PokemonCenter_1F_Text_LanetteGreeting
+Oi. Você é…? / {PLAYER}, é? E é Treinador, dá para ver. / Então usa o Sistema de Caixas que eu criei! / Como eu sei? É só pensar um pouco. / Você veio falar comigo porque queria usar este PC. / Ah, desculpe. Eu sou a Janete. / Que bom conhecer quem usa o meu sistema! / Apareça lá em casa, na Rota 114.
+@FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown
+Como eram os Pokémon de antigamente? / O Maníaco dos Fósseis, lá no fim da cidade, deve saber.
+@FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees
+Na roça de Cinzal, a gente planta mudas que aguentam até cinza de vulcão. / Aqui o povo é igual às mudas.
+@MeteorFalls_1F_1R_Text_WithThisMeteorite
+Hehehe! / Com este meteorito, aquele bicho do Morro da Chaminé vai…
+@MeteorFalls_1F_1R_Text_DontExpectMercyFromMagma
+Hã? / Não sei quem é você, mas, se atrapalhar a Coivara, vai se queimar!
+@MeteorFalls_1F_1R_Text_HoldItRightThereMagma
+Paradinhos aí, Coivara! / Se pensam que vão fazer o que querem, estão muito enganados!
+@MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua
+Hehehe! Até a Progresso S.A. veio para a festa! / Que trabalheira lidar com vocês… / Mas tanto faz! / O meteorito é nosso. Rumo ao Morro da Chaminé! / Hehehe! Fui, engravatados!
+@MeteorFalls_1F_1R_Text_ArchieSeenYouBefore
+Valério: Ora, nós já nos vimos. No museu de Porto Maré. / {PLAYER}, não é? / Pensei que você fosse da Coivara. / Que criança curiosa… / A Coivara é um bando de incendiários. Queimam a mata para abrir terra. / Péssimo para os negócios: sem mata, não há rio voador. Sem rio voador, o que é que eu vendo?
+@MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma
+Doutor, temos que ir atrás da Coivara…
+@MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo
+Valério: Sim, sim, depressa! / Sabe-se lá o que vão aprontar no Morro da Chaminé!
+@MeteorFalls_1F_1R_Text_ArchieFarewell
+Valério: {PLAYER}, abra o olho com a Coivara também. / Passar bem!
+@MeteorFalls_1F_1R_Text_MeetProfCozmo
+Eu… eu sou o Prof. Zito… / A Coivara me pediu para guiá-los até a Cachoeira dos Meteoros… / E me passaram a perna! Levaram o meu meteorito… / Aí chegou outro bando, a tal Progresso S.A. / Depois… não entendi mais nada. / Mas a Coivara… / O que vão fazer com o meteorito no Morro da Chaminé?
+@MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney
+Prof. Zito: O que será que a Coivara vai fazer com o meteorito no Morro da Chaminé?
+@MeteorFalls_1F_2R_Text_NicolasIntro
+Aqui treina quem usa Dragões. / Até o Campeão vem aqui. Viu como é especial?
+@MeteorFalls_1F_2R_Text_NicolasDefeat
+Urgh! Não esperava tanta força!
+@MeteorFalls_1F_2R_Text_NicolasRematchDefeat
+Urgh! Não esperava tanta força!
+@MeteorFalls_1F_2R_Text_NicolasPostBattle
+O caminho é longo e duro. / Quando será que eu e os meus Pokémon seremos os melhores?
+@MeteorFalls_1F_2R_Text_NicolasRegister
+Quero conhecer melhor a sua força. Vou registrar você no meu PokéNav.
+@MeteorFalls_1F_2R_Text_NicolasRematchIntro
+Desde aquele dia, treinamos sem parar. / Ajude a gente a ver o quanto melhorou!
+@MeteorFalls_1F_2R_Text_NicolasPostRematch
+Você também treinou, está na cara. / Enquanto você for forte, eu também posso crescer!
+@MeteorFalls_1F_2R_Text_JohnIntro
+João: Sempre lutamos juntos, nós dois. É muita confiança!
+@MeteorFalls_1F_2R_Text_JohnRematchIntro
+João: Sempre lutamos juntos, nós dois. É muita confiança!
+@MeteorFalls_1F_2R_Text_JohnDefeat
+João: Ih… Perdemos, minha velha.
+@MeteorFalls_1F_2R_Text_JohnRematchDefeat
+João: Ih… Perdemos, minha velha.
+@MeteorFalls_1F_2R_Text_JohnPostBattle
+João: Temos cinquenta anos de casados. / Pensando bem, nunca ganhei uma batalha da minha mulher.
+@MeteorFalls_1F_2R_Text_JohnNotEnoughMons
+João: Ora, ora, que Treinador novinho! / Quer lutar com a gente? Então volte com mais Pokémon.
+@MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons
+João: Ora, ora, que Treinador novinho! / Quer lutar com a gente? Então volte com mais Pokémon.
+@MeteorFalls_1F_2R_Text_JohnRegister
+João: Quando der, você luta com a gente de novo?
+@MeteorFalls_1F_2R_Text_JayIntro
+Dalva: Temos cinquenta anos de casados. / Nada neste mundo separa a gente.
+@MeteorFalls_1F_2R_Text_JayDefeat
+Dalva: Ai… Perdemos, meu velho.
+@MeteorFalls_1F_2R_Text_JayRematchDefeat
+Dalva: Ai… Perdemos, meu velho.
+@MeteorFalls_1F_2R_Text_JayPostBattle
+Dalva: Cinquenta anos de casados… / Toda briga a gente resolvia na batalha…
+@MeteorFalls_1F_2R_Text_JayNotEnoughMons
+Dalva: Ora, ora, que Treinador novinho! / Se quiser lutar com a gente, volte com mais Pokémon, meu bem.
+@MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons
+Dalva: Ora, ora, que Treinador novinho! / Se quiser lutar com a gente, volte com mais Pokémon, meu bem.
+@MeteorFalls_1F_2R_Text_JohnPostRematch
+João: Cinquenta anos de casados… / Eu e a minha velha lutamos todo santo dia…
+@MeteorFalls_1F_2R_Text_JayRematchIntro
+Dalva: Temos cinquenta anos de casados. / Foi um apoiando o outro que ficamos fortes.
+@MeteorFalls_1F_2R_Text_JayPostRematch
+Dalva: Cinquenta anos… Já vimos de tudo. / Que venham mais lembranças boas.
+@MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst
+Ciro: Uau, {PLAYER}! Como você me achou aqui? / Você… por acaso pensa que eu só gosto de pedra? / Não, não pode ser. / Nós lutamos lado a lado em Lança Céu. / Você sabe do que eu sou capaz. / Muito bem, {PLAYER}. Se veio para lutar de verdade, prepare-se!
+@MeteorFalls_StevensCave_Text_StevenDefeat
+Você… Eu não fazia ideia de que tinha ficado tão forte…
+@MeteorFalls_StevensCave_Text_MyPredictionCameTrue
+Ciro: Pensando bem, desde aquele dia na caverna, eu já sentia. / Sabia que você ia ser Campeão. / Eu costumo acertar. / E agora, para onde você vai? / … … … … … … / Hehehe, isso nem eu sei dizer.
+@MtChimney_Text_MeteoriteWillActivateVolcano
+A força deste meteorito… / Com esta máquina, o Morro da Chaminé vai ferver… / E lá no fundo da cratera… Hehehe…
+@MtChimney_Text_MaxieIntro
+Brasa: Hum? E você, quem é? / … … … … … … / Ah, a criança que anda dando prejuízo ao Doutor Valério! / Hunf! E agora quer se meter com a Coivara? / Escute aqui. Meu avô queimou mata para plantar. Meu pai queimou mata para criar. / Terra boa é terra limpa! Floresta não enche barriga! / Debaixo deste morro dorme um bicho de fogo. Quando ele acordar, não vai sobrar um pé de pau em Pindorama! / Epa! Falei demais. / Não faz mal! Vou lhe ensinar o que acontece com quem se mete com o Coronel Brasa!
+@MtChimney_Text_MaxieDefeat
+O quê?! / Eu, o Coronel Brasa, vencido?!
+@MtChimney_Text_MaxieYouHaventSeenLastOfMagma
+Brasa: Chega! Por hoje, eu recuo. / Mas a Coivara não acabou, não! / Hehehe… / Mesmo sem o meteorito, se a gente conseguir aquela Esfera…
+@MtChimney_Text_TabithaIntro
+Hehehe! / Veio até aqui em cima! / Mas é tarde! O meteorito já está com o Coronel!
+@MtChimney_Text_TabithaDefeat
+Hehehe… / Eu perdi, mas, se o Coronel acordar aquele bicho…
+@MtChimney_Text_TabithaPostBattle
+Coronel, depressa! Use a força do meteorito! / Hehehe…
+@MtChimney_Text_Grunt2Intro
+A Coivara trabalha pelo bem do povo! / Queimou, limpou, virou pasto. Todo mundo sai ganhando! / Quer dizer… foi o que o Coronel falou.
+@MtChimney_Text_Grunt2Defeat
+Hã? Como assim, eu perdi?
+@MtChimney_Text_Grunt2PostBattle
+O Coronel diz que todo mundo vai ficar feliz. / Então por que todo mundo reclama da fumaça?
+@MtChimney_Text_Grunt1Intro
+Com mais terra, vou ter a minha fazenda! / Vai ser bem onde hoje é aquela mata!
+@MtChimney_Text_Grunt1Defeat
+A minha fazenda…
+@MtChimney_Text_Grunt1PostBattle
+Criança tem que estar é brincando no rio! / Enquanto ainda tem rio…
+@MtChimney_Text_TeamAquaAlwaysMessingWithPlans
+Essa Progresso S.A. é uma praga… Sempre no nosso caminho!
+@MtChimney_Text_MeteoritesPackAmazingPower
+Meteorito tem uma força danada!
+@MtChimney_Text_YouBetterNotMessWithUs
+É melhor não se meter! / A gente vai acordar o bicho pelo bem de todos!
+@MtChimney_Text_AquasNameSimilar
+Nós somos a Coivara! / Eles são a Progresso S.A.! / Eles têm até crachá! Que raiva!
+@MtChimney_Text_DouseThemInFire
+Isso! Taca fogo neles!
+@MtChimney_Text_KeepMakingMoreLand
+A gente vai abrir mais e mais terra!
+@MtChimney_Text_Bufoh
+Buff!
+@MtChimney_Text_ArchieGoStopTeamMagma
+Valério: {PLAYER}! Eu devia imaginar que você viria! / Veja o que esses incendiários estão fazendo! / Querem jogar a força do meteorito no vulcão! / Isso vai causar uma erupção!
+@MtChimney_Text_ArchieIHaveMyHandsFull
+Valério: Grrr… / Quero deter o Brasa, mas não consigo! / São três contra um!
+@MtChimney_Text_ArchieThankYou
+Valério: {PLAYER}! Obrigado! / Você salvou a mata… e os meus investimentos. / Mas… de que lado você está? / Ah, não importa. / Continuaremos de olho na Coivara. / Até breve, {PLAYER}. Muito breve.
+@MtChimney_Text_MagmaOutnumbersUs
+Droga… São muitos! A gente não dá conta!
+@MtChimney_Text_LessHabitatForWaterPokemon
+Se queimarem a mata, seca o rio. Se secar o rio, adeus, represa!
+@MtChimney_Text_MagmasNameSimilar
+Nós somos a Progresso S.A.! / Eles são a Coivara! / Nem CNPJ eles têm!
+@MtChimney_Text_Bushaa
+Buxááá!
+@MtChimney_Text_LavaCookiesJust200
+Olhe o biscoito de lava, especialidade do Morro da Chaminé! / Só ¥200. Vai um?
+@MtChimney_Text_ThankYouDear
+Obrigada, meu bem!
+@MtChimney_Text_YouveNotGotTheMoney
+Ih, meu bem. Sem dinheiro não dá.
+@MtChimney_Text_OhFineThen
+Tudo bem, então.
+@MtChimney_Text_MeteoriteFittedOnMachine
+Há um meteorito encaixado numa máquina esquisita… / Parece que ela está carregando a pedra de energia.
+@MtChimney_Text_RemoveTheMeteorite
+Há um meteorito encaixado numa máquina esquisita… / Quer tirar o meteorito?
+@MtChimney_Text_PlayerRemovedMeteorite
+{PLAYER} tirou o meteorito da máquina.
+@MtChimney_Text_PlayerLeftMeteorite
+{PLAYER} deixou o meteorito onde estava.
+@MtChimney_Text_MachineMakesNoResponse
+A máquina não dá nenhum sinal.
+@MtChimney_Text_RouteSign
+{DOWN_ARROW} Trilha das Pedras|Caminho para Águas Quentes
+@MtChimney_Text_ShelbyIntro
+Fui às águas termais e descansei os ossos. Agora estou tinindo!
+@MtChimney_Text_ShelbyDefeat
+Minha nossa! Você é demais!
+@MtChimney_Text_ShelbyRematchDefeat
+Minha nossa! Você é demais!
+@MtChimney_Text_ShelbyPostBattle
+Ora, perdi. Já não posso me chamar de veterana, né?
+@MtChimney_Text_ShelbyRegister
+Obrigada, meu bem. Foi como lutar com um neto. / Volte para uma revanche.
+@MtChimney_Text_ShelbyRematchIntro
+Quando o seu coração bate junto com o do Pokémon, nada é impossível.
+@MtChimney_Text_ShelbyPostRematch
+Acho que o seu coração já bate junto com o deles.
+@MtChimney_Text_MelissaIntro
+Estou pegando fogo, meu amor! Preciso lutar!
+@MtChimney_Text_MelissaDefeat
+Uh, que partida quente!
+@MtChimney_Text_MelissaPostBattle
+O calor do Morro da Chaminé me aquece todinha!
+@MtChimney_Text_SheilaIntro
+Enfim cheguei ao Morro da Chaminé! Quero lutar!
+@MtChimney_Text_SheilaDefeat
+Você luta que nem vulcão em erupção!
+@MtChimney_Text_SheilaPostBattle
+Vim de tão longe… Só tirar foto seria um desperdício. / Quero lutar e levar biscoito de lembrança.
+@MtChimney_Text_ShirleyIntro
+Depois do banho nas águas termais, estou me sentindo ótima! Vou ganhar!
+@MtChimney_Text_ShirleyDefeat
+Ui! Fora da água dá um frio…
+@MtChimney_Text_ShirleyPostBattle
+Preciso de outro mergulho nas águas termais. Vem comigo? / Brincadeirinha!
+@MtChimney_Text_SawyerIntro
+Que morro bom! Só gente quente para fazer companhia!
+@MtChimney_Text_SawyerDefeat
+Eita, você também é brasa!
+@MtChimney_Text_SawyerPostBattle
+Acho que vou dar um mergulho com o pessoal de Águas Quentes!
+@MtChimney_Text_SawyerRegister
+Gosto de gente esquentadinha. Vou registrar você no meu PokéNav.
+@MtChimney_Text_SawyerRematchIntro
+Aqui só tem gente quente, e eu adoro! Não vou perder!
+@MtChimney_Text_SawyerRematchDefeat
+Nossa, você continua pegando fogo!
+@MtChimney_Text_SawyerPostRematch
+Na verdade, está quente mesmo. Eu vim com roupa demais.
+@MtChimney_CableCarStation_Text_CableCarReadyGetOn
+O teleférico vai descer. Quer embarcar?
+@MtChimney_CableCarStation_Text_StepThisWay
+Por aqui, por favor.
+@Route112_CableCarStation_Text_StepThisWay
+Por aqui, por favor.
+@MtChimney_CableCarStation_Text_RideAnotherTime
+Volte sempre!
+@Route112_CableCarStation_Text_RideAnotherTime
+Volte sempre!
+@Route112_CableCarStation_Text_CableCarReadyGetOn
+O teleférico vai subir. Quer embarcar?
+@JaggedPass_Text_EricIntro
+A Trilha das Pedras… / É assim que eu gosto de morro! / Este sobe e desce mexe com a minha alma!
+@JaggedPass_Text_EricDefeat
+Que gosto amargo!
+@JaggedPass_Text_EricPostBattle
+Na batalha, eu perdi… / Mas, no amor pela serra, ganho de você!
+@JaggedPass_Text_DianaIntro
+Isto aqui não é passeio, não. Não dá nem para estender a toalha.
+@JaggedPass_Text_DianaDefeat
+Ai, não! O chão é todo torto…
+@JaggedPass_Text_DianaPostBattle
+Sabia? / Tem gente que sobe esta trilha de bicicleta!
+@JaggedPass_Text_DianaRegister
+Você volta por aqui? Se voltar, quero revanche.
+@JaggedPass_Text_DianaRematchIntro
+Piquenique é bom em qualquer lugar. Que nem Pokémon!
+@JaggedPass_Text_DianaRematchDefeat
+Só perdi porque o chão é torto!
+@JaggedPass_Text_DianaPostRematch
+Vou esquecer a derrota e curtir a trilha.
+@JaggedPass_Text_EthanIntro
+A Trilha das Pedras é dura. É ótima para treinar.
+@JaggedPass_Text_EthanDefeat
+Acabou antes de eu firmar o pé…
+@JaggedPass_Text_EthanPostBattle
+Com uma bicicleta de manobra, dava para saltar os barrancos.
+@JaggedPass_Text_EthanRegister
+Quando eu me acostumar, vou ganhar! / Me registra no seu PokéNav?
+@JaggedPass_Text_EthanRematchIntro
+Já me acostumei. Agora eu até subo cantando.
+@JaggedPass_Text_EthanRematchDefeat
+Ainda não é fácil lutar neste chão…
+@JaggedPass_Text_EthanPostRematch
+Vou pedir uma bicicleta de manobra ao Zé Magrela, em Nova Faísca…
+@JaggedPass_Text_GruntIntro
+Uai! O que você faz aqui? / O que eu faço aqui? / Não é da sua conta, sô!
+@JaggedPass_Text_GruntDefeat
+Aaargh… / Eu devia ter entrado logo no esconderijo…
+@JaggedPass_Text_GoWhereverYouWant
+Tá, tá bom! Você é forte, admito! / Não ligue para mim. Pode passar!
+@JaggedPass_Text_BoulderShakingInResponseToEmblem
+Opa! A pedra está tremendo com o Emblema da Coivara!
+@JaggedPass_Text_JulioIntro
+Aaai! Descer o morro de uma vez dá um medo!
+@JaggedPass_Text_JulioDefeat
+Estou caindo aos pedaços…
+@JaggedPass_Text_JulioPostBattle
+A bicicleta pulou tanto que o meu traseiro está doendo…
+@JaggedPass_Text_AutumnIntro
+Subo este morro todo dia. Confio na minha força!
+@JaggedPass_Text_AutumnDefeat
+Hum… O que deu errado?
+@JaggedPass_Text_AutumnPostBattle
+O que será aquela pedra esquisita, um pouco mais para cima?
+@LavaridgeTown_Text_MayNiceBadgesTakeThis
+{RIVAL}: {PLAYER}! Quanto tempo! / Ué? Enquanto eu estava de molho, você ganhou a Insígnia de Águas Quentes! / Capturou uns Pokémon bons, hein? Ou melhor, criou bem. / Acho que você merece isto aqui.
+@LavaridgeTown_Text_MayExplainGoGogglesChallengeDad
+{RIVAL}: Com esses Óculos de Areia, dá para atravessar o deserto da Rota 111. / Mas, olha, {PLAYER}… Desafiando Ginásio… / Isso tudo é para não perder para mim, né? / Agora é a hora de você desafiar o seu pai, em Ouro Velho. / Até mais!
+@LavaridgeTown_Text_BrendanNiceBadgesTakeThis
+{RIVAL}: Ei, {PLAYER}, quanto tempo! Tudo bem? / Hum… Bela coleção de Insígnias. / Está certo. Pode ficar com isto.
+@LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad
+{RIVAL}: Leve isso se for ao deserto da Rota 111. / Lá tem Pokémon que não vive em nenhum outro lugar. / E eu… estou pensando em desafiar o Bento, de Ouro Velho. / Seu pai é casca-grossa, hein? / Até mais!
+@LavaridgeTown_Text_HaveEggWillYouTakeIt
+Tenho aqui um Ovo. / Tentei chocar na areia quente, mas não adiantou… / Dizem que ele precisa passear junto com outros Pokémon. / Você é Treinador, não é? Os seus Pokémon têm tanta vida! / Quer levar este Ovo?
+@LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg
+Que bom! Ande bastante com ele, viu?
+@LavaridgeTown_Text_ReceivedTheEgg
+{PLAYER} recebeu o Ovo.
+@LavaridgeTown_Text_NoRoomForThisEgg
+Ih, você está com Pokémon demais. Não cabe o Ovo…
+@LavaridgeTown_Text_AsYouWishThen
+Como quiser… / Se mudar de ideia, estou aqui.
+@LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare
+De vez em quando, aparece um Ovo na creche. / É o que o povo conta.
+@LavaridgeTown_Text_HotSpringsNeverRunDry
+A gente tira água quente à vontade, e nunca acaba. / Parece mágica, né? / É que o vulcão esquenta a água debaixo da terra.
+@LavaridgeTown_Text_PokemonNippedBackside
+Ficar enterrada nesta areia quente… Ai, ai… / Que delícia… / Eh? Aaai! / Um Pokémon beliscou o meu traseiro!
+@LavaridgeTown_Text_OhYouLikeHotSprings
+Ah, você gosta de águas termais? / Tão novinho! Que surpresa.
+@LavaridgeTown_Text_BatheInHotSpringsEveryDay
+Tomo banho nas águas termais todo dia. / Quero ser uma Líder forte e linda que nem a Jurema!
+@LavaridgeTown_Text_IfPokemonInHotSprings
+Se puserem Pokémon na água, vai dar confusão. / Banho elétrico, banho de espuma, banho de lava…
+@LavaridgeTown_Text_HotSpringsClaims
+Dizem que esta água cura nervosismo, dor nas costas, dor de cotovelo e até falta de dinheiro…
+@LavaridgeTown_Text_TownSign
+Águas Quentes / “Banhos termais do Centro Pokémon: descanso garantido!”
+@LavaridgeTown_Text_GymSign
+Ginásio Pokémon de Águas Quentes|Líder: Jurema / “Fogo no coração, brasa no olhar!”
+@LavaridgeTown_Text_HerbShopSign
+Ervas da Vovó / “Se amarga, cura!”
+@LavaridgeTown_Gym_1F_Text_GymGuideAdvice
+E aí, {PLAYER}, futuro Campeão! / A Jurema, de Águas Quentes, usa Pokémon de Fogo. / A paixão dela é mais quente do que o vulcão. / Não chegue muito perto! Jogue água e vá com fé!
+@LavaridgeTown_Gym_1F_Text_GymGuidePostVictory
+Ufa! Essa foi de derreter!
+@LavaridgeTown_Gym_1F_Text_ColeIntro
+Ai, ai, ai, ai! Está quente!
+@LavaridgeTown_Gym_1F_Text_ColeDefeat
+O suor entrou no meu olho…
+@LavaridgeTown_Gym_1F_Text_ColePostBattle
+Ficar na areia quente faz bem para a circulação. / É tiro e queda para dor nas juntas.
+@LavaridgeTown_Gym_1F_Text_AxleIntro
+Vim aqui para relaxar! Não me estresse!
+@LavaridgeTown_Gym_1F_Text_AxleDefeat
+Tomara que a Jurema toste você!
+@LavaridgeTown_Gym_1F_Text_AxlePostBattle
+Aaah… Ufa… / Ficar tempo demais na areia quente cansa a gente…
+@LavaridgeTown_Gym_B1F_Text_KeeganIntro
+Deve estar cansado, né? Não quer deitar na areia quentinha? / Mas resistir à tentação faz parte da vida de Treinador.
+@LavaridgeTown_Gym_B1F_Text_KeeganDefeat
+Quem brinca com fogo se queima…
+@LavaridgeTown_Gym_B1F_Text_KeeganPostBattle
+Você é bom de verdade… Mas a Jurema é forte. / Se bobear, sai de lá queimado.
+@LavaridgeTown_Gym_1F_Text_GeraldIntro
+Será que os seus Pokémon aguentam mil graus?
+@LavaridgeTown_Gym_1F_Text_GeraldDefeat
+Faltou calor…
+@LavaridgeTown_Gym_1F_Text_GeraldPostBattle
+O magma passa de mil graus. / Se venceram os meus, os seus Pokémon aguentam até isso.
+@LavaridgeTown_Gym_1F_Text_DanielleIntro
+Hum… Está bem, eu luto.
+@LavaridgeTown_Gym_1F_Text_DanielleDefeat
+Ah, mas você é forte demais.
+@LavaridgeTown_Gym_1F_Text_DaniellePostBattle
+Vou ser uma Treinadora forte e bonita, que nem a Jurema.
+@LavaridgeTown_Gym_B1F_Text_JaceIntro
+Vamos logo, antes que eu esfrie!
+@LavaridgeTown_Gym_B1F_Text_JaceDefeat
+Que calor, e o meu coração congelou…
+@LavaridgeTown_Gym_B1F_Text_JacePostBattle
+Com essa chama aí dentro, você tem chance contra a Líder.
+@LavaridgeTown_Gym_B1F_Text_JeffIntro
+Está vendo as chamas? Estão comemorando a minha vitória!
+@LavaridgeTown_Gym_B1F_Text_JeffDefeat
+Alguma coisa deu errado.
+@LavaridgeTown_Gym_B1F_Text_JeffPostBattle
+E daí? Eu ando descalço na brasa, que nem em festa de São João! / …Nem pense em imitar!
+@LavaridgeTown_Gym_B1F_Text_EliIntro
+Eu amo morro. Mas amo mais ainda vulcão.
+@LavaridgeTown_Gym_B1F_Text_EliDefeat
+Acho que perdi sem nem entender como.
+@LavaridgeTown_Gym_B1F_Text_EliPostBattle
+Fico aqui porque virei fã da Jurema. / Hehehe.
+@LavaridgeTown_Gym_1F_Text_FlanneryIntro
+Bem-vindo… Não, peraí. / Forasteiro, que bom que chegou até… Não, peraí. / Eu sou a Jurema, Líder deste Ginásio! / É… Não me subestime por ser nova no cargo! / Com as rezas e os golpes que o meu avô me ensinou… é… vou mostrar o fogo desta terra!
+@LavaridgeTown_Gym_1F_Text_FlanneryDefeat
+Ah… Acho que exagerei… / Eu… acabei de virar Líder. / Quis ser igual ao meu avô, e não sou. / Fogo bom é o da fogueira que junta a gente, ele dizia. Não o que destrói. / Tenho que ser eu mesma. / Obrigada por me lembrar disso. Tome, você merece.
+@LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge
+{PLAYER} recebeu de Jurema a Insígnia Fogueira.
+@LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis
+Com a Insígnia Fogueira, os Pokémon até o nível 50 lhe obedecem, mesmo os trocados. / E dá para usar Força fora da batalha. / Este é o meu agradecimento. Leve, sem cerimônia!
+@LavaridgeTown_Gym_1F_Text_ExplainOverheat
+A MT50 ensina Superaquecimento. / Causa um dano danado. / Mas derruba o Ataque Especial de quem usa. Não serve para luta longa.
+@LavaridgeTown_Gym_1F_Text_RegisteredFlannery
+A Líder Jurema agora está no PokéNav.
+@LavaridgeTown_Gym_1F_Text_FlanneryPostBattle
+Sua força me lembra alguém… / Ah! Já sei! Você luta igual ao Bento, o Líder de Ouro Velho.
+@LavaridgeTown_Gym_1F_Text_GymStatue
+Ginásio Pokémon de Águas Quentes
+@LavaridgeTown_Gym_1F_Text_GymStatueCertified
+Ginásio Pokémon de Águas Quentes / Treinadores reconhecidos por Jurema:|{PLAYER}
+@LavaridgeTown_Gym_1F_Text_FlanneryPreRematch
+Jurema: Derrota nenhuma apaga a minha chama. / Eu amo Pokémon, amo lutar e amo este Ginásio! / Bora incendiar outra batalha!
+@LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat
+Ufa! Quase entrei em erupção!
+@LavaridgeTown_Gym_1F_Text_FlanneryPostRematch
+Jurema: Perdi, mas estou de alma lavada. / Não é todo dia que uma luta esquenta assim. / Vamos repetir qualquer dia!
+@LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons
+Jurema: Derrota nenhuma apaga a minha chama. / Eu amo Pokémon, amo lutar e amo este Ginásio! / Bora incendiar outra batalha! / Ué, peraí. Você só tem um Pokémon em pé? / Que pena. Volte com pelo menos dois.
+@LavaridgeTown_HerbShop_Text_WelcomeToHerbShop
+Bem-vindo às Ervas da Vovó: remédio bom e barato!
+@LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine
+Veio até Águas Quentes atrás de remédio do mato? / Que bonito, um jovem assim. / Gostei de você! Tome!
+@LavaridgeTown_HerbShop_Text_ExplainCharcoal
+O Carvão que lhe dei serve para fazer remédio. / E, se um Pokémon segurar, os golpes de Fogo ficam mais fortes.
+@LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike
+Remédio do mato funciona que é uma beleza. Mas o seu Pokémon vai ficar de mal com você. Amarga que só!
+@LavaridgeTown_House_Text_WifeWarmingEggInHotSprings
+Minha mulher está esquentando um Ovo lá nas águas termais. / Ela deixou dois Pokémon na creche e, quando foi ver, tinha um Ovo!
+@LavaridgeTown_House_Text_Zigzagoon
+Zigzagoon: Pchúú!
+@LavaridgeTown_Mart_Text_XSpeedFirstStrike
+Dá para aumentar a Velocidade do Pokémon na luta com um item. / Quem ataca primeiro sai na frente!
+@LavaridgeTown_Mart_Text_LocalSpecialtyOnMtChimney
+No topo do Morro da Chaminé vendem uma gostosura que só tem lá. / Dê a um Pokémon e veja a festa.
+@LavaridgeTown_PokemonCenter_1F_Text_TrainersPokemonSpendTimeTogether
+Acho que Pokémon e Treinador ficam mais amigos com o tempo. / Quanto mais tempo juntos, melhor.
+@LavaridgeTown_PokemonCenter_1F_Text_HotSpringCanInvigorate
+É mágico como a água quente dá energia. / Queria que os meus Pokémon pudessem entrar também.
+@LavaridgeTown_PokemonCenter_1F_Text_TrainersShouldRestToo
+Hohoho! Ei, por aqui você chega às águas termais. / Se o Pokémon descansa, o Treinador também merece.
+@MagmaHideout_1F_Text_Grunt1Intro
+Na chamada da Coivara, os melhores postos vão para quem chega primeiro. / Por isso estou neste cantinho. Sempre me atraso!
+@MagmaHideout_1F_Text_Grunt1Defeat
+Também me atraso para o treino! / Sou fraquinho mesmo…
+@MagmaHideout_1F_Text_Grunt1PostBattle
+Está bem, vou me esforçar um pouco mais…
+@MagmaHideout_1F_Text_Grunt2Intro
+O Coronel mandou cavar o morro, e a gente cavou. / Aí demos de cara com uma coisa de arrepiar! / O que era? / Hahaha! Só conto se você ganhar!
+@MagmaHideout_1F_Text_Grunt2Defeat
+Aaargh! Me pegou!
+@MagmaHideout_1F_Text_Grunt2PostBattle
+Mudei de ideia, não conto. Você vai ver com os próprios olhos! / Surpresa é melhor no final, não acha?
+@MagmaHideout_2F_1R_Text_Grunt14Intro
+Quê, quê, quê? / Aqui só entra gente da Coivara! / E você está sem uniforme… / Muito suspeito! Lute comigo!
+@MagmaHideout_2F_1R_Text_Grunt14Defeat
+Ai, ai… E o meu orgulho de Coivara…
+@MagmaHideout_2F_1R_Text_Grunt14PostBattle
+Quem sente frio devia entrar para a Coivara.
+@MagmaHideout_2F_1R_Text_Grunt3Intro
+Parado aí! / Achou mesmo que eu ia ficar quietinho e deixar você passar?
+@MagmaHideout_2F_1R_Text_Grunt3Defeat
+Uh! Eu me rendo!
+@MagmaHideout_2F_1R_Text_Grunt3PostBattle
+Acho que era melhor ter deixado você passar…
+@MagmaHideout_2F_1R_Text_Grunt4Intro
+Ahá! Um intruso!
+@MagmaHideout_2F_1R_Text_Grunt4Defeat
+Graaah!
+@MagmaHideout_2F_1R_Text_Grunt4PostBattle
+Já perdi. / Preciso mesmo continuar rodando em círculo?
+@MagmaHideout_2F_1R_Text_Grunt5Intro
+Opa, opa! Um intruso!
+@MagmaHideout_2F_1R_Text_Grunt5Defeat
+Resmungo, resmungo…
+@MagmaHideout_2F_1R_Text_Grunt5PostBattle
+Na verdade, eu nem sei lutar direito…
+@MagmaHideout_2F_2R_Text_Grunt15Intro
+Não tenho nada contra você. Só cumpro ordens!
+@MagmaHideout_2F_2R_Text_Grunt15Defeat
+Posso até ter perdido, mas…
+@MagmaHideout_2F_2R_Text_Grunt15PostBattle
+A gente achou uma coisa inacreditável! E pegou a Esfera Azul! / Agora só falta o Coronel… Hehehe… Hahahaha!
+@MagmaHideout_2F_2R_Text_Grunt6Intro
+Eu não suporto calor. Devia ter ido para a Progresso S.A., lá tem ar-condicionado…
+@MagmaHideout_2F_2R_Text_Grunt6Defeat
+É, acho que não nasci para a Coivara…
+@MagmaHideout_2F_2R_Text_Grunt6PostBattle
+Num lugar destes, não dá saudade do mar?
+@MagmaHideout_2F_2R_Text_Grunt7Intro
+De vez em quando, o chão treme. / Será o vulcão? Ou será o Curup… / Opa! Não, nada, esqueça!
+@MagmaHideout_2F_2R_Text_Grunt7Defeat
+Você é brabo que nem vulcão!
+@MagmaHideout_2F_2R_Text_Grunt7PostBattle
+Ganhou por sorte, mas tanto faz. / A Coivara está quase conseguindo o que quer!
+@MagmaHideout_2F_2R_Text_Grunt8Intro
+Um dos nossos se descabelou porque perdeu o Emblema… / Peraí! Foi você que achou?
+@MagmaHideout_2F_2R_Text_Grunt8Defeat
+Não estou acreditando…
+@MagmaHideout_2F_2R_Text_Grunt8PostBattle
+Estou com um pressentimento de que o plano vai dar errado…
+@MagmaHideout_3F_1R_Text_Grunt9Intro
+O que eu fiz para merecer este posto? / A minha orelha está assando!
+@MagmaHideout_3F_1R_Text_Grunt9Defeat
+Vou desmaiar de calor…
+@MagmaHideout_3F_1R_Text_Grunt9PostBattle
+Não acha estranho a gente usar capuz dentro de um vulcão?
+@MagmaHideout_3F_1R_Text_Grunt16Intro
+A gente entrou para realizar o sonho do Coronel. / Não me importa se você é da Progresso S.A. ou só está de passagem. / Quem atrapalha a Coivara se queima!
+@MagmaHideout_3F_1R_Text_Grunt16Defeat
+Ah, não! Você não é de confiança!
+@MagmaHideout_3F_1R_Text_Grunt16PostBattle
+Escute: a Coivara está certa! / Não acredite na propaganda da Progresso S.A.!
+@MagmaHideout_3F_2R_Text_Grunt10Intro
+Eu entendo tudo o que o Coronel fala. Mas sabe de uma coisa? / Cavar o morro para tirar um bicho encantado, roubar meteorito dos outros… / Acho que a gente está passando do ponto. E você?
+@MagmaHideout_3F_2R_Text_Grunt10Defeat
+É, tem alguma coisa errada com a gente mesmo.
+@MagmaHideout_3F_2R_Text_Grunt10PostBattle
+Sabe, perder clareou a minha cabeça. / Meu pai era seringueiro. Vivia da mata em pé. / Da próxima vez que eu vir o Coronel, vou ter uma conversa com ele.
+@MagmaHideout_4F_Text_Grunt11Intro
+Eu queria ver o Curupyro, mas não me deixam ver nem o calcanhar… / Que frustração. / Ai, não! Falei o nome do bicho!
+@MagmaHideout_4F_Text_Grunt11Defeat
+Sem cabeça fria, não dá para ganhar…
+@MagmaHideout_4F_Text_Grunt11PostBattle
+Dizem que os pés do Curupyro são virados para trás. Quem segue o rastro dele se perde. / Será que a gente está se perdendo?
+@MagmaHideout_4F_Text_Grunt12Intro
+Hahaha! Falta pouco! Pouquinho! O nosso sonho vai virar realidade!
+@MagmaHideout_4F_Text_Grunt12Defeat
+Grrr… Cheguei tão longe, e agora isto?
+@MagmaHideout_4F_Text_Grunt12PostBattle
+Coronel! Tem um intruso indo para aí!
+@MagmaHideout_4F_Text_Grunt13Intro
+Ainda não acabou! Por mim você não passa fácil!
+@MagmaHideout_4F_Text_Grunt13Defeat
+Eu sou tão fácil assim de derrubar?
+@MagmaHideout_4F_Text_Grunt13PostBattle
+V-vamos, só mais uma…
+@MagmaHideout_4F_Text_TabithaIntro
+Hehehe! Já que chegou até aqui, eu conto! / É isso mesmo! Lá na frente dorme o Curupyro! / O Coronel acabou de ir até ele! / Vai acordar já, já! Hehe! Hehehe!
+@MagmaHideout_4F_Text_TabithaDefeat
+Derrubado de novo… Hehe…
+@MagmaHideout_4F_Text_TabithaPostBattle
+…E, enquanto você perdia tempo comigo, o Coronel já deve ter acordado o Curupyro…
+@MagmaHideout_4F_Text_MaxieAwakenGroudon
+Brasa: Curupyro… Fogo da mata… / Quantos séculos dormindo neste magma… / É isto que você queria, não é? / Eu lhe trouxe a Esfera Azul. Que o brilho dela o acorde! / Agora me mostre… Queime tudo!
+@MagmaHideout_4F_Text_MaxieGroudonWhatsWrong
+Brasa: Curupyro! O que foi? / Não era a Esfera Azul? / Curupyro! Aonde você vai?!
+@MagmaHideout_4F_Text_MaxieOhItWasYou
+Brasa: Ah, então era você? / Sempre fuçando onde não é chamado… / Já entendi! Foi você quem espantou o bicho!
+@MagmaHideout_4F_Text_MaxieDefeat
+De onde vem tanto jeito com Pokémon?
+@MagmaHideout_4F_Text_MaxieImGoingAfterGroudon
+Brasa: Deve haver um motivo para ele ter fugido… / É isso que você quer dizer, não é? / … … … … … … / Ele olhou para mim com um ódio… Como se EU fosse a praga da mata. / Hunf… Besteira! / Sem o Curupyro, este vulcão não me serve. / Vou atrás dele. Aqui a gente se separa!
+@Route119_Text_MayIntro
+{RIVAL}: {PLAYER}! Onde você estava? Procurei por toda parte! / Quero ver o quanto você melhorou! / Pokémon prontos? Claro que sim! Lá vou eu!
+@Route119_Text_MayDefeat
+Eita! {PLAYER}, você é forte! / Eu estava com medo de você ter parado de treinar.
+@Route119_Text_MayPresentForYou
+{RIVAL}: Mas foi preocupação à toa! Continue assim! / Ah, e tenho um presente para você!
+@Route119_Text_MayExplainFly
+{RIVAL}: Com Voar, o seu Pokémon leva você na hora a qualquer cidade que já visitou. / Mas precisa da Insígnia de Seringal, viu? Não esqueça. / Aproveite e dê uma passada na Vila Cafundó. / A sua mãe deve estar com o coração na mão. / Até mais, {PLAYER}!
+@Route119_Text_BrendanIntro
+{RIVAL}: {PLAYER}! Então é aqui que você procura Pokémon? / Quero ver o quanto melhorou. Vou testar você! / Batalha é batalha! Bora!
+@Route119_Text_BrendanDefeat
+Hum… Você melhorou demais.
+@Route119_Text_BrendanIllGiveYouThis
+{RIVAL}: Com essa força, dá para ir a qualquer lugar. / Tome, isto é seu. Experimente.
+@Route119_Text_BrendanExplainFly
+{RIVAL}: Com Voar, o seu Pokémon leva você na hora a qualquer cidade que já visitou. / Mas precisa da Insígnia de Seringal. / Bom, vou indo!
+@Route119_Text_ScottWayToGoBeSeeingYou
+Olavo: Hahaha! Boa, {PLAYER}! / Acabei de cruzar com um Treinador de bicicleta. / Foi você quem ganhou dele, não foi? Estava na cara! / Saiu vermelho que nem pimenta! / Agora é o Ginásio de Seringal? / Boto fé em você. Até mais, craque!
+@Route119_Text_ScottYouWonAtFortreeGym
+… … … … … …|… … … … … Bip! / Olavo: Fala, {PLAYER}, sou eu! / Eu sabia que você ia ganhar em Seringal! / Acho que você é mesmo o craque que eu procurava. / Tem um torcedor aqui na arquibancada. Continue assim! / … … … … … …|… … … … … Clique!
+@Route119_Text_StayAwayFromWeatherInstitute
+A gente está de vigia. / Ei, você! Fique longe do Instituto do Clima. É perigoso.
+@Route119_Text_DontGoNearWeatherInstitute
+Ficar de vigia é um tédio… / Ei, você! Por favor, não vá ao Instituto do Clima.
+@Route119_Text_ThoughtFlyByCatchingBirdMons
+Eu achava que para Voar tinha que se pendurar num bando de Pokémon Voadores. / E não é que existe uma MO para isso? / Quem me dera ter sabido antes…
+@Route119_Text_TallGrassSnaresBikeTires
+Tsc… Não dá… / O mato agarra na roda. Aqui não se pedala.
+@Route119_Text_CanYourMonMakeSecretBase
+Será que com Poder Secreto dá para fazer uma Base Secreta numa moita grande?
+@Route119_Text_RouteSignFortree
+Rota 119|{RIGHT_ARROW} Seringal
+@Route119_Text_WeatherInstitute
+Instituto do Clima
+@Route119_Text_TrainerTipsDecoration
+Dica para Treinador / Cabem até dezesseis enfeites e móveis na Base Secreta. / Escolha os seus preferidos e deixe tudo com a sua cara!
+@Route119_WeatherInstitute_1F_Text_Grunt1Intro
+O Doutor se interessou pela pesquisa daqui e mandou a gente vir. / Não atrapalhe!
+@Route119_WeatherInstitute_1F_Text_Grunt1Defeat
+Que droga… Perdi para uma criança…
+@Route119_WeatherInstitute_1F_Text_Grunt1PostBattle
+O Doutor sabe de tudo. / Já eu sou só um estagiário. Sei lá o que ele está pensando!
+@Route119_WeatherInstitute_1F_Text_Grunt4Intro
+Ué? O que uma criança faz aqui?
+@Route119_WeatherInstitute_1F_Text_Grunt4Defeat
+Ué? Eu perdi?!
+@Route119_WeatherInstitute_1F_Text_Grunt4PostBattle
+Ai, não… Vou levar bronca por perder para uma criança… / Vou é tirar um cochilo nesta cama…
+@Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs
+Eu cochilei, e todo mundo subiu!
+@Route119_WeatherInstitute_1F_Text_WowYoureStrong
+Uau, você é forte demais! / Queria ser Treinador assim!
+@Route119_WeatherInstitute_1F_Text_ProfStudyingRain
+O professor ama chuva. É fato. / Mas, se chover demais, o povo sofre. Também é fato. / Por isso ele estuda como aproveitar melhor a chuva.
+@Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather
+No segundo andar, estudamos o clima de Pindorama. / Ultimamente, temos visto secas e temporais onde nunca houve…
+@Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo
+Olá! Você nos salvou! / Só não entendi o que a Progresso S.A. queria aqui.
+@Route119_WeatherInstitute_1F_Text_TakeRestInBed
+Há uma cama… Vamos descansar.
+@Route119_WeatherInstitute_2F_Text_Grunt2Intro
+O instituto criou um Pokémon que mexe com o clima. Viemos buscá-lo!
+@Route119_WeatherInstitute_2F_Text_Grunt2Defeat
+Uma criança estragou o nosso plano?
+@Route119_WeatherInstitute_2F_Text_Grunt2PostBattle
+Um Pokémon que controla a chuva? A Progresso S.A. precisa disso! Imagine o lucro!
+@Route119_WeatherInstitute_2F_Text_Grunt3Intro
+Somos da Progresso S.A.! Onde há coisa rara, há uma filial nossa!
+@Route119_WeatherInstitute_2F_Text_Grunt3Defeat
+Você me pegou!
+@Route119_WeatherInstitute_2F_Text_Grunt3PostBattle
+Você não faz ideia do tamanho do nosso projeto! Saia da frente!
+@Route119_WeatherInstitute_2F_Text_Grunt5Intro
+Não me diga que também quer o Pokémon do clima! / Nada disso! A gente chegou primeiro!
+@Route119_WeatherInstitute_2F_Text_Grunt5Defeat
+Ai, olhe só os meus Pokémon…
+@Route119_WeatherInstitute_2F_Text_Grunt5PostBattle
+Hunf, e daí? O que a gente quer… / O que a gente quer mesmo não está aqui… Hihihi…
+@Route119_WeatherInstitute_2F_Text_ShellyIntro
+Ahahaha! / Atrapalhando os negócios da Progresso S.A.? / Ou é muita coragem, ou muita ignorância, ou as duas coisas! / Que gracinha! Eu, Lucrécia, vou acabar com você!
+@Route119_WeatherInstitute_2F_Text_ShellyDefeat
+Ahahaha! Que força irritante!
+@Route119_WeatherInstitute_2F_Text_ShellyPostBattle
+Já não bastava a Coivara, agora tem você! / Por que você mete o nariz nos nossos negócios?
+@Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy
+Temos um problema! / Um bando da Coivara acabou de passar pelo instituto. / Estão indo para o Monte das Almas!
+@Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre
+Quê?! / Não podemos perder tempo aqui! Vamos para o Monte das Almas também! / Ahahaha! Coivara, me aguarde!
+@Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon
+Obrigado! Você nos salvou! / É um jeito diferente de agradecer, mas leve este Pokémon.
+@Route119_WeatherInstitute_2F_Text_NoRoomForPokemon
+Hum? Você não tem espaço para ele.
+@Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform
+{PLAYER} recebeu Castform!
+@Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather
+Esse Pokémon muda de forma com o tempo. / Temos vários aqui. Pode levar sem medo.
+@Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous
+Há anos eu estudo a chuva. A mata respira, a água sobe, e o vento leva tudo pelo céu: são os rios voadores. / Achar que alguém é dono disso é uma piada.
+@Route119_WeatherInstitute_2F_Text_GroudonWeather
+Acompanho o clima de Pindorama inteira. / Agora mesmo, há uma seca em {STR_VAR_1}. / Será que, perto de {STR_VAR_1}…
+@Route119_WeatherInstitute_2F_Text_KyogreWeather
+Acompanho o clima de Pindorama inteira. / Agora mesmo, há um temporal em {STR_VAR_1}. / Será que, perto de {STR_VAR_1}…
+@Route119_WeatherInstitute_2F_Text_NoAbnormalWeather
+Não há mais registro de clima estranho. / Uma chuvinha de vez em quando é uma bênção.
+@Route119_House_Text_RumorAboutCaveOfOrigin
+Ouvi falar de uma tal Gruta da Origem. / Dizem que lá os espíritos dos Pokémon renascem. Será verdade?
+@Route119_House_Text_Wingull
+Wingull: Pihiôô!
+@Route120_Text_StevenGreeting
+Ciro: Hum? {PLAYER}, oi! Quanto tempo! / Tem uma coisa aqui que você não consegue ver, não é? / Se eu usar este aparelho no obstáculo invisível… / Não, não. Mostrar é melhor do que contar. / {PLAYER}, os seus Pokémon estão prontos?
+@Route120_Text_StevenIllWaitHere
+Ciro: Não? / Eu espero aqui, pode se preparar.
+@Route120_Text_StevenReadyForBattle
+Ciro: {PLAYER}, os seus Pokémon estão prontos?
+@Route120_Text_StevenShowMeYourPower
+Ciro: {PLAYER}, me mostre a sua verdadeira força!
+@Route120_Text_StevenUsedDevonScope
+Ciro usou o Visor Mandacaru. / Um Pokémon invisível apareceu! / Assustado, ele atacou!
+@Route120_Text_StevenGiveDevonScope
+Ciro: Entendo… O seu jeito de lutar é fascinante. / Vocês cresceram muito desde a Ilha da Jangada. / Fique com este Visor Mandacaru. / Pode haver outros Pokémon escondidos por aí.
+@Route120_Text_StevenGoodbye
+Ciro: {PLAYER}. / Eu gosto de ver Pokémon e Treinador crescendo juntos. / Vocês estão no caminho certo. / Até a próxima.
+@Kecleon_Text_SomethingUnseeable
+Tem alguma coisa invisível no caminho.
+@Kecleon_Text_WantToUseDevonScope
+Tem alguma coisa invisível no caminho. / Quer usar o Visor Mandacaru?
+@Kecleon_Text_UseDevonScopeMonAttacked
+{PLAYER} usou o Visor Mandacaru. / Um Pokémon invisível apareceu! / Assustado, ele atacou!
+@Route120_Text_RouteSignFortree
+Rota 120|{LEFT_ARROW} Seringal
+@Route120_Text_RouteSign121
+{RIGHT_ARROW} Rota 121|{LEFT_ARROW} Rota 120
+@Route121_Text_OkayMoveOutToMtPyre
+Certo! Vamos ao Monte das Almas!
+@Route121_Text_AheadLoomsMtPyre
+Lá na frente fica o Monte das Almas… / É onde descansam os espíritos dos Pokémon que se foram…
+@Route121_Text_MtPyrePierSign
+Píer do Monte das Almas / …A placa está velha, mal dá para ler…
+@Route121_Text_SafariZoneSign
+“Cheia de Pokémon raros!”|Zona Safári
+@Route123_Text_LoveGrassMonsHaveAny
+Eu amo Pokémon de Planta! / Você tem algum?
+@Route123_Text_YouLikeGrassMonsTooHaveThis
+Ah! / Você também gosta de Pokémon de Planta! / Que alegria! Tome, é pela nossa amizade.
+@Route123_Text_CheckTreesWithMyGrassMon
+Eu examino as árvores com o meu Pokémon de Planta. Sou médica da mata.
+@Route123_Text_RouteSign
+{RIGHT_ARROW} Rota 123|{LEFT_ARROW} Rota 118
+@Route123_Text_RouteSignMtPyre
+{UP_ARROW} Monte das Almas / “Proibido para corações fracos.”
+@Route123_Text_BerryMastersHouse
+Casa do Mestre das Frutas
