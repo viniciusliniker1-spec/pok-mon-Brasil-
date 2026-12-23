@@ -51,6 +51,7 @@
     .levelUpLearnset = sPombichoLevelUpLearnset,
     .teachableLearnset = sPombichoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_PICHOMBO}),
+    OVERWORLD(sPicTable_Pombicho, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Pombicho, gShinyOverworldPalette_Pombicho)
 },
 
 [SPECIES_PICHOMBO] =
@@ -104,6 +105,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sPichomboLevelUpLearnset,
     .teachableLearnset = sPichomboTeachableLearnset,
+    OVERWORLD(sPicTable_Pichombo, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Pichombo, gShinyOverworldPalette_Pichombo)
 },
 
 [SPECIES_BOTINHO] =
@@ -158,6 +160,7 @@
     .levelUpLearnset = sBotinhoLevelUpLearnset,
     .teachableLearnset = sBotinhoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_BOTOLABIA}),
+    OVERWORLD(sPicTable_Botinho, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Botinho, gShinyOverworldPalette_Botinho)
 },
 
 [SPECIES_BOTOLABIA] =
@@ -213,6 +216,7 @@
     .teachableLearnset = sBotolabiaTeachableLearnset,
     .formSpeciesIdTable = sBotolabiaFormSpeciesIdTable,
     .formChangeTable = sBotolabiaFormChangeTable,
+    OVERWORLD(sPicTable_Botolabia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Botolabia, gShinyOverworldPalette_Botolabia)
 },
 
 [SPECIES_MAPINGOR] =
@@ -266,6 +270,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sMapingorLevelUpLearnset,
     .teachableLearnset = sMapingorTeachableLearnset,
+    OVERWORLD(sPicTable_Mapingor, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Mapingor, gShinyOverworldPalette_Mapingor)
 },
 
 [SPECIES_BOITACHA] =
@@ -321,6 +326,7 @@
     .teachableLearnset = sBoitachaTeachableLearnset,
     .formSpeciesIdTable = sBoitachaFormSpeciesIdTable,
     .formChangeTable = sBoitachaFormChangeTable,
+    OVERWORLD(sPicTable_Boitacha, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Boitacha, gShinyOverworldPalette_Boitacha)
 },
 
 [SPECIES_BUMBRASA] =
@@ -376,6 +382,7 @@
     .teachableLearnset = sBumbrasaTeachableLearnset,
     .formSpeciesIdTable = sBumbrasaFormSpeciesIdTable,
     .formChangeTable = sBumbrasaFormChangeTable,
+    OVERWORLD(sPicTable_Bumbrasa, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Bumbrasa, gShinyOverworldPalette_Bumbrasa)
 },
 
 [SPECIES_BONDIM] =
@@ -431,6 +438,7 @@
     .levelUpLearnset = sBondimLevelUpLearnset,
     .teachableLearnset = sBondimTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_BONDACU}),
+    OVERWORLD(sPicTable_Bondim, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Bondim, gShinyOverworldPalette_Bondim)
 },
 
 [SPECIES_BONDACU] =
@@ -484,6 +492,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sBondacuLevelUpLearnset,
     .teachableLearnset = sBondacuTeachableLearnset,
+    OVERWORLD(sPicTable_Bondacu, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Bondacu, gShinyOverworldPalette_Bondacu)
 },
 
 [SPECIES_EQUADIM] =
@@ -537,6 +546,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sEquadimLevelUpLearnset,
     .teachableLearnset = sEquadimTeachableLearnset,
+    OVERWORLD(sPicTable_Equadim, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Equadim, gShinyOverworldPalette_Equadim)
 },
 
 [SPECIES_LATEXIM] =
@@ -591,6 +601,7 @@
     .levelUpLearnset = sLateximLevelUpLearnset,
     .teachableLearnset = sLateximTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_SERINGOR}),
+    OVERWORLD(sPicTable_Latexim, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Latexim, gShinyOverworldPalette_Latexim)
 },
 
 [SPECIES_SERINGOR] =
@@ -646,6 +657,7 @@
     .teachableLearnset = sSeringorTeachableLearnset,
     .formSpeciesIdTable = sSeringorFormSpeciesIdTable,
     .formChangeTable = sSeringorFormChangeTable,
+    OVERWORLD(sPicTable_Seringor, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Seringor, gShinyOverworldPalette_Seringor)
 },
 
 [SPECIES_GUAMPARE] =
@@ -699,6 +711,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sGuampareLevelUpLearnset,
     .teachableLearnset = sGuampareTeachableLearnset,
+    OVERWORLD(sPicTable_Guampare, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Guampare, gShinyOverworldPalette_Guampare)
 },
 
 [SPECIES_ACAITO] =
@@ -753,6 +766,7 @@
     .levelUpLearnset = sAcaitoLevelUpLearnset,
     .teachableLearnset = sAcaitoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_TUCACAI}),
+    OVERWORLD(sPicTable_Acaito, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Acaito, gShinyOverworldPalette_Acaito)
 },
 
 [SPECIES_TUCACAI] =
@@ -806,6 +820,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sTucacaiLevelUpLearnset,
     .teachableLearnset = sTucacaiTeachableLearnset,
+    OVERWORLD(sPicTable_Tucacai, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Tucacai, gShinyOverworldPalette_Tucacai)
 },
 
 [SPECIES_MANDALOURO] =
@@ -859,6 +874,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sMandalouroLevelUpLearnset,
     .teachableLearnset = sMandalouroTeachableLearnset,
+    OVERWORLD(sPicTable_Mandalouro, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Mandalouro, gShinyOverworldPalette_Mandalouro)
 },
 
 [SPECIES_GINGABAU] =
@@ -912,6 +928,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sGingabauLevelUpLearnset,
     .teachableLearnset = sGingabauTeachableLearnset,
+    OVERWORLD(sPicTable_Gingabau, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Gingabau, gShinyOverworldPalette_Gingabau)
 },
 
 [SPECIES_JANGADIM] =
@@ -965,6 +982,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sJangadimLevelUpLearnset,
     .teachableLearnset = sJangadimTeachableLearnset,
+    OVERWORLD(sPicTable_Jangadim, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Jangadim, gShinyOverworldPalette_Jangadim)
 },
 
 [SPECIES_CATASSAL] =
@@ -1018,6 +1036,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sCatassalLevelUpLearnset,
     .teachableLearnset = sCatassalTeachableLearnset,
+    OVERWORLD(sPicTable_Catassal, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Catassal, gShinyOverworldPalette_Catassal)
 },
 
 [SPECIES_BILRENDA] =
@@ -1071,6 +1090,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sBilrendaLevelUpLearnset,
     .teachableLearnset = sBilrendaTeachableLearnset,
+    OVERWORLD(sPicTable_Bilrenda, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Bilrenda, gShinyOverworldPalette_Bilrenda)
 },
 
 [SPECIES_GUERRESPELHO] =
@@ -1124,6 +1144,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sGuerrespelhoLevelUpLearnset,
     .teachableLearnset = sGuerrespelhoTeachableLearnset,
+    OVERWORLD(sPicTable_Guerrespelho, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Guerrespelho, gShinyOverworldPalette_Guerrespelho)
 },
 
 [SPECIES_ESTANCHAMA] =
@@ -1177,6 +1198,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sEstanchamaLevelUpLearnset,
     .teachableLearnset = sEstanchamaTeachableLearnset,
+    OVERWORLD(sPicTable_Estanchama, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Estanchama, gShinyOverworldPalette_Estanchama)
 },
 
 [SPECIES_CURUPIRO] =
@@ -1231,6 +1253,7 @@
     .levelUpLearnset = sCurupiroLevelUpLearnset,
     .teachableLearnset = sCurupiroTeachableLearnset,
     .isSubLegendary = TRUE,
+    OVERWORLD(sPicTable_Curupiro, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Curupiro, gShinyOverworldPalette_Curupiro)
 },
 
 [SPECIES_IARAPEMA] =
@@ -1285,6 +1308,7 @@
     .levelUpLearnset = sIarapemaLevelUpLearnset,
     .teachableLearnset = sIarapemaTeachableLearnset,
     .isSubLegendary = TRUE,
+    OVERWORLD(sPicTable_Iarapema, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Iarapema, gShinyOverworldPalette_Iarapema)
 },
 
 [SPECIES_SACIROL] =
@@ -1339,6 +1363,7 @@
     .levelUpLearnset = sSacirolLevelUpLearnset,
     .teachableLearnset = sSacirolTeachableLearnset,
     .isSubLegendary = TRUE,
+    OVERWORLD(sPicTable_Sacirol, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Sacirol, gShinyOverworldPalette_Sacirol)
 },
 
 [SPECIES_RORAIPO] =
@@ -1392,6 +1417,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sRoraipoLevelUpLearnset,
     .teachableLearnset = sRoraipoTeachableLearnset,
+    OVERWORLD(sPicTable_Roraipo, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Roraipo, gShinyOverworldPalette_Roraipo)
 },
 
 [SPECIES_CUPILUZ] =
@@ -1445,6 +1471,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sCupiluzLevelUpLearnset,
     .teachableLearnset = sCupiluzTeachableLearnset,
+    OVERWORLD(sPicTable_Cupiluz, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Cupiluz, gShinyOverworldPalette_Cupiluz)
 },
 
 [SPECIES_SOUSINHO] =
@@ -1499,6 +1526,7 @@
     .levelUpLearnset = sSousinhoLevelUpLearnset,
     .teachableLearnset = sSousinhoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_SOUSAURO}),
+    OVERWORLD(sPicTable_Sousinho, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Sousinho, gShinyOverworldPalette_Sousinho)
 },
 
 [SPECIES_SOUSAURO] =
@@ -1554,6 +1582,7 @@
     .teachableLearnset = sSousauroTeachableLearnset,
     .formSpeciesIdTable = sSousauroFormSpeciesIdTable,
     .formChangeTable = sSousauroFormChangeTable,
+    OVERWORLD(sPicTable_Sousauro, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Sousauro, gShinyOverworldPalette_Sousauro)
 },
 
 [SPECIES_PINTUVARA] =
@@ -1607,6 +1636,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sPintuvaraLevelUpLearnset,
     .teachableLearnset = sPintuvaraTeachableLearnset,
+    OVERWORLD(sPicTable_Pintuvara, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Pintuvara, gShinyOverworldPalette_Pintuvara)
 },
 
 [SPECIES_PANELARO] =
@@ -1660,6 +1690,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sPanelaroLevelUpLearnset,
     .teachableLearnset = sPanelaroTeachableLearnset,
+    OVERWORLD(sPicTable_Panelaro, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Panelaro, gShinyOverworldPalette_Panelaro)
 },
 
 [SPECIES_GUARAZINHO] =
@@ -1714,6 +1745,7 @@
     .levelUpLearnset = sGuarazinhoLevelUpLearnset,
     .teachableLearnset = sGuarazinhoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_GUARAPLANO}),
+    OVERWORLD(sPicTable_Guarazinho, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Guarazinho, gShinyOverworldPalette_Guarazinho)
 },
 
 [SPECIES_GUARAPLANO] =
@@ -1767,6 +1799,7 @@
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sGuaraplanoLevelUpLearnset,
     .teachableLearnset = sGuaraplanoTeachableLearnset,
+    OVERWORLD(sPicTable_Guaraplano, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Guaraplano, gShinyOverworldPalette_Guaraplano)
 },
 
 [SPECIES_VARGINIX] =
@@ -1820,6 +1853,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sVarginixLevelUpLearnset,
     .teachableLearnset = sVarginixTeachableLearnset,
+    OVERWORLD(sPicTable_Varginix, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Varginix, gShinyOverworldPalette_Varginix)
 },
 
 [SPECIES_CAPIVARO] =
@@ -1875,6 +1909,7 @@
     .teachableLearnset = sCapivaroTeachableLearnset,
     .formSpeciesIdTable = sCapivaroFormSpeciesIdTable,
     .formChangeTable = sCapivaroFormChangeTable,
+    OVERWORLD(sPicTable_Capivaro, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Capivaro, gShinyOverworldPalette_Capivaro)
 },
 
 [SPECIES_AEROARA] =
@@ -1929,6 +1964,7 @@
     .levelUpLearnset = sAeroaraLevelUpLearnset,
     .teachableLearnset = sAeroaraTeachableLearnset,
     .isRestrictedLegendary = TRUE,
+    OVERWORLD(sPicTable_Aeroara, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Aeroara, gShinyOverworldPalette_Aeroara)
 },
 
 [SPECIES_GRALHUCA_MEGA] =
@@ -1985,6 +2021,7 @@
     .isMegaEvolution = TRUE,
     .formSpeciesIdTable = sGralhucaFormSpeciesIdTable,
     .formChangeTable = sGralhucaFormChangeTable,
+    OVERWORLD(sPicTable_GralhucaMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_GralhucaMega, gShinyOverworldPalette_GralhucaMega)
 },
 
 [SPECIES_ONCALOR_MEGA] =
@@ -2041,6 +2078,7 @@
     .isMegaEvolution = TRUE,
     .formSpeciesIdTable = sOncalorFormSpeciesIdTable,
     .formChangeTable = sOncalorFormChangeTable,
+    OVERWORLD(sPicTable_OncalorMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_OncalorMega, gShinyOverworldPalette_OncalorMega)
 },
 
 [SPECIES_MANGUEBIT_MEGA] =
@@ -2097,5 +2135,6 @@
     .isMegaEvolution = TRUE,
     .formSpeciesIdTable = sManguebitFormSpeciesIdTable,
     .formChangeTable = sManguebitFormChangeTable,
+    OVERWORLD(sPicTable_ManguebitMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_ManguebitMega, gShinyOverworldPalette_ManguebitMega)
 },
 

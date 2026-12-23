@@ -13,7 +13,7 @@ for l in g('diff','--name-status','--no-renames',BASE,'HEAD',text=True).stdout.s
     if f.startswith(('data/tilesets/secondary/casa_','data/layouts/Casas/')): ger.append(f); continue  # criados por casas.py
     if st=='D': out[f]=None; continue
     d=open(p,'rb').read(); binf=b'\0' in d[:8000] or f.endswith(('.png','.bin','.pal'))
-    if st=='A' or (f.startswith(('graphics/pokemon/','data/layouts/','data/tilesets/','graphics/trainers/front_pics/','graphics/birch_speech/birch')) or any(x in f for x in ('brendan','may.p','groudon','kyogre','rayquaza'))):
+    if st=='A' or (f.startswith(('graphics/pokemon/','data/layouts/','data/tilesets/','graphics/trainers/','graphics/object_events/pics/dolls/','graphics/birch_speech/birch')) or any(x in f for x in ('brendan','may.p','groudon','kyogre','rayquaza'))):
         os.makedirs(os.path.dirname(f'{R}/jogo/arquivos/{f}'),exist_ok=True); shutil.copy(p,f'{R}/jogo/arquivos/{f}'); novos.append(f)
     elif binf: ui.append(f)
     else:

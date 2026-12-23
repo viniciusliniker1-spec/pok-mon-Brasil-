@@ -203,3 +203,29 @@ Cada região tem pelo menos dez faixas instrumentais, geradas por `ferramentas/t
 | Sul | Balaio (variações sobre a cantiga) | xote | cantiga tradicional |
 
 Partituras usadas como fonte: [nes-genetic-arranger](https://github.com/GiowGiow/nes-genetic-arranger) (dados CC BY 4.0, com MIDIs do acervo de Beatriz Kauffmann e do PDMX, CC0) e [harmonicon-songs](https://github.com/tcanabrava/harmonicon-songs) (MIT). Os arranjos são nossos.
+
+## Músicas de batalha
+
+- **Zum Zum Zum (canto de capoeira)**: tradicional
+- **Briga no Beco**: original
+- **Peleja na Caatinga**: original
+- **Punho do Dragão**: original, no estilo dos filmes de kung fu
+- **Treino do Campeão**: original, no estilo dos filmes de boxe
+- **Passinho do Craudin**: original, funk carioca
+- **Tango do Progresso**: original, tango argentino
+- **Galope de Guilherme Tell**: Rossini (1792-1868)
+- **Na Gruta do Rei da Montanha**: Grieg (1843-1907)
+- **Cavalgada das Valquírias**: Wagner (1813-1883)
+- **Quinta Sinfonia**: Beethoven (1770-1827)
+- **Tocata e Fuga em Ré Menor**: Bach (1685-1750)
+- **Final da Liga**: original, samba-enredo
+
+Selvagens e treinadores comuns têm uma lista cada; a faixa muda a cada batalha. Ginásio: Valquírias. Craudin: Passinho. El Progresso: Tango e Rei da Montanha. Elite: Beethoven e Bach. Final: samba-enredo. O refrão de capoeira é de tradição oral e foi transcrito de ouvido.
+
+## No mapa
+
+- Os Pokémon selvagens andam à vista no mato, nas cavernas e na água; a luta só começa ao encostar em um deles.
+- O primeiro Pokémon da equipe acompanha o jogador (fale com ele). Os 59 visuais brasileiros têm folha de caminhada própria (`caminha.py`).
+- Dá para correr com B desde o começo.
+- Os sprites de frente, costas e ícone foram refeitos a partir da arte original sem corte (`recorte.py`).
+- O save das versões anteriores continua valendo: nenhum bloco de save mudou de tamanho.

@@ -53,6 +53,7 @@
     .formSpeciesIdTable = sBoitachaFormSpeciesIdTable,
     .formChangeTable = sBoitachaFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_BoitachaMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_BoitachaMega, gShinyOverworldPalette_BoitachaMega)
 },
 
 [SPECIES_BUMBRASA_MEGA] =
@@ -109,6 +110,7 @@
     .formSpeciesIdTable = sBumbrasaFormSpeciesIdTable,
     .formChangeTable = sBumbrasaFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_BumbrasaMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_BumbrasaMega, gShinyOverworldPalette_BumbrasaMega)
 },
 
 [SPECIES_BOTOLABIA_MEGA] =
@@ -165,6 +167,7 @@
     .formSpeciesIdTable = sBotolabiaFormSpeciesIdTable,
     .formChangeTable = sBotolabiaFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_BotolabiaMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_BotolabiaMega, gShinyOverworldPalette_BotolabiaMega)
 },
 
 [SPECIES_CAPIVARO_MEGA] =
@@ -221,6 +224,7 @@
     .formSpeciesIdTable = sCapivaroFormSpeciesIdTable,
     .formChangeTable = sCapivaroFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_CapivaroMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_CapivaroMega, gShinyOverworldPalette_CapivaroMega)
 },
 
 [SPECIES_SERINGOR_MEGA] =
@@ -277,6 +281,7 @@
     .formSpeciesIdTable = sSeringorFormSpeciesIdTable,
     .formChangeTable = sSeringorFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_SeringorMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_SeringorMega, gShinyOverworldPalette_SeringorMega)
 },
 
 [SPECIES_ASSALTOMON_MEGA] =
@@ -333,6 +338,7 @@
     .formSpeciesIdTable = sAssaltomonFormSpeciesIdTable,
     .formChangeTable = sAssaltomonFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_AssaltomonMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_AssaltomonMega, gShinyOverworldPalette_AssaltomonMega)
 },
 
 [SPECIES_REDENGO_MEGA] =
@@ -389,6 +395,7 @@
     .formSpeciesIdTable = sRedengoFormSpeciesIdTable,
     .formChangeTable = sRedengoFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_RedengoMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_RedengoMega, gShinyOverworldPalette_RedengoMega)
 },
 
 [SPECIES_SOUSAURO_MEGA] =
@@ -445,5 +452,6 @@
     .formSpeciesIdTable = sSousauroFormSpeciesIdTable,
     .formChangeTable = sSousauroFormChangeTable,
     .isMegaEvolution = TRUE,
+    OVERWORLD(sPicTable_SousauroMega, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_SousauroMega, gShinyOverworldPalette_SousauroMega)
 },
 

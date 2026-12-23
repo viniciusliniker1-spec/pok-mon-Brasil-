@@ -52,6 +52,7 @@
     .teachableLearnset = sAssaltomonTeachableLearnset,
     .formSpeciesIdTable = sAssaltomonFormSpeciesIdTable,
     .formChangeTable = sAssaltomonFormChangeTable,
+    OVERWORLD(sPicTable_Assaltomon, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Assaltomon, gShinyOverworldPalette_Assaltomon)
 },
 
 [SPECIES_NOION] =
@@ -105,6 +106,7 @@
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sNoionLevelUpLearnset,
     .teachableLearnset = sNoionTeachableLearnset,
+    OVERWORLD(sPicTable_Noion, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Noion, gShinyOverworldPalette_Noion)
 },
 
 [SPECIES_REDENGO] =
@@ -160,5 +162,6 @@
     .teachableLearnset = sRedengoTeachableLearnset,
     .formSpeciesIdTable = sRedengoFormSpeciesIdTable,
     .formChangeTable = sRedengoFormChangeTable,
+    OVERWORLD(sPicTable_Redengo, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Redengo, gShinyOverworldPalette_Redengo)
 },
 

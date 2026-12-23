@@ -53,6 +53,7 @@
     .levelUpLearnset = sPinhapioLevelUpLearnset,
     .teachableLearnset = sPinhapioTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_GRALPINHA}),
+    OVERWORLD(sPicTable_Pinhapio, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Pinhapio, gShinyOverworldPalette_Pinhapio)
 },
 
 [SPECIES_GRALPINHA] =
@@ -109,6 +110,7 @@
     .levelUpLearnset = sGralpinhaLevelUpLearnset,
     .teachableLearnset = sGralpinhaTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_GRALHUCA}),
+    OVERWORLD(sPicTable_Gralpinha, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Gralpinha, gShinyOverworldPalette_Gralpinha)
 },
 
 [SPECIES_GRALHUCA] =
@@ -166,6 +168,7 @@
     .formChangeTable = sGralhucaFormChangeTable,
     .levelUpLearnset = sGralhucaLevelUpLearnset,
     .teachableLearnset = sGralhucaTeachableLearnset,
+    OVERWORLD(sPicTable_Gralhuca, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following, gOverworldPalette_Gralhuca, gShinyOverworldPalette_Gralhuca)
 },
 
 [SPECIES_FILHONCA] =
@@ -222,6 +225,7 @@
     .levelUpLearnset = sFilhoncaLevelUpLearnset,
     .teachableLearnset = sFilhoncaTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BRASONCA}),
+    OVERWORLD(sPicTable_Filhonca, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Filhonca, gShinyOverworldPalette_Filhonca)
 },
 
 [SPECIES_BRASONCA] =
@@ -278,6 +282,7 @@
     .levelUpLearnset = sBrasoncaLevelUpLearnset,
     .teachableLearnset = sBrasoncaTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_ONCALOR}),
+    OVERWORLD(sPicTable_Brasonca, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Brasonca, gShinyOverworldPalette_Brasonca)
 },
 
 [SPECIES_ONCALOR] =
@@ -335,6 +340,7 @@
     .formChangeTable = sOncalorFormChangeTable,
     .levelUpLearnset = sOncalorLevelUpLearnset,
     .teachableLearnset = sOncalorTeachableLearnset,
+    OVERWORLD(sPicTable_Oncalor, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Oncalor, gShinyOverworldPalette_Oncalor)
 },
 
 [SPECIES_MANGUECO] =
@@ -391,6 +397,7 @@
     .levelUpLearnset = sManguecoLevelUpLearnset,
     .teachableLearnset = sManguecoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_PARABOLEJO}),
+    OVERWORLD(sPicTable_Mangueco, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Mangueco, gShinyOverworldPalette_Mangueco)
 },
 
 [SPECIES_PARABOLEJO] =
@@ -447,6 +454,7 @@
     .levelUpLearnset = sParabolejoLevelUpLearnset,
     .teachableLearnset = sParabolejoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MANGUEBIT}),
+    OVERWORLD(sPicTable_Parabolejo, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Parabolejo, gShinyOverworldPalette_Parabolejo)
 },
 
 [SPECIES_MANGUEBIT] =
@@ -504,5 +512,6 @@
     .formChangeTable = sManguebitFormChangeTable,
     .levelUpLearnset = sManguebitLevelUpLearnset,
     .teachableLearnset = sManguebitTeachableLearnset,
+    OVERWORLD(sPicTable_Manguebit, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following, gOverworldPalette_Manguebit, gShinyOverworldPalette_Manguebit)
 },
 
