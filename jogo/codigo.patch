@@ -635,7 +635,7 @@ index 323171a3..6b6323f2 100644
          .frontPic = gMonFrontPic_Egg,
 diff --git a/src/data/pokemon/species_info/brasil.h b/src/data/pokemon/species_info/brasil.h
 new file mode 100644
-index 00000000..ed375a12
+index 00000000..3737f263
 --- /dev/null
 +++ b/src/data/pokemon/species_info/brasil.h
 @@ -0,0 +1,502 @@
@@ -680,7 +680,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Pinhapio, // provisório: frente espelhada
++    .backPic = gMonBackPic_Pinhapio, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -736,7 +736,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Gralpinha, // provisório: frente espelhada
++    .backPic = gMonBackPic_Gralpinha, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -792,7 +792,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Gralhuca, // provisório: frente espelhada
++    .backPic = gMonBackPic_Gralhuca, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -847,7 +847,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Filhonca, // provisório: frente espelhada
++    .backPic = gMonBackPic_Filhonca, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -903,7 +903,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Brasonca, // provisório: frente espelhada
++    .backPic = gMonBackPic_Brasonca, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -959,7 +959,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Oncalor, // provisório: frente espelhada
++    .backPic = gMonBackPic_Oncalor, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -1014,7 +1014,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Mangueco, // provisório: frente espelhada
++    .backPic = gMonBackPic_Mangueco, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -1070,7 +1070,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Parabolejo, // provisório: frente espelhada
++    .backPic = gMonBackPic_Parabolejo, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
@@ -1126,7 +1126,7 @@ index 00000000..ed375a12
 +    .frontPicYOffset = 0,
 +    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
 +    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
-+    .backPic = gMonBackPic_Manguebit, // provisório: frente espelhada
++    .backPic = gMonBackPic_Manguebit, 
 +    .backPicSize = MON_COORDS_SIZE(64, 64),
 +    .backPicYOffset = 0,
 +    .backAnimId = BACK_ANIM_V_SHAKE,
