@@ -22,7 +22,7 @@ Uma espécie símbolo por estado, mais o DF. Nomes e tipos são provisórios.
 | SE | Guaiazul | Água/Terra | Guaiamum |
 | DF | Guaraplano | Normal/Psíquico | Lobo-guará e arquitetura de Brasília |
 | GO | Cupiluz | Inseto/Elétrico | Cupinzeiros luminosos do Parque das Emas |
-| MT | Onzarca | Água/Sombrio | Onça-pintada do Pantanal |
+| MT | Onçalor | Fogo/Lutador | Onça-pintada do Pantanal, lutadora de braços em brasa |
 | MS | Tuiuvento | Água/Voador | Tuiuiú |
 | ES | Panelaro | Terra/Fogo | Panela de barro capixaba |
 | MG | Varginix | Psíquico/Aço | ET de Varginha e minério de ferro |
@@ -32,5 +32,13 @@ Uma espécie símbolo por estado, mais o DF. Nomes e tipos são provisórios.
 | SC | Francaleia | Água/Gelo | Baleia-franca |
 | RS | Boitacha | Fogo/Fantasma | Boitatá |
 
-## Iniciais sugeridos
-Gralhuca (Planta, PR), Micobrasa (Fogo, RJ) e Manguebit (Água, PE), cada um como forma final de uma linha de 3 estágios.
+## Iniciais (no jogo)
+| Tipo | Nv. 1 | Nv. 16 | Nv. 36 |
+|---|---|---|---|
+| Planta/Voador (PR) | Pinhapio | Gralpinha | Gralhuca |
+| Fogo, depois Fogo/Lutador (MT) | Filhonça | Brasonça | Onçalor |
+| Água, depois Água/Elétrico (PE) | Mangueco | Parabolejo | Manguebit |
+
+Micobrasa continua como símbolo do RJ, mas deixou de ser inicial. A arte dele será refeita.
+
+Provisórios: sprites de costas (frente espelhada), gritos e compatibilidade com TMs.

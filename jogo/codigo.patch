@@ -1,0 +1,1986 @@
+diff --git a/charmap.txt b/charmap.txt
+index bffff312..03dddc58 100644
+--- a/charmap.txt
++++ b/charmap.txt
+@@ -8,8 +8,8 @@
+ 'Ê'         = 07
+ 'Ë'         = 08
+ 'Ì'         = 09
+-'Î'         = 0B
+-'Ï'         = 0C
++'Ã'         = 0B
++'Õ'         = 0C
+ 'Ò'         = 0D
+ 'Ó'         = 0E
+ 'Ô'         = 0F
+@@ -27,8 +27,8 @@
+ 'ê'         = 1C
+ 'ë'         = 1D
+ 'ì'         = 1E
+-'î'         = 20
+-'ï'         = 21
++'ã'         = 20
++'õ'         = 21
+ 'ò'         = 22
+ 'ó'         = 23
+ 'ô'         = 24
+diff --git a/data/text/birch_speech.inc b/data/text/birch_speech.inc
+index 7a9ea6a6..496788b1 100644
+--- a/data/text/birch_speech.inc
++++ b/data/text/birch_speech.inc
+@@ -1,61 +1,55 @@
+ gText_Birch_Welcome::
+-	.string "Hi! Sorry to keep you waiting!\p"
+-	.string "Welcome to the world of POKéMON!\p"
+-	.string "My name is BIRCH.\p"
+-	.string "But everyone calls me the POKéMON\n"
+-	.string "PROFESSOR.\p"
++	.string "Opa! Desculpa a demora, viu?\p"
++	.string "Bem-vindo ao mundo Pokémon!\p"
++	.string "Meu nome é Jacarandá, mas o povo\n"
++	.string "daqui só me chama de Professor.\p"
+ 	.string "$"
+ 
+ gText_Birch_Pokemon::
+-	.string "This is what we call a “POKéMON.”\p"
+-	.string "\n"
++	.string "Isto aqui é o que a gente chama\n"
++	.string "de Pokémon.\p"
+ 	.string "$"
+ 
+ gText_Birch_MainSpeech::
+-	.string "This world is widely inhabited by\n"
+-	.string "creatures known as POKéMON.\p"
+-	.string "We humans live alongside POKéMON,\n"
+-	.string "at times as friendly playmates, and\l"
+-	.string "at times as cooperative workmates.\p"
+-	.string "And sometimes, we band together\n"
+-	.string "and battle others like us.\p"
+-	.string "But despite our closeness, we don't\n"
+-	.string "know everything about POKéMON.\p"
+-	.string "In fact, there are many, many\n"
+-	.string "secrets surrounding POKéMON.\p"
+-	.string "To unravel POKéMON mysteries,\n"
+-	.string "I've been undertaking research.\l"
+-	.string "That's what I do.\p"
++	.string "Eles vivem em cada canto desta\n"
++	.string "terra: do mangue ao sertão, da\l"
++	.string "serra gelada à grande floresta.\p"
++	.string "Tem gente que trabalha com eles.\n"
++	.string "Tem gente que batalha com eles.\p"
++	.string "E todo mundo aqui divide com eles\n"
++	.string "um cafezinho no fim da tarde.\p"
++	.string "Mas ainda sabemos muito pouco.\n"
++	.string "Os antigos contam cada história...\p"
++	.string "Eu estudo essas histórias para\n"
++	.string "descobrir quais são verdade.\p"
+ 	.string "$"
+ 
+ gText_Birch_AndYouAre::
+-	.string "And you are?$"
++	.string "E você, quem é?$"
+ 
+ gText_Birch_BoyOrGirl::
+-	.string "Are you a boy?\n"
+-	.string "Or are you a girl?$"
++	.string "Você é um garoto?\nOu é uma garota?$"
+ 
+ gText_Birch_WhatsYourName::
+-	.string "All right.\n"
+-	.string "What's your name?$"
++	.string "Certo!\nE qual é o seu nome?$"
+ 
+ gText_Birch_SoItsPlayer::
+-	.string "So it's {PLAYER}{KUN}?$"
++	.string "Então é {PLAYER}?$"
+ 
+ gText_Birch_YourePlayer::
+-	.string "Ah, okay!\p"
+-	.string "You're {PLAYER}{KUN} who's moving to my\n"
+-	.string "hometown of LITTLEROOT.\l"
+-	.string "I get it now!\p"
++	.string "Ah, agora lembrei!\p"
++	.string "{PLAYER}! É você que está de\n"
++	.string "mudança para a Vila Cafundó!\p"
++	.string "Bem na casa ao lado da minha!\p"
+ 	.string "$"
+ 
+ gText_Birch_AreYouReady::
+-	.string "All right, are you ready?\p"
+-	.string "Your very own adventure is about\n"
+-	.string "to unfold.\p"
+-	.string "Take courage, and leap into the\n"
+-	.string "world of POKéMON where dreams,\l"
+-	.string "adventure, and friendships await!\p"
+-	.string "Well, I'll be expecting you later.\n"
+-	.string "Come see me in my POKéMON LAB.\p"
++	.string "E aí, preparou o coração?\p"
++	.string "A sua aventura por Pindorama\n"
++	.string "vai começar agora.\p"
++	.string "Vai ter estrada de terra, chuva,\n"
++	.string "amizade e muita confusão!\p"
++	.string "Passa lá no laboratório depois.\n"
++	.string "O café já vai estar coado.\p"
+ 	.string "$"
++
+diff --git a/include/constants/pokedex.h b/include/constants/pokedex.h
+index 4b0842de..8a12f0d6 100644
+--- a/include/constants/pokedex.h
++++ b/include/constants/pokedex.h
+@@ -1040,12 +1040,22 @@ enum NationalDexOrder
+     NATIONAL_DEX_IRON_CROWN,
+     NATIONAL_DEX_TERAPAGOS,
+     NATIONAL_DEX_PECHARUNT,
++    // Brasil
++    NATIONAL_DEX_PINHAPIO,
++    NATIONAL_DEX_GRALPINHA,
++    NATIONAL_DEX_GRALHUCA,
++    NATIONAL_DEX_FILHONCA,
++    NATIONAL_DEX_BRASONCA,
++    NATIONAL_DEX_ONCALOR,
++    NATIONAL_DEX_MANGUECO,
++    NATIONAL_DEX_PARABOLEJO,
++    NATIONAL_DEX_MANGUEBIT,
+ };
+ 
+ #define JOHTO_DEX_COUNT     NATIONAL_DEX_CELEBI
+ 
+ #if P_GEN_9_POKEMON == TRUE
+-    #define NATIONAL_DEX_COUNT  NATIONAL_DEX_PECHARUNT
++    #define NATIONAL_DEX_COUNT  NATIONAL_DEX_MANGUEBIT
+ #elif P_GEN_9_CROSS_EVOS == TRUE
+     #define NATIONAL_DEX_COUNT  NATIONAL_DEX_HYDRAPPLE
+ #elif P_PALDEAN_FORMS == TRUE
+diff --git a/include/constants/species.h b/include/constants/species.h
+index bf5122e1..6e63f732 100644
+--- a/include/constants/species.h
++++ b/include/constants/species.h
+@@ -1692,6 +1692,15 @@ enum __attribute__((packed)) Species
+ 
+     SPECIES_CUSTOM_START = SPECIES_GLIMMORA_MEGA,
+     // Add any custom species between here and SPECIES_CUSTOM_END
++    SPECIES_PINHAPIO,
++    SPECIES_GRALPINHA,
++    SPECIES_GRALHUCA,
++    SPECIES_FILHONCA,
++    SPECIES_BRASONCA,
++    SPECIES_ONCALOR,
++    SPECIES_MANGUECO,
++    SPECIES_PARABOLEJO,
++    SPECIES_MANGUEBIT,
+     SPECIES_CUSTOM_END,
+ 
+     SPECIES_EGG = SPECIES_CUSTOM_END,
+diff --git a/src/data/graphics/pokemon.h b/src/data/graphics/pokemon.h
+index 26204075..0cc06737 100644
+--- a/src/data/graphics/pokemon.h
++++ b/src/data/graphics/pokemon.h
+@@ -27686,6 +27686,8 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
+ #endif //OW_POKEMON_OBJECT_EVENTS
+ #endif //P_FAMILY_PECHARUNT
+ 
++#include "pokemon_brasil.h"
++
+     const u32 gMonFrontPic_Egg[] = INCGFX_U32("graphics/pokemon/egg/anim_front.png", ".4bpp.smol");
+     const u16 gMonPalette_Egg[] = INCGFX_U16("graphics/pokemon/egg/normal.pal", ".gbapal");
+     const u8 gMonIcon_Egg[] = INCGFX_U8("graphics/pokemon/egg/icon.png", ".4bpp.rlfast");
+diff --git a/src/data/graphics/pokemon_brasil.h b/src/data/graphics/pokemon_brasil.h
+new file mode 100644
+index 00000000..668ff9f8
+--- /dev/null
++++ b/src/data/graphics/pokemon_brasil.h
+@@ -0,0 +1,46 @@
++// Pokémon Brasil: gráficos das espécies próprias
++const u32 gMonFrontPic_Pinhapio[] = INCGFX_U32("graphics/pokemon/pinhapio/front.png", ".4bpp.smol");
++const u16 gMonPalette_Pinhapio[] = INCGFX_U16("graphics/pokemon/pinhapio/normal.pal", ".gbapal");
++const u32 gMonBackPic_Pinhapio[] = INCGFX_U32("graphics/pokemon/pinhapio/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Pinhapio[] = INCGFX_U16("graphics/pokemon/pinhapio/shiny.pal", ".gbapal");
++const u8 gMonIcon_Pinhapio[] = INCGFX_U8("graphics/pokemon/pinhapio/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Gralpinha[] = INCGFX_U32("graphics/pokemon/gralpinha/front.png", ".4bpp.smol");
++const u16 gMonPalette_Gralpinha[] = INCGFX_U16("graphics/pokemon/gralpinha/normal.pal", ".gbapal");
++const u32 gMonBackPic_Gralpinha[] = INCGFX_U32("graphics/pokemon/gralpinha/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Gralpinha[] = INCGFX_U16("graphics/pokemon/gralpinha/shiny.pal", ".gbapal");
++const u8 gMonIcon_Gralpinha[] = INCGFX_U8("graphics/pokemon/gralpinha/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Gralhuca[] = INCGFX_U32("graphics/pokemon/gralhuca/front.png", ".4bpp.smol");
++const u16 gMonPalette_Gralhuca[] = INCGFX_U16("graphics/pokemon/gralhuca/normal.pal", ".gbapal");
++const u32 gMonBackPic_Gralhuca[] = INCGFX_U32("graphics/pokemon/gralhuca/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Gralhuca[] = INCGFX_U16("graphics/pokemon/gralhuca/shiny.pal", ".gbapal");
++const u8 gMonIcon_Gralhuca[] = INCGFX_U8("graphics/pokemon/gralhuca/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Filhonca[] = INCGFX_U32("graphics/pokemon/filhonca/front.png", ".4bpp.smol");
++const u16 gMonPalette_Filhonca[] = INCGFX_U16("graphics/pokemon/filhonca/normal.pal", ".gbapal");
++const u32 gMonBackPic_Filhonca[] = INCGFX_U32("graphics/pokemon/filhonca/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Filhonca[] = INCGFX_U16("graphics/pokemon/filhonca/shiny.pal", ".gbapal");
++const u8 gMonIcon_Filhonca[] = INCGFX_U8("graphics/pokemon/filhonca/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Brasonca[] = INCGFX_U32("graphics/pokemon/brasonca/front.png", ".4bpp.smol");
++const u16 gMonPalette_Brasonca[] = INCGFX_U16("graphics/pokemon/brasonca/normal.pal", ".gbapal");
++const u32 gMonBackPic_Brasonca[] = INCGFX_U32("graphics/pokemon/brasonca/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Brasonca[] = INCGFX_U16("graphics/pokemon/brasonca/shiny.pal", ".gbapal");
++const u8 gMonIcon_Brasonca[] = INCGFX_U8("graphics/pokemon/brasonca/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Oncalor[] = INCGFX_U32("graphics/pokemon/oncalor/front.png", ".4bpp.smol");
++const u16 gMonPalette_Oncalor[] = INCGFX_U16("graphics/pokemon/oncalor/normal.pal", ".gbapal");
++const u32 gMonBackPic_Oncalor[] = INCGFX_U32("graphics/pokemon/oncalor/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Oncalor[] = INCGFX_U16("graphics/pokemon/oncalor/shiny.pal", ".gbapal");
++const u8 gMonIcon_Oncalor[] = INCGFX_U8("graphics/pokemon/oncalor/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Mangueco[] = INCGFX_U32("graphics/pokemon/mangueco/front.png", ".4bpp.smol");
++const u16 gMonPalette_Mangueco[] = INCGFX_U16("graphics/pokemon/mangueco/normal.pal", ".gbapal");
++const u32 gMonBackPic_Mangueco[] = INCGFX_U32("graphics/pokemon/mangueco/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Mangueco[] = INCGFX_U16("graphics/pokemon/mangueco/shiny.pal", ".gbapal");
++const u8 gMonIcon_Mangueco[] = INCGFX_U8("graphics/pokemon/mangueco/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Parabolejo[] = INCGFX_U32("graphics/pokemon/parabolejo/front.png", ".4bpp.smol");
++const u16 gMonPalette_Parabolejo[] = INCGFX_U16("graphics/pokemon/parabolejo/normal.pal", ".gbapal");
++const u32 gMonBackPic_Parabolejo[] = INCGFX_U32("graphics/pokemon/parabolejo/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Parabolejo[] = INCGFX_U16("graphics/pokemon/parabolejo/shiny.pal", ".gbapal");
++const u8 gMonIcon_Parabolejo[] = INCGFX_U8("graphics/pokemon/parabolejo/icon.png", ".4bpp.rlfast");
++const u32 gMonFrontPic_Manguebit[] = INCGFX_U32("graphics/pokemon/manguebit/front.png", ".4bpp.smol");
++const u16 gMonPalette_Manguebit[] = INCGFX_U16("graphics/pokemon/manguebit/normal.pal", ".gbapal");
++const u32 gMonBackPic_Manguebit[] = INCGFX_U32("graphics/pokemon/manguebit/back.png", ".4bpp.smol");
++const u16 gMonShinyPalette_Manguebit[] = INCGFX_U16("graphics/pokemon/manguebit/shiny.pal", ".gbapal");
++const u8 gMonIcon_Manguebit[] = INCGFX_U8("graphics/pokemon/manguebit/icon.png", ".4bpp.rlfast");
+diff --git a/src/data/pokemon/level_up_learnsets/brasil.h b/src/data/pokemon/level_up_learnsets/brasil.h
+new file mode 100644
+index 00000000..a5433a4b
+--- /dev/null
++++ b/src/data/pokemon/level_up_learnsets/brasil.h
+@@ -0,0 +1,169 @@
++// Pokémon Brasil: golpes por nível
++static const struct LevelUpMove sPinhapioLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 1, MOVE_PECK),
++    LEVEL_UP_MOVE( 1, MOVE_GROWL),
++    LEVEL_UP_MOVE( 4, MOVE_LEAFAGE),
++    LEVEL_UP_MOVE( 7, MOVE_HARDEN),
++    LEVEL_UP_MOVE(10, MOVE_QUICK_ATTACK),
++    LEVEL_UP_MOVE(13, MOVE_LEECH_SEED),
++    LEVEL_UP_MOVE(16, MOVE_RAZOR_LEAF),
++    LEVEL_UP_MOVE(20, MOVE_AERIAL_ACE),
++    LEVEL_UP_MOVE(24, MOVE_HEADBUTT),
++    LEVEL_UP_MOVE(28, MOVE_SEED_BOMB),
++    LEVEL_UP_MOVE(32, MOVE_ROOST),
++    LEVEL_UP_MOVE(36, MOVE_DRILL_PECK),
++    LEVEL_UP_MOVE(41, MOVE_SWORDS_DANCE),
++    LEVEL_UP_MOVE(46, MOVE_WOOD_HAMMER),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sGralpinhaLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 1, MOVE_PECK),
++    LEVEL_UP_MOVE( 1, MOVE_GROWL),
++    LEVEL_UP_MOVE( 4, MOVE_LEAFAGE),
++    LEVEL_UP_MOVE( 7, MOVE_HARDEN),
++    LEVEL_UP_MOVE(10, MOVE_QUICK_ATTACK),
++    LEVEL_UP_MOVE(13, MOVE_LEECH_SEED),
++    LEVEL_UP_MOVE(16, MOVE_RAZOR_LEAF),
++    LEVEL_UP_MOVE(20, MOVE_AERIAL_ACE),
++    LEVEL_UP_MOVE(25, MOVE_HEADBUTT),
++    LEVEL_UP_MOVE(29, MOVE_SEED_BOMB),
++    LEVEL_UP_MOVE(34, MOVE_ROOST),
++    LEVEL_UP_MOVE(38, MOVE_DRILL_PECK),
++    LEVEL_UP_MOVE(44, MOVE_SWORDS_DANCE),
++    LEVEL_UP_MOVE(49, MOVE_WOOD_HAMMER),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sGralhucaLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 0, MOVE_HAMMER_ARM),
++    LEVEL_UP_MOVE( 1, MOVE_PECK),
++    LEVEL_UP_MOVE( 1, MOVE_GROWL),
++    LEVEL_UP_MOVE( 4, MOVE_LEAFAGE),
++    LEVEL_UP_MOVE( 7, MOVE_HARDEN),
++    LEVEL_UP_MOVE(10, MOVE_QUICK_ATTACK),
++    LEVEL_UP_MOVE(13, MOVE_LEECH_SEED),
++    LEVEL_UP_MOVE(16, MOVE_RAZOR_LEAF),
++    LEVEL_UP_MOVE(20, MOVE_AERIAL_ACE),
++    LEVEL_UP_MOVE(25, MOVE_HEADBUTT),
++    LEVEL_UP_MOVE(30, MOVE_SEED_BOMB),
++    LEVEL_UP_MOVE(35, MOVE_ROOST),
++    LEVEL_UP_MOVE(40, MOVE_DRILL_PECK),
++    LEVEL_UP_MOVE(46, MOVE_SWORDS_DANCE),
++    LEVEL_UP_MOVE(52, MOVE_WOOD_HAMMER),
++    LEVEL_UP_MOVE(58, MOVE_BRAVE_BIRD),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sFilhoncaLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 1, MOVE_SCRATCH),
++    LEVEL_UP_MOVE( 1, MOVE_LEER),
++    LEVEL_UP_MOVE( 4, MOVE_EMBER),
++    LEVEL_UP_MOVE( 7, MOVE_FOCUS_ENERGY),
++    LEVEL_UP_MOVE(10, MOVE_MACH_PUNCH),
++    LEVEL_UP_MOVE(13, MOVE_BITE),
++    LEVEL_UP_MOVE(16, MOVE_FLAME_CHARGE),
++    LEVEL_UP_MOVE(20, MOVE_LOW_SWEEP),
++    LEVEL_UP_MOVE(24, MOVE_FIRE_FANG),
++    LEVEL_UP_MOVE(28, MOVE_BULK_UP),
++    LEVEL_UP_MOVE(32, MOVE_FIRE_PUNCH),
++    LEVEL_UP_MOVE(36, MOVE_BRICK_BREAK),
++    LEVEL_UP_MOVE(41, MOVE_CRUNCH),
++    LEVEL_UP_MOVE(46, MOVE_FLARE_BLITZ),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sBrasoncaLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 1, MOVE_SCRATCH),
++    LEVEL_UP_MOVE( 1, MOVE_LEER),
++    LEVEL_UP_MOVE( 4, MOVE_EMBER),
++    LEVEL_UP_MOVE( 7, MOVE_FOCUS_ENERGY),
++    LEVEL_UP_MOVE(10, MOVE_MACH_PUNCH),
++    LEVEL_UP_MOVE(13, MOVE_BITE),
++    LEVEL_UP_MOVE(16, MOVE_FLAME_CHARGE),
++    LEVEL_UP_MOVE(20, MOVE_LOW_SWEEP),
++    LEVEL_UP_MOVE(25, MOVE_FIRE_FANG),
++    LEVEL_UP_MOVE(29, MOVE_BULK_UP),
++    LEVEL_UP_MOVE(34, MOVE_FIRE_PUNCH),
++    LEVEL_UP_MOVE(38, MOVE_BRICK_BREAK),
++    LEVEL_UP_MOVE(44, MOVE_CRUNCH),
++    LEVEL_UP_MOVE(49, MOVE_FLARE_BLITZ),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sOncalorLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 0, MOVE_CLOSE_COMBAT),
++    LEVEL_UP_MOVE( 1, MOVE_SCRATCH),
++    LEVEL_UP_MOVE( 1, MOVE_LEER),
++    LEVEL_UP_MOVE( 4, MOVE_EMBER),
++    LEVEL_UP_MOVE( 7, MOVE_FOCUS_ENERGY),
++    LEVEL_UP_MOVE(10, MOVE_MACH_PUNCH),
++    LEVEL_UP_MOVE(13, MOVE_BITE),
++    LEVEL_UP_MOVE(16, MOVE_FLAME_CHARGE),
++    LEVEL_UP_MOVE(20, MOVE_LOW_SWEEP),
++    LEVEL_UP_MOVE(25, MOVE_FIRE_FANG),
++    LEVEL_UP_MOVE(30, MOVE_BULK_UP),
++    LEVEL_UP_MOVE(35, MOVE_FIRE_PUNCH),
++    LEVEL_UP_MOVE(40, MOVE_BRICK_BREAK),
++    LEVEL_UP_MOVE(46, MOVE_CRUNCH),
++    LEVEL_UP_MOVE(52, MOVE_FLARE_BLITZ),
++    LEVEL_UP_MOVE(58, MOVE_CLOSE_COMBAT),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sManguecoLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 1, MOVE_WATER_GUN),
++    LEVEL_UP_MOVE( 1, MOVE_HARDEN),
++    LEVEL_UP_MOVE( 4, MOVE_THUNDER_SHOCK),
++    LEVEL_UP_MOVE( 7, MOVE_SUPERSONIC),
++    LEVEL_UP_MOVE(10, MOVE_BUBBLE_BEAM),
++    LEVEL_UP_MOVE(13, MOVE_CHARGE),
++    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
++    LEVEL_UP_MOVE(20, MOVE_MUD_SHOT),
++    LEVEL_UP_MOVE(24, MOVE_ROUND),
++    LEVEL_UP_MOVE(28, MOVE_WATER_PULSE),
++    LEVEL_UP_MOVE(32, MOVE_DISCHARGE),
++    LEVEL_UP_MOVE(36, MOVE_HYPER_VOICE),
++    LEVEL_UP_MOVE(41, MOVE_SURF),
++    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sParabolejoLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 1, MOVE_WATER_GUN),
++    LEVEL_UP_MOVE( 1, MOVE_HARDEN),
++    LEVEL_UP_MOVE( 4, MOVE_THUNDER_SHOCK),
++    LEVEL_UP_MOVE( 7, MOVE_SUPERSONIC),
++    LEVEL_UP_MOVE(10, MOVE_BUBBLE_BEAM),
++    LEVEL_UP_MOVE(13, MOVE_CHARGE),
++    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
++    LEVEL_UP_MOVE(20, MOVE_MUD_SHOT),
++    LEVEL_UP_MOVE(25, MOVE_ROUND),
++    LEVEL_UP_MOVE(29, MOVE_WATER_PULSE),
++    LEVEL_UP_MOVE(34, MOVE_DISCHARGE),
++    LEVEL_UP_MOVE(38, MOVE_HYPER_VOICE),
++    LEVEL_UP_MOVE(44, MOVE_SURF),
++    LEVEL_UP_MOVE(49, MOVE_THUNDERBOLT),
++    LEVEL_UP_END
++};
++
++static const struct LevelUpMove sManguebitLevelUpLearnset[] = {
++    LEVEL_UP_MOVE( 0, MOVE_THUNDERBOLT),
++    LEVEL_UP_MOVE( 1, MOVE_WATER_GUN),
++    LEVEL_UP_MOVE( 1, MOVE_HARDEN),
++    LEVEL_UP_MOVE( 4, MOVE_THUNDER_SHOCK),
++    LEVEL_UP_MOVE( 7, MOVE_SUPERSONIC),
++    LEVEL_UP_MOVE(10, MOVE_BUBBLE_BEAM),
++    LEVEL_UP_MOVE(13, MOVE_CHARGE),
++    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
++    LEVEL_UP_MOVE(20, MOVE_MUD_SHOT),
++    LEVEL_UP_MOVE(25, MOVE_ROUND),
++    LEVEL_UP_MOVE(30, MOVE_WATER_PULSE),
++    LEVEL_UP_MOVE(35, MOVE_DISCHARGE),
++    LEVEL_UP_MOVE(40, MOVE_HYPER_VOICE),
++    LEVEL_UP_MOVE(46, MOVE_SURF),
++    LEVEL_UP_MOVE(52, MOVE_THUNDERBOLT),
++    LEVEL_UP_MOVE(58, MOVE_HYDRO_PUMP),
++    LEVEL_UP_END
++};
++
+diff --git a/src/data/pokemon/pokedex_orders.h b/src/data/pokemon/pokedex_orders.h
+index 27fee5c3..4f518324 100644
+--- a/src/data/pokemon/pokedex_orders.h
++++ b/src/data/pokemon/pokedex_orders.h
+@@ -87,6 +87,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+     NATIONAL_DEX_BRAIXEN,
+     NATIONAL_DEX_BRAMBLEGHAST,
+     NATIONAL_DEX_BRAMBLIN,
++    NATIONAL_DEX_BRASONCA,
+     NATIONAL_DEX_BRAVIARY,
+     NATIONAL_DEX_BRELOOM,
+     NATIONAL_DEX_BRIONNE,
+@@ -290,6 +291,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+     NATIONAL_DEX_FERROTHORN,
+     NATIONAL_DEX_FEZANDIPITI,
+     NATIONAL_DEX_FIDOUGH,
++    NATIONAL_DEX_FILHONCA,
+     NATIONAL_DEX_FINIZEN,
+     NATIONAL_DEX_FINNEON,
+     NATIONAL_DEX_FLAAFFY,
+@@ -365,6 +367,8 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+     NATIONAL_DEX_GOUGING_FIRE,
+     NATIONAL_DEX_GOURGEIST,
+     NATIONAL_DEX_GRAFAIAI,
++    NATIONAL_DEX_GRALHUCA,
++    NATIONAL_DEX_GRALPINHA,
+     NATIONAL_DEX_GRANBULL,
+     NATIONAL_DEX_GRAPPLOCT,
+     NATIONAL_DEX_GRAVELER,
+@@ -544,6 +548,8 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+     NATIONAL_DEX_MANAPHY,
+     NATIONAL_DEX_MANDIBUZZ,
+     NATIONAL_DEX_MANECTRIC,
++    NATIONAL_DEX_MANGUEBIT,
++    NATIONAL_DEX_MANGUECO,
+     NATIONAL_DEX_MANKEY,
+     NATIONAL_DEX_MANTINE,
+     NATIONAL_DEX_MANTYKE,
+@@ -637,6 +643,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+     NATIONAL_DEX_OKIDOGI,
+     NATIONAL_DEX_OMANYTE,
+     NATIONAL_DEX_OMASTAR,
++    NATIONAL_DEX_ONCALOR,
+     NATIONAL_DEX_ONIX,
+     NATIONAL_DEX_ORANGURU,
+     NATIONAL_DEX_ORBEETLE,
+@@ -655,6 +662,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+     NATIONAL_DEX_PANPOUR,
+     NATIONAL_DEX_PANSAGE,
+     NATIONAL_DEX_PANSEAR,
++    NATIONAL_DEX_PARABOLEJO,
+     NATIONAL_DEX_PARAS,
+     NATIONAL_DEX_PARASECT,
+     NATIONAL_DEX_PASSIMIAN,
+@@ -683,6 +691,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+     NATIONAL_DEX_PILOSWINE,
+     NATIONAL_DEX_PINCURCHIN,
+     NATIONAL_DEX_PINECO,
++    NATIONAL_DEX_PINHAPIO,
+     NATIONAL_DEX_PINSIR,
+     NATIONAL_DEX_PIPLUP,
+     NATIONAL_DEX_PLUSLE,
+@@ -1055,6 +1064,12 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
+ 
+ const enum NationalDexOrder gPokedexOrder_Weight[] =
+ {
++    // 4.2kg
++    NATIONAL_DEX_PINHAPIO,
++    // 5.8kg
++    NATIONAL_DEX_MANGUECO,
++    // 7.6kg
++    NATIONAL_DEX_FILHONCA,
+     // 0.0 - 21.8 lbs / 0.0 - 9.9 kg
+     NATIONAL_DEX_GASTLY,
+     NATIONAL_DEX_HAUNTER,
+@@ -1724,6 +1739,8 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
+     NATIONAL_DEX_GOTHORITA,
+     NATIONAL_DEX_AXEW,
+     NATIONAL_DEX_CRAMORANT,
++    // 18.4kg
++    NATIONAL_DEX_GRALPINHA,
+     // 40.8 lbs / 18.5 kg
+     NATIONAL_DEX_RATICATE,
+     NATIONAL_DEX_LURANTIS,
+@@ -1871,6 +1888,8 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
+     NATIONAL_DEX_TOUCANNON,
+     // 58.4 lbs / 26.5 kg
+     NATIONAL_DEX_ESPEON,
++    // 26.5kg
++    NATIONAL_DEX_PARABOLEJO,
+     // 58.6 lbs / 26.6 kg
+     NATIONAL_DEX_FROSLASS,
+     // 59.5 lbs / 27.0 kg
+@@ -2114,6 +2133,8 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
+     NATIONAL_DEX_VANILLISH,
+     NATIONAL_DEX_BRAVIARY,
+     NATIONAL_DEX_PAWMOT,
++    // 41.2kg
++    NATIONAL_DEX_BRASONCA,
+     // 91.5 lbs / 41.5 kg
+     NATIONAL_DEX_GIRAFARIG,
+     // 92.6 lbs / 42.0 kg
+@@ -2513,6 +2534,8 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
+     //NATIONAL_DEX_PALAFIN_HERO,
+     // 216.1 lbs / 98.0 kg
+     //NATIONAL_DEX_MAROWAK_ALOLA_TOTEM_SIZED,
++    // 98.5kg
++    NATIONAL_DEX_GRALHUCA,
+     // 219.4 lbs / 99.5 kg
+     NATIONAL_DEX_BERGMITE,
+     // 220.5 lbs / 100.0 kg
+@@ -2615,6 +2638,8 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
+     NATIONAL_DEX_TYPE_NULL,
+     // 269.0 lbs / 122.0 kg
+     NATIONAL_DEX_MEWTWO,
++    // 124.0kg
++    NATIONAL_DEX_ONCALOR,
+     // 275.6 lbs / 125.0 kg
+     //NATIONAL_DEX_SCIZOR_MEGA,
+     NATIONAL_DEX_IRON_LEAVES,
+@@ -2647,6 +2672,8 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
+     NATIONAL_DEX_DRUDDIGON,
+     // 308.6 lbs / 140.0 kg
+     NATIONAL_DEX_LICKILICKY,
++    // 142.0kg
++    NATIONAL_DEX_MANGUEBIT,
+     // 319.7 lbs / 145.0 kg
+     NATIONAL_DEX_REGIELEKI,
+     // 325.2 lbs / 147.5 kg
+@@ -3155,6 +3182,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_GIMMIGHOUL,//_CHEST,
+     //NATIONAL_DEX_TERAPAGOS_TERASTAL,
+     NATIONAL_DEX_PECHARUNT,
++    // 0.3m
++    NATIONAL_DEX_MANGUECO,
+     // 0.4m
+     NATIONAL_DEX_SPRIGATITO,
+     NATIONAL_DEX_FUECOCO,
+@@ -3164,6 +3193,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_TINKATINK,
+     NATIONAL_DEX_CHI_YU,
+     NATIONAL_DEX_DIPPLIN,
++    // 0.4m
++    NATIONAL_DEX_PINHAPIO,
+     // 1'08" / 0.5m
+     NATIONAL_DEX_SQUIRTLE,
+     NATIONAL_DEX_NIDORAN_M,
+@@ -3269,6 +3300,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_DACHSBUN,
+     NATIONAL_DEX_MASCHIFF,
+     NATIONAL_DEX_FRIGIBAX,
++    // 0.5m
++    NATIONAL_DEX_FILHONCA,
+     // 2'00" / 0.6m
+     NATIONAL_DEX_CHARMANDER,
+     NATIONAL_DEX_KAKUNA,
+@@ -3485,6 +3518,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_PERRSERKER,
+     NATIONAL_DEX_SIRFETCHD,
+     NATIONAL_DEX_ARCTIBAX,
++    // 0.8m
++    NATIONAL_DEX_PARABOLEJO,
+     // 2'11" / 0.9m
+     NATIONAL_DEX_NIDORINO,
+     NATIONAL_DEX_ABRA,
+@@ -3529,6 +3564,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_TOEDSCOOL,
+     NATIONAL_DEX_SCOVILLAIN,
+     NATIONAL_DEX_IRON_TREADS,
++    // 0.9m
++    NATIONAL_DEX_GRALPINHA,
+     // 3'03" / 1.0m
+     NATIONAL_DEX_IVYSAUR,
+     NATIONAL_DEX_WARTORTLE,
+@@ -3742,6 +3779,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_IRON_MOTH,
+     NATIONAL_DEX_GHOLDENGO,
+     NATIONAL_DEX_OGERPON,
++    // 1.2m
++    NATIONAL_DEX_BRASONCA,
+     // 4'03" / 1.3m
+     NATIONAL_DEX_NIDOQUEEN,
+     NATIONAL_DEX_CLEFABLE,
+@@ -3946,6 +3985,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_FLAMIGO,
+     NATIONAL_DEX_IRON_THORNS,
+     NATIONAL_DEX_IRON_CROWN,
++    // 1.6m
++    NATIONAL_DEX_MANGUEBIT,
+     // 5'07" / 1.7m
+     NATIONAL_DEX_CHARIZARD,
+     //NATIONAL_DEX_CHARIZARD_MEGA_X,
+@@ -4051,6 +4092,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_TOEDSCRUEL,
+     NATIONAL_DEX_ESPATHRA,
+     NATIONAL_DEX_CHIEN_PAO,
++    // 1.9m
++    NATIONAL_DEX_GRALHUCA,
+     // 6'07" / 2.0m
+     NATIONAL_DEX_VENUSAUR,
+     NATIONAL_DEX_EKANS,
+@@ -4084,6 +4127,8 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
+     NATIONAL_DEX_KINGAMBIT,
+     NATIONAL_DEX_ROARING_MOON,
+     NATIONAL_DEX_ARCHALUDON,
++    // 2.0m
++    NATIONAL_DEX_ONCALOR,
+     // 6'11" / 2.1m
+     //NATIONAL_DEX_AERODACTYL_MEGA,
+     NATIONAL_DEX_SNORLAX,
+diff --git a/src/data/pokemon/species_info.h b/src/data/pokemon/species_info.h
+index 323171a3..6b6323f2 100644
+--- a/src/data/pokemon/species_info.h
++++ b/src/data/pokemon/species_info.h
+@@ -159,6 +159,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
+     #include "species_info/gen_8_families.h"
+     #include "species_info/gen_9_families.h"
+ 
++    #include "species_info/brasil.h"
+     [SPECIES_EGG] =
+     {
+         .frontPic = gMonFrontPic_Egg,
+diff --git a/src/data/pokemon/species_info/brasil.h b/src/data/pokemon/species_info/brasil.h
+new file mode 100644
+index 00000000..ed375a12
+--- /dev/null
++++ b/src/data/pokemon/species_info/brasil.h
+@@ -0,0 +1,502 @@
++// Pokémon Brasil: espécies próprias
++[SPECIES_PINHAPIO] =
++{
++    .baseHP        = 50,
++    .baseAttack    = 60,
++    .baseDefense   = 58,
++    .baseSpAttack  = 42,
++    .baseSpDefense = 58,
++    .baseSpeed     = 50,
++    .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
++    .catchRate = 45,
++    .expYield = 62,
++    .evYield_Attack = 1,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
++    .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_BATTLE_ARMOR },
++    .bodyColor = BODY_COLOR_BLUE,
++    .noFlip = FALSE,
++    .speciesName = _("Pinhapio"),
++    .cryId = CRY_TAILLOW, // provisório
++    .natDexNum = NATIONAL_DEX_PINHAPIO,
++    .categoryName = _("Broto"),
++    .height = 4,
++    .weight = 42,
++    .description = COMPOUND_STRING(
++        "Usa meia casca de semente de\n"
++        "araucária como capacete. Quando\n"
++        "fica bravo, ergue as asas e o broto\n"
++        "de sua cabeça se agita."),
++    .pokemonScale = 366,
++    .pokemonOffset = 14,
++    .trainerScale = 256,
++    .trainerOffset = 0,
++    .frontPic = gMonFrontPic_Pinhapio,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Pinhapio, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Pinhapio,
++    .shinyPalette = gMonShinyPalette_Pinhapio,
++    .iconSprite = gMonIcon_Pinhapio,
++    .iconPalIndex = 4,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Taillow)
++    SHADOW(0, 13, SHADOW_SIZE_S)
++    .levelUpLearnset = sPinhapioLevelUpLearnset,
++    .teachableLearnset = sRowletTeachableLearnset, // provisório
++    .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_GRALPINHA}),
++},
++
++[SPECIES_GRALPINHA] =
++{
++    .baseHP        = 65,
++    .baseAttack    = 78,
++    .baseDefense   = 72,
++    .baseSpAttack  = 52,
++    .baseSpDefense = 68,
++    .baseSpeed     = 70,
++    .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
++    .catchRate = 45,
++    .expYield = 142,
++    .evYield_Attack = 2,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
++    .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_BATTLE_ARMOR },
++    .bodyColor = BODY_COLOR_BLUE,
++    .noFlip = FALSE,
++    .speciesName = _("Gralpinha"),
++    .cryId = CRY_SWELLOW, // provisório
++    .natDexNum = NATIONAL_DEX_GRALPINHA,
++    .categoryName = _("Semeador"),
++    .height = 9,
++    .weight = 184,
++    .description = COMPOUND_STRING(
++        "Enterra sementes por toda a mata e\n"
++        "esquece onde deixou metade delas.\n"
++        "Florestas inteiras nasceram dessa\n"
++        "sua falta de memória."),
++    .pokemonScale = 300,
++    .pokemonOffset = 6,
++    .trainerScale = 256,
++    .trainerOffset = 0,
++    .frontPic = gMonFrontPic_Gralpinha,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Gralpinha, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Gralpinha,
++    .shinyPalette = gMonShinyPalette_Gralpinha,
++    .iconSprite = gMonIcon_Gralpinha,
++    .iconPalIndex = 3,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Taillow)
++    SHADOW(0, 13, SHADOW_SIZE_M)
++    .levelUpLearnset = sGralpinhaLevelUpLearnset,
++    .teachableLearnset = sDartrixTeachableLearnset, // provisório
++    .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_GRALHUCA}),
++},
++
++[SPECIES_GRALHUCA] =
++{
++    .baseHP        = 85,
++    .baseAttack    = 110,
++    .baseDefense   = 105,
++    .baseSpAttack  = 65,
++    .baseSpDefense = 90,
++    .baseSpeed     = 75,
++    .types = MON_TYPES(TYPE_GRASS, TYPE_FLYING),
++    .catchRate = 45,
++    .expYield = 265,
++    .evYield_Attack = 3,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
++    .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_BATTLE_ARMOR },
++    .bodyColor = BODY_COLOR_BLUE,
++    .noFlip = FALSE,
++    .speciesName = _("Gralhuca"),
++    .cryId = CRY_STARAPTOR, // provisório
++    .natDexNum = NATIONAL_DEX_GRALHUCA,
++    .categoryName = _("Araucária"),
++    .height = 19,
++    .weight = 985,
++    .description = COMPOUND_STRING(
++        "Guarda as matas frias do Sul. Sua\n"
++        "armadura de pinha resiste a golpes\n"
++        "de machado, e novas árvores brotam\n"
++        "por onde ela caminha."),
++    .pokemonScale = 256,
++    .pokemonOffset = 0,
++    .trainerScale = 300,
++    .trainerOffset = 3,
++    .frontPic = gMonFrontPic_Gralhuca,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Gralhuca, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Gralhuca,
++    .shinyPalette = gMonShinyPalette_Gralhuca,
++    .iconSprite = gMonIcon_Gralhuca,
++    .iconPalIndex = 3,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Swellow)
++    SHADOW(0, 13, SHADOW_SIZE_L)
++    .levelUpLearnset = sGralhucaLevelUpLearnset,
++    .teachableLearnset = sDecidueyeTeachableLearnset, // provisório
++},
++
++[SPECIES_FILHONCA] =
++{
++    .baseHP        = 48,
++    .baseAttack    = 68,
++    .baseDefense   = 45,
++    .baseSpAttack  = 50,
++    .baseSpDefense = 40,
++    .baseSpeed     = 67,
++    .types = MON_TYPES(TYPE_FIRE),
++    .catchRate = 45,
++    .expYield = 62,
++    .evYield_Attack = 1,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
++    .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
++    .bodyColor = BODY_COLOR_YELLOW,
++    .noFlip = FALSE,
++    .speciesName = _("Filhonça"),
++    .cryId = CRY_LITTEN, // provisório
++    .natDexNum = NATIONAL_DEX_FILHONCA,
++    .categoryName = _("Filhote"),
++    .height = 5,
++    .weight = 76,
++    .description = COMPOUND_STRING(
++        "Treina socos contra troncos desde\n"
++        "que abre os olhos. A faixa em sua\n"
++        "testa esquenta quando ele encontra\n"
++        "um rival à altura."),
++    .pokemonScale = 366,
++    .pokemonOffset = 14,
++    .trainerScale = 256,
++    .trainerOffset = 0,
++    .frontPic = gMonFrontPic_Filhonca,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Filhonca, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Filhonca,
++    .shinyPalette = gMonShinyPalette_Filhonca,
++    .iconSprite = gMonIcon_Filhonca,
++    .iconPalIndex = 5,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Persian)
++    SHADOW(0, 13, SHADOW_SIZE_S)
++    .levelUpLearnset = sFilhoncaLevelUpLearnset,
++    .teachableLearnset = sLittenTeachableLearnset, // provisório
++    .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BRASONCA}),
++},
++
++[SPECIES_BRASONCA] =
++{
++    .baseHP        = 63,
++    .baseAttack    = 88,
++    .baseDefense   = 58,
++    .baseSpAttack  = 60,
++    .baseSpDefense = 50,
++    .baseSpeed     = 86,
++    .types = MON_TYPES(TYPE_FIRE, TYPE_FIGHTING),
++    .catchRate = 45,
++    .expYield = 142,
++    .evYield_Speed = 2,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
++    .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
++    .bodyColor = BODY_COLOR_YELLOW,
++    .noFlip = FALSE,
++    .speciesName = _("Brasonça"),
++    .cryId = CRY_TORRACAT, // provisório
++    .natDexNum = NATIONAL_DEX_BRASONCA,
++    .categoryName = _("Emboscada"),
++    .height = 12,
++    .weight = 412,
++    .description = COMPOUND_STRING(
++        "Cobre o rosto para esconder a luz\n"
++        "das brasas e caça em silêncio. As\n"
++        "manchas de seu pelo acendem um\n"
++        "instante antes do ataque."),
++    .pokemonScale = 300,
++    .pokemonOffset = 6,
++    .trainerScale = 256,
++    .trainerOffset = 0,
++    .frontPic = gMonFrontPic_Brasonca,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Brasonca, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Brasonca,
++    .shinyPalette = gMonShinyPalette_Brasonca,
++    .iconSprite = gMonIcon_Brasonca,
++    .iconPalIndex = 5,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Persian)
++    SHADOW(0, 13, SHADOW_SIZE_M)
++    .levelUpLearnset = sBrasoncaLevelUpLearnset,
++    .teachableLearnset = sTorracatTeachableLearnset, // provisório
++    .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_ONCALOR}),
++},
++
++[SPECIES_ONCALOR] =
++{
++    .baseHP        = 80,
++    .baseAttack    = 125,
++    .baseDefense   = 75,
++    .baseSpAttack  = 75,
++    .baseSpDefense = 70,
++    .baseSpeed     = 105,
++    .types = MON_TYPES(TYPE_FIRE, TYPE_FIGHTING),
++    .catchRate = 45,
++    .expYield = 265,
++    .evYield_Attack = 3,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
++    .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
++    .bodyColor = BODY_COLOR_YELLOW,
++    .noFlip = FALSE,
++    .speciesName = _("Onçalor"),
++    .cryId = CRY_INCINEROAR, // provisório
++    .natDexNum = NATIONAL_DEX_ONCALOR,
++    .categoryName = _("Onça Brasa"),
++    .height = 20,
++    .weight = 1240,
++    .description = COMPOUND_STRING(
++        "O rugido de Onçalor aquece o ar do\n"
++        "Pantanal. Ele só usa toda a força\n"
++        "de suas garras contra quem ameaça\n"
++        "os mais fracos."),
++    .pokemonScale = 256,
++    .pokemonOffset = 0,
++    .trainerScale = 300,
++    .trainerOffset = 3,
++    .frontPic = gMonFrontPic_Oncalor,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Oncalor, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Oncalor,
++    .shinyPalette = gMonShinyPalette_Oncalor,
++    .iconSprite = gMonIcon_Oncalor,
++    .iconPalIndex = 5,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Persian)
++    SHADOW(0, 13, SHADOW_SIZE_L)
++    .levelUpLearnset = sOncalorLevelUpLearnset,
++    .teachableLearnset = sIncineroarTeachableLearnset, // provisório
++},
++
++[SPECIES_MANGUECO] =
++{
++    .baseHP        = 50,
++    .baseAttack    = 48,
++    .baseDefense   = 62,
++    .baseSpAttack  = 65,
++    .baseSpDefense = 50,
++    .baseSpeed     = 43,
++    .types = MON_TYPES(TYPE_WATER),
++    .catchRate = 45,
++    .expYield = 62,
++    .evYield_SpAttack = 1,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
++    .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_PUNK_ROCK },
++    .bodyColor = BODY_COLOR_BLUE,
++    .noFlip = TRUE,
++    .speciesName = _("Mangueco"),
++    .cryId = CRY_KRABBY, // provisório
++    .natDexNum = NATIONAL_DEX_MANGUECO,
++    .categoryName = _("Mangue"),
++    .height = 3,
++    .weight = 58,
++    .description = COMPOUND_STRING(
++        "Vive na lama do mangue. A antena em\n"
++        "sua cabeça capta ritmos distantes,\n"
++        "e ele batuca com as garras para\n"
++        "acompanhar."),
++    .pokemonScale = 366,
++    .pokemonOffset = 14,
++    .trainerScale = 256,
++    .trainerOffset = 0,
++    .frontPic = gMonFrontPic_Mangueco,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Mangueco, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Mangueco,
++    .shinyPalette = gMonShinyPalette_Mangueco,
++    .iconSprite = gMonIcon_Mangueco,
++    .iconPalIndex = 5,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Krabby)
++    SHADOW(0, 13, SHADOW_SIZE_S)
++    .levelUpLearnset = sManguecoLevelUpLearnset,
++    .teachableLearnset = sMudkipTeachableLearnset, // provisório
++    .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_PARABOLEJO}),
++},
++
++[SPECIES_PARABOLEJO] =
++{
++    .baseHP        = 65,
++    .baseAttack    = 58,
++    .baseDefense   = 80,
++    .baseSpAttack  = 83,
++    .baseSpDefense = 64,
++    .baseSpeed     = 55,
++    .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
++    .catchRate = 45,
++    .expYield = 142,
++    .evYield_SpAttack = 2,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
++    .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_PUNK_ROCK },
++    .bodyColor = BODY_COLOR_BLUE,
++    .noFlip = TRUE,
++    .speciesName = _("Parabolejo"),
++    .cryId = CRY_KINGLER, // provisório
++    .natDexNum = NATIONAL_DEX_PARABOLEJO,
++    .categoryName = _("Antena"),
++    .height = 8,
++    .weight = 265,
++    .description = COMPOUND_STRING(
++        "Finca suas antenas na lama para\n"
++        "captar sons do mundo inteiro. Os\n"
++        "sinais que recebe viram descargas\n"
++        "elétricas."),
++    .pokemonScale = 300,
++    .pokemonOffset = 6,
++    .trainerScale = 256,
++    .trainerOffset = 0,
++    .frontPic = gMonFrontPic_Parabolejo,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Parabolejo, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Parabolejo,
++    .shinyPalette = gMonShinyPalette_Parabolejo,
++    .iconSprite = gMonIcon_Parabolejo,
++    .iconPalIndex = 5,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Krabby)
++    SHADOW(0, 13, SHADOW_SIZE_M)
++    .levelUpLearnset = sParabolejoLevelUpLearnset,
++    .teachableLearnset = sMarshtompTeachableLearnset, // provisório
++    .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MANGUEBIT}),
++},
++
++[SPECIES_MANGUEBIT] =
++{
++    .baseHP        = 82,
++    .baseAttack    = 72,
++    .baseDefense   = 105,
++    .baseSpAttack  = 116,
++    .baseSpDefense = 85,
++    .baseSpeed     = 70,
++    .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC),
++    .catchRate = 45,
++    .expYield = 265,
++    .evYield_SpAttack = 3,
++    .genderRatio = PERCENT_FEMALE(12.5),
++    .eggCycles = 20,
++    .friendship = STANDARD_FRIENDSHIP,
++    .growthRate = GROWTH_MEDIUM_SLOW,
++    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
++    .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_PUNK_ROCK },
++    .bodyColor = BODY_COLOR_BLUE,
++    .noFlip = TRUE,
++    .speciesName = _("Manguebit"),
++    .cryId = CRY_CLAWITZER, // provisório
++    .natDexNum = NATIONAL_DEX_MANGUEBIT,
++    .categoryName = _("Batuque"),
++    .height = 16,
++    .weight = 1420,
++    .description = COMPOUND_STRING(
++        "O tambor em sua garra ecoa como a\n"
++        "tempestade. Quando ele toca, todo o\n"
++        "manguezal treme e os raios caem no\n"
++        "ritmo da batida."),
++    .pokemonScale = 256,
++    .pokemonOffset = 0,
++    .trainerScale = 300,
++    .trainerOffset = 3,
++    .frontPic = gMonFrontPic_Manguebit,
++    .frontPicSize = MON_COORDS_SIZE(64, 64),
++    .frontPicYOffset = 0,
++    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
++    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
++    .backPic = gMonBackPic_Manguebit, // provisório: frente espelhada
++    .backPicSize = MON_COORDS_SIZE(64, 64),
++    .backPicYOffset = 0,
++    .backAnimId = BACK_ANIM_V_SHAKE,
++    .palette = gMonPalette_Manguebit,
++    .shinyPalette = gMonShinyPalette_Manguebit,
++    .iconSprite = gMonIcon_Manguebit,
++    .iconPalIndex = 3,
++    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
++    FOOTPRINT(Kingler)
++    SHADOW(0, 13, SHADOW_SIZE_L)
++    .levelUpLearnset = sManguebitLevelUpLearnset,
++    .teachableLearnset = sSwampertTeachableLearnset, // provisório
++},
++
+diff --git a/src/data/region_map/region_map_sections.json b/src/data/region_map/region_map_sections.json
+index e1703383..3b785407 100644
+--- a/src/data/region_map/region_map_sections.json
++++ b/src/data/region_map/region_map_sections.json
+@@ -2,7 +2,7 @@
+   "map_sections": [
+     {
+       "id": "MAPSEC_LITTLEROOT_TOWN",
+-      "name": "LITTLEROOT TOWN",
++      "name": "VILA CAFUNDÓ",
+       "x": 4,
+       "y": 11,
+       "width": 1,
+diff --git a/src/fonts.c b/src/fonts.c
+index cc8fdedd..e71e2db5 100644
+--- a/src/fonts.c
++++ b/src/fonts.c
+@@ -2,326 +2,326 @@
+ 
+ ALIGNED(4) const u16 gFontSmallNarrowLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_small_narrow.png", ".latfont");
+ ALIGNED(4) const u8 gFontSmallNarrowLatinGlyphWidths[] = {
+-    3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  4,  4,  5,  5,  5,
+-    5,  5,  5,  5,  5,  5,  5,  5,  3,  4,  5,  5,  5,  5,  4,  3,
+-    4,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  8,  5,  6,  3,
+-    3,  3,  3,  3,  8,  0,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    5,  5,  3,  8,  8,  8,  8,  8,  8,  8,  4,  5,  4,  4,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  4,
+-    3,  3,  3,  3,  3,  3,  3,  5,  3,  8,  8,  8,  8,  1,  2,  3,
+-    4,  5,  6,  7,  5,  5,  5,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    7,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  3,  5,  5,
+-    5,  5,  5,  3,  3,  5,  5,  5,  3,  5,  5,  5,  5,  5,  5,  5,
+-    5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,
+-    5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  4,  5,
+-    4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  7,
+-    3,  5,  5,  5,  5,  5,  5,  3,  3,  3,  3,  8,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  5,  5,  5,  5,  5,
++     5,  5,  5,  5,  5,  5,  5,  5,  3,  4,  5,  5,  5,  5,  4,  3,
++     5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  8,  5,  6,  3,
++     3,  3,  3,  3,  8,  0,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     5,  5,  3,  8,  8,  8,  8,  8,  8,  8,  4,  5,  4,  4,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  4,
++     3,  3,  3,  3,  3,  3,  3,  5,  3,  8,  8,  8,  8,  1,  2,  3,
++     4,  5,  6,  7,  5,  5,  5,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     7,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  3,  5,  5,
++     5,  5,  5,  3,  3,  5,  5,  5,  3,  5,  5,  5,  5,  5,  5,  5,
++     5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,
++     5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  4,  5,
++     4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  7,
++     3,  5,  5,  5,  5,  5,  5,  3,  3,  3,  3,  8,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontSmallLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_small.png", ".latfont");
+ ALIGNED(4) const u8 gFontSmallLatinGlyphWidths[] = {
+-    3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  4,  4,  5,  5,  5,
+-    5,  5,  5,  5,  5,  5,  5,  5,  3,  5,  5,  5,  5,  5,  4,  3,
+-    4,  4,  5,  5,  5,  6,  5,  5,  5,  5,  5,  5,  8,  7,  8,  3,
+-    3,  3,  3,  3,  8,  8,  7,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    5,  5,  5,  8,  8,  8,  8,  8,  8,  8,  4,  7,  5,  5,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  4,
+-    3,  3,  3,  3,  3,  3,  3,  5,  3,  8,  8,  8,  8,  1,  2,  3,
+-    4,  5,  6,  7,  5,  7,  7,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,  5,  5,
+-    5,  5,  5,  5,  5,  5,  5,  8,  5,  8,  5,  5,  5,  5,  5,  5,
+-    5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,
+-    5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,
+-    5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  8,
+-    7,  5,  5,  5,  5,  5,  5,  9,  3,  3,  3,  8,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  5,  5,  5,  5,  5,
++     5,  5,  5,  5,  5,  5,  5,  5,  3,  5,  5,  5,  5,  5,  4,  3,
++     5,  5,  5,  5,  5,  6,  5,  5,  5,  5,  5,  5,  8,  7,  8,  3,
++     3,  3,  3,  3,  8,  8,  7,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     5,  5,  5,  8,  8,  8,  8,  8,  8,  8,  4,  7,  5,  5,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  4,
++     3,  3,  3,  3,  3,  3,  3,  5,  3,  8,  8,  8,  8,  1,  2,  3,
++     4,  5,  6,  7,  5,  7,  7,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,  5,  5,
++     5,  5,  5,  5,  5,  5,  5,  8,  5,  8,  5,  5,  5,  5,  5,  5,
++     5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,
++     5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,
++     5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  8,
++     7,  5,  5,  5,  5,  5,  5,  9,  3,  3,  3,  8,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontNarrowLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_narrow.png", ".latfont");
+ ALIGNED(4) const u8 gFontNarrowLatinGlyphWidths[] = {
+-    3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  4,  4,  5,  5,  5,
+-    8,  5,  5,  5,  5,  6,  5,  5,  3,  5,  5,  5,  5,  5,  4,  3,
+-    4,  4,  5,  5,  5,  8,  5,  5,  5,  5,  5,  6,  9,  6,  6,  3,
+-    3,  3,  3,  3,  8,  8,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    5,  5,  4,  8,  8,  8,  7,  8,  8,  4,  4,  6,  4,  4,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  4,
+-    3,  3,  3,  3,  3,  3,  3,  5,  3,  7,  7,  7,  7,  1,  2,  3,
+-    4,  5,  6,  7,  5,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  3,  5,  3,
+-    5,  5,  5,  3,  3,  5,  5,  6,  3,  6,  6,  5,  5,  5,  5,  5,
+-    5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,
+-    5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,
+-    4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  8,
+-    3,  5,  5,  5,  5,  5,  5,  3,  3,  3,  3,  8,  3,  3,  3,  3,
++     3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  5,  5,  5,  5,  5,
++     8,  5,  5,  5,  5,  6,  5,  5,  3,  5,  5,  5,  5,  5,  4,  3,
++     5,  5,  5,  5,  5,  8,  5,  5,  5,  5,  5,  6,  9,  6,  6,  3,
++     3,  3,  3,  3,  8,  8,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     5,  5,  4,  8,  8,  8,  7,  8,  8,  4,  4,  6,  4,  4,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  4,
++     3,  3,  3,  3,  3,  3,  3,  5,  3,  7,  7,  7,  7,  1,  2,  3,
++     4,  5,  6,  7,  5,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  3,  5,  3,
++     5,  5,  5,  3,  3,  5,  5,  6,  3,  6,  6,  5,  5,  5,  5,  5,
++     5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,
++     5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,
++     4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  8,
++     3,  5,  5,  5,  5,  5,  5,  3,  3,  3,  3,  8,  3,  3,  3,  3,
+     10, 10, 10, 10,  8,  8, 10,  8, 10, 10, 10, 10, 10, 10, 10, 10,
+     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontShortLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_short.png", ".latfont");
+ ALIGNED(4) const u8 gFontShortLatinGlyphWidths[] = {
+-    3,  6,  6,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,
+-    8,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,  6,  3,
+-    6,  6,  6,  6,  6,  8,  6,  6,  6,  6,  6,  6,  9,  8,  8,  3,
+-    3,  3,  3,  3, 10,  8,  5,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    6,  6,  6,  8,  8,  8,  8,  8,  8,  4,  6,  8,  5,  5,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  6,  3,  3,  3,  3,  3,  3,  6,
+-    3,  3,  3,  3,  3,  3,  3,  6,  3, 12, 12, 12, 12,  1,  2,  3,
+-    4,  5,  6,  7,  8,  8,  8,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  5,  6,  5,
+-    6,  6,  6,  3,  3,  6,  6,  8,  5,  9,  6,  6,  6,  6,  6,  6,
+-    6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
+-    6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  5,  6,  6,  4,  6,  5,
+-    5,  6,  5,  6,  6,  6,  5,  5,  5,  6,  6,  6,  6,  6,  6,  8,
+-    5,  6,  6,  6,  6,  6,  6,  3,  3,  3,  3,  8,  3,  3,  3,  3,
++     3,  6,  6,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,
++     8,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,  6,  3,
++     6,  6,  6,  6,  6,  8,  6,  6,  6,  6,  6,  6,  9,  8,  8,  3,
++     3,  3,  3,  3, 10,  8,  5,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     6,  6,  6,  8,  8,  8,  8,  8,  8,  4,  6,  8,  5,  5,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  6,  3,  3,  3,  3,  3,  3,  6,
++     3,  3,  3,  3,  3,  3,  3,  6,  3, 12, 12, 12, 12,  1,  2,  3,
++     4,  5,  6,  7,  8,  8,  8,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  5,  6,  5,
++     6,  6,  6,  3,  3,  6,  6,  8,  5,  9,  6,  6,  6,  6,  6,  6,
++     6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
++     6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  5,  6,  6,  4,  6,  5,
++     5,  6,  5,  6,  6,  6,  5,  5,  5,  6,  6,  6,  6,  6,  6,  8,
++     5,  6,  6,  6,  6,  6,  6,  3,  3,  3,  3,  8,  3,  3,  3,  3,
+     12, 12, 12, 12,  8, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,
+     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontNormalLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_normal.png", ".latfont");
+ ALIGNED(4) const u8 gFontNormalLatinGlyphWidths[] = {
+-    3,  6,  6,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,
+-    8,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,  6,  3,
+-    6,  6,  6,  6,  6,  8,  6,  6,  6,  6,  6,  6,  9,  7,  6,  3,
+-    3,  3,  3,  3, 10,  8,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    6,  6,  4,  8,  8,  8,  7,  8,  8,  4,  6,  6,  4,  4,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  6,  3,  3,  3,  3,  3,  3,  6,
+-    3,  3,  3,  3,  3,  3,  3,  6,  3,  7,  7,  7,  7,  1,  2,  3,
+-    4,  5,  6,  7,  6,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  4,  6,  3,  6,  3,
+-    6,  6,  6,  3,  3,  6,  6,  6,  3,  7,  6,  6,  6,  6,  6,  6,
+-    6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
+-    6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  4,  5,  6,
+-    4,  6,  6,  6,  6,  6,  5,  6,  6,  6,  6,  6,  6,  6,  6,  8,
+-    3,  6,  6,  6,  6,  6,  6,  3,  3,  3,  3,  8,  3,  3,  3,  3,
++     3,  6,  6,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,
++     8,  6,  6,  6,  6,  6,  6,  6,  3,  6,  6,  6,  6,  6,  6,  3,
++     6,  6,  6,  6,  6,  8,  6,  6,  6,  6,  6,  6,  9,  7,  6,  3,
++     3,  3,  3,  3, 10,  8,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     6,  6,  4,  8,  8,  8,  7,  8,  8,  4,  6,  6,  4,  4,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  6,  3,  3,  3,  3,  3,  3,  6,
++     3,  3,  3,  3,  3,  3,  3,  6,  3,  7,  7,  7,  7,  1,  2,  3,
++     4,  5,  6,  7,  6,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  4,  6,  3,  6,  3,
++     6,  6,  6,  3,  3,  6,  6,  6,  3,  7,  6,  6,  6,  6,  6,  6,
++     6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
++     6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  4,  5,  6,
++     4,  6,  6,  6,  6,  6,  5,  6,  6,  6,  6,  6,  6,  6,  6,  8,
++     3,  6,  6,  6,  6,  6,  6,  3,  3,  3,  3,  8,  3,  3,  3,  3,
+     10, 10, 10, 10,  8, 10, 10,  8, 10, 10, 10, 10, 10, 10, 10, 10,
+     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontNarrowerLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_narrower.png", ".latfont");
+ ALIGNED(4) const u8 gFontNarrowerLatinGlyphWidths[] = {
+-    3,  4,  4,  4,  4,  4,  4,  4,  4,  4,  3,  4,  4,  4,  4,  4,
+-    8,  4,  4,  4,  5,  5,  4,  4,  3,  4,  4,  4,  4,  4,  4,  3,
+-    4,  4,  4,  4,  4,  6,  4,  4,  4,  5,  4,  5,  8,  6,  6,  3,
+-    3,  3,  3,  3,  8,  8,  2,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    5,  4,  2,  8,  8,  8,  7,  8,  8,  4,  4,  6,  4,  4,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  4,  3,  3,  3,  3,  3,  3,  4,
+-    3,  3,  3,  3,  3,  3,  3,  5,  3,  7,  7,  7,  7,  0,  0,  3,
+-    4,  5,  6,  7,  4,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    7,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  2,  4,  2,
+-    4,  4,  4,  2,  2,  4,  4,  6,  2,  5,  4,  4,  4,  4,  4,  4,
+-    4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,
+-    4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  4,
+-    2,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  8,
+-    2,  4,  4,  4,  4,  4,  4,  3,  3,  3,  3,  8,  3,  3,  3,  3,
++     3,  4,  4,  4,  4,  4,  4,  4,  4,  4,  3,  4,  4,  4,  4,  4,
++     8,  4,  4,  4,  5,  5,  4,  4,  3,  4,  4,  4,  4,  4,  4,  3,
++     4,  4,  4,  4,  4,  6,  4,  4,  4,  5,  4,  5,  8,  6,  6,  3,
++     3,  3,  3,  3,  8,  8,  2,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     5,  4,  2,  8,  8,  8,  7,  8,  8,  4,  4,  6,  4,  4,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  4,  3,  3,  3,  3,  3,  3,  4,
++     3,  3,  3,  3,  3,  3,  3,  5,  3,  7,  7,  7,  7,  0,  0,  3,
++     4,  5,  6,  7,  4,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     7,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  2,  4,  2,
++     4,  4,  4,  2,  2,  4,  4,  6,  2,  5,  4,  4,  4,  4,  4,  4,
++     4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,
++     4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  4,
++     2,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  8,
++     2,  4,  4,  4,  4,  4,  4,  3,  3,  3,  3,  8,  3,  3,  3,  3,
+     10, 10, 10, 10,  8,  8, 10,  8, 10, 10, 10, 10, 10, 10, 10, 10,
+     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontSmallNarrowerLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_small_narrower.png", ".latfont");
+ ALIGNED(4) const u8 gFontSmallNarrowerLatinGlyphWidths[] = {
+-    3,  4,  4,  4,  4,  4,  4,  4,  4,  4,  3,  4,  4,  4,  4,  4,
+-    5,  4,  4,  4,  5,  4,  4,  4,  3,  4,  4,  4,  4,  4,  3,  3,
+-    4,  4,  4,  4,  4,  6,  4,  4,  4,  5,  4,  4,  7,  5,  6,  3,
+-    3,  3,  3,  3,  8,  0,  2,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    5,  4,  2,  7,  7,  7,  8,  8,  8,  8,  4,  7,  5,  5,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  4,  3,  3,  3,  3,  3,  3,  4,
+-    3,  3,  3,  3,  3,  3,  3,  5,  3,  8,  8,  8,  8,  0,  0,  3,
+-    4,  5,  6,  7,  4,  5,  5,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    7,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  2,  4,  2,
+-    4,  4,  4,  2,  2,  4,  4,  8,  2,  8,  4,  4,  4,  4,  4,  4,
+-    4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,
+-    4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  3,  4,
+-    2,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  7,
+-    2,  4,  4,  4,  4,  4,  4,  3,  3,  3,  3,  8,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  7,  8,  7,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  4,  4,  4,  4,  4,  4,  4,  4,  4,  3,  4,  4,  4,  4,  4,
++     5,  4,  4,  4,  5,  4,  4,  4,  3,  4,  4,  4,  4,  4,  3,  3,
++     4,  4,  4,  4,  4,  6,  4,  4,  4,  5,  4,  4,  7,  5,  6,  3,
++     3,  3,  3,  3,  8,  0,  2,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     5,  4,  2,  7,  7,  7,  8,  8,  8,  8,  4,  7,  5,  5,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  4,  3,  3,  3,  3,  3,  3,  4,
++     3,  3,  3,  3,  3,  3,  3,  5,  3,  8,  8,  8,  8,  0,  0,  3,
++     4,  5,  6,  7,  4,  5,  5,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     7,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  2,  4,  2,
++     4,  4,  4,  2,  2,  4,  4,  8,  2,  8,  4,  4,  4,  4,  4,  4,
++     4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,
++     4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  3,  4,
++     2,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  7,
++     2,  4,  4,  4,  4,  4,  4,  3,  3,  3,  3,  8,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  7,  8,  7,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontShortNarrowLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_short_narrow.png", ".latfont");
+ ALIGNED(4) const u8 gFontShortNarrowLatinGlyphWidths[] = {
+-    3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  4,  4,  5,  5,  5,
+-    8,  5,  5,  5,  5,  6,  5,  5,  3,  5,  5,  5,  5,  5,  4,  3,
+-    4,  4,  5,  5,  5,  8,  5,  5,  5,  5,  6,  6,  9,  6,  6,  3,
+-    3,  3,  3,  3, 10,  8,  5,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    6,  6,  6,  8,  8,  8,  8,  8,  8,  4,  6,  8,  5,  5,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  6,
+-    3,  3,  3,  3,  3,  3,  3,  6,  3, 12, 12, 12, 12,  0,  0,  3,
+-    4,  5,  6,  7,  8,  8,  8,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  6,  6,  5,  5,  5,
+-    6,  6,  6,  3,  3,  6,  6,  8,  5,  9,  6,  5,  5,  5,  5,  5,
+-    5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,
+-    5,  5,  4,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,
+-    4,  6,  5,  5,  5,  5,  5,  5,  4,  5,  5,  6,  4,  5,  5,  8,
+-    5,  5,  5,  5,  5,  5,  5,  3,  3,  3,  3,  8,  3,  3,  3,  3,
++     3,  5,  5,  5,  5,  5,  5,  5,  5,  4,  3,  5,  5,  5,  5,  5,
++     8,  5,  5,  5,  5,  6,  5,  5,  3,  5,  5,  5,  5,  5,  4,  3,
++     5,  5,  5,  5,  5,  8,  5,  5,  5,  5,  6,  6,  9,  6,  6,  3,
++     3,  3,  3,  3, 10,  8,  5,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     6,  6,  6,  8,  8,  8,  8,  8,  8,  4,  6,  8,  5,  5,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  5,  3,  3,  3,  3,  3,  3,  6,
++     3,  3,  3,  3,  3,  3,  3,  6,  3, 12, 12, 12, 12,  0,  0,  3,
++     4,  5,  6,  7,  8,  8,  8,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  6,  6,  5,  5,  5,
++     6,  6,  6,  3,  3,  6,  6,  8,  5,  9,  6,  5,  5,  5,  5,  5,
++     5,  5,  5,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,
++     5,  5,  4,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  5,
++     4,  6,  5,  5,  5,  5,  5,  5,  4,  5,  5,  6,  4,  5,  5,  8,
++     5,  5,  5,  5,  5,  5,  5,  3,  3,  3,  3,  8,  3,  3,  3,  3,
+     12, 12, 12, 12,  8, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,
+     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontShortNarrowerLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_short_narrower.png", ".latfont");
+ ALIGNED(4) const u8 gFontShortNarrowerLatinGlyphWidths[] = {
+-    1,  4,  4,  4,  4,  4,  4,  4,  4,  4,  3,  4,  4,  4,  4,  4,
+-    8,  4,  4,  4,  5,  5,  4,  4,  3,  4,  4,  4,  4,  4,  4,  3,
+-    4,  4,  4,  4,  4,  6,  4,  4,  4,  5,  4,  5,  8,  6,  6,  3,
+-    3,  3,  3,  3, 10,  8,  5,  5,  5,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
+-    6,  6,  6,  8,  8,  8,  8,  8,  8,  4,  6,  8,  5,  5,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  4,  3,  3,  3,  3,  3,  3,  4,
+-    3,  3,  3,  3,  3,  3,  3,  5,  3,  7,  7,  7,  7,  0,  0,  3,
+-    4,  5,  6,  7,  4,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    7,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  6,  6,  5,  4,  5,
+-    6,  6,  6,  3,  3,  6,  6,  8,  3,  9,  6,  4,  4,  4,  4,  4,
+-    4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,
+-    4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  4,
+-    2,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  8,
+-    5,  4,  4,  4,  4,  4,  4,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     1,  4,  4,  4,  4,  4,  4,  4,  4,  4,  3,  4,  4,  4,  4,  4,
++     8,  4,  4,  4,  5,  5,  4,  4,  3,  4,  4,  4,  4,  4,  4,  3,
++     4,  4,  4,  4,  4,  6,  4,  4,  4,  5,  4,  5,  8,  6,  6,  3,
++     3,  3,  3,  3, 10,  8,  5,  5,  5,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  7,  3,  3,  3,  3,  3,  3,  3,
++     6,  6,  6,  8,  8,  8,  8,  8,  8,  4,  6,  8,  5,  5,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  4,  3,  3,  3,  3,  3,  3,  4,
++     3,  3,  3,  3,  3,  3,  3,  5,  3,  7,  7,  7,  7,  0,  0,  3,
++     4,  5,  6,  7,  4,  6,  6,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     7,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  6,  6,  5,  4,  5,
++     6,  6,  6,  3,  3,  6,  6,  8,  3,  9,  6,  4,  4,  4,  4,  4,
++     4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,
++     4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  2,  4,  4,
++     2,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  8,
++     5,  4,  4,  4,  4,  4,  4,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+     10, 10, 10, 10,  8,  8, 10,  8, 10, 10, 10, 10, 10, 10, 10, 10,
+     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
+-    8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
++     8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  3,
+ };
+ 
+ ALIGNED(4) const u16 gFontSmallJapaneseGlyphs[] = INCGFX_U16("graphics/fonts/japanese_small.png", ".hwjpnfont");
+diff --git a/src/main_menu.c b/src/main_menu.c
+index 7fc7e417..002c1ead 100644
+--- a/src/main_menu.c
++++ b/src/main_menu.c
+@@ -478,49 +478,49 @@ static const struct MenuAction sMenuActions_Gender[] = {
+ };
+ 
+ static const u8 *const sMalePresetNames[] = {
+-    COMPOUND_STRING("STU"),
+-    COMPOUND_STRING("MILTON"),
++    COMPOUND_STRING("CAUÊ"),
+     COMPOUND_STRING("TOM"),
+-    COMPOUND_STRING("KENNY"),
+-    COMPOUND_STRING("REID"),
+-    COMPOUND_STRING("JUDE"),
+-    COMPOUND_STRING("JAXSON"),
+-    COMPOUND_STRING("EASTON"),
+-    COMPOUND_STRING("WALKER"),
+-    COMPOUND_STRING("TERU"),
+-    COMPOUND_STRING("JOHNNY"),
+-    COMPOUND_STRING("BRETT"),
+-    COMPOUND_STRING("SETH"),
+-    COMPOUND_STRING("TERRY"),
+-    COMPOUND_STRING("CASEY"),
+-    COMPOUND_STRING("DARREN"),
+-    COMPOUND_STRING("LANDON"),
+-    COMPOUND_STRING("COLLIN"),
+-    COMPOUND_STRING("STANLEY"),
+-    COMPOUND_STRING("QUINCY")
++    COMPOUND_STRING("CHICO"),
++    COMPOUND_STRING("RUDÁ"),
++    COMPOUND_STRING("TIÃO"),
++    COMPOUND_STRING("JOÃO"),
++    COMPOUND_STRING("DAVI"),
++    COMPOUND_STRING("BENTO"),
++    COMPOUND_STRING("ZECA"),
++    COMPOUND_STRING("RAVI"),
++    COMPOUND_STRING("CAUÊ"),
++    COMPOUND_STRING("TOM"),
++    COMPOUND_STRING("CHICO"),
++    COMPOUND_STRING("RUDÁ"),
++    COMPOUND_STRING("TIÃO"),
++    COMPOUND_STRING("JOÃO"),
++    COMPOUND_STRING("DAVI"),
++    COMPOUND_STRING("BENTO"),
++    COMPOUND_STRING("ZECA"),
++    COMPOUND_STRING("RAVI"),
+ };
+ 
+ static const u8 *const sFemalePresetNames[] = {
+-    COMPOUND_STRING("KIMMY"),
+-    COMPOUND_STRING("TIARA"),
+-    COMPOUND_STRING("BELLA"),
+-    COMPOUND_STRING("JAYLA"),
+-    COMPOUND_STRING("ALLIE"),
+-    COMPOUND_STRING("LIANNA"),
+-    COMPOUND_STRING("SARA"),
+-    COMPOUND_STRING("MONICA"),
+-    COMPOUND_STRING("CAMILA"),
+-    COMPOUND_STRING("AUBREE"),
+-    COMPOUND_STRING("RUTHIE"),
+-    COMPOUND_STRING("HAZEL"),
+-    COMPOUND_STRING("NADINE"),
+-    COMPOUND_STRING("TANJA"),
+-    COMPOUND_STRING("YASMIN"),
+-    COMPOUND_STRING("NICOLA"),
+-    COMPOUND_STRING("LILLIE"),
+-    COMPOUND_STRING("TERRA"),
+-    COMPOUND_STRING("LUCY"),
+-    COMPOUND_STRING("HALIE")
++    COMPOUND_STRING("JACI"),
++    COMPOUND_STRING("MAYA"),
++    COMPOUND_STRING("LUA"),
++    COMPOUND_STRING("ANITA"),
++    COMPOUND_STRING("CORA"),
++    COMPOUND_STRING("DANDARA"),
++    COMPOUND_STRING("FLORA"),
++    COMPOUND_STRING("CECI"),
++    COMPOUND_STRING("NINA"),
++    COMPOUND_STRING("ROSA"),
++    COMPOUND_STRING("JACI"),
++    COMPOUND_STRING("MAYA"),
++    COMPOUND_STRING("LUA"),
++    COMPOUND_STRING("ANITA"),
++    COMPOUND_STRING("CORA"),
++    COMPOUND_STRING("DANDARA"),
++    COMPOUND_STRING("FLORA"),
++    COMPOUND_STRING("CECI"),
++    COMPOUND_STRING("NINA"),
++    COMPOUND_STRING("ROSA"),
+ };
+ 
+ // The number of male vs. female names is assumed to be the same.
+@@ -1406,7 +1406,7 @@ static void Task_NewGameBirchSpeechSub_InitPokeBall(u8 taskId)
+     gSprites[spriteId].invisible = FALSE;
+     gSprites[spriteId].data[0] = 0;
+ 
+-    CreatePokeballSpriteToReleaseMon(spriteId, gSprites[spriteId].oam.paletteNum, 112, 58, 0, 0, 32, PALETTES_BG, SPECIES_LOTAD);
++    CreatePokeballSpriteToReleaseMon(spriteId, gSprites[spriteId].oam.paletteNum, 112, 58, 0, 0, 32, PALETTES_BG, SPECIES_PINHAPIO);
+     gTasks[taskId].func = Task_NewGameBirchSpeechSub_WaitForLotad;
+     gTasks[sBirchSpeechMainTaskId].tTimer = 0;
+ }
+@@ -1906,7 +1906,7 @@ static void SpriteCB_MovePlayerDownWhileShrinking(struct Sprite *sprite)
+ 
+ static u8 NewGameBirchSpeech_CreateLotadSprite(u8 x, u8 y)
+ {
+-    return CreateMonPicSprite_Affine(SPECIES_LOTAD, FALSE, 0, MON_PIC_AFFINE_FRONT, x, y, 14, TAG_NONE);
++    return CreateMonPicSprite_Affine(SPECIES_PINHAPIO, FALSE, 0, MON_PIC_AFFINE_FRONT, x, y, 14, TAG_NONE);
+ }
+ 
+ static void AddBirchSpeechObjects(u8 taskId)
+diff --git a/src/naming_screen.c b/src/naming_screen.c
+index e889c625..30a8b865 100644
+--- a/src/naming_screen.c
++++ b/src/naming_screen.c
+@@ -2094,7 +2094,7 @@ static const struct NamingScreenTemplate sPlayerNamingScreenTemplate =
+     .iconFunction = 1,
+     .addGenderIcon = FALSE,
+     .initialPage = KBPAGE_LETTERS_UPPER,
+-    .title = COMPOUND_STRING("YOUR NAME?"),
++    .title = COMPOUND_STRING("SEU NOME?"),
+ };
+ 
+ static const struct NamingScreenTemplate sPCBoxNamingTemplate =
+diff --git a/src/pokemon.c b/src/pokemon.c
+index 9778895b..e5a2a39a 100644
+--- a/src/pokemon.c
++++ b/src/pokemon.c
+@@ -488,6 +488,7 @@ const struct NatureInfo gNaturesInfo[NUM_NATURES] =
+ #include "data/pokemon/wild_encounter_ow_behavior.h"
+ #include "data/object_events/object_event_pic_tables_followers.h"
+ 
++#include "data/pokemon/level_up_learnsets/brasil.h"
+ #include "data/pokemon/species_info.h"
+ 
+ #define PP_UP_SHIFTS(val)           val,        (val) << 2,        (val) << 4,        (val) << 6
+diff --git a/src/starter_choose.c b/src/starter_choose.c
+index 78bafced..2e7bcfb2 100644
+--- a/src/starter_choose.c
++++ b/src/starter_choose.c
+@@ -110,9 +110,9 @@ static const u8 sStarterLabelCoords[STARTER_MON_COUNT][2] =
+     {8, 4},
+ };
+ 
+-#define GRASS_STARTER (IS_FRLG ? SPECIES_BULBASAUR  : SPECIES_TREECKO)
+-#define FIRE_STARTER  (IS_FRLG ? SPECIES_CHARMANDER : SPECIES_TORCHIC)
+-#define WATER_STARTER (IS_FRLG ? SPECIES_SQUIRTLE   : SPECIES_MUDKIP )
++#define GRASS_STARTER (IS_FRLG ? SPECIES_BULBASAUR  : SPECIES_PINHAPIO)
++#define FIRE_STARTER  (IS_FRLG ? SPECIES_CHARMANDER : SPECIES_FILHONCA)
++#define WATER_STARTER (IS_FRLG ? SPECIES_SQUIRTLE   : SPECIES_MANGUECO)
+ 
+ static const u16 sStarterMon[STARTER_MON_COUNT] =
+ {
+diff --git a/src/strings.c b/src/strings.c
+index beca372f..acad21cf 100644
+--- a/src/strings.c
++++ b/src/strings.c
+@@ -41,9 +41,9 @@ ALIGNED(4) const u8 gText_NextBack[] = _("{A_BUTTON}NEXT {B_BUTTON}BACK");
+ ALIGNED(4) const u8 gText_PickNextCancel[] = _("{DPAD_UPDOWN}PICK {A_BUTTON}NEXT {B_BUTTON}CANCEL");
+ ALIGNED(4) const u8 gText_PickCancel[] = _("{DPAD_UPDOWN}PICK {A_BUTTON}{B_BUTTON}CANCEL");
+ ALIGNED(4) const u8 gText_AButtonExit[] = _("{A_BUTTON}EXIT");
+-const u8 gText_Boy[] = _("BOY");
+-const u8 gText_Girl[] = _("GIRL");
+-const u8 gText_ThisIsAPokemon[] = _("This is what we call a “POKéMON.”{PAUSE 96}\p");
++const u8 gText_Boy[] = _("GAROTO");
++const u8 gText_Girl[] = _("GAROTA");
++const u8 gText_ThisIsAPokemon[] = _("É isto que a gente chama de Pokémon.{PAUSE 96}\p");
+ const u8 gText_5MarksPokemon[] = _("????? POKéMON");
+ const u8 gText_CryOf[] = _("CRY OF");
+ const u8 gText_SizeComparedTo[] = _("SIZE COMPARED TO ");
+@@ -60,8 +60,8 @@ const u8 gText_Level[] = _("Lv. ");
+ const u8 gText_IdNumberSlash[] = _("IDNo. /"); // Unused
+ const u8 gText_Name[] = _("NAME");
+ const u8 gText_IDNumber[] = _("IDNo.");
+-const u8 gText_BirchInTrouble[] = _("PROF. BIRCH is in trouble!\nRelease a POKéMON and rescue him!");
+-const u8 gText_ConfirmStarterChoice[] = _("Do you choose this POKéMON?");
++const u8 gText_BirchInTrouble[] = _("O Prof. Jacarandá está em apuros!\nSolte um Pokémon para ajudar!");
++const u8 gText_ConfirmStarterChoice[] = _("Vai escolher este Pokémon?");
+ const u8 gText_Pokemon4[] = _("POKéMON"); // Unused
+ const u8 gText_FlyToWhere[] = _("FLY to where?");
+ const u8 gMenuText_Use[] = _("USE");
+@@ -401,8 +401,8 @@ const u8 gText_CutenessContest[] = _("CUTENESS CONTEST");
+ const u8 gText_SmartnessContest[] = _("SMARTNESS CONTEST");
+ const u8 gText_ToughnessContest[] = _("TOUGHNESS CONTEST");
+ const u8 gText_Information[] = _("INFORMATION");
+-const u8 gText_Yes[] = _("YES");
+-const u8 gText_No[] = _("NO");
++const u8 gText_Yes[] = _("SIM");
++const u8 gText_No[] = _("NÃO");
+ const u8 gText_Lv50[] = _("LV. 50");
+ const u8 gText_OpenLevel[] = _("OPEN LEVEL");
+ const u8 gText_BattleFrontier[] = _("BATTLE FRONTIER");
+@@ -851,7 +851,7 @@ const u8 gText_FrontierFacilityTotalCaughtSpeciesBanned[] = _(" and {STR_VAR_2}
+ const u8 gText_FrontierFacilityIncluding[] = _(".\pThese include ");
+ const u8 gText_FrontierFacilityAreInelegible[] = _(" are inelegible");
+ 
+-const u8 gText_YesNo[] = _("YES\nNO");
++const u8 gText_YesNo[] = _("SIM\nNÃO");
+ const u8 gText_SelectorArrow3[] = _("▶");
+ const u8 gText_Peekaboo[] = _("PEEKABOO!");
+ const u8 gText_CommErrorCheckConnections[] = _("Communication error…\nPlease check all connections,\nthen turn the power OFF and ON.");
+@@ -934,8 +934,8 @@ const u8 gText_Summary[] = _("SUMMARY");
+ const u8 gText_Others2[] = _("OTHERS");
+ const u8 gText_Deselect[] = _("DESELECT");
+ const u8 gText_TheseThreePkmnOkay[] = _("Are these three POKéMON OK?");
+-const u8 gText_Yes2[] = _("YES");
+-const u8 gText_No2[] = _("NO");
++const u8 gText_Yes2[] = _("SIM");
++const u8 gText_No2[] = _("NÃO");
+ const u8 gText_CantSelectSamePkmn[] = _("Can't select same {PKMN}.");
+ const u8 gText_PkmnSwap[] = _("POKéMON SWAP");
+ const u8 gText_SelectPkmnToSwap[] = _("Select POKéMON to swap.");
+@@ -944,8 +944,8 @@ const u8 gText_Swap[] = _("SWAP");
+ const u8 gText_Summary2[] = _("SUMMARY");
+ const u8 gText_Rechoose[] = _("RECHOOSE");
+ const u8 gText_QuitSwapping[] = _("Quit swapping?");
+-const u8 gText_Yes3[] = _("YES");
+-const u8 gText_No3[] = _("NO");
++const u8 gText_Yes3[] = _("SIM");
++const u8 gText_No3[] = _("NÃO");
+ const u8 gText_PkmnForSwap[] = _("{PKMN} FOR SWAP");
+ const u8 gText_Cancel3[] = _("CANCEL");
+ const u8 gText_Swap2[] = _("SWAP"); // Unused
