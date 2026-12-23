@@ -15,7 +15,7 @@ shutil.copytree(f'{R}/jogo/arquivos',B,dirs_exist_ok=True); print('ok',len(m))
 import subprocess,tempfile
 base=tempfile.mkdtemp()+'/'
 for x in('relva.py','mapas_br.py','pedra.py','porto.py','ilha.py','faisca.py','nove2.py','cifrao.py'): subprocess.run([sys.executable,x],cwd=f'{R}/ferramentas',env={**os.environ,'JOGO':os.path.abspath(B),'JOGO_BASE':base},check=True)
-for x in('npcs.py','bonecos.py','selos.py'): subprocess.run([sys.executable,x,os.path.abspath(B)],cwd=f'{R}/ferramentas',env={**os.environ,'JOGO':os.path.abspath(B)},check=True)
+for x in('npcs.py','bonecos.py','selos.py','jaci.py'): subprocess.run([sys.executable,x,os.path.abspath(B)],cwd=f'{R}/ferramentas',env={**os.environ,'JOGO':os.path.abspath(B)},check=True)
 import numpy as np
 from PIL import Image
 z=np.load(f'{R}/jogo/pixels.npz')

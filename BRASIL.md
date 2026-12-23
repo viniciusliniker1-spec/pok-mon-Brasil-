@@ -17,7 +17,7 @@ Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 | SP | Pombicho | Venenoso/Voador | Pombo | Vive de migalhas nas praças. As manchas de tinta em suas penas vêm dos muros onde ele dorme. |
 | SP | Pichombo | Venenoso/Voador | Grafite | Pinta muros inteiros com as asas. Cada bando tem o seu traço, e disputa os prédios mais altos. |
 | AM | Botinho | Água/Fada | Botinho | Nada entre as árvores na época da cheia. Adora música e aparece perto das festas de beira de rio. |
-| AM | Botolabia | Água/Fada | Encantado | Nas noites de junho, sua marca em forma de chapéu brilha. Ninguém resiste ao seu olhar. |
+| AM | Botolábia | Água/Fada | Encantado | Nas noites de junho, sua marca em forma de chapéu brilha. Ninguém resiste ao seu olhar. |
 | RO | Mapingor | Sombrio/Planta | Mapinguari | Gigante da mata de Rondônia. Seu urro afasta quem entra na floresta para derrubar árvores. |
 | RS | Boitacha | Fogo/Fantasma | Fogo-Fátuo | Serpente que protege os campos do Sul contra queimadas. Seus muitos olhos guardam a luz dos dias. |
 | MA | Bumbrasa | Fogo/Fada | Bumba Boi | No Maranhão, ele desaparece no fim de cada São João e renasce no ano seguinte ao som das matracas. |
@@ -63,7 +63,7 @@ São 30 no jogo: 19 oficiais e estas 11 nossas.
 | Mega Onçalor | Onçalorita |
 | Mega Boitacha | Boitachita |
 | Mega Bumbrasa | Bumbrasita |
-| Mega Botolabia | Botolabita |
+| Mega Botolábia | Botolabita |
 | Mega Capivaro | Capivarita |
 | Mega Seringor | Seringorita |
 | Mega Assaltomon | Assaltita |
@@ -97,7 +97,7 @@ No litoral há seis provas no estilo de Alola. Cada uma tem uma pergunta da regi
 | Praia da Rota 109 | Redengo | Normal, Planta, Inseto |
 | Baía Bela | Assaltomon | Sombrio, Pedra, Aço |
 | Lança Céu | Bumbrasa | Fogo, Fada, Psíquico |
-| Palafita | Botolabia | Gelo, Fantasma, Dragão |
+| Palafita | Botolábia | Gelo, Fantasma, Dragão |
 
 Na luta, com o cristal no Pokémon, aperte START na hora de escolher o golpe. Tudo isso sai de `ferramentas/desafios.py`.
 

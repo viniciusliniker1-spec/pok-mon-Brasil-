@@ -1,0 +1,14 @@
+@LilycoveCity_Text_DontGoNearCaveInCove
+¡Eh, vos! / Não chegue perto da gruta da baía! / Por quê? Porque é propriedade privada! Desde ontem, ¿viste?
+@Route110_Text_KickUpARuckus
+¡Vamos, vamos! Quero chegar logo a Porto Maré e armar un lío!
+@Route119_Text_StayAwayFromWeatherInstitute
+Estamos de guardia. / ¡Che, vos! Fique longe do Instituto do Clima. É peligroso.
+@Route119_Text_DontGoNearWeatherInstitute
+¡Qué aburrido! Ficar de guardia sem um mate é castigo… / ¡Che! Por favor, não vá ao Instituto do Clima.
+@Route119_WeatherInstitute_1F_Text_TakeRestInBed
+Há uma cama… Que tal descansar um pouco?
+@LilycoveCity_Text_MovedLootIntoHideoutToday
+Jejeje… / Hoje levamos mais material para a filial secreta… / ¿Q-quién sos? Eu estava falando sozinho, che!
+@MtChimney_Text_MagmaOutnumbersUs
+¡La pucha! São muitos! O nosso time não dá conta!
