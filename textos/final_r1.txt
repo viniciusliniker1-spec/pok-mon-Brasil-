@@ -1,0 +1,180 @@
+## data/event_scripts.s
+1366 “Tudo o que você precisa, aqui!”|LOJA POKÉMON
+1370 “Descanso para os seus parceiros!”|CENTRO POKÉMON
+1374 {STR_VAR_1} talvez goste deste programa.|… … … … … … … … / Melhor seguir viagem!
+1379 Bem-vindo à LOJA DE DEPARTAMENTOS DE BAÍA BELA. / Para qual andar deseja ir?
+1383 A tempestade de areia está forte demais. Não dá para continuar.
+1387 Um item da MOCHILA pode ser registrado em SELECT para usar mais rápido.
+1391 Chegou um e-mail da ESCOLA DE TREINADORES. / … … … … … … / Um Pokémon pode aprender até quatro golpes. / A habilidade de um Treinador aparece nos golpes que ele escolhe para cada Pokémon. / … … … … … …
+1400 {PLAYER} ligou o PC.
+1403 A conexão foi cancelada.
+1406 Quer dar um apelido para {STR_VAR_2} que você recebeu?
+1410 {PLAYER} não tem mais Pokémon em condições de lutar! / {PLAYER} desmaiou!
+1414 Primeiro, vamos recuperar toda a energia dos seus Pokémon.
+1418 Prontinho! Seus Pokémon estão novos em folha. / Se os PS deles baixarem, volte aqui para nos ver. / Se for viajar para longe, compre algumas POÇÕES na LOJA POKÉMON. / Boa sorte na jornada!
+1428 Prontinho! Seus Pokémon estão novos em folha. / Boa sorte na jornada!
+1433 Mainha: {PLAYER}!|Que bom que você voltou. / Pelo visto, o dia foi puxado. / Vá descansar um pouquinho.
+1441 Mainha: Ah, que bom! Você e seus Pokémon estão ótimos. / Acabei de falar com {STR_VAR_1}. / A energia dos Pokémon é medida em PS. / Se os PS acabarem, é só ir a um CENTRO POKÉMON. / Se for para longe, leve umas POÇÕES da LOJA POKÉMON. / Me encha de orgulho, meu amor! / E se cuide!
+1456 {STR_VAR_1} {STR_VAR_2} foi registrado no POKéNAV.
+1460 Conhece a MT PODER SECRETO? / Nosso grupo adora essa MT. / Um dos nossos vai dar uma para você. Volte aqui e me mostre. / Aí você entra para o grupo e compra coisas boas em segredo.
+1469 Seus Pokémon talvez tenham pegado POKéRUS. / Pouco se sabe sobre ele. São seres minúsculos que grudam nos Pokémon. / Dizem que, enquanto estão assim, os Pokémon crescem muito bem.
+1484 Há um buraco enorme na parede.
+1487 Mil desculpas. O CLUBE SEM FIO está passando por ajustes.
+1492 Parece que está passando por ajustes…
+1497 Mil desculpas. O CENTRO DE TROCAS está em inspeção.
+1502 Mil desculpas. O CANTO DOS RECORDES está em preparação.
+1506 {PLAYER} entregou {STR_VAR_1}.
+1510 Obrigado por usar o sistema de PRESENTE MISTERIOSO.
+1522 A árvore esquisita não gostou do REGADOR WAILMER! / A árvore esquisita atacou!
+1527 {STR_VAR_1} saiu voando!
+1657 {STR_VAR_1} saiu voando!
+## data/scripts/day_care.inc
+269 Sou o Seu Zeca, da CRECHE. / Ajudo a cuidar dos Pokémon queridos dos Treinadores. / Se quiser deixar os seus conosco, fale com a minha esposa.
+276 Ah, é você! / Estávamos cuidando dos seus Pokémon e levamos um susto! / Eles tinham um OVO! / Ninguém sabe de onde veio, mas estava com eles. / Você quer o OVO, não quer?
+285 Ah, é você! Que bom ver você.|{STR_VAR_1} está muito bem.
+293 Você não tem espaço… Volte quando tiver.
+297 {PLAYER} recebeu o OVO do dono da CRECHE.
+301 Cuide bem dele.
+304 Falando nisso, {STR_VAR_1} fez amizade com {STR_VAR_3}, de {STR_VAR_2}. / Acho até que vi os dois trocando uma CARTA.
+312 Se quiser buscar seus Pokémon, fale com a minha esposa.
+316 Ah, é você! {STR_VAR_1} e {STR_VAR_2} estão muito bem.
+320 Olha que eu fico com ele, hein? Você quer mesmo o OVO?
+324 Sou a Dona Zefa, da CRECHE. / Cuidamos de Pokémon para você. / Quer deixar um conosco?
+329 De qual Pokémon vamos cuidar?
+333 Certo, vamos cuidar de {STR_VAR_1} por um tempo. / Volte mais tarde para buscar.
+338 Podemos cuidar de dois Pokémon seus. Quer deixar mais um?
+342 Meu marido estava procurando você.
+349 Você não tem dinheiro suficiente…
+352 Vai levar o outro também?
+360 Ah, é você! Que bom ver você.|Seus Pokémon só podem estar ótimos!
+364 {STR_VAR_1} cresceu {STR_VAR_2} nível(is).
+368 Sua equipe está cheia. Abra espaço e volte aqui.
+373 Qual Pokémon você vai levar?
+376 Para levar {STR_VAR_1} de volta, são ¥{STR_VAR_2}.
+380 Perfeito!|Aqui está o seu Pokémon.
+384 {PLAYER} pegou {STR_VAR_1} de volta com a dona da CRECHE.
+388 Ué? Você só tem um Pokémon. / Volte outra hora.
+393 Vai levar seu Pokémon de volta?
+396 Se deixar esse Pokémon comigo, com quem vai batalhar? / Volte outra hora.
+404 Epa, calma lá! / Se deixar esse Pokémon comigo, você vai ficar com um só. / É melhor capturar mais alguns antes, meu bem.
+## data/scripts/profile_man.inc
+95 Olá, Treinador! Que sorriso bonito! / Meu passatempo é colecionar perfis de Treinadores.
+101 E aí? Posso ver o seu perfil?
+105 Você monta seu perfil juntando quatro palavras ou expressões. / Vou mostrar um exemplo com quatro partes. / Você pode trocar essas partes como quiser para criar o seu. / Há muitas palavras para usar. / Elas ficam em grupos, como Pokémon, estilos de vida e passatempos. / Primeiro, escolha o grupo para ver a lista. / Depois, escolha a palavra. / Repita com as outras e pronto: o perfil é todo seu.
+124 Oba! Obrigado!|Então vamos ver.
+128 Ah, é mesmo? / Aposto que o seu perfil seria maravilhoso…
+133 Ah, não está com vontade agora? / Tudo bem, volte quando quiser!
+137 Olá, Treinador! Que sorriso bonito!
+141 Posso ver o seu novo perfil?
+144 Oba! Obrigado! / Espero que seja ainda melhor que o outro que você me mostrou.
+149 Ah, você gosta do perfil do jeito que está. / Eu entendo. Ele já é maravilhoso.
+154 F-fantástico! / Que perfil maravilhoso! Diz tudo sobre você. / Quem ouvir vai se encantar! / Obrigado!
+163 Oh? Você conhece as palavras secretas! / Agora você faz parte do CLUBE DO EVENTO MISTERIOSO!
+## data/scripts/flavor_text.inc
+118 Está abarrotado de livros sobre Pokémon.
+129 Uau! Quanta coisa de Pokémon!
+133 Pratos e tigelas bem arrumadinhos.
+137 Que cheiro bom! Alguém andou cozinhando por aqui.
+141 Uma cômoda bem-feita. Cabe muita coisa.
+145 Há uma pilha de salgadinhos aqui.
+148 Tudo o que você precisa!|LOJA POKÉMON
+152 Cuide dos seus Pokémon!|CENTRO POKÉMON
+166 Deve estar cheio de coisas gostosas.
+170 É uma planta de alguma coisa, cheia de desenhos e textos.
+174 É um retrato bonito de um Pokémon. Ele parece feliz.
+178 Que máquina será essa? Melhor não mexer!
+182 É um telefone. Melhor não usar.
+186 Só palavras difíceis e números que não fazem sentido…
+190 É um cartaz com propaganda de vários produtos.
+194 Hum, que cheirinho bom! Deu até fome!
+198 Aqui dentro…|…… / Não tem nada!
+203 É uma caneca com o símbolo dos Pokémon.
+207 A janela está bem limpinha.
+210 Lá fora… / O céu está uma beleza.
+215 Luzes de várias cores piscam sem parar.
+219 Ferramentas de todo tipo, bem arrumadas.
+223 É uma máquina impressionante.
+227 É o video game mais novo! Parece divertido!
+231 Há sinais claros de roubo aqui…
+235 Um Pokémon na TV! Parece que ele está se divertindo.
+## data/text/move_tutors.inc
+2 Este golpe só pode ser ensinado uma vez. Tudo bem?
+6 Rá! Meu Pokémon é o maior! Ninguém chega aos pés dele! / Eu andava por aí me gabando assim, até levar uma bronca do PRESIDENTE. / Fiquei mansinho na hora. / Se quiser, ensino o golpe ARROGÂNCIA a um Pokémon seu.
+16 Não? Entre no clima!
+20 Certo! Qual Pokémon quer aprender ARROGÂNCIA?
+24 Daqui para a frente, vou elogiar meu Pokémon sem me gabar.
+28 Sabia que dá para seguir um tempão naquela direção sem virar? / Acho que dava até para ir rolando. / Será que seu Pokémon também quer rolar? / Posso ensinar ROLAMENTO a um deles, se quiser.
+39 Não precisa ter vergonha. Vamos rolar!
+43 Hihi, combinado! Tomara que o Pokémon se pareça comigo.
+47 Rolar na grama me deixa feliz. Vem, vamos rolar!
+51 Tem um golpe que fica mais forte se você usar várias vezes seguidas. / É do tipo Inseto e é muito maneiro. / O nome é CORTE FURIOSO. Quer que eu ensine a um Pokémon?
+59 A gente não está na mesma sintonia.
+66 Dá um frio na barriga ver se o golpe vai continuar acertando!
+70 Ah, jovenzinho! / Também sou jovem, mas imito o jeito de falar dos mais velhos daqui. / O que me diz? Aceita que eu ensine o golpe MÍMICA?
+79 Ah, poxa! Eu queria tanto ensinar MÍMICA ao seu Pokémon!
+83 Rorrorró! Pois assim será! Mostre-me o Pokémon que devo ensinar.
+88 MÍMICA é um golpe muito profundo. / Será que você consegue fazer tão bem quanto eu…?
+93 Quero tanta coisa! Mas gastei toda a minha mesada… / Já pensou se existisse um feitiço que fizesse dinheiro só de balançar o dedo? / Se quiser, ensino METRÔNOMO ao seu Pokémon. / Dinheiro não aparece, mas ele balança o dedo. Quer?
+104 Tudo bem. Estou aqui se mudar de ideia.
+112 Quando um Pokémon balança o dedo no METRÔNOMO, acontece um monte de coisa boa. / Não seria bom se a gente também pudesse usar?
+119 Humpf! Minha esposa usa PODER OCULTO para ficar acordada. / Ela devia tirar um cochilo, como eu, e FALAR DORMINDO. / Posso ensinar FALAR DORMINDO ao seu Pokémon. Quer?
+127 Tá bom, tá bom. Você também prefere ficar acordado com PODER OCULTO…
+135 Nunca acertei o truque da moeda da minha esposa. / Eu ficaria feliz se acertasse nem que fosse ao FALAR DORMINDO…
+141 Quando olho esse mundão aqui do telhado… / Penso como seria bom ter mais de um de mim, para viver várias vidas. / Claro que não dá. Hihi… / Já sei! Quer que um Pokémon seu aprenda SUBSTITUTO?
+152 Ah, não? / O Pokémon faz uma cópia dele mesmo, sabia?
+157 Hihi… A qual Pokémon eu ensino SUBSTITUTO?
+162 A gente tem que aproveitar a vida ao máximo! / Espero que você também pense assim!
+167 Não aguento mais! / Não tem jeito! / Meus Pokémon são do tipo Lutador. Nunca vou vencer no GINÁSIO DE LANÇA CÉU! / Argh! Soco! Soco! Soco!|Soco! Soco! Soco! / Ei, não me olhe assim! Só estou batendo no chão! / Ou quer que eu ensine SOCO DINÂMICO ao seu Pokémon?
+180 Poxa! Até você está rindo de mim?|Soco! Soco! Soco!
+184 Quer? Você é gente boa! A qual Pokémon eu ensino?
+188 Quero ver você vencer no GINÁSIO DE LANÇA CÉU com esse SOCO DINÂMICO!
+192 Ai, ai… / O LÍDER DO GINÁSIO de Lagoa Funda é tão admirável… / Mas isso quer dizer que tenho muitas rivais. / O charme dele é uma FACA DE 2 GUMES. Ele nem olhou para mim. / Por favor, deixe eu ensinar FACA DE 2 GUMES ao seu Pokémon!
+203 Ah… Até você me rejeitou…
+211 Chega de viver por amor! Vou ficar forte!
+215 Não vou passar a vida toda parado neste fim de mundo. / Você vai ver: vou para a cidade grande e vou estourar! / É sério, vai ser uma EXPLOSÃO de sucesso! / Já que você ouviu, ensino EXPLOSÃO ao seu Pokémon!
+225 Ah, não! Só porque eu moro no interior?
+229 Boa! Então vai ser EXPLOSÃO!|Qual Pokémon quer explodir?
+233 Há anos ensino EXPLOSÃO aos Pokémon, mas ainda não tive a minha… / Talvez, lá no fundo, eu goste mesmo é daqui…
+## data/scripts/safari_zone.inc
+72 Quer sair da ZONA SAFÁRI agora?
+76 Dim-dom! O tempo acabou!|Seu Safári terminou.
+80 Suas BOLAS SAFÁRI acabaram.|Seu Safári terminou.
+84 Quer pôr um {POKEBLOCK} no COMEDOURO?
+88 {STR_VAR_1} que você deixou ainda está aqui.
+92 {STR_VAR_1} foi colocado no COMEDOURO.
+96 Bem-vindo à ZONA SAFÁRI! / Aqui você encontra muitos Pokémon raros em Pindorama. / E pode vê-los soltos, vivendo na natureza. / E tem mais: abrimos os portões para os Treinadores. / Pode capturar à vontade! / Entre e aproveite a ZONA SAFÁRI!
+108 Bem-vindo à ZONA SAFÁRI!|É a sua primeira vez aqui?
+112 Entre e aproveite a ZONA SAFÁRI!
+115 Ao entrar na ZONA SAFÁRI, você recebe 30 BOLAS SAFÁRI. / O Safári termina quando elas acabam ou depois de 500 passos. / Entre e aproveite a ZONA SAFÁRI!
+124 Bem-vindo à ZONA SAFÁRI! / Capture o que puder por só ¥500! Quer participar do Safári?
+133 Você não tem dinheiro suficiente. Sinto muito.
+137 São ¥500, por favor.
+140 Aqui estão suas BOLAS SAFÁRI.
+146 Avisaremos quando o Safári terminar. / Até lá, divirta-se!|Boa aventura!
+152 Com licença! Sua CAIXA do PC está cheia.
+156 Com licença! Você não tem um PORTA-{POKEBLOCK}. / O Safári rende muito mais com {POKEBLOCK}S. / Volte quando tiver um. / Você consegue o PORTA-{POKEBLOCK} no TEATRO DE CONCURSOS de Baía Bela.
+165 Ainda dá tempo. Quer mesmo sair da ZONA SAFÁRI agora?
+169 Então aproveite o resto da aventura!
+173 Certo. / Vou recolher as BOLAS SAFÁRI que sobraram. / Obrigado pela visita. Volte sempre!
+180 Boa sorte! / Se precisar de algo, é só me chamar!
+185 Sabia? / Se você puser um {POKEBLOCK} naquela caixa, os Pokémon chegam perto.
+190 Eu queria ir mais longe, mas esqueci a BICICLETA. / Algo me diz que há Pokémon raros lá no fundo.
+196 Às vezes jogo um {POKEBLOCK} e o Pokémon nem liga. / Será que cada um tem seu gosto para comida?
+202 Ufa… Ufa… Cheguei… até aqui… mas… / Estou só o pó… Não tenho mais forças para capturar Pokémon…
+208 Minha missão é achar Pokémon de Água que não se vê em Pindorama. / Sabe onde fica o lago?
+213 Vou capturar um monte de Pokémon raro e trocar com meus amigos!
+217 Pus um {POKEBLOCK} no COMEDOURO, mas ele sumiu. / Acho que um Pokémon comeu sem eu perceber.
+223 DICA DA ZONA SAFÁRI! / Jogue {POKEBLOCK}S nos Pokémon selvagens para eles fugirem menos.
+228 “Descanse os pés aqui.”|CASA DE DESCANSO
+232 Não tenho {POKEBLOCK}S, mas capturei bastante. / Chegue mais perto do Pokémon antes de jogar a BOLA SAFÁRI. Assim fica mais fácil.
+239 Com {POKEBLOCK}S, os Pokémon selvagens demoram mais para fugir. / Não adianta muito dar {POKEBLOCK}S aos que quase não fogem.
+245 Um {POKEBLOCK} no COMEDOURO atrai Pokémon. / Acho que cada natureza gosta de um {POKEBLOCK} diferente.
+251 Esta área ainda está em obras. Não pode entrar, desculpe!
+255 A ampliação da ZONA SAFÁRI terminou. / Esperamos que goste da área nova!
+260 Esta área ainda está em obras. Não pode entrar, desculpe!
+264 Uau! Eba! Nunca vi nenhum destes Pokémon!
+268 Os Pokémon desta área são todos novos para mim. / E posso capturar! Que demais!
+274 Os Pokémon daqui parecem ter vindo de fora de Pindorama.
+278 Só me restam algumas BOLAS SAFÁRI. / Está difícil escolher o que capturar.
+283 Ouvi dizer que dá para ver PIKACHU por aqui. Onde será que tem um?
+287 Ah, não! Não consigo capturar nada! / Vou acabar jogando fora o dinheiro da entrada!

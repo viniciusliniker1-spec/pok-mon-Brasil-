@@ -1,0 +1,119 @@
+## data/maps/FallarborTown_BattleTentCorridor/scripts.inc
+45 Vamos bem na primeira fase, mas nunca vencemos na exibição… / Talvez eu precise prestar atenção no que os outros fazem…
+52 Olha! Meu Pokémon ganhou todas estas FITAS! / Os seus já ganharam alguma? Dá para ver no POKéNAV.
+59 Não venço os LÍDERES DE GINÁSIO… / Não venço nenhum CONCURSO… / Já rodei esse mundo todo, e nada…
+## data/scripts/apricorn_tree.inc
+64 É uma árvore de Apricorn!
+70 …{STR_VAR_2} {STR_VAR_1}! Quer colher?
+79 {PLAYER} guardou {STR_VAR_1} no bolso {STR_VAR_3} da MOCHILA.
+84 O bolso {STR_VAR_3} está cheio. / {PLAYER} deixou {STR_VAR_1} para lá…
+89 {PLAYER} deixou {STR_VAR_1} para lá…
+## data/scripts/berry_tree.inc
+385 {PLAYER} não colheu {STR_VAR_1} nem {STR_VAR_3}.
+389 O bolso de FRUTAS está cheio. / Não deu para levar {STR_VAR_1} e {STR_VAR_3}.
+394 {PLAYER} colheu {STR_VAR_2} {STR_VAR_1} e {STR_VAR_3}.
+398 {PLAYER} guardou {STR_VAR_1} e {STR_VAR_3} no bolso de FRUTAS. / A terra voltou a ficar fofinha.
+414 A terra está fofinha. Quer pôr adubo?
+418 {PLAYER} espalhou {STR_VAR_1} na terra fofinha.
+441 Nasceu mato aqui. Quer arrancar?
+445 {PLAYER} arrancou o mato!
+## data/scripts/bxpy.inc
+66 Há Pokémon demais na sua equipe. O máximo é {STR_VAR_1}.
+71 Você precisa de {STR_VAR_1} Pokémon em condições de lutar!
+75 Todos os Pokémon da equipe devem ser de espécies diferentes. {STR_VAR_1} aparece mais de uma vez.
+81 Todos os itens segurados devem ser diferentes. {STR_VAR_1} aparece mais de uma vez.
+87 Alguns Pokémon não podem participar. Você não pode levar {STR_VAR_1}.
+## data/scripts/dexnav.inc
+36 O Pokémon fugiu! Tente andar mais devagar.
+40 O Pokémon fugiu!
+43 Nenhuma reação. O sinal se perdeu!
+47 Está escuro demais para procurar Pokémon!
+## data/scripts/follower.inc 34
+2 {STR_VAR_1} olha para você com carinho!
+11 {STR_VAR_1} não para de olhar para o céu. / Quer usar VOAR?
+## data/scripts/shared_secret_base.inc
+205 Há uma pequena marca na parede.
+208 Há uma pequena marca na parede. / Usar PODER SECRETO?
+215 Quer fazer sua BASE SECRETA aqui?
+## data/text/abnormal_weather.inc
+2 Parece que o temporal passou…
+6 Parece que o sol forte abrandou…
+## data/text/check_furniture.inc
+2 Uma coleção de livros ilustrados sobre Pokémon.
+5 Está cheia de livros de todo tipo.
+14 Este vaso parece caro…|Dentro dele… / Não tem nada.
+19 Está vazia.
+22 As prateleiras estão cheias de produtos de Pokémon.
+26 Será uma planta? É complicada demais!
+## data/text/move_relearner.inc
+2 Olá! Eu ajudo Pokémon a relembrar golpes. Quer aprender algum?
+21 Posso ajudar em mais alguma coisa?
+24 Escolha o seu Pokémon.
+27 Você não tem Pokémon.
+30 Que pena… Um OVO não aprende golpes.
+34 Que pena… / Não tenho nenhum golpe para ensinar a esse Pokémon.
+57 Obrigado pela visita. Volte sempre!
+## data/text/pc.inc
+2 {PLAYER} ligou o PC.
+## data/text/pc_transfer.inc
+2 {STR_VAR_2} foi para o PC DE ALGUÉM. / Ficou na CAIXA “{STR_VAR_1}”.
+14 Ficou na CAIXA “{STR_VAR_1}”.
+18 A CAIXA “{STR_VAR_3}” no PC DE ALGUÉM estava cheia. / {STR_VAR_2} foi para a CAIXA “{STR_VAR_1}”.
+30 {STR_VAR_2} foi para a CAIXA “{STR_VAR_1}”.
+34 {STR_VAR_2} foi para o PC de {B_PC_CREATOR_NAME}. / Ficou na CAIXA “{STR_VAR_1}”.
+40 {PLAYER} recebeu {STR_VAR_1}!
+44 Não há mais espaço para Pokémon! / Todas as CAIXAS estão cheias!
+49 Quer dar um apelido para {STR_VAR_1}?
+## data/text/record_mix.inc
+2 Quer trocar recordes com outros Treinadores?
+6 Volte sempre!
+## data/text/surf.inc
+2 A água é de um azul profundo…|Quer SURFAR?
+9 A correnteza está forte demais! Não dá para SURFAR aqui…
+## src/data/abilities.h 60
+285 Impede a queda da precisão.
+460 Sobe Atq. Esp. com Menos.
+472 Sobe Atq. Esp. com Mais.
+## src/dexnav.c 60
+185 R REGISTRA!
+187 Este Pokémon não aparece aqui!
+## src/fishing.c 60
+65 Um Pokémon mordeu a isca!{PAUSE_UNTIL_PRESS}
+## src/main_menu.c 34
+271 Tire o adaptador sem fio para usar PRESENTE MISTERIOSO.
+272 Tire o adaptador sem fio para usar EVENTO MISTERIOSO.
+## src/mystery_event_msg.c 34
+4 A fruta {STR_VAR_1} virou a fruta {STR_VAR_2}.
+5 A fruta {STR_VAR_1} já foi recebida.
+6 Um Pokémon da equipe ganhou uma FITA especial.
+7 A POKéDEX agora tem o MODO NACIONAL.
+9 {STR_VAR_1} chegou!
+10 Sua equipe está cheia. {STR_VAR_1} não pôde vir.
+12 Um novo rival chegou à TORRE DE BATALHA.
+13 Estes dados não servem para esta versão.
+## src/naming_screen.c 34
+2127 Diga as palavras a ele.
+## src/player_pc.c 18
+178 Não há espaço na MOCHILA.
+179 Isso é importante demais para jogar fora!
+183 Tirar itens do PC.
+184 Guardar itens no PC.
+185 Jogar fora itens do PC.
+231 PÔR NA MOCHILA
+## src/roulette.c 34
+419 A aposta mínima desta mesa é {STR_VAR_1}. Quer jogar?
+420 Você não tem FICHAS.
+422 Aposte com o direcional e aperte o botão A.
+423 Acertou!
+426 Ganhou {STR_VAR_1} FICHAS!
+429 A mesa da ROLETA será limpa.
+430 Seu PORTA-FICHAS está cheio! Troque fichas por prêmios.
+## src/slot_machine.c 28
+653 Parar de jogar?
+654 Você tem 9.999 FICHAS.
+655 Suas FICHAS acabaram.|Fim de jogo!
+656 Você não tem três FICHAS.
+## src/use_pokeblock.c 34
+160 melhorou!
+## src/tv.c 40
+182 O pior

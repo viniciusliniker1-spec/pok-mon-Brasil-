@@ -1,0 +1,95 @@
+ACUPRESSURE Aperta pontos do corpo e aumenta muito um atributo.
+AQUA_CUTTER Corta com água sob pressão. Crítico mais fácil.
+AQUA_TAIL Balança a cauda como uma onda furiosa.
+ASSURANCE Mais forte se o alvo já se feriu no turno.
+AUTOTOMIZE Fica mais leve e muito mais veloz.
+AXE_KICK Se errar, machuca quem usa. Pode confundir.
+BABY_DOLL_EYES Olhar fofo que age primeiro e baixa o Ataque.
+BELCH Só pode ser usado depois de comer uma fruta.
+BLOOD_MOON Solta a lua de sangue. Não repete em seguida.
+BOOMBURST Ataca todos ao redor com um som destruidor.
+BUG_BITE Morde o alvo e come a fruta que ele segura.
+CHARGE_BEAM Raio que pode aumentar o Ataque Especial.
+CHLOROBLAST Rajada de clorofila que também fere quem usa.
+CIRCLE_THROW Derruba o alvo e o faz ser trocado.
+COMEUPPANCE Revida contra quem causou dano por último.
+COPYCAT Copia o último golpe usado na batalha.
+CROSS_POISON Corte venenoso. Crítico mais fácil.
+CRUSH_CLAW Garras que podem baixar a Defesa.
+DEFOG Limpa o campo e baixa a Evasão do alvo.
+DOUBLE_HIT Bate duas vezes seguidas com a cauda.
+DRAGON_RUSH Investida feroz que pode fazer o alvo recuar.
+DUAL_CHOP Bate duas vezes com golpes brutais.
+DUAL_WINGBEAT Bate duas vezes com as asas.
+ECHOED_VOICE Fica mais forte a cada turno seguido.
+EERIE_IMPULSE Pulso que baixa muito o Ataque Especial.
+ELECTRIC_TERRAIN Eletrifica o chão. Ninguém dorme por 5 turnos.
+ELECTRO_BALL Mais forte quanto mais veloz for quem usa.
+FAIRY_WIND Sopra um vento de fada no alvo.
+FEINT Acerta até quem usou Proteger ou Detectar.
+FLING Arremessa o item que está segurando.
+FORCE_PALM Onda de choque que pode paralisar.
+FOUL_PLAY Usa a força do alvo contra ele mesmo.
+FROST_BREATH Sopro gelado que sempre dá golpe crítico.
+GASTRO_ACID Suco gástrico que anula a habilidade do alvo.
+GRASSY_TERRAIN Cobre o chão de grama. Cura aos poucos.
+GRAVITY Aumenta a gravidade. Ninguém voa.
+GUARD_SPLIT Divide as defesas com o alvo por igual.
+HEADLONG_RUSH Investida de corpo todo. Baixa as defesas.
+HEAD_SMASH Cabeçada com tudo que também fere quem usa.
+HEALING_WISH Desmaia para curar o próximo Pokémon.
+HEAL_PULSE Recupera metade dos PS do alvo.
+HIGH_HORSEPOWER Ataca o alvo com o corpo inteiro.
+HONE_CLAWS Afia as garras. Sobe Ataque e Precisão.
+ICE_PUNCH Soco gelado que pode congelar.
+ICE_SHARD Atira pedaços de gelo. Sempre age primeiro.
+ICICLE_CRASH Derruba gelo no alvo. Pode fazer recuar.
+ICICLE_SPEAR Atira de 2 a 5 estacas de gelo seguidas.
+INFERNO Envolve o alvo em chamas e sempre queima.
+LIQUIDATION Investida de água que pode baixar a Defesa.
+MAGNETIC_FLUX Sobe as defesas de quem tem Mais ou Menos.
+MAGNET_RISE Flutua com ímãs por cinco turnos.
+METAL_BURST Devolve o último dano com ainda mais força.
+MISTY_TERRAIN Cobre o chão de névoa e protege por 5 turnos.
+MORNING_SUN Recupera PS. A cura varia com o clima.
+MUDDY_WATER Água barrenta que pode baixar a Precisão.
+NOBLE_ROAR Baixa o Ataque e o Ataque Especial do alvo.
+NUZZLE Esfrega o focinho elétrico e paralisa.
+PAYBACK Dobra a força se o alvo já agiu no turno.
+PETAL_BLIZZARD Vendaval de pétalas que acerta todos.
+PLAY_NICE Faz amizade com o alvo e baixa seu Ataque.
+PLUCK Bica o alvo e come a fruta que ele segura.
+POWER_SPLIT Divide os ataques com o alvo por igual.
+POWER_TRICK Troca o Ataque pela Defesa.
+POWER_TRIP Mais forte se os atributos subiram.
+PSYCHO_CUT Lâmina da mente. Crítico mais fácil.
+PSYSHIELD_BASH Investida mental que pode subir a Defesa.
+PSYSHOCK Onda mental que causa dano físico.
+QUASH Faz o alvo ser o último a agir no turno.
+QUICK_GUARD Protege a equipe de golpes que agem primeiro.
+RAZOR_SHELL Corta com a concha. Pode baixar a Defesa.
+REFLECT_TYPE Copia o tipo do alvo como um espelho.
+ROCK_POLISH Dá polimento no corpo e sobe a Velocidade.
+SACRED_FIRE Fogo sagrado e místico que pode queimar.
+SHADOW_CLAW Garra de sombras. Crítico mais fácil.
+SHADOW_SNEAK Ataca pela sombra. Sempre age primeiro.
+SHELL_SMASH Sobe muito os ataques, mas baixa as defesas.
+SLUDGE_WAVE Onda de lodo que pode envenenar.
+SOAK Joga água no alvo e o torna do tipo Água.
+SPIKY_SHIELD Protege e fere quem encostar nele.
+STORED_POWER Mais forte se os atributos subiram.
+STRENGTH_SAP Rouba força: cura e baixa o Ataque do alvo.
+SUCKER_PUNCH Age primeiro, se o alvo for atacar.
+SUPERPOWER Golpe forte que baixa o Ataque e a Defesa.
+SWEET_KISS Beijo doce que deixa o alvo confuso.
+SWITCHEROO Troca de item com o alvo num instante.
+THROAT_CHOP Impede golpes de som por dois turnos.
+THUNDER_FANG Mordida elétrica que pode paralisar.
+TOXIC_SPIKES Espalha espinhos que envenenam quem entra.
+VENOSHOCK Dobra a força se o alvo tem veneno.
+WEATHER_BALL Muda de tipo e força conforme o clima.
+WIDE_GUARD Protege de golpes que acertam todos.
+WONDER_ROOM Troca as duas defesas de todos por 5 turnos.
+WORRY_SEED Semente que tira o sono de quem a recebe.
+X_SCISSOR Cruza as garras como se fossem tesouras.
+DRAIN_PUNCH Soco que suga energia e cura quem usa.

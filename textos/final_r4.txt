@@ -1,0 +1,66 @@
+## data/text/tv.inc
+2 Olá! Você estava em um CONCURSO, não estava? Dá para ver pelos seus Pokémon. / Sou repórter e estou fazendo uma matéria sobre CONCURSOS. / Posso fazer umas perguntas?
+11 Pode? Obrigado! / Em poucas palavras, como foi o CONCURSO de hoje?
+17 Que comentário interessante! / Dá para sentir como foi. / Só mais uma pergunta. / Quando você ouve “{STR_VAR_2}”, que imagem vem à cabeça?
+26 Entendi! É assim que você imagina “{STR_VAR_2}”. / Obrigado! Agora tenho uma ótima matéria sobre CONCURSOS. / Quem sabe ela até passa na TV!
+38 Ah, que pena… / Se tiver uma boa história, venha me contar.
+43 Já estou esperando o seu próximo CONCURSO.
+112 Olá! Você acabou de batalhar, não foi? / Estou entrevistando Treinadores por toda parte. / Posso ouvir o que você achou?
+120 Pode mesmo? Obrigado! / Como foi hoje na TORRE DE BATALHA? / Você gostou da batalha ou não?
+129 Ah… Desculpe incomodar. / Dê uma entrevista na próxima vez que vier à TORRE DE BATALHA.
+135 Mas é claro! / Essa cara de satisfação… / Foi uma grande batalha, dá para ver.
+142 Ah, entendi… / É difícil uma batalha sair do jeito que a gente planeja.
+147 Posso fazer mais uma pergunta? / Se você resumisse a batalha em uma frase, qual seria?
+153 Nossa, que frase boa! / Tomara que vá bem na próxima também. Até mais!
+159 Ah, entendi… / Ser de poucas palavras também tem seu charme. / Espero ouvir você da próxima vez!
+166 Já estou esperando a sua próxima batalha!
+273 Uau! / Dá para ver o carinho que você tem por {STR_VAR_1}. / E o nome é {STR_VAR_2}. / Posso pedir um favor? / Sou da TV e estou fazendo uma pesquisa sobre Pokémon. / Você responde a umas perguntas simples?
+284 Oba! Obrigado! / Então vamos lá. Respostas rápidas, tá?
+289 O que você sentiu quando conheceu {STR_VAR_1}?
+295 {STR_VAR_1} recebe muito carinho. / Se fosse comparar com algo de que você gosta, o que seria?
+300 Mais uma sobre {STR_VAR_1}. / O que mais chamou a sua atenção?
+306 Faz sentido. / A próxima é um pouco mais difícil. / Lá vai… / O que os Pokémon são para você?
+313 Entendi! / Aham… / Pronto! Obrigado pela ajuda. / Foi muito bom conversar com você. / A entrevista pode acabar passando na TV. Fique de olho! / É isso. Tchau, tchau!
+325 Ah, tudo bem… / Se quiser falar de Pokémon, estou por aqui!
+330 Adoro este trabalho. A gente aprende muito nas entrevistas.
+334 Oi! Você parece se dar muito bem com {STR_VAR_1}. / Sabe, eu trabalho na TV. / Ando por aí entrevistando gente sobre Pokémon. / Você me conta um pouco sobre {STR_VAR_1}?
+344 Uau, obrigado! / Então conte o que quiser sobre {STR_VAR_1}.
+349 Uau… Que história boa. / Você e {STR_VAR_1} são muito unidos, não é? / Isso vai dar um belo programa de TV. / Prometo fazer algo bem divertido. Fique de olho! / É isso. Tchau, tchau!
+483 Oh? Você gosta de Pokémon? / Estou aqui a trabalho, pela TV. / Procuro histórias recentes de Pokémon e Treinadores. / Se não se importar, conte algo sobre você.
+492 Procuro histórias recentes de Pokémon e Treinadores. / Se não se importar, conte algo sobre você.
+498 Conta mesmo? Obrigado! / Então fale de algo interessante que aconteceu com você e os Pokémon.
+505 Ah, entendi… / Se tiver uma boa história, me conte.
+510 Que história animadora! / Vou fazer de tudo para ela passar na televisão. Fique de olho!
+517 Hum… Tenho uma boa história para um programa. / Melhor escrever logo!
+616 Oi! / Sou muito fã de {STR_VAR_1}. O que você acha de {STR_VAR_1}?
+621 Sei, sei. Então é isso que você acha.
+625 Você se esqueceu de {STR_VAR_1}?
+629 Sou muito fã de {STR_VAR_1}. O que você acha de {STR_VAR_1}?
+633 De zero a cem, qual é a força de {STR_VAR_1}?
+637 Você se esqueceu de {STR_VAR_1}?
+641 Ah, entendi! Você precisa conhecer {STR_VAR_1}. Aposto que vai virar fã também!
+646 Sei, sei. / Obrigado! Isso ajuda bastante. / Vou contar aos outros fãs de {STR_VAR_1}.
+653 Logo vai ter um especial de TV sobre {STR_VAR_1}. / Não perca!
+2700 Gabi: Olha só! Quem diria: alguém com jeito de forte bem aqui! / Vai, liga a câmera! Vamos entrevistar.
+2706 Gabi: Oi, {PLAYER}! Lembra da gente? / Mostre quanto você melhorou! Gravando a entrevista!
+2712 Gabi: Meus olhos não mentem! Descobri um talento!
+2716 Gabi: Demais! Demais! Quem é você?! / Eu sabia que tinha coisa boa aqui! / Ah, deixa eu explicar. A gente viaja por aí entrevistando Treinadores. / Você tem um tempinho para uma entrevista?
+2727 Gabi: “{STR_VAR_1}!” / Lembra? Foi a frase que você disse para fechar a última entrevista. / Nunca me esqueço dessas coisas!
+2733 Na última batalha, você nos venceu num piscar de olhos… / E aí? Quer dar outra entrevista?
+2739 Na última batalha, você jogou uma POKÉ BOLA na gente, não foi? / Ficamos de queixo caído! Contamos para todo mundo! / E aí? Quer dar outra entrevista?
+2747 Na última batalha, você acabou com a gente usando muito bem os itens. / E aí? Quer dar outra entrevista?
+2753 Na última batalha, até que a gente não fez feio. / E aí? Quer dar outra entrevista?
+2759 E aí? Quer dar outra entrevista?
+2763 Quer? Obrigada! / Então descreva a nossa batalha bem rapidinho. Valendo!
+2770 Gabi: Isso! Que frase perfeita para fechar! / Vai dar um ótimo programa de TV. / Quem sabe passa logo? Fique de olho! / Até a próxima!
+2780 Gabi: Ah… / Tudo bem, mas não desista! A gente vai ficar de olho em você!
+2785 Gabi: A gente vai ficar de olho em você!
+2789 Gabi: Será que tem por aqui alguém forte e com vários Pokémon?
+2793 Gabi: Uau, você é demais! / Está muito, muito mais forte do que da última vez. / A gente acertou em cheio quando viu você. / E aí? Desta vez rola uma entrevista?
+2803 Gabi: Que batalha! Gravou tudo?
+2807 Téo: Opa, olha lá! Alguém com jeito de forte bem aqui! Gravando!
+2812 Téo: Opa, olha lá! Eu me lembro de você! / Vou gravar esta batalha todinha!
+2818 Téo: Você nasceu para isso! Ficou uma beleza na câmera!
+2822 Téo: Você só tem um Pokémon? / Com mais Pokémon, a gravação ficaria melhor…
+2828 Téo: É, achamos um talento mesmo. Que furo de reportagem!
+2832 Téo: Gravei tudo. A batalha inteira está na câmera.

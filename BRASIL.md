@@ -59,3 +59,11 @@ Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 | Mega Manguebit | Manguebita |
 
 Os Pokémon oficiais que aparecem no jogo mantêm os nomes deles. Os gritos e a compatibilidade com MTs dos nossos ainda são emprestados de outras espécies.
+
+## Cenários
+
+- **Vila Cafundó, Arraial do Meio e Ouro Velho** foram redesenhadas: casarões coloniais, igrejas, chafariz, terra vermelha, ipês-amarelos, coqueiros e bandeirinhas.
+- **Sertão** é um mapa novo, a leste de Arraial do Meio: mandacarus, açude, três treinadores, Pokémon próprios e a casa do Mestre Raimundo, o cordelista.
+- **Rotas 101, 102 e 103** ganharam terra vermelha e ipês.
+- **O resto de Pindorama** usa a geografia do jogo base com cores tropicais, nomes, personagens e história próprios.
+- **TV**: doze programas brasileiros sorteados (novela, futebol, receita, causos…).

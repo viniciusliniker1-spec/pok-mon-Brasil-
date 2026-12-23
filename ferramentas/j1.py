@@ -45,3 +45,4 @@ for i in range(140):
     if i==12: sh('luta2')
 b.k(0,300); sh('pos luta'); mash(30,B); sh('lab')
 mash(40,B); sh('lab2'); print(b.objs())
+mash(60,A); mash(6,B); sh('fim lab'); b.c(f's {S}x.ppm'); b.c(f'S {S}lab.st')

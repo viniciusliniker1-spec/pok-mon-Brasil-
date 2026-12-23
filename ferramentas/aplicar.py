@@ -11,3 +11,6 @@ for f,d in m.items():
         else: o+=a[pos:n]; pos=n; o+=d[i:i+k]; i+=k
     o+=a[pos:]; open(p,'w',encoding='utf-8',errors='surrogateescape',newline='').write('\n'.join(o))
 shutil.copytree(f'{R}/jogo/arquivos',B,dirs_exist_ok=True); print('ok',len(m))
+
+import subprocess
+for x in('relva.py','mapas_br.py'): subprocess.run([sys.executable,x],cwd=f'{R}/ferramentas',env={**os.environ,'JOGO':os.path.abspath(B)},check=True)

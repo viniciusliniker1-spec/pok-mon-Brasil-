@@ -12,3 +12,4 @@ A base e a ROM não estão aqui de propósito: este repositório é público e g
 4. `make -j4` (ou `make release`).
 
 `ferramentas/bot.py` + `h2.c` jogam sozinhos num emulador (libmgba) e servem de teste.
+- Os cenários são desenhados por `ferramentas/relva.py`, `cen_br.py` e `mapas_br.py`; o `aplicar.py` roda tudo sozinho.

@@ -1,0 +1,253 @@
+## data/scripts/secret_base.inc
+2 Se caíssem uns cipós, daria para subir nesta árvore.
+6 Se caíssem uns cipós, daria para subir nesta árvore. / Usar PODER SECRETO?
+14 Se esta moita saísse do caminho, talvez desse para entrar.
+18 Se esta moita saísse do caminho, talvez desse para entrar. / Usar PODER SECRETO?
+674 Toda a decoração da sua BASE SECRETA vai voltar para o seu PC. / Tudo bem?
+679 Quer registrar a BASE SECRETA de {STR_VAR_1}?
+683 Esta base já está registrada. Quer apagar o registro?
+687 Dá para registrar até 10 locais. / Apague um deles se quiser registrar outro.
+698 {PLAYER} ligou o PC.
+701 O que deseja fazer?
+704 Uma BASE SECRETA registrada não some, a não ser que o dono a mude de lugar. / Se você apagar uma do registro, outra pode ocupar o lugar dela. / Dá para registrar até dez BASES SECRETAS.
+714 Um escudo de {STR_VAR_2} por {STR_VAR_1} vitórias seguidas na TORRE DE BATALHA.
+718 Uma TV de brinquedo tão bem-feita que parece de verdade.
+722 Uma TV de brinquedo em forma de SEEDOT. Parece que vai sair rolando…
+726 Uma TV de brinquedo em forma de SKITTY. Parece que vai sair andando…
+730 Você só pode ter uma BASE SECRETA. / Quer sair da que fica perto de {STR_VAR_1}?
+735 Mudança feita. / Usar PODER SECRETO?
+## data/text/lottery_corner.inc
+2 Aqui é o CANTINHO DA LOTERIA POKÉMON. / Quem visita nossa loja tira um BILHETE DA SORTE. / Se o número bater com o Nº de ID de algum Pokémon seu, você ganha um prêmio. / Quer tirar um BILHETE?
+22 O número do BILHETE é {STR_VAR_1}. / Vou conferir com o Nº de ID dos seus Pokémon. Um momento.
+28 Parabéns! / O Nº de ID de {STR_VAR_1}, da sua equipe, bate com o do BILHETE!
+34 Parabéns! / O Nº de ID de {STR_VAR_1}, que está no seu PC, bate com o do BILHETE!
+40 Que pena. Nenhum número bateu.
+44 Dois números bateram! Você ganhou o terceiro prêmio: {STR_VAR_1}!
+49 Três números bateram! Você ganhou o segundo prêmio: {STR_VAR_1}!
+54 Quatro números bateram! Você ganhou o primeiro prêmio: {STR_VAR_1}!
+59 Minha nossa! Os cinco números bateram! / É o prêmio máximo!|Você ganhou {STR_VAR_1}!
+65 Ih! Parece que não cabe. / Abra espaço na MOCHILA e me avise.
+71 {PLAYER}? Eu estava esperando você. / Este é o prêmio que guardamos.
+## data/text/shoal_cave.inc
+2 Você vai lá para o fundo? / Que tal me trazer SAL DA MARÉ e CONCHAS DA MARÉ? / Com isso eu faço uma coisa boa para você.
+10 Com quatro de SAL DA MARÉ e quatro CONCHAS DA MARÉ, faço um SINO DE CONCHA… / Dá para achar tudo isso todo dia.
+17 Opa! SAL DA MARÉ e CONCHAS DA MARÉ! E na conta certa! / Quer que eu faça um SINO DE CONCHA?
+23 Então tá! Vou fazer agora mesmo. / … … … … … … … …|… … … … … … … … / Pronto!
+30 Dê para um Pokémon segurar. Ele vai adorar, tenho certeza. / O som do SINO DE CONCHA é lindo demais! / Dá para achar os materiais todo dia. Posso fazer mais.
+38 Ah… Que pena… Eu queria tanto fazer um SINO DE CONCHA…
+42 Se eu fizer, não vai caber na sua MOCHILA. / Abra espaço e volte para buscar o SINO DE CONCHA.
+48 Havia SAL DA MARÉ aqui. Agora não tem mais nada.
+52 Havia uma CONCHA DA MARÉ aqui. Agora não tem mais nada.
+## data/text/questionnaire.inc
+2 Há um questionário aqui. Quer responder?
+6 Obrigado por responder ao questionário. / Sua opinião vai nos ajudar bastante.
+12 Oh, olá! Você conhece essas palavras? / Então conhece o PRESENTE MISTERIOSO. / A partir de agora, você pode receber PRESENTES MISTERIOSOS!
+20 Depois de salvar o jogo, você pode abrir o PRESENTE MISTERIOSO.
+24 Oh, olá! Você conhece essas palavras? / Então conhece o EVENTO MISTERIOSO.
+30 Depois de salvar o jogo, você pode abrir o EVENTO MISTERIOSO.
+34 Obrigado por usar o sistema de EVENTO MISTERIOSO. / Você deve ser {PLAYER}. Há um bilhete para você.
+40 Parece que serve no porto de Baía Bela. / Que tal ir lá ver o que é?
+## data/text/mauville_man.inc
+34 Queria tanto tirar umas férias. Conhece algum lugar bom?
+38 Comprei giz de cera de 120 cores! Não é demais?
+42 Já pensou se a gente flutuasse numa nuvem de bolhas?
+46 O que a gente escreve na areia, o mar leva. Dá uma tristeza…
+50 Como será o fundo do mar? Queria tanto ir lá uma vez!
+54 Ver o pôr do sol não dá vontade de voltar para casa?
+58 Deitar na grama verdinha… Ah, que coisa boa!
+62 As BASES SECRETAS são o máximo! Dá para sentir a emoção?
+## data/scripts/shared_secret_base.inc
+## src/strings.c 34
+300 O Pokémon da outra pessoa não pode ser trocado agora.
+301 A outra pessoa não pode receber esse Pokémon agora.
+302 Você não pode trocar com essa pessoa agora.
+303 Não é o tipo de Pokémon que a outra pessoa quer.
+304 Isso não é um OVO.
+313 PARA/
+666 Registrar o texto aqui?
+668 {DYNAMIC 0} entrou no papo!
+669 {DYNAMIC 0} saiu do papo.
+672 Saindo do papo…
+673 {DYNAMIC 0}, que era o LÍDER, saiu e encerrou o papo.
+674 O texto registrado mudou. Pode salvar o jogo?
+675 Já existe um jogo salvo. Pode salvar por cima?
+677 {DYNAMIC 0} salvou o jogo.
+678 Se o LÍDER sair, o papo acaba. Tudo bem?
+687 VALEU
+691 Tudo pronto para AMASSAR FRUTAS? Escolha uma FRUTA.
+693 {PAUSE_MUSIC}{PLAY_BGM MUS_LEVEL_UP}Você fez {STR_VAR_1} de PÓ DE FRUTA bem fininho.{RESUME_MUSIC} / Seu total de PÓ DE FRUTA é {STR_VAR_2}.
+694 Salvando o resultado da partida. Aguarde.
+695 Quer AMASSAR FRUTAS de novo?
+696 Você não tem FRUTAS. A partida será cancelada.
+697 Alguém saiu. A partida será cancelada.
+731 Guarda o PASSE DA FRONTEIRA.
+732 Seus Pontos de Batalha.
+733 Os Símbolos que você ganhou.
+749 Vença lutas e chegue ao topo!|Teste de habilidade.
+750 Continue vencendo o torneio!|Teste de tática.
+751 Veja seu Pokémon lutar!|Teste de espírito.
+752 Vença com Pokémon em dupla!|Teste de coragem.
+753 Vença com Pokémon alugados!|Teste de conhecimento.
+754 Escolha um dos três caminhos!|Teste de sorte.
+755 Explore e chegue ao topo!|Teste de bravura.
+760 FRUTAS seguidas colhidas com cinco pessoas:
+770 O primeiro lugar ganha {DYNAMIC 0}!
+771 Você não pode levar mais!
+773 Quer jogar de novo?
+774 Alguém saiu. A conexão será cancelada.
+783 Que placar! Você ganhou {DYNAMIC 1} {DYNAMIC 0}!
+785 Você não pode levar mais!
+786 Quer jogar de novo?
+787 Alguém saiu. A conexão será cancelada.
+857 Erro de comunicação…|Confira todas as conexões e desligue e ligue o aparelho.
+859 Chegue mais perto da outra pessoa. Evite obstáculos no meio.
+898 Aperte A para carregar o evento.|… … Botão B: cancelar
+900 Não tire o cabo Game Link.|Não desligue o aparelho.
+901 O evento foi carregado.
+964 Pessoas na SALA DE UNIÃO:
+986 Vários eventos são recebidos pela conexão sem fio.
+987 Leia os CARTÕES MARAVILHA que você tem.
+988 Leia as NOTÍCIAS que chegaram.
+989 Voltar à tela de título.
+990 Você não tem CARTÃO MARAVILHA. Um novo será recebido.
+991 Você não tem NOTÍCIAS. Novas serão recebidas.
+992 De onde receber o CARTÃO MARAVILHA?
+993 De onde receber as NOTÍCIAS?
+999 Jogar fora o CARTÃO MARAVILHA e receber outro?
+1000 Você não pegou o presente do CARTÃO. Receber outro assim mesmo?
+1007 Você já tinha esse CARTÃO MARAVILHA.
+1008 Você já tinha essas NOTÍCIAS.
+1009 Você já tinha esse SELO.
+1011 Seu recorde foi enviado pela conexão sem fio.
+1012 Você não pode receber um CARTÃO dessa pessoa.
+1013 Você não pode receber NOTÍCIAS dessa pessoa.
+1014 Nada foi enviado…
+1015 O que fazer com os CARTÕES MARAVILHA?
+1016 O que fazer com as NOTÍCIAS?
+1017 Enviando o CARTÃO MARAVILHA…
+1018 Enviando as NOTÍCIAS…
+1019 Seu CARTÃO foi enviado para {STR_VAR_1}.
+1020 Suas NOTÍCIAS foram enviadas para {STR_VAR_1}.
+1021 Um SELO foi para {STR_VAR_1}.
+1022 Um PRESENTE foi para {STR_VAR_1}.
+1023 A outra pessoa já tem esse CARTÃO MARAVILHA.
+1024 A outra pessoa já tem essas NOTÍCIAS.
+1025 A outra pessoa já tem esse SELO.
+1026 A outra pessoa cancelou a comunicação.
+1027 Você não pode enviar um PRESENTE a essa pessoa.
+1028 Sem o CARTÃO, o evento não vai acontecer. Tudo bem?
+1029 Pode jogar fora essas NOTÍCIAS?
+1030 Você não pegou o PRESENTE. Jogar fora mesmo assim?
+1031 Os dados serão salvos. Aguarde.
+1032 Jogo salvo.|Aperte o botão A.
+1033 O CARTÃO foi jogado fora.
+1034 As NOTÍCIAS foram jogadas fora.
+## src/follower_helper.c 34
+21 {STR_VAR_1} soltou fogo e gritou.
+22 {STR_VAR_1} está soltando muito fogo!
+24 {STR_VAR_1} está cuspindo fogo com vontade!
+26 {STR_VAR_1} não tira os olhos da LIGA POKÉMON.
+27 Seu Pokémon olha fixo para o alto da montanha.
+29 Seu Pokémon examina as prateleiras sem parar.
+30 {STR_VAR_1} olha fixo para as prateleiras.
+32 {STR_VAR_1} se concentrou com o olhar afiado!
+33 {STR_VAR_1} se interessou muito pelas bicicletas.
+34 {STR_VAR_1} quer mexer nas máquinas!
+35 {STR_VAR_1} balança junto com o barco!
+36 {STR_VAR_1} dança no balanço do navio.
+37 {STR_VAR_1} ainda não quer sair do barco!
+39 {STR_VAR_1} escuta o barulho das máquinas.
+41 Eita! Seu Pokémon espirrou água de repente!
+42 Seu Pokémon está jogando areia para o alto!
+43 {STR_VAR_1} brinca de arrancar folhinhas de grama.
+44 Seu Pokémon olha feliz para as suas pegadas!
+45 {STR_VAR_1} está nervoso neste lugar apertado.
+46 {STR_VAR_1} anda com cuidado neste espaço fechado!
+49 Seu Pokémon quase escorregou e caiu!
+50 Seu Pokémon se assustou ao tocar no gelo.
+52 Seu Pokémon tem uma pétala de flor na cara!
+53 {STR_VAR_1} está rosnando baixinho.
+54 {STR_VAR_1} está tremendo de medo.
+57 {STR_VAR_1} se esconde da chuva na grama.
+59 {STR_VAR_1} está olhando o mar.
+60 Seu Pokémon não tira os olhos do mar!
+61 {STR_VAR_1} observa as ondas do mar.
+63 {STR_VAR_1} escuta o som da cachoeira.
+64 {STR_VAR_1} parece feliz com a chuva!
+65 {STR_VAR_1} olha o próprio reflexo na água.
+66 {STR_VAR_1} relaxa com o som das folhas…
+67 {STR_VAR_1} está roendo o gelo.
+68 {STR_VAR_1} está tocando no gelo.
+71 {STR_VAR_1} gostou de ver o que há lá fora!
+72 {STR_VAR_1} está olhando para o céu.
+74 Seu Pokémon olha encantado para o céu da noite!
+75 Seu Pokémon admira o céu cheio de estrelas!
+77 {STR_VAR_1} estranhou este clima esquisito!
+## src/data/contest_moves.h 27
+6 Um golpe bem charmoso.
+17 Depois deste golpe, assusta-se mais fácil.
+25 Exibição e tanto, mas não deixa fazer outras.
+33 Dá para repetir sem cansar o JURADO.
+65 Depois deste golpe, assusta-se menos.
+73 Assusta um pouco o Pokémon da frente.
+81 Assusta um pouco quem já se exibiu.
+90 Assusta o último Pokémon a agir antes.
+92 Assusta o Pokémon que se exibiu antes.
+102 Assusta todos os que agiram antes.
+104 Assusta todos os que já se exibiram.
+113 Assusta muito o Pokémon da frente.
+121 Assusta muito quem já se exibiu.
+129 Assusta o Pokémon que se exibiu antes.
+137 Assusta todos os que já se exibiram.
+146 O público espera pouco dos outros.
+148 Desvia dos outros a atenção do JURADO.
+157 Assusta quem tem a atenção do JURADO.
+165 Atrapalha os outros e perde um turno.
+173 Assusta quem usou golpe do mesmo tipo.
+181 Assusta muito quem usou golpe de ESTILO.
+189 Assusta muito quem usou golpe de BELEZA.
+197 Assusta muito quem usou golpe de FOFURA.
+205 Assusta muito quem usou de ESPERTEZA.
+213 Assusta muito quem usou golpe de GARRA.
+221 Deixa nervoso um Pokémon que vem depois.
+230 Deixa nervosos os que ainda faltam.
+232 Deixa nervosos todos os que vêm depois.
+241 Piora a condição de quem já se exibiu.
+257 Funciona muito bem se for o primeiro.
+265 Funciona muito bem se for o último.
+273 Fica tão bom quanto os anteriores.
+281 Fica tão bom quanto o anterior.
+289 Quanto mais tarde, melhor funciona.
+298 O efeito varia com o momento do uso.
+300 A qualidade varia com o momento do uso.
+309 Bom se for do mesmo tipo que o anterior.
+317 Bom se for de tipo diferente do anterior.
+326 Depende de como foi o golpe anterior.
+328 Depende de como foi quem está na frente.
+337 Melhora a condição e evita o nervosismo.
+345 Vai bem se a condição do usuário for boa.
+354 Faz agir mais cedo no próximo turno.
+356 Exibe-se mais cedo no próximo turno.
+366 Faz agir mais tarde no próximo turno.
+368 Exibe-se mais tarde no próximo turno.
+377 Facilita embaralhar a próxima ordem.
+385 Embaralha a ordem do próximo turno.
+393 Anima o público em qualquer CONCURSO.
+401 Assusta muito quem se exibiu bem.
+409 Melhor quanto mais animado o público.
+417 Impede por um tempo que o público se anime.
+## src/contest_painting.c 34
+86 Puro estilo, sem parar:|{STR_VAR_1}, sem igual!
+87 Olha só!|{STR_VAR_1}, que elegância!
+88 {STR_VAR_1},|maravilha das maravilhas
+89 A última deusa do século:|{STR_VAR_1}, pura beleza
+91 Ídolo do CENTRO POKÉMON:|{STR_VAR_1}, incomparável
+92 {STR_VAR_1},|um amor de doçura
+93 Retrato da vitória|de {STR_VAR_1}
+94 Dá uma piscadinha!|{STR_VAR_1}, que fofura
+95 Mestre da esperteza:|{STR_VAR_1}, puro saber
+96 {STR_VAR_1}:|escolhido entre todos
+97 Um momento de elegância|de {STR_VAR_1}
+98 Músculos e velocidade:|{STR_VAR_1}
+99 Forte, mais forte, fortíssimo:|{STR_VAR_1}
+100 Pura garra:|{STR_VAR_1}, superpotente

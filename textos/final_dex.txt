@@ -1,0 +1,195 @@
+ABSOL:Desastre:Sente a chegada de tragédias e desce da montanha para avisar as pessoas, que por isso o culpam.
+AGGRON:Armadura:Faz de uma montanha inteira o seu território. Quando ela é destruída, traz terra e planta tudo de novo.
+AIPOM:Cauda Longa:Vive no alto das árvores e usa a cauda como se fosse uma mão muito habilidosa.
+ALTARIA:Melodia:Voa entre as nuvens como um tufo de algodão. Seu canto faz quem ouve sonhar acordado.
+AMBIPOM:Cauda Longa:Quase não usa mais as mãos. Suas duas caudas fazem todo o serviço.
+AMPHAROS:Luz:A luz de sua cauda é vista de muito longe. Antigamente, guiava viajantes perdidos.
+ANORITH:Camarão:Ancestral renascido de um fóssil. Caçava nos mares mornos batendo suas oito asas.
+ARMALDO:Placa:Saiu do mar para caçar. Suas garras saltam do corpo e furam até uma placa de aço.
+ARON:Armadura:Come ferro para formar seu corpo de aço. Quando a fome aperta, devora até trilhos de trem.
+AZUMARILL:Coelho:Faz bolhas de ar com seu orelhão. Se vê alguém se afogando, usa as bolhas para ajudar.
+AZURILL:Bolinha:Sua cauda é cheia de nutrientes. Brinca de se jogar longe girando nela como uma bola.
+BAGON:Cabeçudo:Sonha em voar um dia. Por isso, vive se jogando de penhascos, e a cabeça ficou dura.
+BANETTE:Marionete:Boneco abandonado que ganhou vida. Procura a criança que o jogou fora.
+BAYLEEF:Folha:O cheiro picante das folhas em seu pescoço deixa todo mundo com vontade de lutar.
+BEAUTIFLY:Borboleta:Adora néctar. Enfeite a janela com flores e ela virá visitar.
+BELDUM:Ferro:Em vez de sangue, tem força magnética no corpo. Conversa com outros por ondas magnéticas.
+BELLOSSOM:Flor:Dança para chamar o sol. Quando se reúne com outras, faz um baile no jardim.
+BLASTOISE:Marisco:Os canhões em seu casco lançam jatos de água capazes de furar aço.
+BLISSEY:Felicidade:Quem prova o ovo que ela carrega fica gentil com todos ao redor.
+BRELOOM:Cogumelo:Os braços curtos se esticam na hora do soco. Tem golpes de campeão.
+BULBASAUR:Semente:Carrega uma semente nas costas desde que nasce. Os dois crescem juntos.
+CACTURNE:Espantalho:Fica parado durante o dia. À noite, segue viajantes cansados pelo deserto.
+CAMERUPT:Erupção:Tem um vulcão em cada corcova. Quando se irrita, solta rocha derretida.
+CARVANHA:Selvagem:Seus dentes partem até casco de barco. Sozinho é medroso; em bando, um perigo.
+CASCOON:Casulo:Guarda na memória tudo o que sofreu dentro do casulo, para se vingar depois de evoluir.
+CASTFORM_NORMAL:Clima:Muda de forma conforme o tempo. O humor dele muda junto.
+CHANSEY:Ovo:Muito bondosa, divide seus ovos nutritivos com quem está ferido.
+CHARIZARD:Chama:Voa em busca de rivais fortes. Seu fogo derrete qualquer coisa, mas ele poupa os mais fracos.
+CHARMANDER:Lagarto:A chama na ponta da cauda mostra sua energia. Se ele está bem, ela arde forte.
+CHARMELEON:Chama:Balança a cauda em chamas e derruba o rival. A luta o deixa cada vez mais quente.
+CHIKORITA:Folha:A folha em sua cabeça tem um cheirinho doce que acalma qualquer batalha.
+CHIMECHO:Sino:Voa com o vento. Seu grito ecoa dentro do corpo oco e assusta os rivais.
+CHINCHOU:Pescador:Vive no fundo do mar. Pisca suas antenas para conversar com os outros.
+CLAMPERL:Bivalve:Faz uma única pérola na vida. Dizem que ela aumenta os poderes da mente.
+CLAYDOL:Argila:Estátua de barro de vinte mil anos que ganhou vida sob uma luz misteriosa.
+CORSOLA:Coral:Vive em mares mornos e limpos. Sua galhada brilha e volta a crescer se quebrar.
+CRADILY:Craca:Finca-se nas pedras do fundo do mar e prende a presa com os tentáculos.
+CRAWDAUNT:Valentão:Não aceita dividir o seu lago. Expulsa todo mundo com suas pinças enormes.
+CROBAT:Morcego:Voa em silêncio com quatro asas. Quando cansa, bate só um par e descansa o outro.
+CROCONAW:Mandíbula:Quando morde, não solta. Perde dentes na luta, mas logo nascem outros.
+CYNDAQUIL:Camundongo:Tímido, vive encolhido. Quando leva susto, o fogo em suas costas aumenta.
+DELCATTY:Elegante:Vive como quer. Come e dorme quando tem vontade, sem dar satisfação a ninguém.
+DITTO:Mutante:Copia qualquer coisa que vê. Mas, se começa a rir, não consegue manter a forma.
+DODRIO:Ave Tripla:Enquanto duas cabeças dormem, a terceira vigia. Assim, nunca é pego de surpresa.
+DRAGONAIR:Dragão:Muda o clima com as esferas do corpo. Uma luz suave o envolve quando voa.
+DRAGONITE:Dragão:Dá a volta ao mundo em dezesseis horas. Guia barcos perdidos até a terra.
+DRATINI:Dragão:Troca de pele sem parar. Muita gente achava que era só lenda, até que o viram.
+DROWZEE:Hipnose:Come sonhos. Se seu nariz coçar enquanto dorme, é ele que está por perto.
+DUSCLOPS:Aceno:Seu corpo é oco como um buraco sem fundo. Hipnotiza com um aceno das mãos.
+DUSKNOIR:Garra:A antena em sua cabeça recebe ordens do outro mundo. Ninguém sabe quem as manda.
+DUSKULL:Assombração:Atravessa paredes atrás de quem se comporta mal. Só desiste ao nascer do sol.
+DUSTOX:Mariposa:A luz da cidade o atrai. Come as folhas das árvores da rua e deixa tudo pelado.
+ELECTABUZZ:Elétrico:Aparece perto de usinas e, quando come a energia, deixa a cidade no escuro.
+ELECTIVIRE:Raio:Encosta as pontas das caudas no rival e solta uma descarga enorme.
+ELECTRIKE:Relâmpago:Guarda eletricidade no pelo. Corre tão rápido que ninguém consegue ver.
+ELECTRODE:Bola:Come eletricidade do ar. Se guardar demais, explode, e ele acha isso divertido.
+EXPLOUD:Barulho:Seu rugido faz a terra tremer. Só grita quando está em batalha.
+FERALIGATR:Mandíbula:Fora da água é pesado, mas suas pernas fortes o lançam para o ataque num instante.
+FLAAFFY:Lã:Guarda tanta eletricidade que parte da lã caiu. A pele que sobrou não dá choque.
+FLYGON:Místico:Suas asas cantam como uma moça no meio da tempestade de areia.
+FORRETRESS:Casca:Seu casco é duro como aço. Abre num piscar de olhos e atira pedaços dele.
+FROSLASS:Neve:Dizem que ela nasceu de uma viajante perdida na nevasca.
+GALLADE:Lâmina:Muito educado, só usa as lâminas dos braços para proteger alguém.
+GARDEVOIR:Abraço:Vê o futuro. Para salvar seu Treinador, usa toda a força de sua mente.
+GEODUDE:Rocha:Parado, parece uma pedra comum. Se alguém pisa nele, sai rolando de raiva.
+GLALIE:Rosto:Congela a umidade do ar para fazer sua armadura. Prende a presa no gelo.
+GLOOM:Erva:O mel que escorre de sua boca cheira muito mal, mas há quem goste.
+GOLBAT:Morcego:Suas presas afiadas furam até couro grosso. Bebe tanto que mal consegue voar.
+GOLDUCK:Pato:Nada mais rápido que qualquer campeão. Já foi confundido com uma assombração do rio.
+GOLEM:Megatonelada:Troca de casca uma vez por ano. Rola montanha abaixo sem se machucar.
+GOREBYSS:Mar do Sul:É lindo, mas suga o corpo da presa com sua boca fininha.
+GRAVELER:Rocha:Desce a montanha rolando e come as pedras que encontra pelo caminho.
+GRUMPIG:Manipulador:Dança passos estranhos e controla a mente do rival com suas pérolas negras.
+GYARADOS:Atroz:Quando perde a paciência, só se acalma depois de destruir tudo ao redor.
+HARIYAMA:Empurrão:Com um só tapa, joga um caminhão longe. Adora disputar força com os outros.
+HERACROSS:Um Chifre:Enfia o chifre sob a barriga do rival e o joga longe. Adora seiva doce.
+HITMONLEE:Chute:Suas pernas esticam como molas. Acerta chutes de muito longe.
+HOOTHOOT:Coruja:Fica num pé só e troca tão rápido que ninguém percebe. Sabe sempre que horas são.
+HOUNDOOM:Sombrio:Seu uivo arrepia. As queimaduras do seu fogo doem para sempre.
+HOUNDOUR:Sombrio:Caça em bando e conversa por latidos. O trabalho em equipe é perfeito.
+HO_OH:Arco-Íris:Voa pelo mundo atrás de Treinadores de coração puro. Deixa um arco-íris por onde passa.
+HUNTAIL:Mar Fundo:Vive no fundo escuro do mar. Sua cauda parece um peixinho e atrai a presa.
+HYPNO:Hipnose:Balança um pêndulo e faz dormir em segundos. Depois, come os sonhos da vítima.
+IVYSAUR:Semente:Quando o botão em suas costas cheira doce, é sinal de que vai florescer.
+KABUTO:Marisco:Quase não mudou em trezentos milhões de anos. Renasceu de um fóssil.
+KABUTOPS:Marisco:Corta a presa com suas foices e bebe o que há dentro. Nadava muito rápido.
+KECLEON:Troca-Cor:Muda de cor para se esconder. Só a listra da barriga não muda nunca.
+KINGDRA:Dragão:Dorme no fundo do mar. Quando boceja, faz redemoinhos que engolem barcos.
+KIRLIA:Emoção:Sente a alegria do Treinador e dança girando. Fica mais bonita assim.
+LAIRON:Armadura:Bebe água cheia de minério para endurecer o corpo. Defende bem o seu território.
+LANTURN:Luz:Sua luz ilumina o mar escuro. Há quem o chame de estrela do fundo do mar.
+LILEEP:Lírio:Parece uma planta presa à pedra, mas pega quem chega perto distraído.
+LINOONE:Corrida:Só corre em linha reta e quase voa. Curva não é com ele.
+LOMBRE:Alegre:Sai ao pôr do sol. Quando vê um pescador, puxa a linha só de brincadeira.
+LOTAD:Aguapé:Parece uma folha no lago. Leva Pokémon pequenos de uma margem à outra.
+LOUDRED:Vozeirão:Seu grito derruba casa de madeira. Bate o pé no chão antes de berrar.
+LUDICOLO:Sossegado:Quando ouve música animada, enche-se de energia e dança sem parar.
+LUGIA:Mergulho:Dorme no fundo do mar porque é forte demais. Um bater de asas faz uma tempestade.
+MACHAMP:Superforça:Com quatro braços, dá mil socos em dois segundos.
+MACHOKE:Superforça:Usa um cinto para controlar sua força, que nunca acaba. Ajuda em trabalho pesado.
+MACHOP:Superforça:Levanta pedras para treinar. Aguenta erguer cem pessoas grandes.
+MAGCARGO:Lava:Seu casco é pele endurecida. O corpo queima a dez mil graus.
+MAGIKARP:Peixe:Fraco e meio perdido, vai para onde a correnteza levar. Mas não desiste nunca.
+MAGNEMITE:Ímã:Flutua com ondas magnéticas. Gruda em fio de luz para se alimentar.
+MAGNETON:Ímã:Três Magnemite unidos. Estraga aparelhos quando chega perto.
+MAGNEZONE:Campo Ímã:Um campo magnético especial mudou seu corpo. Dizem que conversa com o espaço.
+MAKUHITA:Coragem:Cai muitas vezes e sempre se levanta. É assim que fica forte.
+MANECTRIC:Descarga:Faz nuvens de tempestade com a juba. Aparece onde o raio cai.
+MAREEP:Lã:No verão, solta a lã carregada. Em uma semana, ela cresce de novo.
+MARILL:Ratinho:A bolinha da cauda é cheia de óleo e funciona como boia.
+MAWILE:Enganador:Finge ser boazinha. Aí morde com a mandíbula enorme atrás da cabeça.
+MEGANIUM:Ervas:Seu hálito faz planta seca reviver. Perto dele, a raiva passa.
+METAGROSS:Pé de Ferro:Tem quatro cérebros. Pensa mais rápido que um supercomputador.
+METANG:Garra Férrea:Dois Beldum unidos. Seu corpo aguenta até a batida de um avião.
+MIGHTYENA:Mordida:Vive em matilha e só obedece a Treinadores muito bons.
+MILOTIC:Ternura:Vive no fundo de grandes lagos. Dizem que sua beleza acaba com qualquer briga.
+NINJASK:Ninja:Corre tanto que ninguém o vê. Se não for bem tratado, canta sem parar.
+NOCTOWL:Coruja:Vira a cabeça toda para pensar melhor. Voa sem fazer nenhum barulho.
+NUMEL:Lerdo:Nem percebe quando leva um golpe. Guarda lava fervendo dentro do corpo.
+NUZLEAF:Malandro:Vive na mata fechada. Toca uma flauta de folha que deixa todos inquietos.
+ODDISH:Erva:De dia, fica enterrado. À noite, anda por aí espalhando sementes.
+OMANYTE:Espiral:Renasceu de um fóssil. Nadava nos mares antigos torcendo seus dez tentáculos.
+OMASTAR:Espiral:Seus tentáculos são como mãos e pés. O casco pesado acabou com ele.
+PELIPPER:Ave Marinha:Carrega filhotes e comida no bico enorme. É o entregador dos mares.
+PINECO:Casulo:Parece uma pinha. Gruda folhas e cascas no corpo e, se mexerem nele, explode.
+POLITOED:Sapo:Quando grita, todos os Poliwag da região vêm correndo.
+POLIWAG:Girino:Dá para ver as voltas de sua barriga através da pele fina. Nada melhor do que anda.
+POLIWHIRL:Girino:O espiral de sua barriga se mexe de leve. Quem olha fixo fica com sono.
+POLIWRATH:Girino:Musculoso, atravessa oceanos a nado sem se cansar.
+POOCHYENA:Mordida:Morde primeiro e pensa depois. Mas, se o rival revida, sai correndo.
+QUILAVA:Vulcão:Espanta o rival com o calor de suas chamas. Esquiva-se com muita leveza.
+RAICHU:Rato:Solta cem mil volts. A cauda no chão o protege da própria eletricidade.
+RALTS:Sentimento:Sente as emoções com os chifres vermelhos. Só aparece para quem está feliz.
+REGICE:Iceberg:Seu corpo de gelo antigo não derrete nem no fogo. O frio ao redor é terrível.
+REGIROCK:Pico Rochoso:Feito só de pedra. Quando se quebra na luta, gruda novas rochas no corpo.
+REGISTEEL:Ferro:Seu metal é mais duro que qualquer outro. Ninguém sabe do que é feito.
+RELICANTH:Longevo:Não mudou nada em cem milhões de anos. Achavam que já tinha sumido.
+RHYDON:Broca:Ficou de pé e ganhou inteligência. Seu chifre fura até diamante.
+RHYPERIOR:Broca:Atira pedras pelos buracos das mãos. Sua pele aguenta um vulcão.
+SABLEYE:Escuridão:Mora em cavernas e come pedras preciosas. Seus olhos brilham no escuro.
+SALAMENCE:Dragão:De tanto sonhar em voar, ganhou asas. Cospe fogo de alegria lá no céu.
+SANDSHREW:Rato:Mora no seco, onde quase não chove. Enrola-se como bola para se proteger.
+SANDSLASH:Rato:Seus espinhos são pele endurecida. Rola como bola para cima do rival.
+SEALEO:Rola-Bola:Equilibra qualquer coisa redonda no focinho. Assim descobre cheiros novos.
+SEEDOT:Semente:Pendurado no galho, parece uma semente. Adora dar susto em quem passa.
+SEVIPER:Presas:Afia a cauda nas pedras. É rival de Zangoose há muitas gerações.
+SHARPEDO:Brutal:Nada como um torpedo. Seus dentes rasgam ferro e nascem de novo na hora.
+SHELGON:Resistência:Dentro da casca dura, suas células mudam e preparam as asas.
+SHIFTRY:Perverso:Guardião misterioso da mata. Seus leques de folha fazem ventania.
+SHROOMISH:Cogumelo:Vive no chão úmido da floresta. Se sente perigo, solta um pó venenoso.
+SHUCKLE:Mofo:Guarda frutas dentro do casco. Com o tempo, elas viram um suco delicioso.
+SHUPPET:Fantoche:Alimenta-se de inveja e raiva. Aparece sob o telhado de quem sente isso.
+SILCOON:Casulo:Preso no galho por fios, bebe o orvalho e espera a hora de virar borboleta.
+SKARMORY:Ave Blindada:Suas asas de aço cortam como faca. Faz ninho no meio dos espinhos.
+SKITTY:Gatinho:Corre atrás de tudo que se mexe, até da própria cauda.
+SLAKING:Preguiça:O mais preguiçoso do mundo. Só muda de lugar quando a grama ao redor acaba.
+SLAKOTH:Folgado:Dorme vinte horas por dia. Seu coração bate uma vez por minuto.
+SLUGMA:Lava:Lava corre em seu corpo. Se parar de andar, esfria e endurece.
+SMEARGLE:Pintor:Marca o território com a tinta da cauda. Já fez mais de cinco mil desenhos.
+SNORUNT:Neve:Vive onde neva. Dizem que traz sorte à casa que visita.
+SPHEAL:Palmas:Anda rolando sobre o gelo. Quando está feliz, bate palmas sem parar.
+SPOINK:Pulo:Pula sem parar. São os pulos que fazem seu coração bater.
+SQUIRTLE:Tartaruga:Recolhe-se no casco para se proteger e revida com jatos de água.
+STANTLER:Galhada:Quem olha para a sua galhada fica com a cabeça girando.
+SWABLU:Algodão:Adora limpeza. Usa as asas de algodão para limpar tudo o que vê.
+SWELLOW:Andorinha:Voa em círculos no céu. Quando vê a presa, mergulha num instante.
+TAILLOW:Andorinha:Pequeno e corajoso, enfrenta qualquer um. Mas chora se fica com fome.
+TEDDIURSA:Ursinho:Lambe as patas cheias de mel. Cada um tem um sabor diferente.
+TENTACOOL:Água-Viva:Flutua nos mares rasos. Quase todo de água, seca se ficar na praia.
+TENTACRUEL:Água-Viva:Tem oitenta tentáculos que esticam à vontade. Prende a presa e a envenena.
+TORKOAL:Carvão:Queima carvão dentro do casco. Se a fumaça some, é porque está doente.
+TOTODILE:Mandíbula:Pequeno, mas morde tudo o que vê, até o próprio Treinador. É só carinho.
+TRAPINCH:Fosso:Faz um buraco na areia e espera a presa cair. Pode ficar dias sem água.
+TROPIUS:Fruta:Em seu pescoço crescem bananas doces. A criançada adora, e ele divide.
+TYPHLOSION:Vulcão:Esfrega o pelo quente e causa explosões. O ar treme ao seu redor.
+URSALUNA:Turfa:A lama do pântano deu a ele uma força enorme. Também sabe achar coisas enterradas.
+URSARING:Hibernador:Conhece todas as árvores e riachos da mata. Marca as que dão boa comida.
+VENUSAUR:Semente:A flor em suas costas se abre com o sol. O perfume acalma as pessoas.
+VIBRAVA:Vibração:Vibra as asas para fazer ondas que dão dor de cabeça.
+VIGOROTH:Macaco:Não consegue ficar parado. Se tenta descansar, fica nervoso.
+VILEPLUME:Flor:Tem as maiores pétalas do mundo. Quando as sacode, espalha pólen.
+VOLTORB:Bola:Parece uma Poké Bola. Explode com qualquer toque.
+WAILMER:Baleia:Enche o corpo de água e quica na praia. Come uma tonelada por dia.
+WAILORD:Baleia:O maior de todos. Mergulha a três mil metros com um só fôlego.
+WALREIN:Quebra-Gelo:Parte blocos de gelo com as presas. A gordura o protege dos golpes.
+WARTORTLE:Tartaruga:Sua cauda peluda é sinal de vida longa. O casco riscado mostra as batalhas.
+WHISCASH:Bigode:Se alguém entra no seu lago, causa um terremoto. Dizem que sabe prever tremores.
+WHISMUR:Sussurro:Fala baixinho. Mas, se leva susto, grita mais alto que um avião.
+WIGGLYTUFF:Balão:Seu pelo é tão macio que ninguém quer soltar. Enche o corpo de ar como um balão.
+WINGULL:Gaivota:Plana no vento do mar. Guarda a comida na beira dos penhascos.
+WOBBUFFET:Paciente:Só apanha e devolve o golpe. O que não aceita é que ataquem a sua cauda.
+WYNAUT:Alegre:Está sempre sorrindo. Para saber se está bravo, olhe para a cauda.
+WYRDEER:Galhada:Corre pela neve sem deixar rastro. Seu pelo aquece viajantes.
+ZIGZAGOON:Guaxinim:Curioso, anda em zigue-zague farejando tudo. Vive achando tesouros.
+ZUBAT:Morcego:Não enxerga. Encontra o caminho pelos ecos de seus gritos.
