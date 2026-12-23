@@ -1,8 +1,8 @@
 # Redesenha em português os selos de tipo, concurso, estado e botões de batalha
 from PIL import Image
 from collections import Counter
-import subprocess
-R='/home/user/pokemon-brasil/graphics/'
+import subprocess,os
+R=os.environ.get('JOGO','/home/user/pokemon-brasil')+'/graphics/'
 def git(f):
     import io; return Image.open(io.BytesIO(subprocess.check_output(['git','show','09791b20:graphics/'+f],cwd=R)))
 F={k:v.split() for k,v in {
@@ -85,4 +85,4 @@ for p in P: i.paste(p,(x,1)); x+=p.width
 i.paste(st,(x+7,1))
 W.paste(i.convert('RGB').resize((640,96),0),(150,320))
 i.save(R+'title_screen/press_start.png')
-W.save('/tmp/claude-0/s/032453793863/scratchpad/v/selos.png')
+os.makedirs('v',exist_ok=True); W.save('v/selos.png')

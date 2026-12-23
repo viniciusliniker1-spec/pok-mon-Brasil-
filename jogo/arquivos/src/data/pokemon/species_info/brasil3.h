@@ -19,7 +19,7 @@
     .abilities = { ABILITY_PICKPOCKET, ABILITY_NONE, ABILITY_UNBURDEN },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Assaltomon"),
-    .cryId = CRY_REVAVROOM, // provisório
+    .cryId = CRY_ASSALTOMON,
     .natDexNum = NATIONAL_DEX_ASSALTOMON,
     .categoryName = _("Arrastão"),
     .height = 15,
@@ -49,7 +49,9 @@
     FOOTPRINT(Linoone)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sAssaltomonLevelUpLearnset,
-    .teachableLearnset = sMightyenaTeachableLearnset, // provisório
+    .teachableLearnset = sAssaltomonTeachableLearnset,
+    .formSpeciesIdTable = sAssaltomonFormSpeciesIdTable,
+    .formChangeTable = sAssaltomonFormChangeTable,
 },
 
 [SPECIES_NOION] =
@@ -72,7 +74,7 @@
     .abilities = { ABILITY_ANTICIPATION, ABILITY_NONE, ABILITY_RUN_AWAY },
     .bodyColor = BODY_COLOR_GRAY,
     .speciesName = _("Nóion"),
-    .cryId = CRY_PAWMO, // provisório
+    .cryId = CRY_NOION,
     .natDexNum = NATIONAL_DEX_NOION,
     .categoryName = _("Paranoico"),
     .height = 11,
@@ -102,7 +104,7 @@
     FOOTPRINT(Linoone)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sNoionLevelUpLearnset,
-    .teachableLearnset = sManectricTeachableLearnset, // provisório
+    .teachableLearnset = sNoionTeachableLearnset,
 },
 
 [SPECIES_REDENGO] =
@@ -125,7 +127,7 @@
     .abilities = { ABILITY_THICK_FAT, ABILITY_NONE, ABILITY_REGENERATOR },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Redengo"),
-    .cryId = CRY_KOMALA, // provisório
+    .cryId = CRY_REDENGO,
     .natDexNum = NATIONAL_DEX_REDENGO,
     .categoryName = _("Rede"),
     .height = 9,
@@ -155,6 +157,8 @@
     FOOTPRINT(Slaking)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sRedengoLevelUpLearnset,
-    .teachableLearnset = sLudicoloTeachableLearnset, // provisório
+    .teachableLearnset = sRedengoTeachableLearnset,
+    .formSpeciesIdTable = sRedengoFormSpeciesIdTable,
+    .formChangeTable = sRedengoFormChangeTable,
 },
 

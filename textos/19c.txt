@@ -1,0 +1,296 @@
+@BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle
+Aqui se põe à prova o coração dos Treinadores. / Boas-vindas ao Palácio de Batalha. / Cuido dos desafios dos salões individuais.
+@BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge
+Deseja encarar o desafio do salão individual?
+@BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge
+O Palácio tem vários salões para batalhas individuais. / As lutas são como as de sempre, mas com uma regra de ouro. / O Treinador só pode trocar de Pokémon. / Dar ordens é proibido. / Cada Pokémon luta por conta própria, do jeito da sua natureza. / Confie neles e fique só de olho. / Quem vencer sete Treinadores seguidos ganha Pontos de Batalha. / Para dar uma pausa, é preciso salvar o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified
+Volte quando o seu coração e os seus Pokémon estiverem firmes.
+@BattleFrontier_BattlePalaceLobby_Text_WhichChallenge
+Há dois salões: Nível 50 e Nível Livre. Qual vai ser?
+@BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50
+Ai, ai… / Faltam os três Pokémon exigidos para o desafio. / Precisam ser de três espécies diferentes. / Todos de Nível 50 ou menos. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsEnd
+Volte quando estiver tudo preparado.
+@BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen
+Ai, ai… / Faltam os três Pokémon exigidos para o desafio. / Precisam ser de três espécies diferentes. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons
+Muito bem. Escolha agora os seus três Pokémon.
+@BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge2
+Preciso salvar o jogo antes de abrir o salão. Tudo bem?
+@BattleFrontier_BattlePalaceLobby_Text_ResultsWillBeRecorded
+Foi uma honra ver os seus Pokémon em ação. / Vou registrar o resultado. Espere um pouquinho.
+@BattleFrontier_BattlePalaceLobby_Text_FirmTrueBondsFor7WinStreak
+Sete vitórias seguidas… / O laço entre você e os seus Pokémon é firme e verdadeiro.
+@BattleFrontier_BattlePalaceLobby_Text_FeatWillBeRecorded
+Seu feito será registrado. Espere um pouquinho.
+@BattleFrontier_BattlePalaceLobby_Text_BattlePointsFor7WinStreak
+Pelas suas 7 vitórias seguidas, receba estes Pontos de Batalha.
+@BattleFrontier_BattlePalaceLobby_Text_NoSpaceForPrize
+Parece que não tem lugar para o prêmio. / Volte depois de arrumar a Bolsa.
+@BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting
+Estávamos à sua espera…
+@BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge
+Preciso salvar o jogo antes de abrir o salão. Tudo bem?
+@BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge
+Ai, ai… / Da última vez, você parou o desafio sem salvar. / Por isso foi desclassificado. Uma grande pena.
+@BattleFrontier_BattlePalaceLobby_Text_ReceivedPrize
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink
+Para um cabra arretado, só Pokémon arretado. / A melhor defesa é o ataque! É bater sem parar, oxe! / Mas não era disso que eu queria prosear. / De vez em quando aparece uma moça bem bonita aqui. / Diz que sabe o que os Pokémon estão pensando. / Isso eu já não sei, mas que é bonita, é. / Que foi? Por que está me olhando assim?
+@BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere
+Hum… / Aqui, o segredo está na natureza do Pokémon e nos golpes que ele sabe. / Ou melhor: em quanto os golpes combinam com a natureza dele. / Se o seu Pokémon não está rendendo, veja se os golpes têm a ver com o jeitão dele.
+@BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms
+Meu Pokémon é um doce de mansinho. / Mas no salão às vezes parece que baixa outra coisa nele! / Fica assustador. Dá até medo, credo.
+@BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway
+Que natureza será que tem um Pokémon que vai cansando o rival aos pouquinhos? / Se fosse o preguiçoso, eu caía para trás. / Mas não, não deve ser.
+@BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle
+Aqui se põe à prova o coração dos Treinadores. / Boas-vindas ao Palácio de Batalha. / Cuido dos desafios dos salões em dupla.
+@BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge
+Deseja encarar o desafio do salão em dupla?
+@BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge
+O Palácio tem vários salões para batalhas em dupla. / As lutas são como as de sempre, mas com uma regra de ouro. / O Treinador só pode trocar de Pokémon. / Dar ordens é proibido. / Cada Pokémon luta por conta própria, do jeito da sua natureza. / Confie neles e fique só de olho. / Quem vencer sete Treinadores seguidos ganha Pontos de Batalha. / Para dar uma pausa, é preciso salvar o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers
+Vencer o Mestre do Palácio e sete Treinadores seguidos…
+@BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints
+Em honra ao laço entre você e os seus Pokémon, receba estes Pontos de Batalha.
+@BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch
+Quer gravar sua última luta do Palácio no Passe da Fronteira?
+@BattleFrontier_BattlePalaceLobby_Text_RulesAreListed
+As regras dos salões estão escritas aqui.
+@BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading
+Qual parte você quer ler?
+@BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics
+Aqui, os Pokémon pensam e lutam sozinhos. / Diferente dos selvagens, os que vivem com gente agem conforme a sua natureza.
+@BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature
+Uns só querem saber de atacar. / Outros preferem se proteger. / E tem os que gostam de atrapalhar e confundir o rival. / Pela natureza, cada um tem golpes preferidos, que usa bem. / E também golpes de que não gosta e usa mal.
+@BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves
+Há golpes de ataque, que ferem o rival. / Há golpes de defesa, que preparam para o ataque ou curam PS. / E há os diferentes, que enfraquecem o rival com veneno, paralisia e afins. / O Pokémon escolhe entre esses três tipos.
+@BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered
+Sem as ordens do Treinador, o Pokémon pode usar mal alguns golpes. / Ninguém é bom no que não gosta de fazer. / Se nenhum golpe combina com a natureza, ele rende bem menos.
+@BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger
+Em apuros, alguns Pokémon passam a usar golpes que não têm nada a ver com a sua natureza. / Se ele ficar esquisito no aperto, preste atenção.
+@BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons
+Excelente… Deixe que eu cure os seus Pokémon.
+@BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent
+Agora vem o 2º adversário. Tudo pronto?
+@BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent
+Agora vem o 3º adversário. Tudo pronto?
+@BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent
+Agora vem o 4º adversário. Tudo pronto?
+@BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent
+Agora vem o 5º adversário. Tudo pronto?
+@BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent
+Agora vem o 6º adversário. Tudo pronto?
+@BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent
+Agora vem o 7º adversário. Tudo pronto?
+@BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame
+Quer salvar e parar o jogo por agora?
+@BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge
+Deseja desistir do desafio?
+@BattleFrontier_BattlePalaceBattleRoom_Text_SavingData
+Salvando. Tenha paciência…
+@BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch
+Deseja gravar sua última luta no Passe da Fronteira?
+@BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven
+E agora… / De tanto vencer, você ganhou o direito de desafiar o nosso Mestre do Palácio…
+@BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven
+Vou chamar o Mestre do Palácio. Tudo pronto?
+@BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser
+Toquem os atabaques! Aí vem o Mestre do Palácio, Salviano!
+@BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro
+Salviano: Meu corpo está sempre com os Pokémon! / Meu coração bate sempre junto com o deles! / Meu jovem! Você acredita nos seus Pokémon? / Acredita até o fim? / Se o laço for fraco, nunca vai vencer os meus irmãos!
+@BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons
+O laço entre você e os seus Pokémon! Prove para mim, agora!
+@BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle
+Salviano: Gwahahah! / Ôxe, você nem caiu no meu teatro! Desculpe a presepada! / Ei! Me traga aquilo!
+@BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass
+Ai, ai, se o senhor conseguisse manter essa pose de respeito… / Tome! Me mostre o seu Passe da Fronteira!
+@BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol
+O Símbolo do Espírito foi gravado no Passe da Fronteira!
+@BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime
+Salviano: Os olhos dos seus Pokémon são limpos como água de nascente. / Vou esperar ansioso para ver você de novo.
+@BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack
+Salviano: Gwahahah! Chegou até aqui de novo? / O laço com os seus Pokémon deve estar forte que só. / Pois que seja! / Dessa vez não tem teatro nem corpo mole. É à vera! / Está pronto? Então se prepare para perder!
+@BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable
+Salviano: Eita, que espetáculo! Nem com tudo que tinham meus irmãos seguraram você. / A união da sua equipe é de dar gosto! / Ei! Me traga aquilo, faz favor!
+@BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass
+Ai, ai, se o senhor tivesse um pinguinho de modos… / Aaah, vamos! Avie logo com esse Passe da Fronteira!
+@BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine
+O Símbolo do Espírito ganhou um brilho dourado!
+@BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain
+Salviano: Gwahahah! / Volte sempre que quiser! Eu e meus irmãos vamos estar aqui!
+@BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame
+Gente e Pokémon são a mesma coisa… / A natureza de cada um faz ser bom numas coisas e ruim em outras.
+@BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes
+Em vez de forçar o Pokémon a fazer o que não gosta, deixe que ele faça o que gosta e faz bem. / Ponha-se no lugar dele e pense nos golpes que ele ia querer.
+@BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered
+A natureza dos Pokémon é uma coisa admirável… / Alguns mudam completamente quando estão encurralados.
+@BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature
+Já está entendendo como a natureza muda o jeito de cada Pokémon?
+@BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons
+Ah… Vejo um laço forte e sincero entre você e os seus Pokémon…
+@BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike
+Aqui se põe à prova a sorte dos Treinadores… / Boas-vindas à Serpente de Batalha… / Sou o seu guia por aqui…
+@BattleFrontier_BattlePikeLobby_Text_TakeChallenge
+Quer encarar a Escolha de Batalha?
+@BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike
+Aqui acontece a Escolha de Batalha. / As regras são bem simples… / Escolha um de três caminhos e vá até a sala final da Serpente. Só isso. / Mas o que acontece em cada caminho depende só da sua sorte… / Quem chega ao fim ganha Pontos de Batalha. / Para dar uma pausa, fale com a nossa equipe nas salas grandes do caminho. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou
+Esperamos por você numa próxima…
+@BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode
+Temos dois modos: Nível 50 e Nível Livre. Qual vai ser?
+@BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50
+Desculpe, mas… / Faltam três Pokémon que possam entrar na Escolha de Batalha. / Precisam ser três diferentes, de Nível 50 ou menos. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd
+Venha me ver quando estiver tudo pronto…
+@BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen
+Desculpe, mas… / Faltam três Pokémon que possam entrar na Escolha de Batalha. / Precisam ser três diferentes. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons
+Escolha os três Pokémon que vão entrar no desafio…
+@BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge
+Antes de começar a Escolha de Batalha, preciso salvar o jogo. Pode ser?
+@BattleFrontier_BattlePikeLobby_Text_StepThisWay
+Por aqui, por favor…
+@BattleFrontier_BattlePikeLobby_Text_ChallengeEndedRecordResults
+O seu desafio acabou… / Vou registrar o resultado. Espere um pouco…
+@BattleFrontier_BattlePikeLobby_Text_PossessLuckInAbundance
+Você completou o desafio… / Olha… Você tem sorte para dar e vender…
+@BattleFrontier_BattlePikeLobby_Text_ShallRecordResults
+Vou registrar o resultado. Espere um pouco…
+@BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints2
+Por completar a Escolha de Batalha, receba estes Pontos de Batalha…
+@BattleFrontier_BattlePikeLobby_Text_ReachedBattlePointLimit
+Parece que você chegou ao limite de Pontos de Batalha… / Troque alguns por prêmios e volte depois…
+@BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting
+Desculpe, mas… / Da última vez, você parou o desafio sem salvar. / Por isso foi desclassificado. Sinto muito…
+@BattleFrontier_BattlePikeLobby_Text_SnatchedVictoryFromQueen
+Parabéns… / Você venceu a Rainha da Serpente e completou o desafio…
+@BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints
+Pela sua sorte fora do comum, receba estes Pontos de Batalha…
+@BattleFrontier_BattlePikeLobby_Text_OneRoomAwayFromGoal
+Droga! Joguei fora! Faltava uma sala só! / Fica esperto com veneno, gelo e essas coisas aqui.
+@BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer
+Já completei 10 vezes e nunca precisei lutar com um Treinador. Sou pé-quente!
+@BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere
+Escuta, escuta! / Não acha que as Habilidades dos Pokémon ajudam um bocado aqui?
+@BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose
+Que lugar doido é esse? Não entendo nada! / Já vim um monte de vezes, e qualquer caminho que escolho tem um Treinador. Que zica!
+@BattleFrontier_BattlePikeLobby_Text_RulesAreListed
+As regras da Escolha de Batalha estão escritas aqui.
+@BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading
+Qual parte você quer ler?
+@BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules
+Não é permitido usar a Bolsa nem o PokéNav durante o desafio.
+@BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules
+Durante o desafio, frutas e ervas que os Pokémon seguram só funcionam uma vez.
+@BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules
+Durante o desafio, não dá para mudar a ordem dos Pokémon. / Deixe tudo arrumado antes de começar.
+@BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth
+Chegue mais… Parabéns pela sua sorte… / Vou curar os seus Pokémon por completo…
+@BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge
+Aproveite o resto da Escolha de Batalha…
+@BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon
+Ah, você tem sorte. Hoje estou de bom humor. / Vou curar um dos seus Pokémon.
+@BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell
+Boa sorte. Até mais.
+@BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons
+Com licença… / Topa uma batalha? Se ganhar, eu curo os seus Pokémon.
+@BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou
+Ah, é… Que falta de esportiva…
+@BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised
+Magnífico… / Promessa é dívida: vou curar os seus Pokémon por completo.
+@BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2
+Boa sorte. Até mais.
+@BattleFrontier_BattlePikeRoomNormal_Text_WatchOut
+Égua! / Cuidado!
+@BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop
+Para, para! Kirlia, chega!
+@BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop
+Para, para! Dusclops, chega!
+@BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough
+Escuta aqui! Já deu!
+@BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia
+Mil desculpas… / Meu Kirlia é muito medroso…
+@BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops
+Mil desculpas… / Meu Dusclops é muito medroso…
+@BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled
+Quando leva susto, ataca sem avisar… / Você e os seus Pokémon estão bem?
+@BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine
+Desculpe mesmo pelo que aconteceu… Tomara que os seus Pokémon estejam bem.
+@BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer
+Chegue mais… / Aqui você vai enfrentar um Treinador meio casca-grossa…
+@BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth
+Que maravilha… / Em honra à sua vitória, vou curar os seus Pokémon por completo…
+@BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge2
+Aproveite o resto da Escolha de Batalha…
+@BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen
+Eu sou a Luciana… Aqui, a lei sou eu… Sou a Rainha da Serpente… / Você já sabe: para passar, tem que me vencer… / …Não sou de conversa fiada. Anda. Vem logo…
+@BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck
+A sua sorte… Tomara que não tenha gastado toda até aqui…
+@BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass
+Luciana: … … … … … … Me mostra o Passe da Fronteira…
+@BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol
+O Símbolo da Sorte foi gravado no Passe da Fronteira!
+@BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear
+…É só isso… Agora some…
+@BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain
+Luciana: …Você de novo… / … … … … … … / …Pisei em flor e enfrentei temporal para chegar onde estou… / Não tenho a menor vontade de perder de novo para a mesma pessoa… / … … … … … … Tá… Eu luto…
+@BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine
+O Símbolo da Sorte ganhou um brilho dourado!
+@BattleFrontier_BattlePikeRoomNormal_Text_IWontForget
+…De você eu não vou esquecer… …Nunca…
+@BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal
+Chegue mais… / Hihi… Parece que a sua sorte acabou… / Se tivesse escolhido outra sala, eu curava os seus Pokémon…
+@BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne
+Chegue mais… / Já que escolheu esta sala, vou curar um dos seus Pokémon…
+@BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo
+Chegue mais… / Já que escolheu esta sala, vou curar dois dos seus Pokémon…
+@BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons
+Chegue mais… / Hihi… Agradeça à sua boa estrela… / Já que escolheu esta sala, vou curar todos os seus Pokémon…
+@BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons
+Ah, você tem sorte! Hoje estou de ótimo humor. / Vou curar dois dos seus Pokémon!
+@BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1
+Você está na 1ª sala…
+@BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom3
+Você está na 3ª sala…
+@BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom5
+Você está na 5ª sala…
+@BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom7
+Você está na 7ª sala…
+@BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom9
+Você está na 9ª sala…
+@BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom11
+Você está na 11ª sala…
+@BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom13
+Você está na 13ª sala…
+@BattleFrontier_BattlePikeThreePathRoom_Text_ContinueWithChallenge
+Vai continuar o desafio?
+@BattleFrontier_BattlePikeThreePathRoom_Text_SaveChallengeAndQuit
+Quer salvar o desafio e parar por agora?
+@BattleFrontier_BattlePikeThreePathRoom_Text_RetireFromChallenge
+Quer desistir da Escolha de Batalha?
+@BattleFrontier_BattlePikeThreePathRoom_Text_AwaitingReturnSaveBeforeResume
+Estávamos à sua espera… / Antes de continuar a Escolha de Batalha, deixe eu salvar o jogo…
+@BattleFrontier_BattlePikeThreePathRoom_Text_SavingYourData
+Salvando… Só um instante…
+@BattleFrontier_BattlePikeThreePathRoom_Text_FindingItDifficultToChoose
+Com licença, mas… / Está difícil escolher o caminho?
+@BattleFrontier_BattlePikeThreePathRoom_Text_ApologizeForImpertinence
+Entendi… Desculpe o enxerimento…
+@BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutRightPath
+Ah, deixa eu ver… Tem alguma coisa no caminho da direita…
+@BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutCenterPath
+Ah, deixa eu ver… Tem alguma coisa no caminho do meio…
+@BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutLeftPath
+Ah, deixa eu ver… Tem alguma coisa no caminho da esquerda…
+@BattleFrontier_BattlePikeThreePathRoom_Text_AromaOfPokemon
+Dali vem um cheirinho de Pokémon…
+@BattleFrontier_BattlePikeThreePathRoom_Text_PresenceOfPeople
+Será… um Treinador? Sinto presença de gente…
+@BattleFrontier_BattlePikeThreePathRoom_Text_HeardWhispering
+Acho que ouvi alguma coisa… Parecia um cochicho…
+@BattleFrontier_BattlePikeThreePathRoom_Text_WaveOfNostaliga
+Não sei por quê, mas dali me bateu uma saudade…
+@BattleFrontier_BattlePikeThreePathRoom_Text_TerrifyingEvent
+Sinto dizer… / Uma coisa terrível, horrorosa mesmo, está para acontecer com você… / Tome todo o cuidado e se prepare para o pior…

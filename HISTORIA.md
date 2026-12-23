@@ -20,7 +20,7 @@ O jogo usa a estrutura de eventos do Pokémon Emerald, com lugares, personagens,
 - **Tico**, menino tímido que vira grande treinador. **Seu Dorival** e a **Pipa** levam você de barco. **Ciro Rocha** entrega o Mega Anel.
 
 ## Quem ameaça Pindorama
-- **Progresso S.A.** (Doutor Valério, Lucrécia, Turbina): quer represar e vender a água.
+- **El Progresso** (Don Valerio, Lucrecia e El Tanque): organização argentina que quer represar e vender a água de Pindorama. Fala portunhol e vive provocando no futebol.
 - **Coivara** (Coronel Brasa, Tição, Labareda): quer abrir terra com fogo.
 
 ## Lendas
@@ -29,3 +29,5 @@ O jogo usa a estrutura de eventos do Pokémon Emerald, com lugares, personagens,
 ## Insígnias e Liga
 Pedra (Aurora), Berimbau (Mestre Dendê), Dínamo (Seu Faísca), Fogueira (Jurema), Equilíbrio (Bento), Pena (Iracema), Mente (Cosme e Damião), Chuva (Januário).
 Elite dos 4: Ferrugem, Dandara, Catarina e Jaú. Campeão: Iberê.
+
+Antes de cada líder há o desafio do coordenador do Ginásio, e no litoral há as seis Provas do Mar, com Totem e Cristais Z (detalhes em `BRASIL.md`).

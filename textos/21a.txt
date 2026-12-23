@@ -1,0 +1,218 @@
+@PetalburgCity_Gym_Text_GiveEnigmaBerry
+Pai: Oi, {PLAYER}! / Acabei de ganhar uma Fruta bem rara. Quero que fique com você.
+@Route104_Text_PlantBerriesInSoilTakeThis
+Se vir Fruta crescendo na terra fofa, pode pegar, meu fio. / Mas plante outra no mesmo lugar. É o mínimo de educação. / Toma, divido essa com você.
+@Route104_Text_TrainersOftenMakeMonHoldBerries
+Pelo jeito, você é Treinador, né? / Treinador costuma dar Fruta para o Pokémon segurar. / Plantar ou usar, aí é com você.
+@Route111_Text_WateredPlantsEveryDayTakeBerry
+Eu reguei as plantinhas todo dia, uai. Aí deu um tanto de flor. / E deu um tanto de Fruta também. / Toma! Pode ficar!
+@Route111_Text_GoingToTryToMakeDifferentColorBerries
+Vou caprichar e fazer Fruta de tudo que é cor. / Capricha também, viu?
+@Route111_Text_WhatColorBerriesToLookForToday
+Que cor de Fruta eu vou procurar hoje?
+@Route114_Text_LoveUsingBerryCrushShareBerry
+Eu adoro o Espreme-Fruta, por isso vivo catando Fruta. / Divido uma com você, se quiser.
+@Route114_Text_TryBerryCrushWithFriends
+Experimenta o Espreme-Fruta com os amigos.
+@Route114_Text_FunToThinkAboutBerries
+Que Fruta plantar? Usar ou guardar? / Pensar nisso é gostoso, sô.
+@Route120_Text_BerriesExpressionOfLoveIsntIt
+A Fruta cresce bebendo a luz do sol. / E a gente ajuda, regando todo dia. / Isso é uma prova de amor, não é, não?
+@Route120_Text_YesYouUnderstand
+Isso, isso. Tu me entende, maninho. / Leva essa aqui.
+@Route120_Text_MakeYourOwnImpressions
+Ah… Mas cada um pensa do seu jeito, né… / Pode levar essa.
+@Route120_Text_BerryIsRareRaiseItWithCare
+Acho que essa Fruta é rara. Cuida dela com carinho, viu?
+@Route120_Text_IllGetMoreBerriesFromBerryMaster
+Vou pegar mais Fruta lá com o Mestre das Frutas.
+@LilycoveCity_Text_BerrySuitsYou
+Sabe o que é, no fim das contas… / Assim como o terno cai bem em mim, a brisa cai bem no mar. / E em você, o que cai bem é uma Fruta… / Por que será?
+@LilycoveCity_Text_BecauseYoureTrainer
+Sabe o que é, no fim das contas… / É porque você é Treinador!
+@LilycoveCity_Text_PokeblocksSuitPokemon
+Sabe o que é, no fim das contas… / Assim como a simplicidade cai bem em mim, o {POKEBLOCK} cai bem nos Pokémon.
+@Route123_BerryMastersHouse_Text_YoureDeservingOfBerry
+Pode me chamar de Mestre das Frutas. / Sonho em encher o mundo de flor bonita, por isso planto Fruta e dou para todo mundo. / Você merece uma!
+@Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop
+Passe na floricultura Pétala Bonita, perto de Ouro Velho. / Vamos encher o mundo de flor!
+@Route123_BerryMastersHouse_Text_DoneForToday
+Por hoje acabou. Volte outro dia. / Vamos encher o mundo de flor!
+@Route123_BerryMastersHouse_Text_HeardAGoodSayingLately
+Do jeito que o meu velho planta Fruta, não tem outro no mundo. / Tenho um orgulho dele, você nem imagina. / A propósito, criança, ouviu algum dito bonito esses dias?
+@Route123_BerryMastersHouse_Text_InspirationalTakeThis
+Ah! Que dito mais lindo! Chega a dar um calor no peito! / Quero que fique com isso.
+@Route123_BerryMastersHouse_Text_GoodSayingTakeThis
+Oh! É um bom dito, sim. Você é gente boa. / Quero que fique com isso.
+@Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife
+Os nossos quatro netos ainda vão passar o meu velho. / Alegria é o que não falta na minha vida!
+@Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop
+Oi! / Aqui é a floricultura Pétala Bonita. Espalhando flor pelo mundo todo!
+@Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries
+{PLAYER}, quer aprender sobre Frutas?
+@Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries
+Qual é o seu nome? / {PLAYER}. Que nome bonito. / {PLAYER}, quer aprender sobre Frutas?
+@Route104_PrettyPetalFlowerShop_Text_BerriesExplanation
+Fruta só cresce em terra bem fofa. / Se pegar Fruta, plante uma de volta na terra fofa. / Logo ela brota, cresce, dá uma flor linda e depois dá Fruta de novo. / Quero ver o mundo inteirinho coberto de flor. É o meu sonho. / Me ajuda, {PLAYER}? Plante Frutas e traga mais flor para o mundo.
+@Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness
+Flor deixa a gente tão feliz, né?
+@Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis
+Oi! / Quanto mais carinho a flor recebe, mais bonita ela fica. / Você vai gostar de cuidar delas. Tenho certeza. Pode ficar com isso.
+@Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation
+Enquanto a Fruta cresce, use o Regador Wailmer. / Ah, mais uma coisa. / Se ninguém colher, ela cai no chão. Mas brota outra vez. / Não é demais? Parece que tem vontade de viver.
+@Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers
+Quero ser que nem as minhas irmãs. Também estou plantando flor! / Toma! É para você!
+@Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries
+Dá para plantar a Fruta ou dar para o Pokémon segurar. / Mas agora tem uma máquina que bate várias Frutas e faz bala para Pokémon. / Eu também quero bala.
+@SootopolisCity_Text_NameIsKiriHaveOneOfThese
+Oi, qual é o seu nome? / … … …  … … …  … … … Ah, bonito! / O meu é Kiri. / Papai e mamãe me deram esse nome para eu crescer com saúde e de bom coração. Foi o desejo deles. / Pode ficar com uma dessas.
+@SootopolisCity_Text_GiveYouThisBerryToo
+A Kiri dá essa Fruta também! Eu gosto dela um tantão!
+@SootopolisCity_Text_WhatKindOfWishInYourName
+Que desejo será que tem dentro do seu nome?
+@SootopolisCity_Text_LikeSeasonBornIn
+Tempo de chuva, tempo de seca… / Quem nasce na chuva gosta da chuva? E quem nasce na seca gosta da seca?
+@SootopolisCity_Text_ThenILoveAutumn
+Então, como a Kiri nasceu no tempo da chuva, eu adoro chuva! / E você, gosta de qual?
+@SootopolisCity_Text_OhDoesntMatter
+Ah… Tanto faz… / Tem tanta coisa que eu quero saber…
+@TrainerHill_Entrance_Text_StillGettingReady
+Este é o Morro dos Treinadores, para lutar com muita gente. / Infelizmente, ainda não está pronto. Volte mais tarde!
+@TrainerHill_Entrance_Text_WelcomeToTrainerHill
+Boas-vindas! / Este é o Morro dos Treinadores, para lutar com muita gente!
+@TrainerHill_Entrance_Text_SaveGameBeforeEnter
+É a sua primeira vez aqui? / Antes de entrar, salve o jogo, por favor.
+@TrainerHill_Entrance_Text_TrainersUpToFloorX
+Deixa eu ver… Agora há Treinadores… / Até o andar nº {STR_VAR_1}.
+@TrainerHill_Entrance_Text_TrainersInEveryRoom
+Deixa eu ver… Agora há Treinadores… / Parece que em todas as salas.
+@TrainerHill_Entrance_Text_LikeToChallengeTrainers
+Quer desafiar os Treinadores que estão esperando?
+@TrainerHill_Entrance_Text_TimeProgessGetSetGo
+Vou marcar o seu tempo. Boa sorte! / Em suas marcas… / Preparar… / Já!
+@TrainerHill_Entrance_Text_TooBadTremendousEffort
+Que pena. / Mas você lutou com muita garra. / Volte e tente de novo!
+@TrainerHill_Entrance_Text_HopeYouGiveItYourBest
+Espero que dê o seu melhor.
+@TrainerHill_Entrance_Text_MovedReceptionHereForSwitch
+Quando os Treinadores trocam de lugar, é um empurra-empurra só. / Para fugir do estouro da boiada, mudamos o balcão para cá. / Desculpe o transtorno.
+@TrainerHill_Entrance_Text_ThankYouForPlaying
+Obrigado por participar!
+@TrainerHill_Entrance_Text_ExplainTrainerHill
+Aqui no Morro dos Treinadores tem uma prova contra o relógio. / Marcamos quanto tempo você leva deste balcão até o dono, lá no terraço. / Os melhores tempos vão para o Placar. Dispute com os amigos! / As batalhas do caminho não dão Exp. nem dinheiro.
+@TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon
+Ah, desculpe, mas parece que você só tem um Pokémon. / Para participar, precisa de pelo menos dois.
+@TrainerHill_Roof_Text_YouFinallyCameBravo
+Hum! Hum! / Até que enfim! Você chegou! / Espere! Não diga nada! Eu sei por que veio até aqui! / Queria ver a mim, o dono do Morro dos Treinadores, porque… / Quer fazer dupla comigo! Uhuu! / …Hã? Não é isso? / Bom, eu vi você subindo. Que batalhas! Bravo, bravíssimo!
+@TrainerHill_Roof_Text_HaveTheMostMarvelousGift
+Para alguém tão formidável, tenho um presente formidável!
+@TrainerHill_Roof_Text_FullUpBeBackLaterForThis
+Ah, não, está tudo cheio! Volte depois para buscar!
+@TrainerHill_Roof_Text_GotHereMarvelouslyQuickly
+Ora, espere! Será que você chegou formidavelmente rápido? / Que beleza! Não precisava correr tanto para me ver! / Fico encantado. Vou mandar atualizar o Placar!
+@TrainerHill_Roof_Text_YouWerentVeryQuick
+Mas, ah… Você demorou um bocado.
+@TrainerHill_Roof_Text_ArriveZippierNextTime
+Na próxima, chegue mais ligeiro. / Aí, sim, terei gosto em fazer dupla com você! / Até a vista, amigo!
+@TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner
+Construí o Morro dos Treinadores por um motivo só! / Achar a pessoa certa para fazer dupla comigo!
+@TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead
+Quem sabe que Treinadores e Pokémon tem lá na frente? / Só sei que derrubo quem ficar no meu caminho!
+@TrainerHill_Entrance_Text_CantWaitToTestTheWaters
+Dizem que vem Treinador forte de todo canto para este Morro. / Não vejo a hora de testar! / Derrubo quem ficar no meu caminho!
+@TrainerHill_Entrance_Text_FriendsTryingToReachTimeBoardTop
+Está vendo aquele Placar ali? / Eu e meus amigos estamos vendo quem chega ao topo em menos tempo.
+@TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen
+Sabe quando isso aqui abre? / Estou na fila para ser o primeiro desafiante!
+@TrainerHill_Elevator_Text_ReturnToReception
+Quer voltar para a recepção?
+@SlateportCity_ContestHall_Text_AdviceForContests
+Quer uma dica bem gostosa para os Concursos, meu rei? / Usar um certo golpe depois de outro chama mais atenção. / Quem sabe combinar marca muito ponto. / Só que os rivais também podem atrapalhar a sua apresentação.
+@SlateportCity_ContestHall_Text_MyPapaIsContestJudge
+Meu painho é jurado de Concurso. / E eu, vou ser o quê quando crescer: jurado ou Líder de Ginásio?
+@SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed
+Pô, véi, eu tô retado, tá ligado? Só queria saber por que meu Pokémon nunca ganha, véi! / Aí fui dar minha opinião pro jurado, de graça, tá ligado? / E ele nem quis me ouvir, véi! Que barril! / Ô, tu aí! Fica na tua, tá ligado? Toma isso aqui, meu rei!
+@SlateportCity_ContestHall_Text_ExplainTorment
+Isso aí é a MT41, tá ligado? É Tormento, tá me ouvindo? / O cara não consegue usar o mesmo golpe duas vezes seguidas, sacou? / Ó, véi, não é pra tu ficar atormentado, não!
+@SlateportCity_ContestHall_Text_MCStepUpTakePartInContest
+Apresentadora: Vixe, que coisa mais linda de Pokémon! / Venha! Suba no palco dos nossos Concursos! / Você vai arrasar! Meu olho nunca me enganou!
+@SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest
+Jurado: Ora, oi! Vejo que você é Treinador! / Então não pode perder um Concurso Pokémon! / Pegue um Passe de Concurso em Brejo Verde e entre quando quiser!
+@SlateportCity_ContestHall_Text_ItsAppealTime
+Ó paí, ó! É hora de se apresentar! Com que golpe eu começo?
+@SlateportCity_ContestHall_Text_DidntPayAttentionToAppeal
+Nem ligaram para a apresentação do meu Pokémon… / Humpf, esse jurado não sabe o que é bom.
+@SlateportCity_ContestHall_Text_RewardWithSageAdvice
+Oi! Para chegar tão pertinho, você deve ser fã de verdade. / Vou recompensar com um conselho bom. / Se um golpe cai no gosto, a plateia se anima. / E quem se apresenta bem na hora em que está todo mundo animado… / Alguma coisa boa há de acontecer, viu?
+@SlateportCity_ContestHall_Text_MoreFreakedOutThanMon
+Não consigo! Estou com mais medo que o meu Pokémon. / Tremo toda e o coração está aos pulos!
+@SlateportCity_ContestHall_Text_BattleAndContestAlike
+Batalha e Concurso são diferentes, mas têm muito em comum. / Precisa dar duro e acreditar no Pokémon que você criou.
+@SlateportCity_ContestHall_Text_MonLooksOnTopOfGame
+Aquele Pokémon está com tudo, hein? / Quem vai bem na segunda fase parece se apresentar mais tranquilo.
+@SlateportCity_ContestHall_Text_MyMonBetterThanThatLot
+Oxe, olha só que vexame! / Heh, meu Pokémon é muito melhor que esses aí, viu?
+@SlateportCity_ContestHall_Text_GetUrgeToMoveWithMon
+Não dá vontade de dançar junto quando o Pokémon se apresenta com tudo?
+@VerdanturfTown_ContestHall_Text_WhichContestYouEntering
+Em qual Concurso você vai entrar? Quer um conselho? / Num Concurso de Fofura, por exemplo, não olham só a fofura na primeira fase. / Tem que achar jeitos de criar melhor o seu Pokémon.
+@VerdanturfTown_ContestHall_Text_RaisedMonToBeCute
+Criei o meu Pokémon para ser fofo. / E descobri que tem Concurso só de Fofura! / Ainda bem que criei com tanto carinho…
+@VerdanturfTown_ContestHall_Text_MyMonRules
+Meu Pokémon é o máximo! / Tem estilo, garra, beleza, fofura e esperteza. É completo! / Vou logo atrás de ganhar todos os Concursos.
+@sText_MysteryGiftEgg
+Obrigado por usar o Presente Misterioso. / O Centro Pokémon tem um presente para você: um Ovo de Pokémon! / Crie com amor e carinho.
+@sText_FullParty
+Ah, a sua equipe parece cheia. / Guarde um Pokémon no PC e venha falar comigo.
+@sText_MysteryGiftStampCard
+Obrigado por usar o Cartão de Selos. / Faltam {STR_VAR_1} para completar o seu cartão.
+@sText_AuroraTicketForYou
+Obrigado por usar o Presente Misterioso. / Você deve ser {PLAYER}. Tem um bilhete para você aqui.
+@sText_AuroraTicketUseAtPort
+Parece que é para usar no porto de Baía Bela. / Que tal ir até lá ver o que é?
+@sText_AuroraTicketThankYou
+Obrigado por usar o Presente Misterioso.
+@sText_AuroraTicketBagFull
+Ah, sinto muito, {PLAYER}. O bolso de Itens-Chave está cheio. / Guarde alguma coisa no PC e volte para buscar.
+@sText_MysteryGiftVisitingTrainerInstructions
+Obrigado por usar o Presente Misterioso. / Com este Cartão, você pode responder a uma pesquisa numa Loja Pokémon. / Use a pesquisa para convidar Treinadores para Lagoa Funda. / …Vou contar uma senha secreta: / “me dê incrível Treinador” / Escreva isso na pesquisa e mande pela conexão sem fio.
+@sText_MysteryGiftVisitingTrainerArrived
+Obrigado por usar o Presente Misterioso. / Um Treinador chegou a Lagoa Funda procurando por você. / Esperamos que goste da batalha. / Você pode convidar outros com outras senhas. / Tente descobrir quais funcionam.
+@sText_MysteryGiftBattleCountCard
+Obrigado por usar o Presente Misterioso. / O seu Cartão de Batalhas anota os resultados contra quem tem o mesmo cartão. / Procure Treinadores com um igual ao seu e lute. / A classificação geral está nas Notícias. / Experimente!
+@sText_MysteryGiftBattleCountCard_WonPrize
+Obrigado por usar o Presente Misterioso. / Parabéns! / Você ganhou um prêmio por vencer três batalhas! / Que isso anime você a lutar mais.
+@sText_MysticTicketForYou
+Obrigado por usar o Presente Misterioso. / Você deve ser {PLAYER}. Tem um bilhete para você aqui.
+@sText_MysticTicketUseAtPort
+Parece que é para usar no porto de Baía Bela. / Que tal ir até lá ver o que é?
+@sText_MysticTicketThankYou
+Obrigado por usar o Presente Misterioso.
+@sText_MysticTicketBagFull
+Ah, sinto muito, {PLAYER}. O bolso de Itens-Chave está cheio. / Guarde alguma coisa no PC e volte para buscar.
+@sText_MysteryGiftAlteringCave
+Obrigado por usar o Presente Misterioso. / Corre um boato de que viram Pokémon raros. / Dizem que foi na Caverna Mutante, na Rota 103. / Talvez valha a pena investigar.
+@sText_MysteryGiftOldSeaMapForYou
+Obrigado por usar o Presente Misterioso. / Só confirmando: você é {PLAYER}? / Recebemos este Mapa Marítimo Antigo em seu nome.
+@sText_MysteryGiftOldSeaMapUseAtPort
+Parece que é para usar no porto de Baía Bela. / Que tal ir até lá ver o que é?
+@sText_MysteryGiftOldSeaMapThankYou
+Obrigado por usar o Presente Misterioso.
+@sText_MysteryGiftOldSeaMapBagFull
+Ah, sinto muito, {PLAYER}. O bolso de Itens-Chave está cheio. / Guarde alguma coisa no PC e volte para buscar.
+@BattleFrontier_DoYouWantToSeeTheListOfCaughtBannedSpecies
+Quer ver a lista dos Pokémon que não podem entrar?
+@BattleFrontier_BattlePike_Text_PathBlockedNoTurningBack
+O caminho está fechado! E não tem como voltar…
+@gText_YourPartnerHasRetired
+Sua dupla desistiu. / O seu desafio será cancelado.
+@BattleFrontier_BattleArenaCorridor_Text_PleaseStepIn
+As suas batalhas serão na próxima sala. Pode entrar!
+@gText_BattlePyramidConfirmRest
+Vamos salvar a sua Aventura de Batalha para você parar por agora. Tudo bem?
+@gText_BattlePyramidConfirmRetire
+Quer mesmo desistir da Aventura de Batalha?
+@BattleFrontier_BattlePikeCorridor_Text_YourChallengeHasBegun
+A sua Escolha de Batalha começou…
+@BattleFrontier_BattlePikeRoomFinal_Text_CongratsThisWayPlease
+Parabéns… Agora, por aqui, por favor…

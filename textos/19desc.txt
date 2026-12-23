@@ -1,0 +1,36 @@
+BattleFrontier_Lounge7_Text_SoftboiledDesc|Cura até metade dos PS.
+BattleFrontier_Lounge7_Text_SeismicTossDesc|Causa dano igual ao nível do usuário.
+BattleFrontier_Lounge7_Text_DreamEaterDesc|Suga PS de quem está dormindo.
+BattleFrontier_Lounge7_Text_MegaPunchDesc|Soco dado com força enorme.
+BattleFrontier_Lounge7_Text_MegaKickDesc|Chute fortíssimo no alvo.
+BattleFrontier_Lounge7_Text_BodySlamDesc|Cai em cima do alvo. Pode paralisar.
+BattleFrontier_Lounge7_Text_RockSlideDesc|Joga pedras. Pode fazer recuar.
+BattleFrontier_Lounge7_Text_CounterDesc|Devolve em dobro o golpe físico.
+BattleFrontier_Lounge7_Text_ThunderWaveDesc|Choque fraco que paralisa.
+BattleFrontier_Lounge7_Text_SwordsDanceDesc|Dança que sobe muito o Ataque.
+BattleFrontier_Lounge7_Text_DefenseCurlDesc|Se enrola e sobe a Defesa.
+BattleFrontier_Lounge7_Text_SnoreDesc|Ronco alto. Só funciona dormindo.
+BattleFrontier_Lounge7_Text_MudSlapDesc|Joga lama e reduz a Precisão.
+BattleFrontier_Lounge7_Text_SwiftDesc|Estrelas que nunca erram.
+BattleFrontier_Lounge7_Text_IcyWindDesc|Vento gelado que reduz a Vel.
+BattleFrontier_Lounge7_Text_EndureDesc|Aguenta tudo com 1 PS por um turno.
+BattleFrontier_Lounge7_Text_PsychUpDesc|Copia as mudanças do alvo.
+BattleFrontier_Lounge7_Text_IcePunchDesc|Soco gelado que pode congelar.
+BattleFrontier_Lounge7_Text_ThunderPunchDesc|Soco elétrico. Pode paralisar.
+BattleFrontier_Lounge7_Text_FirePunchDesc|Soco de fogo que pode queimar.
+BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc|Pôster grande com um Smoochum.
+BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc|Aumenta o Ataque base de um Pokémon.
+BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc|Aumenta o At. Esp. base de um Pokémon.
+BattleFrontier_ExchangeServiceCorner_Text_IronDesc|Aumenta a Defesa base de um Pokémon.
+BattleFrontier_ExchangeServiceCorner_Text_ZincDesc|Aumenta a Def. Esp. base de um Pokémon.
+BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc|Aumenta a Vel. base de um Pokémon.
+BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc|Aumenta os PS base de um Pokémon.
+BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc|Cura PS aos poucos na batalha.
+BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc|Restaura atributos reduzidos.
+BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc|Às vezes deixa atacar primeiro.
+BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc|Cura o Pokémon da paixão.
+BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc|Brilho que reduz a Precisão rival.
+BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc|Reforça golpes, mas só libera um.
+BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc|Ao acertar, pode fazer o rival recuar.
+BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc|Às vezes evita o desmaio.
+BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc|Aumenta a chance de crítico.

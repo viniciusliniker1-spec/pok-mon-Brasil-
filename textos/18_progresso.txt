@@ -1,0 +1,296 @@
+@Route108_Text_MatthewIntro
+¡Hola! Sou o Matías, de Mar del Plata! Vim de férias, tchê, e não quero mais voltar!
+@Route108_Text_MatthewDefeated
+¡Qué golazo! Você joga demais!
+@Route108_Text_MatthewPostBattle
+Aquele El Progresso me dá uma vergonha, viu? / Argentino de verdade divide o mate, não cobra pela água!
+@TVBrasil_Text_Propaganda
+“¡Hola, Pindorama! La mejor agua del mundo chegou à sua cidade!” / “Engarrafada, geladinha e com preço de hermano. É El Progresso!” / Letras miúdas passam correndo: “A água era sua mesmo.”
+@Route119_WeatherInstitute_2F_Text_Grunt2Intro
+O instituto criou um Pokémon que mexe com el clima. ¡Vamos a llevarlo!
+@Route119_WeatherInstitute_2F_Text_Grunt2Defeat
+¡No puede ser! Um pibe estragou o nosso plano?
+@Route119_WeatherInstitute_2F_Text_Grunt2PostBattle
+Um Pokémon que controla la lluvia? El Progresso precisa disso, che! Imagina a plata que dá!
+@Route119_WeatherInstitute_2F_Text_Grunt3Intro
+¡Somos El Progresso! Viemos do Rio da Prata, e onde tem água, tem negócio!
+@Route119_WeatherInstitute_2F_Text_Grunt3Defeat
+¡Me agarraste!
+@Route119_WeatherInstitute_2F_Text_Grunt3PostBattle
+Você não tem ideia do tamanho do nosso proyecto, che! Sai da frente!
+@Route119_WeatherInstitute_2F_Text_Grunt5Intro
+Não me diga que também quer o Pokémon do clima! / ¡Ni loco! A gente chegou primeiro, igual na fila do estádio!
+@Route119_WeatherInstitute_2F_Text_Grunt5Defeat
+¡Ay, mis Pokémon queridos!
+@Route119_WeatherInstitute_2F_Text_Grunt5PostBattle
+¿Y qué? O que a gente quer… / O que a gente quer mesmo não está aqui… Jajaja…
+@Route119_WeatherInstitute_2F_Text_ShellyIntro
+¡Jajaja! / Atrapalhando os negócios do El Progresso? / Ou é muita coragem, ou muita ignorância, ou las dos cosas! / ¡Qué dulzura! Eu, Lucrecia, vou te tirar para dançar. E no meu tango, quem conduz sou eu!
+@Route119_WeatherInstitute_2F_Text_ShellyDefeat
+¡Jajaja! Me pisou no pé!
+@Route119_WeatherInstitute_2F_Text_ShellyPostBattle
+¡Ay, por favor! Já não bastava a Coivara, agora tem você! / Por que mete o nariz nos nossos negócios, eh?
+@SeafloorCavern_Room3_Text_ShellyIntro
+¡Jajaja! / Você chegou aqui sem submarino? ¡Qué criatura impresionante! / Mas não posso deixar você atrapalhar. / E ainda me deve um tango pelo Instituto do Clima… / ¡Vení, que isto vai doer um poquito!
+@SeafloorCavern_Room3_Text_ShellyDefeat
+¡Jajaja! / ¡Ay!
+@SeafloorCavern_Room3_Text_ShellyPostBattle
+¡Jajaja! Que força danada! / Que pena que você não é do nosso time. / Você ia adorar o mundo que Don Valerio prometeu…
+@SeafloorCavern_Room3_Text_Grunt5Intro
+Para o nosso sueño dar certo, precisamos da força dos Pokémon. / E você usa a força dos Pokémon para nos marcar até aqui no fundo! / ¡Qué marcación, che!
+@SeafloorCavern_Room3_Text_Grunt5Defeat
+¡Penal! ¡Fue penal!
+@SeafloorCavern_Room3_Text_Grunt5PostBattle
+Sabe, a gente nunca discute com Don Valerio. / E aí vem um pibe e o enfrenta. / Talvez… você seja um craque de verdade…
+@Route119_WeatherInstitute_1F_Text_Grunt1Intro
+Don Valerio se interessou pela pesquisa daqui e mandou a gente vir. / ¡No molestes, pibe!
+@Route119_WeatherInstitute_1F_Text_Grunt1Defeat
+¡La pucha! Perdi para um pibe…
+@Route119_WeatherInstitute_1F_Text_Grunt1PostBattle
+Don Valerio sabe de tudo. / Já eu só vim porque prometeram praia. Sei lá o que ele está pensando!
+@Route119_WeatherInstitute_1F_Text_Grunt4Intro
+¿Eh? O que um pibe faz aqui?
+@Route119_WeatherInstitute_1F_Text_Grunt4Defeat
+¿Eh? ¡¿Perdí?!
+@Route119_WeatherInstitute_1F_Text_Grunt4PostBattle
+¡Ay, no! Vou levar bronca por perder para um pibe… / Vou é fazer uma siesta nesta cama…
+@Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo
+Olá! Você nos salvou! / Só não entendi o que El Progresso queria aqui. Eles falavam rápido demais!
+@LilycoveCity_Text_ChanceToDoBigThings
+Sou reserva no time, não sei o que Don Valerio planeja… / Mas no El Progresso todo mundo sonha com a camisa dez! / ¡¿Q-quién sos?! Eu estava falando sozinho!
+@LilycoveCity_Text_IfWorldBecomesOurs
+Se o mundo for do El Progresso, os Pokémon também vão ser felizes. Com alfajor de graça e água paga.
+@LilycoveCity_Text_TeamAquaBeenTrainingWailmer
+El Progresso, aquele time de gringo de azul, tá treinando uns Wailmer na baía, mermão. / E a gente, que é marinheiro, não consegue sair com os barcos! Maior vacilo!
+@LilycoveCity_Text_SomeonePuntedTeamAquaOut
+Aí, tá sabendo? / Alguém botou El Progresso pra ralar! Goleada em casa, mermão! / Os Wailmer meteram o pé da baía, e a gente já pode navegar!
+@PetalburgWoods_Text_NoOneCrossesTeamAqua
+¿Qué? Vai defender esse aí? / Quem atravessa o caminho do El Progresso não tem perdão, nem pibe! / ¡Vení, vamos a la cancha!
+@PetalburgWoods_Text_YouveGotSomeNerve
+Grrr… Tem que ter muita coragem para se meter com El Progresso! / Eu queria la revancha, mas estou sem Pokémon… / Deixa estar. O time também tem negócios em Pedra Grande. / Por hoje você ganhou no juiz! ¡Chau!
+@SeafloorCavern_Room1_Text_Grunt1Intro
+Não precisamos de pibe aqui! ¡Andate a tu casa!
+@SeafloorCavern_Room1_Text_Grunt1Defeat
+Eu é que queria estar em casa, em Buenos Aires…
+@SeafloorCavern_Room1_Text_Grunt1PostBattle
+Saudade do doce de leche da mi vieja…
+@SeafloorCavern_Room1_Text_Grunt2Intro
+Aquele submarino é um ovo! Estou com a coluna hecha pedazos!
+@SeafloorCavern_Room1_Text_Grunt2Defeat
+¡Perder también duele!
+@SeafloorCavern_Room1_Text_Grunt2PostBattle
+Aquele submarino é pior que o colectivo de Buenos Aires às seis da tarde. ¡Qué apretón!
+@AquaHideout_1F_Text_OurBossIsSnatchingSomething
+¿Qué? ¿Qué? O que quer com El Progresso? / Don Valerio não está! Foi buscar uma coisa importantísima! / … … Aonde ele foi? / ¡Jajaja! Acha que eu ia contar, che?
+@AquaHideout_1F_Text_BossWentToJackASubmarine
+¿Qué? ¿Qué? O que quer com El Progresso? / Don Valerio não está! Foi pegar um submarino… prestado! / … … Aonde ele foi? / ¡Jajaja! Acha que eu ia contar, che?
+@AquaHideout_1F_Text_BossIsOnRoute122
+¿Qué? ¿Qué? O que quer com El Progresso? / Don Valerio não está! Está a caminho do Monte das Almas, na Rota 122! / … … Fazer o quê? / ¡Jajaja! Acha que eu ia contar, che?
+@AquaHideout_1F_Text_BossIsInSlateportCity
+¿Qué? ¿Qué? O que quer com El Progresso? / Don Valerio não está! Está a caminho de Porto Maré! / … … Fazer o quê? / ¡Jajaja! Acha que eu ia contar, che?
+@AquaHideout_1F_Text_Grunt1Intro
+¡Epa, epa, epa! Invasão de campo! Invasão de campo!
+@AquaHideout_1F_Text_Grunt1Defeat
+¡Noooo! Gol nos acréscimos!
+@AquaHideout_1F_Text_Grunt1PostBattle
+Perdi, mas suei a camiseta. Isso ninguém me tira…
+@MossdeepCity_SpaceCenter_1F_Text_AquaShouldBeatMagma
+El Progresso bem que podia dar um jeito na Coivara! / Mas aí quem ia aguentar a zoeira dos hermanos, né?
+@MtChimney_Text_TeamAquaAlwaysMessingWithPlans
+Esse El Progresso é uma praga… E ainda cantam o jogo inteiro!
+@MtChimney_Text_AquasNameSimilar
+Nós somos a Coivara! / Eles são El Progresso! / Dizem que o churrasco deles é melhor que o nosso! Que raiva!
+@MtChimney_Text_ArchieGoStopTeamMagma
+Valerio: ¡{PLAYER}! Eu devia imaginar que você viria! / Mirá o que esses incendiários estão fazendo! / Querem jogar a força do meteorito no vulcão! / Isso vai causar una erupción!
+@MtChimney_Text_ArchieIHaveMyHandsFull
+Valerio: ¡Grrr! / Quero parar o Brasa, mas não consigo! / São três contra um, e o juiz não vê!
+@MtChimney_Text_ArchieThankYou
+Valerio: ¡{PLAYER}! ¡Gracias! / Você salvou a mata… e os meus investimentos. / Mas… de que lado você joga? / Ah, no importa. / Continuaremos de olho na Coivara. / Hasta pronto, {PLAYER}. Muy pronto.
+@MtChimney_Text_MagmasNameSimilar
+¡Nosotros somos El Progresso! / Eles são a Coivara! / Clássico é clássico, che, e este a gente não perde!
+@MagmaHideout_2F_2R_Text_Grunt6Intro
+Eu não suporto calor. Devia ter ido para o El Progresso, lá tem ar-condicionado e alfajor…
+@SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep
+¡Eh! Eu conheço essa cara! / Se você está aqui, é para atrapalhar de novo! / Acha mesmo que pode com El Progresso? / Volta daqui a um trilhão de copas! / Você combina é com a Coivara! / Aliás, dizem que eles foram vistos em Lança Céu. / Essa gente não sabe nem nadar!
+@SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort
+Acha mesmo que pode com El Progresso? / Volta daqui a um trilhão de copas! / Você combina é com a Coivara! / Aliás, dizem que eles foram vistos em Lança Céu. / Essa gente não sabe nem nadar!
+@SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua
+¡Somos El Progresso! / Don Valerio quer essas peças! Fica quietinho e passa a bola!
+@SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat
+¡Aaaay! ¡Me ganó un pibe!
+@SlateportCity_OceanicMuseum_2F_Text_Grunt2Defeat
+¡¿Qué?! Eu também perdi!
+@SlateportCity_OceanicMuseum_2F_Text_ArchieWarning
+Permita-me. Don Valerio, presidente e camisa dez do El Progresso. Vim de Buenos Aires só pela água de vocês. / ¿Y vos, quién sos? Não me diga que é da Coivara! / …No. Eles não têm essa elegância. / … … … … … … / Sabia que há rios no céu? Rios voadores, que levam a chuva da mata para Pindorama toda. / Chegam até o meu Rio da Prata! Tanta água, passando gratis! ¡Qué desperdicio! / Vou represar cada gota. Quem quiser chuva, que pague em plata. / ¿No entendiste? Um dia vai entender. / Mas fica o aviso, pibe: não atrapalhe os meus negócios outra vez. / Da próxima, é cartão vermelho!
+@SootopolisCity_Text_KyogreCalmDown
+Valerio: ¡Iarapema! O que foi? ¡Mirame! Olhe a Esfera! ¡Tranquila! / … … … … … … / Não adianta! Ela nem me ouve!
+@SootopolisCity_Text_TryingMeaninglessToPokemon
+Valerio: Os dois foram embora, sabe-se lá para onde. / O tempo em Pindorama voltou ao normal… E no meu país também… / Jaja… Jajaja… / Eu quis pôr preço na chuva. E, para eles, eu nem existia…
+@AquaHideout_B1F_Text_Grunt2Intro
+Se quer saber o segredo do vestiário, tem que me vencer!
+@AquaHideout_B1F_Text_Grunt2Defeat
+Não ganho nem no par ou ímpar…
+@AquaHideout_B1F_Text_Grunt2PostBattle
+O segredo do vestiário? / Digamos que… há um submarino lá no fundo! / Mas, a esta hora… Jejeje…
+@AquaHideout_B1F_Text_Grunt3Intro
+Combustível, listo! Empanadas de bordo, listo! / Só falta nocautear um enxerido!
+@AquaHideout_B1F_Text_Grunt3Defeat
+¡Qué paliza!
+@AquaHideout_B1F_Text_Grunt3PostBattle
+¡Bah! Estava tudo na tática! / A minha função era só fazer cera!
+@AquaHideout_B1F_Text_Grunt5Intro
+Uaaah… Ficar de vigia me corta a siesta. Vamos lutar.
+@AquaHideout_B1F_Text_Grunt5Defeat
+Uaaah… Ih, perdí…
+@AquaHideout_B1F_Text_Grunt5PostBattle
+Se correr demais, os outros muchachos pegam você.
+@AquaHideout_B1F_Text_Grunt7Intro
+¡Che! Você aí! / Qual camisa é mais linda? A listrada do El Progresso ou os trapos da Coivara?
+@AquaHideout_B1F_Text_Grunt7Defeat
+Perdí com estilo…
+@AquaHideout_B1F_Text_Grunt7PostBattle
+De celeste e branco, até derrota fica elegante, ¿no?
+@Route110_Text_WeCantTalkAboutAquaActivities
+O que El Progresso faz aqui? ¡Turismo! Só turismo, che.
+@Route110_Text_MyFirstJobInAqua
+É a minha estreia como titular no El Progresso. Me tremem las piernas…
+@Route110_Text_AquaActionsBringSmiles
+Um matezinho? O primeiro gole é gratis. O segundo, a gente conversa.
+@Route110_Text_AquaWasHere
+“¡Vamos, vamos, El Progresso!” / Alguém pichou por cima: “Aqui é Brasil! Assinado: Coivara”.
+@SeafloorCavern_Room4_Text_Grunt3Intro
+¿Quién sos? Por onde entrou?
+@SeafloorCavern_Room4_Text_Grunt3Defeat
+Eliminado na primeira fase…
+@SeafloorCavern_Room4_Text_Grunt3PostBattle
+Não acho a saída! / ¡No tengo miedo, eh! Que fique claro!
+@SeafloorCavern_Room4_Text_Grunt4Intro
+¡Alto! Aonde pensa que vai?
+@SeafloorCavern_Room4_Text_Grunt4Defeat
+¡No lo puedo creer!
+@SeafloorCavern_Room4_Text_Grunt4PostBattle
+O meu colega esqueceu o mapa no submarino! / Mas o mate ele trouxe, ¡claro!
+@Route128_Text_ArchieWhatHappened
+Valerio: ¿Qué pasó? Que cena horrível é esta… / Será que eu… errei a conta?
+@Route128_Text_ArchieIOnlyWanted
+Eu… yo solo quería…
+@Route128_Text_MaxieDoYouUnderstandNow
+Brasa: Agora você entende, Valerio? / Viu no que deu o seu sonho? / Depressa! A rivalidade fica para depois! Temos que fazer alguma coisa antes que seja tarde!
+@SlateportCity_Text_AquaHasPolicy
+A regra do El Progresso é entrar em campo junto e sair junto. E não furar fila!
+@SlateportCity_Text_AquaWillAssumeControlOfSubmarine
+Jejeje… Capitão Estrela, supongo. / El Progresso acaba de contratar o seu submarino! Transferência sem custo! / Reclamações, só no consulado! / Jejeje… ¡Chau, chau!
+@SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll
+El Progresso só quer o bem de todos! Principalmente o nosso, che.
+@SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis
+¡Aaaay! O que você está fazendo aqui? / Yo? Sou aquele do El Progresso que apanhou de você no túnel, ¿te acordás? / Toma, leva isto e me perdoa!
+@SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove
+Valerio: ¿Vos otra vez? / Admiro a persistência. Nunca pensou em jogar no meu time? / Mas agora ninguém nos segura! / Ou vai nos seguir até a nossa sede, na Baía Bela? / ¡Jajajaja!
+@LilycoveCity_CoveLilyMotel_1F_Text_NoGuestsWithTeamAqua
+¡Ay, perdón! Eu estava vidrado no jogo na TV! / Desde que El Progresso chegou, os turistas sumiram. / E eu, que sou de Rosário e moro aqui há vinte anos, é que levo a fama! Nem todo hermano é assim, ¿viste?
+@LilycoveCity_CoveLilyMotel_1F_Text_HeardAquaHideoutBusted
+¡Ay, perdón! Eu estava vidrado no jogo na TV! / Alguém acabou com a sede do El Progresso! ¡Gracias a Dios! / Agora argentino aqui volta a ser só turista, e a pousada encheu! / Quer um mate? Para você, é sempre gratis!
+@RustboroCity_Text_HelpMeIWasRobbed
+Oxente, é tu! / Foi tu que me salvasse na mata de Ouro Velho! / Me acode de novo! Um cabra do El Progresso, falando enrolado, levou a encomenda da Mandacaru! / Se eu não recuperar aquilo… tô lascado, vou pro olho da rua.
+@SeafloorCavern_Room9_Text_ArchieHoldItRightThere
+Valerio: ¡Quieto ahí!
+@SeafloorCavern_Room9_Text_ArchieSoItWasYou
+Valerio: Jejeje… Eu sabia que era você.
+@SeafloorCavern_Room9_Text_ArchieBeholdKyogre
+Valerio: ¡Mirá qué belleza! / A mãe das águas, a Iarapema, dormindo na sua morada! / Quanto tempo esperei por este dia…
+@SeafloorCavern_Room9_Text_ArchieYouMustDisappear
+Valerio: Me surpreende que você tenha vindo até aqui, pibe. / Mas a final acabou. / Toda a água de Pindorama vai ser minha. Cada rio, cada chuva, cada torneira! / Do Amazonas até o Prata! / E, para isso, você tem que sair do gramado!
+@SeafloorCavern_Room9_Text_ArchieDefeat
+¡¿Qué?! Perdi a final para um pibe?!
+@SeafloorCavern_Room9_Text_ArchieWithThisRedOrb
+Valerio: Jejeje… / Felicitaciones. Você é craque mesmo. / ¡Pero! Eu tenho isto aqui! / Com a Esfera Vermelha, eu mando na Iarapema…
+@SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo
+Valerio: ¡¿Qué?! / Eu não fiz nada! Por que a Esfera… / Para onde foi a Iarapema?
+@SeafloorCavern_Room9_Text_ArchieAMessageFromOutside
+Valerio: ¿Hm? É uma chamada dos muchachos lá de fora…
+@SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard
+Valerio: Hola, ¿qué pasa? / Hum… Está chovendo forte? / ¡Bárbaro! Era o previsto. Foi para isso que a acordamos! / ¡¿Qué?! / Chove muito mais do que o previsto? Estão em perigo? / No puede ser… Isso não estava na planilha… / Fiquem onde estão e me avisem de tudo!
+@SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear
+Valerio: Tem alguma coisa errada… / A Esfera Vermelha devia controlar a Iarapema… / Mas… ¿por qué? Por que ela sumiu? / ¡¿Por qué?!
+@SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought
+Brasa: O que você fez? / Valerio… Você acordou mesmo a Iarapema? / E se essa chuva não parar nunca mais? / Pindorama inteira vai para o fundo d'água… E o seu país vai junto, homem!
+@SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty
+Valerio: ¡¿Q-qué?! Não venha me dar lição de moral! / Quem enfureceu o Curupyro foi você! / Enquanto eu tiver esta Esfera, eu controlo a Iarapema… / Eu tenho que controlar…
+@AquaHideout_B2F_Text_MattIntro
+¡Jejeje! / Já chegou? A gente subestimou você! / ¡Pero hasta acá! / Eu sou El Tanque, chefe da torcida. O meu bumbo se ouve da fronteira! / Vou passar por cima de você!
+@AquaHideout_B2F_Text_MattDefeat
+Jejeje… Furaram o meu bumbo…
+@AquaHideout_B2F_Text_OurBossGotThroughHisPreparations
+¡Jejeje! / Enquanto eu brincava com você, Don Valerio terminou os preparativos!
+@AquaHideout_B2F_Text_MattPostBattle
+¡Jejeje! / Don Valerio já foi para uma caverna no fundo do mar! / Se quiser ir atrás, procure no marzão depois de Baía Bela. / Mas será que vai achar? ¡Jejeje!
+@AquaHideout_B2F_Text_Grunt4Intro
+¡Por fin! Cansei de esperar no banco! Você me deve uma batalha!
+@AquaHideout_B2F_Text_Grunt4Defeat
+Entrei só para perder…
+@AquaHideout_B2F_Text_Grunt4PostBattle
+Don Valerio… Será que joguei bem?
+@AquaHideout_B2F_Text_Grunt6Intro
+Os painéis de teletransporte são o nosso orgulho! / Já ficou mareado, ¿no? / A gente cansa o adversário e depois mata o jogo! É a tática!
+@AquaHideout_B2F_Text_Grunt6Defeat
+¡Pero vos no te cansás nunca!
+@AquaHideout_B2F_Text_Grunt6PostBattle
+Ay… Não lembro onde pus a Bola Mestra. / Se eu perder aquilo, Don Valerio me corta o alfajor…
+@AquaHideout_B2F_Text_Grunt8Intro
+No meu primeiro dia, tive que decorar todos estes painéis. ¡Una locura!
+@AquaHideout_B2F_Text_Grunt8Defeat
+Eu estava pensando nos painéis…
+@AquaHideout_B2F_Text_Grunt8PostBattle
+Preciso treinar mais. Dizem que o Craudin faz embaixadinha dormindo…
+@MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua
+Hehehe! Até o El Progresso veio para a festa! / Que trabalheira lidar com vocês… / Mas tanto faz! / O meteorito é nosso. Rumo ao Morro da Chaminé! / Hehehe! Fui, hermanos! Quem ri por último ri melhor!
+@MeteorFalls_1F_1R_Text_ArchieSeenYouBefore
+Valerio: Ora, nós já nos vimos. No museu de Porto Maré. / {PLAYER}, ¿no? / Pensei que você jogasse na Coivara. / ¡Qué pibe curioso! / A Coivara é um bando de incendiários. Queimam a mata para abrir terra. / Péssimo para os negócios: sem mata, não há rio voador. Sem rio voador, o que é que eu vendo?
+@MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo
+Valerio: ¡Sí, sí, dale, dale! / Sabe-se lá o que vão aprontar no Morro da Chaminé!
+@MeteorFalls_1F_1R_Text_ArchieFarewell
+Valerio: {PLAYER}, abra o olho com a Coivara também. / ¡Chau, pibe!
+@MeteorFalls_1F_1R_Text_MeetProfCozmo
+Eu… eu sou o Prof. Zito… / A Coivara me pediu para guiá-los até a Cachoeira dos Meteoros… / E me passaram a perna! Levaram o meu meteorito… / Aí chegou outro bando, o tal El Progresso, tudo gritando em espanhol. / Depois… não entendi mais nada. / Mas a Coivara… / O que vão fazer com o meteorito no Morro da Chaminé?
+@MtPyre_Summit_Text_Grunt1Intro
+¡La pucha! A Coivara chegou antes! / Não podemos ficar para trás!
+@MtPyre_Summit_Text_Grunt1Defeat
+Achei que você fosse alguém da Coivara…
+@MtPyre_Summit_Text_Grunt1PostBattle
+Está bien, você é forte… Mas a nossa torcida é maior!
+@MtPyre_Summit_Text_Grunt2Intro
+¡Ja! Que azar o seu! / Se chegasse antes, só enfrentava os pernas de pau da Coivara. / Agora vai ter que encarar o time bom!
+@MtPyre_Summit_Text_Grunt2Defeat
+¡Ufa! Eu devia ter deixado você brigar com a Coivara primeiro…
+@MtPyre_Summit_Text_Grunt2PostBattle
+Você não sabe de nada! Por que se mete?
+@MtPyre_Summit_Text_Grunt3Intro
+Vos… Estava no Morro da Chaminé. / Se não joga em nenhum dos times, o que faz aqui?
+@MtPyre_Summit_Text_Grunt3Defeat
+Vá implicar com a Coivara, che…
+@MtPyre_Summit_Text_Grunt3PostBattle
+¡Je! No importa! Ganhamos tempo! / Don Valerio já deve ter pegado o que queria!
+@MtPyre_Summit_Text_Grunt4Intro
+¡Ah, ya sé! Você tentou entrar para a Coivara e ficou no banco! / Pois no El Progresso também não tem vaga!
+@MtPyre_Summit_Text_Grunt4Defeat
+Se quiser muito, tem peneira na terça…
+@MtPyre_Summit_Text_Grunt4PostBattle
+Nós e Don Valerio somos um timaço.
+@MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo
+Valerio: O Brasa chegou primeiro, mas nós também temos o que viemos buscar. / A Esfera Vermelha do Monte das Almas agora é minha! / Jejeje… Com ela, a dona das águas vai jogar para mim! / ¡Muy bien, muchachos! ¡Nos vamos!
+@RusturfTunnel_Text_GruntIntro
+¡Qué bajón! Peguei a ave de refém e não serviu para nada! / E ainda fugi para um túnel sem saída! / ¡Eh, vos! Quer briga?
+@RusturfTunnel_Text_GruntDefeat
+¡Aaaay! Minha carreira acabou em beco sem saída!
+@RusturfTunnel_Text_GruntTakePackage
+Isso não está certo… / Don Valerio disse que seria jogo ganho. / Era só pegar um pacote da Mandacaru. / ¡Tsc! Quer tanto assim? ¡Tomá!
+@LilycoveCity_Text_TeamAquaRenovatedCavern
+Aí, tu conhece a gruta sinistra da baía? / Era natural, mas o tal do El Progresso chegou e meteu uma obra. / O anúncio deles diz “amigos da natureza”! / Ah, para! O que eles dizem e o que fazem não tem nada a ver!
+@LilycoveCity_Text_TeamAquaLotGoneForGood
+A gruta da baía… / Demorei a me ligar, mas tá vazia. / O bonde do El Progresso ralou peito de vez. Voltaram pra Buenos Aires!
+@LilycoveCity_Text_SomeoneStoleMyPokemon
+Eu tava tirando um cochilo na pousada, ouvindo as ondas… / Quando levaram o meu Pokémon, mermão! / Quem foi? Foi o El Progresso? Foi?
+@PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro
+Espere… Aquele sujeito disse que El Progresso tem negócios em Pedra Grande?
+@MossdeepCity_Text_MossdeepTargetedByMagma
+Um amigo marinheiro contou que os argentinos do El Progresso abriram sede em Baía Bela. / E que alguém chegou lá e varreu foi todo mundo! / Mas quem anda rondando Lança Céu é a Coivara, pequeno. / Se tu quiser saber o que eles querem, vai no Centro Espacial.

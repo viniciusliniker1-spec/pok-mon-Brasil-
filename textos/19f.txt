@@ -1,0 +1,226 @@
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50
+Com licença! / Faltam {STR_VAR_2} Pokémon que possam participar. / Precisam ser {STR_VAR_2} diferentes, de Nível 50 ou menos. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen
+Com licença! / Faltam {STR_VAR_2} Pokémon que possam participar. / Precisam ser {STR_VAR_2} diferentes. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles
+Com licença! / Faltam três Pokémon que possam participar. / Precisam ser três diferentes, de Nível 50 ou menos. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles
+Com licença! / Faltam três Pokémon que possam participar. / Precisam ser três diferentes. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles
+Com licença! / Faltam quatro Pokémon que possam participar. / Precisam ser quatro diferentes, de Nível 50 ou menos. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles
+Com licença! / Faltam quatro Pokémon que possam participar. / Precisam ser quatro diferentes. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis
+Com licença! / Faltam dois Pokémon que possam participar. / Precisam ser dois diferentes, de Nível 50 ou menos. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis
+Com licença! / Faltam dois Pokémon que possam participar. / Precisam ser dois diferentes. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent
+Agora vem o adversário nº 2. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor2ndOpponentSet
+Agora vem a 2ª dupla adversária. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_2ndOpponentSetNext
+Agora vem a 2ª dupla adversária. Capricha!
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent
+Agora vem o adversário nº 3. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor3rdOpponentSet
+Agora vem a 3ª dupla adversária. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_3rdOpponentSetNext
+Agora vem a 3ª dupla adversária. Capricha!
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent
+Agora vem o adversário nº 4. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor4thOpponentSet
+Agora vem a 4ª dupla adversária. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_4thOpponentSetNext
+Agora vem a 4ª dupla adversária. Capricha!
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor5thOpponent
+Agora vem o adversário nº 5. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor5thOpponentSet
+Agora vem a 5ª dupla adversária. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_5thOpponentSetNext
+Agora vem a 5ª dupla adversária. Capricha!
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor6thOpponent
+Agora vem o adversário nº 6. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor6thOpponentSet
+Agora vem a 6ª dupla adversária. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_6thOpponentSetNext
+Agora vem a 6ª dupla adversária. Capricha!
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent
+Agora vem o adversário nº 7. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor7thOpponentSet
+Agora vem a 7ª dupla adversária. Tudo pronto?
+@BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext
+Agora vem a 7ª dupla adversária. Capricha!
+@BattleFrontier_BattleTowerLobby_Text_TakeSinglesChallenge
+Quer encarar as batalhas individuais?
+@BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge
+Aqui as batalhas são individuais, com três Pokémon. / Há muitas salas dessas na Torre. / Em cada uma, sete Treinadores esperam por você. / Quem vence os sete ganha Pontos de Batalha. / Para dar uma pausa, salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattleTowerLobby_Text_TakeDoublesChallenge
+Quer encarar as batalhas em dupla?
+@BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge
+Aqui as batalhas são em dupla, com quatro Pokémon. / Há muitas salas dessas na Torre. / Em cada uma, sete Treinadores esperam por você. / Quem vence os sete ganha Pontos de Batalha. / Para dar uma pausa, salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattleTowerLobby_Text_WelcomSingleBattle
+Aqui se põe à prova o talento dos Treinadores! / Boas-vindas à Torre de Batalha! / Sou o seu guia nas batalhas individuais.
+@BattleFrontier_BattleTowerLobby_Text_WelcomeDoubleBattle
+Aqui se põe à prova o talento dos Treinadores! / Boas-vindas à Torre de Batalha! / Sou o seu guia nas batalhas em dupla.
+@BattleFrontier_BattleTowerLobby_Text_WelcomeMultiBattle
+Aqui se põe à prova o talento dos Treinadores! / Boas-vindas à Torre de Batalha! / Sou o seu guia nas batalhas em parceria.
+@BattleFrontier_BattleTowerLobby_Text_WelcomeLinkMultiBattle
+Aqui se põe à prova o talento dos Treinadores! / Boas-vindas à Torre de Batalha! / Sou o seu guia nas batalhas em parceria por conexão.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner
+Escolha a sua dupla entre os Treinadores que estão aqui.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner
+{PLAYER}, você ainda não achou a sua dupla. / Quer parar de procurar e voltar para a recepção?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner2
+Então escolha a sua dupla entre os Treinadores que estão aqui.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner
+Obrigado por escolher a sua dupla. / Vou levar vocês até a sala de batalha.
+@BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass
+A batalha de {PLAYER} foi gravada no Passe da Fronteira.
+@BattleFrontier_BattleTowerLobby_Text_DirectYouToBattleRoom
+Vou levar você até a sua sala de batalha.
+@BattleFrontier_BattleTowerLobby_Text_DidntSaveBeforeQuitting
+Com licença! / Da última vez, você parou o desafio sem salvar. / Por isso foi desclassificado. Sinto muito!
+@BattleFrontier_BattleTowerLobby_Text_CongratsBeatenSeven
+Parabéns! Você venceu os sete Treinadores! /
+@BattleFrontier_BattleTowerLobby_Text_EarnedFabulousPrize
+Por vencer sete Treinadores seguidos, você ganhou este prêmio incrível! /
+@BattleFrontier_BattleTowerLobby_Text_ReceivedPrize
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_BagFullMakeRoom
+Ah, sua Bolsa parece cheia. / Abra espaço nela e venha falar comigo.
+@BattleFrontier_BattleTowerLobby_Text_ThankYouForPlaying
+Obrigado por participar! /
+@BattleFrontier_BattleTowerLobby_Text_RecordWillBeSaved
+Vou salvar o seu resultado. Espere um pouco.
+@BattleFrontier_BattleTowerLobby_Text_WeveBeenWaitingForYou
+Estávamos à sua espera! /
+@BattleFrontier_BattleTowerLobby_Text_ProgressWillBeSaved
+Antes de entrar na sala, vou salvar o jogo. Espere um pouco.
+@BattleFrontier_BattleTowerLobby_Text_AboutToFace50thTrainer
+Chegou a hora de enfrentar o 50º Treinador. / Daqui em diante, a cada sete vitórias seguidas, os seus Pokémon ganham uma Fita comemorativa. / Boa sorte!
+@BattleFrontier_BattleTowerLobby_Text_HereAreSomeRibbons
+Aqui estão as Fitas por vencer sete Treinadores fortes seguidos. / {PLAYER} recebeu umas Fitas!
+@BattleFrontier_BattleTowerLobby_Text_PutRibbonOnMons
+{PLAYER} pôs as Fitas nos Pokémon do desafio.
+@BattleFrontier_BattleTowerLobby_Text_DescribeFeelingsAboutBattleTower
+Com licença, tem um minutinho? / Pode contar o que sente antes de uma batalha na Torre, ou quando ganha ou perde?
+@BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouBegin
+Certo. O que você sente quando a batalha vai começar?
+@BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveWon
+E o que sente quando ganha?
+@BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveLost
+E o que sente quando perde? Posso ouvir?
+@BattleFrontier_BattleTowerLobby_Text_DontThinkMuchAboutIt
+Ah, então nem liga para isso? Que sangue-frio!
+@BattleFrontier_BattleTowerLobby_Text_ChangedYourMind
+Hã? Mudou de ideia? Cabeça de vento, hein?
+@BattleFrontier_BattleTowerLobby_Text_ThatsHowYouFeel
+Ah, então é isso que você sente? Bem original. / Obrigado!
+@BattleFrontier_BattleTowerLobby_Text_WinsInRowRecorded
+Eles anotam quantas vezes seguidas você ganha. / Melhor eu não passar vergonha!
+@BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins
+Quem entra na Torre só sai depois de perder ou de vencer sete seguidos. / Veja bem se está preparado para isso.
+@BattleFrontier_BattleTowerLobby_Text_DoubleBattleRoomConstruction
+Boas-vindas ao balcão de batalhas em dupla! / Infelizmente, as salas ainda estão em obras. / Volte quando ficarem prontas.
+@BattleFrontier_BattleTowerLobby_Text_MultiBattleRoomConstruction
+Boas-vindas ao balcão de batalhas em parceria! / Infelizmente, as salas ainda estão em obras. / Volte quando ficarem prontas.
+@BattleFrontier_BattleTowerLobby_Text_LookForwardToAnotherChallenge
+Esperamos ver você em outro desafio!
+@BattleFrontier_BattleTowerLobby_Text_WhichLevelMode
+Há dois desafios: Nível 50 e Nível Livre. Qual vai ser?
+@BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons
+Escolha os Pokémon que vai inscrever, por favor.
+@BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering
+Antes de entrar na sala, preciso salvar o jogo. Tudo bem?
+@BattleFrontier_BattleTowerLobby_Text_ShowYouToBattleRoom
+Vou levar você até a sala: {STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_RecordLastMatch
+Quer gravar sua última batalha da Torre no Passe da Fronteira?
+@BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsEnd
+Venha falar comigo quando estiver tudo pronto.
+@BattleFrontier_BattleTowerLobby_Text_SelectThreeMons
+Agora escolha os três Pokémon que vão entrar.
+@BattleFrontier_BattleTowerLobby_Text_PleaseSelectFourMons
+Agora escolha os quatro Pokémon que vão entrar.
+@BattleFrontier_BattleTowerLobby_Text_TakeMultisChallenge
+Quer encarar as batalhas em parceria?
+@BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge
+Aqui as batalhas são em parceria. / Você se junta a um Treinador da Torre, e cada um leva dois Pokémon. / Dentro da Torre fica o Salão de Batalha, onde os Treinadores se encontram. / É lá que você escolhe a sua dupla. / Depois disso, vocês vão para a sala de batalha. / Lá, sete duplas esperam pelo desafio. / Quem vence as sete ganha Pontos de Batalha. / Para dar uma pausa, salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons
+Agora escolha os dois Pokémon que vão entrar.
+@BattleFrontier_BattleTowerLobby_Text_TakeLinkMultisChallenge
+Quer encarar as batalhas em parceria por conexão?
+@BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge
+Aqui as batalhas são em parceria com um amigo. / Conectem-se com o Adaptador Sem Fio ou com o Cabo Game Link do GBA. / Cada um inscreve dois Pokémon de espécies diferentes. / Há muitas salas dessas na Torre. / Em cada uma, sete duplas esperam por você e pelo seu amigo. / Quem vence as sete ganha Pontos de Batalha. / Atenção: ao contrário das outras salas, aqui não dá para fazer pausa. / Uma vez lá dentro, são sete batalhas direto.
+@BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2
+Agora escolha os dois Pokémon que vão entrar.
+@BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend
+Você escolheu um Pokémon igual ao do seu amigo. / Escolha dois diferentes dos dele, acertem o nível e façam a inscrição de novo.
+@BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers
+Este desafio é só para dois jogadores conectados.
+@BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMon
+Seu amigo também escolheu {STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMons
+Seu amigo também escolheu {STR_VAR_1} e {STR_VAR_2}.
+@BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlMode
+Seu amigo escolheu outro nível de batalha.
+@BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMon
+Seu amigo escolheu outro nível de batalha. / E também escolheu {STR_VAR_1}.
+@BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMons
+Seu amigo escolheu outro nível de batalha. / E também escolheu {STR_VAR_1} e {STR_VAR_2}.
+@BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode
+Escolha dois Pokémon diferentes dos do seu amigo, acertem o nível e façam a inscrição de novo.
+@BattleFrontier_BattleTowerLobby_Text_SaveGameBeforeShowingIn
+Vou salvar o jogo antes de levar você. Espere um pouco.
+@BattleFrontier_BattleTowerLobby_Text_CongratsDefeatedMaiden
+Parabéns! Você venceu a Dama do Salão e varreu os sete Treinadores!
+@BattleFrontier_BattleTowerLobby_Text_AwardYouTheseBattlePoints
+Pelo seu talento sem fim, receba estes Pontos de Batalha.
+@BattleFrontier_BattleTowerLobby_Text_RulesAreListed
+As regras da Torre de Batalha estão escritas aqui.
+@BattleFrontier_BattleTowerLobby_Text_ReadWhichHeading
+Qual parte você quer ler?
+@BattleFrontier_BattleTowerLobby_Text_ExplainTowerRules
+A Torre de Batalha tem quatro tipos de batalha: individual, em dupla, em parceria e em parceria por conexão. / Cada tipo tem as suas próprias salas. / Fale com o guia do tipo que você quer encarar.
+@BattleFrontier_BattleTowerLobby_Text_ExplainMonRules
+O número de Pokémon muda conforme a sala. / Na individual são três. / Em dupla são quatro. Nas de parceria, dois para cada um.
+@BattleFrontier_BattleTowerLobby_Text_ExplainSalonRules
+No Salão de Batalha você escolhe a sua dupla para as batalhas em parceria. / Compare os Pokémon e os golpes de cada Treinador para escolher bem. / Depois de sete vitórias seguidas, dá para trocar de dupla.
+@BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules
+A parceria por conexão é para dois amigos encararem juntos o desafio. / Usem o Adaptador Sem Fio ou o Cabo Game Link do GBA. / Cada um escolhe dois Pokémon no balcão. / Eles precisam ser diferentes dos do amigo. / Ao contrário dos outros modos, não dá para fazer pausa no meio.
+@BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth
+Vamos curar os seus Pokémon por completo.
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent
+Agora vem o adversário nº {STR_VAR_1}. Tudo pronto?
+@BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle
+Quer gravar a batalha no Passe da Fronteira?
+@BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame
+Quer salvar e parar o jogo por agora?
+@BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait
+Salvando a batalha. Espere um pouco.
+@BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge
+Quer desistir do desafio?
+@BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved
+Deu algum erro. Não foi possível salvar o resultado.
+@BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay
+Com licença, mas… / A nossa líder, a Dama do Salão, está vindo para cá e quer lutar com você. / Ela deve chegar a qualquer momento.
+@BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden
+Você vai enfrentar a Dama do Salão. Tudo pronto?
+@BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel
+Oi… Meu nome é Anabela. / Sou a Dama do Salão. Cuido da Torre de Batalha… / Ouvi falar muito de você, sabe… / Pra ser sincera, nada do que ouvi me encantou, não… / Se vim até aqui… foi por um motivo só…
+@BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent
+Deixa eu ver o seu talento inteirinho…
+@BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized
+Anabela: Huhuhu, que beleza… / O seu Passe da Fronteira, por favor… O seu talento merece.
+@BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol
+O Símbolo do Talento foi gravado no Passe da Fronteira!
+@BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime
+… … … … … … / Você confia no seu talento, não é? / Pois continue lutando e continue ganhando. / Eu vou esperar você. Até a próxima, viu…
+@BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack
+Anabela: Você voltou mesmo pra me ver… / … … … … … … / Ganhou todas pra chegar até aqui… Então não vou precisar me segurar… / Fazia tanto tempo… / Tanto tempo que eu não lutava sem pensar em nada…
+@BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease
+Anabela: Huhu, parabéns… O seu Passe da Fronteira, por favor…
+@BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine
+O Símbolo do Talento ganhou um brilho dourado!
+@BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain
+Foi bom demais… / Nunca uma batalha me deu tanta alegria… / Queria lutar com você de novo…

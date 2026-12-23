@@ -1,0 +1,412 @@
+@BattleFrontier_BattlePyramidLobby_Text_WelcomeToBattlePyramid
+Aqui se põe à prova a coragem dos Treinadores! / Boas-vindas à Pirâmide de Batalha! / Sou o seu guia na Aventura de Batalha.
+@BattleFrontier_BattlePyramidLobby_Text_EmbarkOnChallenge
+Tem coragem de partir para a Aventura de Batalha?
+@BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge
+Ficamos no aguardo da sua aventura!
+@BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid
+Na Aventura de Batalha, você explora a Pirâmide e tenta chegar ao topo. / São sete andares de labirinto, cheios de Treinadores fortes e de Pokémon selvagens. / Você entra com três Pokémon, todos sem item. / Lá dentro, usa a Bolsa de Batalha para guardar o que achar. / Se perder o desafio, tudo que estiver nela some. / Para dar uma pausa, escolha “DESCANSAR” e salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode
+A Pirâmide tem dois modos: Nível 50 e Nível Livre. Qual vai ser?
+@BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons
+Muito bem. Escolha os três Pokémon que vão com você.
+@BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen
+Temos um probleminha, aventureiro! / Faltam os três Pokémon exigidos para o desafio. / E lembre de tirar os itens de todos eles. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50
+Temos um probleminha, aventureiro! / Faltam os três Pokémon exigidos para o desafio. / Precisam ser diferentes entre si e ter no máximo Nível 50. / E lembre de tirar os itens de todos eles. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd
+Quando estiver tudo certo, venha falar comigo.
+@BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge
+Antes de entrar na Pirâmide, é preciso salvar o jogo. Tudo bem?
+@BattleFrontier_BattlePyramidLobby_Text_ShowYouIntoPyramid
+Muito bem. Vou levar você até a Pirâmide de Batalha.
+@BattleFrontier_BattlePyramidLobby_Text_WeWillHoldBagForSafekeeping
+Vamos guardar a sua Bolsa durante a aventura, {PLAYER}.
+@BattleFrontier_BattlePyramidLobby_Text_PleaseTakePreviousBattleBag
+No lugar, leve esta Bolsa de Batalha, a mesma que você usou da outra vez.
+@BattleFrontier_BattlePyramidLobby_Text_PleaseTakeThisBattleBag
+No lugar, leve esta Bolsa de Batalha.
+@BattleFrontier_BattlePyramidLobby_Text_ExchangedBagForBattleBag
+{PLAYER} trocou a Bolsa pela Bolsa de Batalha.
+@BattleFrontier_BattlePyramidLobby_Text_StepOnFloorPanel
+Pise nesta placa do chão e você será levado para um andar mais alto. / Que a sua aventura seja segura!
+@BattleFrontier_BattlePyramidLobby_Text_DidntSaveBeforeQuittingTakeBag
+Temos um problemão, aventureiro! / Da última vez, você parou sem salvar o jogo. / Por isso, infelizmente, foi desclassificado do desafio. / Aqui está a Bolsa que guardamos. / {PLAYER} pegou a Bolsa de volta.
+@BattleFrontier_BattlePyramidLobby_Text_YouveConqueredPyramid
+Que bom ver você de volta! / Você venceu a Pirâmide! Que maravilha!
+@BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake
+Ah, um probleminha. / Algum Pokémon seu está segurando um item. / Infelizmente, o que se acha na Pirâmide não pode sair daqui.
+@BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag
+Os itens dos seus Pokémon vão para a sua Bolsa de Batalha, {PLAYER}.
+@BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep
+Nem tudo cabe na Bolsa de Batalha. / Escolha os itens que vão ficar nela e com os seus Pokémon.
+@BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem
+Ainda tem Pokémon segurando item.
+@BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep
+Escolha os itens que vão ficar na Bolsa de Batalha e com os seus Pokémon.
+@BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld
+{PLAYER} devolveu tudo que os Pokémon seguravam.
+@BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept
+Vamos guardar a Bolsa de Batalha para o seu próximo desafio. / {PLAYER} entregou a Bolsa de Batalha e recebeu a sua Bolsa.
+@BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait
+Preciso registrar o seu resultado. Espere um pouco.
+@BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis
+Aceite esta lembrança por ter vencido a Pirâmide de Batalha.
+@BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@BattleFrontier_BattlePyramidLobby_Text_BagIsFull
+…Ah… Sua Bolsa parece cheia. / Arrume a Bolsa e volte depois.
+@BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag
+Que pena, não foi dessa vez… / Aqui está a Bolsa que guardamos. / {PLAYER} pegou a Bolsa de volta.
+@BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge
+Ficamos no aguardo da próxima aventura!
+@BattleFrontier_BattlePyramidLobby_Text_HereIsPrize
+Estávamos à sua espera! / Aqui está o seu prêmio por vencer a Pirâmide.
+@BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait
+Chegue mais, meu fio… / Os búzios vão contar que azar espera por você na Pirâmide…
+@BattleFrontier_BattlePyramidLobby_Text_HintParalysis
+Vejo uma chuva de faíscas… / …E nela, vejo seus Pokémon travados de paralisia…
+@BattleFrontier_BattlePyramidLobby_Text_HintPoison
+Vejo veneno… / …E vejo seus Pokémon sofrendo com ele…
+@BattleFrontier_BattlePyramidLobby_Text_HintBurn
+Vejo chamas bem vermelhas… / …E vejo seus Pokémon sofrendo com queimaduras…
+@BattleFrontier_BattlePyramidLobby_Text_HintPPWaste
+Sinto o peso de uma raiva sem fim… / É quebranto, meu fio… / …E vejo seus Pokémon sem PP, tendo que se debater…
+@BattleFrontier_BattlePyramidLobby_Text_HintLevitate
+Vejo Pokémon flutuando no ar… / …E vejo os seus errando todo golpe de Terra…
+@BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility
+Sinto uma força enorme subindo do chão… / …E vejo seus Pokémon presos, sem ter como escapar…
+@BattleFrontier_BattlePyramidLobby_Text_HintIce
+Vejo Pokémon de Gelo… / …E vejo os seus tremendo e congelando…
+@BattleFrontier_BattlePyramidLobby_Text_HintExplosion
+Vejo golpes que ferem até quem usa… / …E vejo seus Pokémon caindo com eles…
+@BattleFrontier_BattlePyramidLobby_Text_HintPsychic
+Vejo Pokémon Psíquicos… / …E vejo os seus atormentados pela mente deles…
+@BattleFrontier_BattlePyramidLobby_Text_HintRock
+Vejo Pokémon de Pedra… / …E vejo os seus debaixo de uma chuva de rochas…
+@BattleFrontier_BattlePyramidLobby_Text_HintFighting
+Vejo Pokémon Lutadores… / …E vejo os seus levando soco de todo lado…
+@BattleFrontier_BattlePyramidLobby_Text_HintWeather
+Chuva… Sol forte… Areia… Granizo… / Vejo Pokémon que crescem com o tempo… / …E vejo os seus perdidos com golpes de todo tipo…
+@BattleFrontier_BattlePyramidLobby_Text_HintBug
+Vejo Pokémon Inseto… / …E vejo os seus sofrendo com ataques de todo jeito…
+@BattleFrontier_BattlePyramidLobby_Text_HintDark
+Vejo Pokémon Sombrios… / …E vejo os seus sofrendo com golpes traiçoeiros…
+@BattleFrontier_BattlePyramidLobby_Text_HintWater
+Vejo Pokémon de Água… / …E vejo os seus levados pela enxurrada…
+@BattleFrontier_BattlePyramidLobby_Text_HintGhost
+Vejo Pokémon Fantasma… / …E vejo os seus sofrendo com assombração…
+@BattleFrontier_BattlePyramidLobby_Text_HintSteel
+Vejo Pokémon de Aço… / …E vejo os seus sofrendo com golpes pesados demais…
+@BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon
+Vejo Pokémon voando… / …E vejo os seus sofrendo com golpes fortes demais…
+@BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve
+Vejo os que evoluíram pela força das pedras… / Também sinto fogo, água e eletricidade… / …E vejo seus Pokémon sofrendo com essas três forças…
+@BattleFrontier_BattlePyramidLobby_Text_HintNormal
+Vejo Pokémon Normais… / …E vejo os seus sofrendo com golpes fortes demais…
+@BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot
+Acreditar ou não, isso é com você… / O futuro sempre pode mudar… Vá em paz, meu fio…
+@BattleFrontier_BattlePyramidLobby_Text_TrainersNoticeRunning
+Sabia disso? / Se você correr, os Treinadores percebem e vêm atrás. / Se quiser fugir de briga, passe de fininho, sem olhar no olho.
+@BattleFrontier_BattlePyramidLobby_Text_LostLotOfItems
+Aaaaaah, minha nossa! / Eu tinha um monte de item, mas perdi e foi tudo embora! / Aaaaaah!
+@BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing
+Que bom ver você! Fez o impossível! / Venceu o Rei da Pirâmide e conquistou a Pirâmide de Batalha!
+@BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints
+Jovem aventureiro! Pela sua coragem, receba estes Pontos de Batalha!
+@BattleFrontier_BattlePyramidLobby_Text_RulesAreListed
+As regras da Aventura de Batalha estão escritas aqui.
+@BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading
+Qual parte você quer ler?
+@BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules
+Sempre que alguém vence a Pirâmide, os Pokémon selvagens de lá mudam. / Explore, observe e aprenda quais são os da vez.
+@BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules
+Tem Treinador de tocaia dentro da Pirâmide. / São até oito em cada andar. / Quem vence um deles ganha uma dica para a aventura.
+@BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules
+O labirinto muda toda vez que você entra. / É escuro. Vá com cuidado. / A luz aumenta quando você vence um Pokémon selvagem ou um Treinador.
+@BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules
+Dentro da Pirâmide, você usa a Bolsa de Batalha. / São duas: uma para o Nível 50 e outra para o Nível Livre. / Em cada uma cabem até 99 unidades de dez tipos de item. / Se perder o desafio, tudo que está nela some.
+@BattleFrontier_BattlePyramidTop_Text_ReachedSummitUpYouGo
+Que alegria ver você aqui! Este é o topo da Pirâmide de Batalha! / Lá em cima fica o mirante. / Só sobe quem venceu a Pirâmide. / Agora vá! Pode subir!
+@BattleFrontier_BattlePyramidTop_Text_PlayerConqueredPyramid
+A Pirâmide tem quem a venceu! Que todos saibam o nome de {PLAYER}!
+@BattleFrontier_BattlePyramidTop_Text_ChiefBeatYouHere
+Que alegria ver você aqui! / Pena que chegou um tiquinho atrasado! / O nosso chefe alcançou o topo antes de você. / Mas, meu jovem… Você é Treinador! / Mostre a sua força e tome do chefe a glória do topo! / Vá! Quando tiver coragem, dê mais um passo!
+@BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure
+Meu jovem aventureiro… / Não acha que explorar é a maior das aventuras? / A sua esperteza! / A sua força! / Os seus Pokémon! / E, acima de tudo, só a sua coragem para guiar você por mundos desconhecidos…
+@BattleFrontier_BattlePyramidTop_Text_ImPyramidKingBrandon
+Aah, como a vida é boa! Boa demais! Né não? / Eu sou o Brandino! / O Rei da Pirâmide. Quem manda aqui sou eu. / Mas o povo me chama de chefe mesmo! / Se chegou aqui, é porque confia no seu taco, não é? / Hahahah! Isso vai ser bom!
+@BattleFrontier_BattlePyramidTop_Text_BringCourageToOurBattle
+Então vamos! Traga a sua coragem para a nossa luta!
+@BattleFrontier_BattlePyramidTop_Text_BrandonFrontierPassPlease
+Brandino: Hahahah! Que luta boa! Boa demais da conta! / Muito bem! Você merece! Me passa aí o seu Passe da Fronteira!
+@BattleFrontier_BattlePyramidTop_Text_ReceivedBraveSymbol
+O Símbolo da Bravura foi gravado no Passe da Fronteira!
+@BattleFrontier_BattlePyramidTop_Text_LookForwardToNextMeeting
+Meu jovem! Vou esperar o nosso próximo encontro!
+@BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned
+Brandino: …Enfim você voltou, meu jovem… / Esse gosto por aventura vem lá do fundo do coração… / É… Você é igualzinho a mim quando moço… / … … …Ah… / A paixão! / O perigo! / O desespero! / Voltaram aqueles dias de desafiar a morte e celebrar a vida…
+@BattleFrontier_BattlePyramidTop_Text_MyCourageIsOffMeter
+Então vamos! / Minha coragem hoje não cabe no peito!
+@BattleFrontier_BattlePyramidTop_Text_EverythingYouHave
+Venha com tudo que tem! Eu aguento!
+@BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis
+Brandino: Hahahah! Impressionante! Bom demais! / Meu jovem! / Você me venceu de cabo a rabo! Toma! Isso aqui é seu!
+@BattleFrontier_BattlePyramidTop_Text_BraveSymbolTookGoldenShine
+O Símbolo da Bravura ganhou um brilho dourado!
+@BattleFrontier_BattlePyramidTop_Text_FarewellForNow
+É, vivendo e aprendendo! Ainda tenho muito o que descobrir! / Que a estrada nos junte de novo! Até mais, meu jovem!
+@BattleFrontier_BattlePyramidTop_Text_StepForwardWhenReady
+Quando estiver pronto, tome coragem e dê um passo à frente.
+@BattlePyramid_Text_ExitHintUp1
+A saída deste andar fica para lá: {UP_ARROW}
+@BattlePyramid_Text_ExitHintLeft1
+A saída deste andar fica para lá: {LEFT_ARROW}
+@BattlePyramid_Text_ExitHintRight1
+A saída deste andar fica para lá: {RIGHT_ARROW}
+@BattlePyramid_Text_ExitHintDown1
+A saída deste andar fica para lá: {DOWN_ARROW}
+@BattlePyramid_Text_ExitHintUp2
+Neste andar, a saída é na direção {UP_ARROW}.
+@BattlePyramid_Text_ExitHintLeft2
+Neste andar, a saída é na direção {LEFT_ARROW}.
+@BattlePyramid_Text_ExitHintRight2
+Neste andar, a saída é na direção {RIGHT_ARROW}.
+@BattlePyramid_Text_ExitHintDown2
+Neste andar, a saída é na direção {DOWN_ARROW}.
+@BattlePyramid_Text_ExitHintUp3
+A saída é para aquele lado: {UP_ARROW}.
+@BattlePyramid_Text_ExitHintLeft3
+A saída é para aquele lado: {LEFT_ARROW}.
+@BattlePyramid_Text_ExitHintRight3
+A saída é para aquele lado: {RIGHT_ARROW}.
+@BattlePyramid_Text_ExitHintDown3
+A saída é para aquele lado: {DOWN_ARROW}.
+@BattlePyramid_Text_ExitHintUp4
+Aqui, a saída fica em algum lugar para {UP_ARROW}.
+@BattlePyramid_Text_ExitHintLeft4
+Aqui, a saída fica em algum lugar para {LEFT_ARROW}.
+@BattlePyramid_Text_ExitHintRight4
+Aqui, a saída fica em algum lugar para {RIGHT_ARROW}.
+@BattlePyramid_Text_ExitHintDown4
+Aqui, a saída fica em algum lugar para {DOWN_ARROW}.
+@BattlePyramid_Text_ExitHintUp5
+A saída? É para lá, ó: {UP_ARROW}.
+@BattlePyramid_Text_ExitHintLeft5
+A saída? É para lá, ó: {LEFT_ARROW}.
+@BattlePyramid_Text_ExitHintRight5
+A saída? É para lá, ó: {RIGHT_ARROW}.
+@BattlePyramid_Text_ExitHintDown5
+A saída? É para lá, ó: {DOWN_ARROW}.
+@BattlePyramid_Text_ExitHintUp6
+Olha, a saída por acaso fica para {UP_ARROW}.
+@BattlePyramid_Text_ExitHintLeft6
+Olha, a saída por acaso fica para {LEFT_ARROW}.
+@BattlePyramid_Text_ExitHintRight6
+Olha, a saída por acaso fica para {RIGHT_ARROW}.
+@BattlePyramid_Text_ExitHintDown6
+Olha, a saída por acaso fica para {DOWN_ARROW}.
+@BattlePyramid_Text_EightItemsRemaining1
+Está atrás de item? / Ainda faltam oito para achar.
+@BattlePyramid_Text_SevenItemsRemaining1
+Está atrás de item? / Ainda faltam sete para achar.
+@BattlePyramid_Text_SixItemsRemaining1
+Está atrás de item? / Ainda faltam seis para achar.
+@BattlePyramid_Text_FiveItemsRemaining1
+Está atrás de item? / Ainda faltam cinco para achar.
+@BattlePyramid_Text_FourItemsRemaining1
+Está atrás de item? / Ainda faltam quatro para achar.
+@BattlePyramid_Text_ThreeItemsRemaining1
+Está atrás de item? / Ainda faltam três para achar.
+@BattlePyramid_Text_TwoItemsRemaining1
+Está atrás de item? / Ainda faltam dois para achar.
+@BattlePyramid_Text_OneItemRemaining1
+Está atrás de item? / Só falta um para achar.
+@BattlePyramid_Text_ZeroItemsRemaining1
+Está atrás de item? / Aqui não sobrou mais nada!
+@BattlePyramid_Text_EightItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Tem oito itens largados por aqui.
+@BattlePyramid_Text_SevenItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Tem sete itens largados por aqui.
+@BattlePyramid_Text_SixItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Tem seis itens largados por aqui.
+@BattlePyramid_Text_FiveItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Tem cinco itens largados por aqui.
+@BattlePyramid_Text_FourItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Tem quatro itens largados por aqui.
+@BattlePyramid_Text_ThreeItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Tem três itens largados por aqui.
+@BattlePyramid_Text_TwoItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Tem dois itens largados por aqui.
+@BattlePyramid_Text_OneItemRemaining2
+Já que você ganhou, vou contar um segredinho! / Só tem um item largado por aqui.
+@BattlePyramid_Text_ZeroItemsRemaining2
+Já que você ganhou, vou contar um segredinho! / Não sobrou item nenhum por aqui.
+@BattlePyramid_Text_EightItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem mais oito esperando neste andar.
+@BattlePyramid_Text_SevenItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem mais sete esperando neste andar.
+@BattlePyramid_Text_SixItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem mais seis esperando neste andar.
+@BattlePyramid_Text_FiveItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem mais cinco esperando neste andar.
+@BattlePyramid_Text_FourItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem mais quatro esperando neste andar.
+@BattlePyramid_Text_ThreeItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem mais três esperando neste andar.
+@BattlePyramid_Text_TwoItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem mais dois esperando neste andar.
+@BattlePyramid_Text_OneItemRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, tem só mais um neste andar.
+@BattlePyramid_Text_ZeroItemsRemaining3
+Como anda o estoque de itens? / Pelas minhas contas, neste andar acabou. Se cuida, viu?
+@BattlePyramid_Text_EightItemsRemaining4
+Você é forte, merece uma dica! / Parece que tem mais oito itens no chão.
+@BattlePyramid_Text_SevenItemsRemaining4
+Você é forte, merece uma dica! / Parece que tem mais sete itens no chão.
+@BattlePyramid_Text_SixItemsRemaining4
+Você é forte, merece uma dica! / Parece que tem mais seis itens no chão.
+@BattlePyramid_Text_FiveItemsRemaining4
+Você é forte, merece uma dica! / Parece que tem mais cinco itens no chão.
+@BattlePyramid_Text_FourItemsRemaining4
+Você é forte, merece uma dica! / Parece que tem mais quatro itens no chão.
+@BattlePyramid_Text_ThreeItemsRemaining4
+Você é forte, merece uma dica! / Parece que tem mais três itens no chão.
+@BattlePyramid_Text_TwoItemsRemaining4
+Você é forte, merece uma dica! / Parece que tem mais dois itens no chão.
+@BattlePyramid_Text_OneItemRemaining4
+Você é forte, merece uma dica! / Parece que só tem mais um item no chão.
+@BattlePyramid_Text_ZeroItemsRemaining4
+Você é forte, merece uma dica! / Parece que não tem mais item no chão.
+@BattlePyramid_Text_EightItemsRemaining5
+Dizem que neste andar da Pirâmide tem oito itens…
+@BattlePyramid_Text_SevenItemsRemaining5
+Dizem que neste andar da Pirâmide tem sete itens…
+@BattlePyramid_Text_SixItemsRemaining5
+Dizem que neste andar da Pirâmide tem seis itens…
+@BattlePyramid_Text_FiveItemsRemaining5
+Dizem que neste andar da Pirâmide tem cinco itens…
+@BattlePyramid_Text_FourItemsRemaining5
+Dizem que neste andar da Pirâmide tem quatro itens…
+@BattlePyramid_Text_ThreeItemsRemaining5
+Dizem que neste andar da Pirâmide tem três itens…
+@BattlePyramid_Text_TwoItemsRemaining5
+Dizem que neste andar da Pirâmide tem dois itens…
+@BattlePyramid_Text_OneItemRemaining5
+Dizem que neste andar da Pirâmide tem um item só…
+@BattlePyramid_Text_ZeroItemsRemaining5
+Dizem que neste andar da Pirâmide não tem item nenhum…
+@BattlePyramid_Text_EightItemsRemaining6
+Já catou algum item? / Acho que tem mais oito neste andar.
+@BattlePyramid_Text_SevenItemsRemaining6
+Já catou algum item? / Acho que tem mais sete neste andar.
+@BattlePyramid_Text_SixItemsRemaining6
+Já catou algum item? / Acho que tem mais seis neste andar.
+@BattlePyramid_Text_FiveItemsRemaining6
+Já catou algum item? / Acho que tem mais cinco neste andar.
+@BattlePyramid_Text_FourItemsRemaining6
+Já catou algum item? / Acho que tem mais quatro neste andar.
+@BattlePyramid_Text_ThreeItemsRemaining6
+Já catou algum item? / Acho que tem mais três neste andar.
+@BattlePyramid_Text_TwoItemsRemaining6
+Já catou algum item? / Acho que tem mais dois neste andar.
+@BattlePyramid_Text_OneItemRemaining6
+Já catou algum item? / Acho que tem mais um neste andar.
+@BattlePyramid_Text_ZeroItemsRemaining6
+Já catou algum item? / Acho que não tem mais nenhum neste andar.
+@BattlePyramid_Text_SevenTrainersRemaining1
+Você arrebentou! / Mas, fora eu, ainda tem sete Treinadores fortes!
+@BattlePyramid_Text_SixTrainersRemaining1
+Você arrebentou! / Mas, fora eu, ainda tem seis Treinadores fortes!
+@BattlePyramid_Text_FiveTrainersRemaining1
+Você arrebentou! / Mas, fora eu, ainda tem cinco Treinadores fortes!
+@BattlePyramid_Text_FourTrainersRemaining1
+Você arrebentou! / Mas, fora eu, ainda tem quatro Treinadores fortes!
+@BattlePyramid_Text_ThreeTrainersRemaining1
+Você arrebentou! / Mas, fora eu, ainda tem três Treinadores fortes!
+@BattlePyramid_Text_TwoTrainersRemaining1
+Você arrebentou! / Mas, fora eu, ainda tem dois Treinadores fortes!
+@BattlePyramid_Text_OneTrainersRemaining1
+Você arrebentou! / Mas, fora eu, ainda tem um Treinador forte!
+@BattlePyramid_Text_ZeroTrainersRemaining1
+Você arrebentou! / Não sobrou ninguém que ganhe de você!
+@BattlePyramid_Text_SevenTrainersRemaining2
+Que raiva! / Mas ainda tem sete Treinadores! Alguém vai baixar a sua bola!
+@BattlePyramid_Text_SixTrainersRemaining2
+Que raiva! / Mas ainda tem seis Treinadores! Alguém vai baixar a sua bola!
+@BattlePyramid_Text_FiveTrainersRemaining2
+Que raiva! / Mas ainda tem cinco Treinadores! Alguém vai baixar a sua bola!
+@BattlePyramid_Text_FourTrainersRemaining2
+Que raiva! / Mas ainda tem quatro Treinadores! Alguém vai baixar a sua bola!
+@BattlePyramid_Text_ThreeTrainersRemaining2
+Que raiva! / Mas ainda tem três Treinadores! Alguém vai baixar a sua bola!
+@BattlePyramid_Text_TwoTrainersRemaining2
+Que raiva! / Mas ainda tem dois Treinadores! Alguém vai baixar a sua bola!
+@BattlePyramid_Text_OneTrainersRemaining2
+Que raiva! / Mas ainda tem um Treinador! Ele vai baixar a sua bola!
+@BattlePyramid_Text_ZeroTrainersRemaining2
+Que raiva! / E não tem mais Treinador para enfrentar você!
+@BattlePyramid_Text_SevenTrainersRemaining3
+Nada mau! / Mas ainda tem sete Treinadores neste andar. Dá conta de todos?
+@BattlePyramid_Text_SixTrainersRemaining3
+Nada mau! / Mas ainda tem seis Treinadores neste andar. Dá conta de todos?
+@BattlePyramid_Text_FiveTrainersRemaining3
+Nada mau! / Mas ainda tem cinco Treinadores neste andar. Dá conta de todos?
+@BattlePyramid_Text_FourTrainersRemaining3
+Nada mau! / Mas ainda tem quatro Treinadores neste andar. Dá conta de todos?
+@BattlePyramid_Text_ThreeTrainersRemaining3
+Nada mau! / Mas ainda tem três Treinadores neste andar. Dá conta de todos?
+@BattlePyramid_Text_TwoTrainersRemaining3
+Nada mau! / Mas ainda tem dois Treinadores neste andar. Dá conta de todos?
+@BattlePyramid_Text_OneTrainersRemaining3
+Nada mau! / Mas ainda tem um Treinador neste andar. Dá conta dele?
+@BattlePyramid_Text_ZeroTrainersRemaining3
+Nada mau! / Você já passou por todos os Treinadores deste andar.
+@BattlePyramid_Text_SevenTrainersRemaining4
+Vai ver você varre os sete Treinadores que faltam neste andar.
+@BattlePyramid_Text_SixTrainersRemaining4
+Vai ver você varre os seis Treinadores que faltam neste andar.
+@BattlePyramid_Text_FiveTrainersRemaining4
+Vai ver você varre os cinco Treinadores que faltam neste andar.
+@BattlePyramid_Text_FourTrainersRemaining4
+Vai ver você varre os quatro Treinadores que faltam neste andar.
+@BattlePyramid_Text_ThreeTrainersRemaining4
+Vai ver você varre os três Treinadores que faltam neste andar.
+@BattlePyramid_Text_TwoTrainersRemaining4
+Vai ver você varre os dois Treinadores que faltam neste andar.
+@BattlePyramid_Text_OneTrainersRemaining4
+Vai ver você fecha a conta com o Treinador que falta neste andar.
+@BattlePyramid_Text_ZeroTrainersRemaining4
+Não sobrou ninguém que possa vencer você agora…
+@BattlePyramid_Text_SevenTrainersRemaining5
+Você deve ter o que é preciso para vencer os sete craques que restam.
+@BattlePyramid_Text_SixTrainersRemaining5
+Você deve ter o que é preciso para vencer os seis craques que restam.
+@BattlePyramid_Text_FiveTrainersRemaining5
+Você deve ter o que é preciso para vencer os cinco craques que restam.
+@BattlePyramid_Text_FourTrainersRemaining5
+Você deve ter o que é preciso para vencer os quatro craques que restam.
+@BattlePyramid_Text_ThreeTrainersRemaining5
+Você deve ter o que é preciso para vencer os três craques que restam.
+@BattlePyramid_Text_TwoTrainersRemaining5
+Você deve ter o que é preciso para vencer os dois craques que restam.
+@BattlePyramid_Text_OneTrainersRemaining5
+Você deve ter o que é preciso para vencer o único craque que resta.
+@BattlePyramid_Text_ZeroTrainersRemaining5
+Sua habilidade é sem defeito. / Aqui não tem mais Treinador com chance contra você.
+@BattlePyramid_Text_SevenTrainersRemaining6
+Será que continua ganhando dos sete Treinadores que restam?
+@BattlePyramid_Text_SixTrainersRemaining6
+Será que continua ganhando dos seis Treinadores que restam?
+@BattlePyramid_Text_FiveTrainersRemaining6
+Será que continua ganhando dos cinco Treinadores que restam?
+@BattlePyramid_Text_FourTrainersRemaining6
+Será que continua ganhando dos quatro Treinadores que restam?
+@BattlePyramid_Text_ThreeTrainersRemaining6
+Será que continua ganhando dos três Treinadores que restam?
+@BattlePyramid_Text_TwoTrainersRemaining6
+Será que continua ganhando dos dois Treinadores que restam?
+@BattlePyramid_Text_OneTrainersRemaining6
+Será que ganha também do último Treinador que resta?
+@BattlePyramid_Text_ZeroTrainersRemaining6
+Não tem mais Treinador que encare você agora…

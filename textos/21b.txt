@@ -1,0 +1,238 @@
+@BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward
+Juiz: Treinador {PLAYER}! Um passo à frente!
+@BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward
+Juiz: Treinador {STR_VAR_1}! Um passo à frente!
+@BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin
+Juiz: Torneio Mata-Mata!|Comecem!
+@BattleFrontier_BattleDomeBattleRoom_Text_SpectatorTuckerChant
+Plateia: Tadeu! Tadeu!|Tadeu! Tadeu! Tadeu!
+@BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn
+Ei, ei!|Anda logo, meu!
+@BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn
+Beleza!|Manda ver!
+@BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah
+… … …Caaaah!
+@BattleFrontier_BattlePalaceLobby_Text_FollowMe
+Muito bem.|Agora, venha comigo.
+@BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe
+Pois bem…|Vamos começar?
+@BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic
+Kirlia usou Tóxico!
+@BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis
+Kirlia usou Hipnose!
+@BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave
+Kirlia usou Onda Elétrica!
+@BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp
+Kirlia usou Fogo-Fátuo!
+@BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp
+Dusclops usou Fogo-Fátuo!
+@BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam
+Dusclops usou Raio de Gelo!
+@BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn
+Agora! Pode vir!
+@BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass
+Luciana: … … … … … … / …Passe da Fronteira…
+@BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster
+Vou chamar a nossa mestra…
+@BattleFrontier_BattlePikeThreePathRoom_Text_PleaseEnjoyChallenge
+Aproveite a sua Escolha de Batalha…
+@BattleFrontier_BattlePikeThreePathRoom_Text_DreadfulPresence
+De todos os caminhos eu sinto uma presença terrível…
+@BattleFrontier_BattlePyramidLobby_Text_Aah
+… … … … … …|… … … … … … / … … … … … …|Aaah!
+@BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe
+Então vamos começar?
+@BattleFrontier_Text_ObtainedXBattlePoints
+{PLAYER} ganhou {STR_VAR_1} Pontos de Batalha.
+@gText_LinkStandby3
+Esperando conexão…
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}. Pode me chamar de {STR_VAR_3}!
+@BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls
+Ai, que coisa mais linda! Eu queria tudo! Almofada fofa! Boneco grandão! Boneco pequenininho! Queria todos para mim!
+@BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc
+Almofada do Smoochum. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc
+Boneco do Smoochum. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc
+Boneco do Togepi. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc
+Boneco do Meowth. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc
+Boneco do Clefairy. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc
+Boneco do Ditto. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc
+Boneco do Cyndaquil. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc
+Boneco do Chikorita. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc
+Boneco do Totodile. Vai num tapete ou numa mesa.
+@BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc
+Um boneco grande. Vai num tapete ou numa mesa.
+@BattleFrontier_Lounge3_Text_ObtainedBattlePoints
+{PLAYER} ganhou {STR_VAR_1} Pontos de Batalha.
+@BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne
+Hi, hi! Eu conheço um vencedor só de olhar!
+@BattleFrontier_Lounge5_Text_NatureGirlNoneShown
+Buuu!|Pão-duro!
+@BattleFrontier_OutsideEast_Text_ZigzagoonLooksVacant
+O Zigzagoon está no mundo da lua…
+@BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors
+Vamos de pedra, papel e tesoura! Jokenpô! / … … … … … …
+@BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge
+Ah, não…|Perdi. / Hoje não estou com sorte. Vou deixar a Serpente de Batalha para amanhã.
+@BattleFrontier_PokemonCenter_1F_Text_Skitty
+Skitty: Miu miaaau!
+@BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints
+{PLAYER} ganhou {STR_VAR_1} Pontos de Batalha.
+@FallarborTown_ContestHall_Text_SuperRankStage
+Concurso Pokémon|Palco do nível Super!
+@PlayersHouse_1F_Text_Vigoroth2
+Rugô, ugô ugô…
+@MagmaHideout_2F_1R_Text_Grunt4Defeat
+Aaargh!
+@SlateportCity_ContestHall_Text_HyperRankStage
+Concurso Pokémon|Palco do nível Hiper!
+@VerdanturfTown_ContestHall_Text_NormalRankStage
+Concurso Pokémon|Palco do nível Normal!
+@TrainerHill_Entrance_Text_PleaseVisitUsAgain
+Volte sempre!
+@TrainerHill_Entrance_Text_ChallengeTime
+{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} s.
+@ApricornTree_Text_Empty
+Não tem mais nada para colher…
+@ApricornTree_Text_PickedTheApricorn
+{PLAYER} pegou|{STR_VAR_2} {STR_VAR_1}.
+@BerryTree_Text_APokemonAppeared
+Apareceu um Pokémon!
+@Route117_Text_IllKeepIt
+Então fico com ele.|Obrigado, viu?
+@Route117_PokemonDayCare_Text_FineThenComeAgain
+Ah, tudo bem, então.|Volte sempre.
+@Route117_PokemonDayCare_Text_ComeAgain
+Tudo bem. Volte sempre.
+@Text_EggHatchHuh
+Ué?
+@sText_NotFoundNearby
+Não tem nenhum por aqui. Procure em outro lugar!
+@Text_ATownMap
+É um mapa da região.
+@gText_FollowerLostInThought
+{STR_VAR_1} parece perdido em pensamentos.
+@gText_FollowerDefault
+O seu Pokémon está olhando para você.
+@LilycoveCity_PokemonCenter_1F_Text_Poochyena
+{STR_VAR_1}: Auuuu…
+@Route121_SafariZoneEntrance_Text_PlayAnotherTime
+Tudo bem.|Volte outra hora!
+@Route121_SafariZoneEntrance_Text_Received30SafariBalls
+{PLAYER} recebeu 30 Bolas Safári.
+@SecretBase_Text_VineDroppedDown
+Caiu um cipó bem grosso!
+@SecretBase_Text_DiscoveredSmallEntrance
+Você achou uma entradinha!
+@SecretBase_Text_DiscoveredSmallCavern
+Você achou uma gruta pequena!
+@SecretBase_Text_RegistrationCompleted
+Registro feito.
+@SecretBase_Text_DataUnregistered
+O registro foi apagado.
+@gText_ApprenticeChallenge1
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Lá vamos nós!
+@gText_ApprenticeChallenge3
+Hum… Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}… Será que alguém como eu consegue ganhar?
+@gText_ApprenticeChallenge4
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Deixo você me desafiar!
+@gText_ApprenticeChallenge5
+Estou sem tempo para nada, mas sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}.
+@gText_ApprenticeChallenge7
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}. Posso começar?
+@gText_ApprenticeChallenge8
+Ai! Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Vou fazer o meu melhor!
+@gText_ApprenticeChallenge9
+Eita! Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Pode vir quente!
+@gText_ApprenticeChallenge10
+Sou aprendiz nº 1.000 de {STR_VAR_1}! Mentira, sou o nº {STR_VAR_2}! Lá vai!
+@gText_ApprenticeChallenge11
+É isso aí, sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Bora botar para quebrar!
+@gText_ApprenticeChallenge15
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}, e isso não é mentira.
+@Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother
+Miséria para quê?|Leve mais uma!
+@Text_PokemonCenterBookShelf
+Revistas de Pokémon!|Amigo Pokémon… / Manual Pokémon…|Pokémon Fofinhos…
+@LilycoveCity_DepartmentStore_1F_Text_ComeBackTomorrow
+Volte amanhã, viu?
+@LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain
+Volte sempre!
+@LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2
+Volte sempre!
+@LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket
+Escolha um bilhete da sorte. …{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}
+@MoveRelearner_Text_LevelUpMoves
+Golpes de nível
+@MoveRelearner_Text_EggMoves
+Golpes de Ovo
+@MoveRelearner_Text_TMMoves
+Golpes de MT
+@MoveRelearner_Text_TutormoveMoves
+Golpes de mestre
+@MoveRelearner_Text_SeeYa
+Até mais!
+@MoveRelearner_Text_LevelUpMoveLWR
+golpe de nível
+@MoveRelearner_Text_EggMoveLWR
+golpe de Ovo
+@MoveRelearner_Text_TMMoveLWR
+golpe de MT
+@MoveRelearner_Text_TutorMoveLWR
+golpe de mestre
+@MoveRelearner_Text_MoveLWR
+golpe
+@MoveRelearner_Text_WhichXmoveShouldTeach
+Qual {STR_VAR_3} eu devo ensinar?
+@MoveTutor_Text_FuryCutterWhichMon
+Oba! Mostra para qual Pokémon eu ensino.
+@MoveTutor_Text_MetronomeWhichMon
+Beleza, eu ensino! Para qual Pokémon?
+@MoveTutor_Text_SleepTalkWhichMon
+Ah, uma criança que dá valor! Para qual Pokémon eu ensino?
+@MoveTutor_Text_DoubleEdgeWhichMon
+Certo. Para qual Pokémon eu ensino Faca de 2 Gumes?
+@gText_WhichPCShouldBeAccessed
+Qual PC você quer usar?
+@gText_AccessedSomeonesPC
+Você entrou no PC de alguém.
+@gText_StorageSystemOpened
+O sistema de caixas de Pokémon foi aberto.
+@gText_AccessedPlayersPC
+Você entrou no PC de {PLAYER}.
+@gText_PlayerUsedSurf
+{STR_VAR_1} usou Surfar!
+@Route105_Text_LuisDefeated
+Glub… Glub…
+@BravoTrainerBattleTower_Text_None1
+Nenhum
+@BravoTrainerBattleTower_Text_None2
+Nenhum
+@BravoTrainerBattleTower_Text_None3
+Nenhum
+@BravoTrainerBattleTower_Text_None4
+Nenhum
+@gTVNameRaterText16
+{STR_VAR_1}{STR_VAR_3} também seria um apelido e tanto.
+@SmartShopper_Text_IsVIP
+Atendente: {STR_VAR_1} é cliente VIP, sem dúvida nenhuma.
+@gTVTodaysRivalTrainerText02
+Mas o nosso rival ainda não ganhou nenhuma Insígnia!
+@gTVTodaysRivalTrainerText03
+O nosso rival ainda não ganhou nenhum Símbolo da Fronteira de Batalha.
+@gTVTodaysRivalTrainerText04
+Vejamos quantos Símbolos da Fronteira o nosso rival tem. / Símbolos de Ouro: {STR_VAR_1}!|Símbolos de Prata: {STR_VAR_2}!
+@gTVBreakingNewsText00
+PLANTÃO DE NOTÍCIAS!
+@gText_AccessedLanettesPC
+Você entrou no PC da Janete.
+@gText_AccessedBillsPC
+Você entrou no PC do Bill.

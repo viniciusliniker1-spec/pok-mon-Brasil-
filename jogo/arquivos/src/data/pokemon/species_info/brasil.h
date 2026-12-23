@@ -20,7 +20,7 @@
     .bodyColor = BODY_COLOR_BLUE,
     .noFlip = FALSE,
     .speciesName = _("Pinhapio"),
-    .cryId = CRY_TAILLOW, // provisório
+    .cryId = CRY_PINHAPIO,
     .natDexNum = NATIONAL_DEX_PINHAPIO,
     .categoryName = _("Broto"),
     .height = 4,
@@ -51,7 +51,7 @@
     FOOTPRINT(Taillow)
     SHADOW(0, 13, SHADOW_SIZE_S)
     .levelUpLearnset = sPinhapioLevelUpLearnset,
-    .teachableLearnset = sRowletTeachableLearnset, // provisório
+    .teachableLearnset = sPinhapioTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_GRALPINHA}),
 },
 
@@ -76,7 +76,7 @@
     .bodyColor = BODY_COLOR_BLUE,
     .noFlip = FALSE,
     .speciesName = _("Gralpinha"),
-    .cryId = CRY_SWELLOW, // provisório
+    .cryId = CRY_GRALPINHA,
     .natDexNum = NATIONAL_DEX_GRALPINHA,
     .categoryName = _("Semeador"),
     .height = 9,
@@ -107,7 +107,7 @@
     FOOTPRINT(Taillow)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sGralpinhaLevelUpLearnset,
-    .teachableLearnset = sDartrixTeachableLearnset, // provisório
+    .teachableLearnset = sGralpinhaTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_GRALHUCA}),
 },
 
@@ -132,7 +132,7 @@
     .bodyColor = BODY_COLOR_BLUE,
     .noFlip = FALSE,
     .speciesName = _("Gralhuca"),
-    .cryId = CRY_STARAPTOR, // provisório
+    .cryId = CRY_GRALHUCA,
     .natDexNum = NATIONAL_DEX_GRALHUCA,
     .categoryName = _("Araucária"),
     .height = 19,
@@ -165,7 +165,7 @@
     .formSpeciesIdTable = sGralhucaFormSpeciesIdTable,
     .formChangeTable = sGralhucaFormChangeTable,
     .levelUpLearnset = sGralhucaLevelUpLearnset,
-    .teachableLearnset = sDecidueyeTeachableLearnset, // provisório
+    .teachableLearnset = sGralhucaTeachableLearnset,
 },
 
 [SPECIES_FILHONCA] =
@@ -189,7 +189,7 @@
     .bodyColor = BODY_COLOR_YELLOW,
     .noFlip = FALSE,
     .speciesName = _("Filhonça"),
-    .cryId = CRY_LITTEN, // provisório
+    .cryId = CRY_FILHONCA,
     .natDexNum = NATIONAL_DEX_FILHONCA,
     .categoryName = _("Filhote"),
     .height = 5,
@@ -220,7 +220,7 @@
     FOOTPRINT(Persian)
     SHADOW(0, 13, SHADOW_SIZE_S)
     .levelUpLearnset = sFilhoncaLevelUpLearnset,
-    .teachableLearnset = sLittenTeachableLearnset, // provisório
+    .teachableLearnset = sFilhoncaTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BRASONCA}),
 },
 
@@ -245,7 +245,7 @@
     .bodyColor = BODY_COLOR_YELLOW,
     .noFlip = FALSE,
     .speciesName = _("Brasonça"),
-    .cryId = CRY_TORRACAT, // provisório
+    .cryId = CRY_BRASONCA,
     .natDexNum = NATIONAL_DEX_BRASONCA,
     .categoryName = _("Emboscada"),
     .height = 12,
@@ -276,7 +276,7 @@
     FOOTPRINT(Persian)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sBrasoncaLevelUpLearnset,
-    .teachableLearnset = sTorracatTeachableLearnset, // provisório
+    .teachableLearnset = sBrasoncaTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_ONCALOR}),
 },
 
@@ -301,7 +301,7 @@
     .bodyColor = BODY_COLOR_YELLOW,
     .noFlip = FALSE,
     .speciesName = _("Onçalor"),
-    .cryId = CRY_INCINEROAR, // provisório
+    .cryId = CRY_ONCALOR,
     .natDexNum = NATIONAL_DEX_ONCALOR,
     .categoryName = _("Onça Brasa"),
     .height = 20,
@@ -334,7 +334,7 @@
     .formSpeciesIdTable = sOncalorFormSpeciesIdTable,
     .formChangeTable = sOncalorFormChangeTable,
     .levelUpLearnset = sOncalorLevelUpLearnset,
-    .teachableLearnset = sIncineroarTeachableLearnset, // provisório
+    .teachableLearnset = sOncalorTeachableLearnset,
 },
 
 [SPECIES_MANGUECO] =
@@ -358,7 +358,7 @@
     .bodyColor = BODY_COLOR_BLUE,
     .noFlip = TRUE,
     .speciesName = _("Mangueco"),
-    .cryId = CRY_KRABBY, // provisório
+    .cryId = CRY_MANGUECO,
     .natDexNum = NATIONAL_DEX_MANGUECO,
     .categoryName = _("Mangue"),
     .height = 3,
@@ -389,7 +389,7 @@
     FOOTPRINT(Krabby)
     SHADOW(0, 13, SHADOW_SIZE_S)
     .levelUpLearnset = sManguecoLevelUpLearnset,
-    .teachableLearnset = sMudkipTeachableLearnset, // provisório
+    .teachableLearnset = sManguecoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_PARABOLEJO}),
 },
 
@@ -414,7 +414,7 @@
     .bodyColor = BODY_COLOR_BLUE,
     .noFlip = TRUE,
     .speciesName = _("Parabolejo"),
-    .cryId = CRY_KINGLER, // provisório
+    .cryId = CRY_PARABOLEJO,
     .natDexNum = NATIONAL_DEX_PARABOLEJO,
     .categoryName = _("Antena"),
     .height = 8,
@@ -445,7 +445,7 @@
     FOOTPRINT(Krabby)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sParabolejoLevelUpLearnset,
-    .teachableLearnset = sMarshtompTeachableLearnset, // provisório
+    .teachableLearnset = sParabolejoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MANGUEBIT}),
 },
 
@@ -470,7 +470,7 @@
     .bodyColor = BODY_COLOR_BLUE,
     .noFlip = TRUE,
     .speciesName = _("Manguebit"),
-    .cryId = CRY_CLAWITZER, // provisório
+    .cryId = CRY_MANGUEBIT,
     .natDexNum = NATIONAL_DEX_MANGUEBIT,
     .categoryName = _("Batuque"),
     .height = 16,
@@ -503,6 +503,6 @@
     .formSpeciesIdTable = sManguebitFormSpeciesIdTable,
     .formChangeTable = sManguebitFormChangeTable,
     .levelUpLearnset = sManguebitLevelUpLearnset,
-    .teachableLearnset = sSwampertTeachableLearnset, // provisório
+    .teachableLearnset = sManguebitTeachableLearnset,
 },
 

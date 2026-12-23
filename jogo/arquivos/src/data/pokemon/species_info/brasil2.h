@@ -19,7 +19,7 @@
     .abilities = { ABILITY_KEEN_EYE, ABILITY_NONE, ABILITY_GLUTTONY },
     .bodyColor = BODY_COLOR_GRAY,
     .speciesName = _("Pombicho"),
-    .cryId = CRY_PIDOVE, // provisório
+    .cryId = CRY_POMBICHO,
     .natDexNum = NATIONAL_DEX_POMBICHO,
     .categoryName = _("Pombo"),
     .height = 3,
@@ -49,7 +49,7 @@
     FOOTPRINT(Pidgey)
     SHADOW(0, 13, SHADOW_SIZE_S)
     .levelUpLearnset = sPombichoLevelUpLearnset,
-    .teachableLearnset = sPidgeottoTeachableLearnset, // provisório
+    .teachableLearnset = sPombichoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_PICHOMBO}),
 },
 
@@ -73,7 +73,7 @@
     .abilities = { ABILITY_KEEN_EYE, ABILITY_INTIMIDATE, ABILITY_POISON_TOUCH },
     .bodyColor = BODY_COLOR_PURPLE,
     .speciesName = _("Pichombo"),
-    .cryId = CRY_UNFEZANT, // provisório
+    .cryId = CRY_PICHOMBO,
     .natDexNum = NATIONAL_DEX_PICHOMBO,
     .categoryName = _("Grafite"),
     .height = 9,
@@ -103,7 +103,7 @@
     FOOTPRINT(Pidgeot)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sPichomboLevelUpLearnset,
-    .teachableLearnset = sPidgeotTeachableLearnset, // provisório
+    .teachableLearnset = sPichomboTeachableLearnset,
 },
 
 [SPECIES_BOTINHO] =
@@ -126,7 +126,7 @@
     .abilities = { ABILITY_CUTE_CHARM, ABILITY_NONE, ABILITY_WATER_ABSORB },
     .bodyColor = BODY_COLOR_PINK,
     .speciesName = _("Botinho"),
-    .cryId = CRY_SPHEAL, // provisório
+    .cryId = CRY_BOTINHO,
     .natDexNum = NATIONAL_DEX_BOTINHO,
     .categoryName = _("Botinho"),
     .height = 8,
@@ -156,7 +156,7 @@
     FOOTPRINT(Dewgong)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sBotinhoLevelUpLearnset,
-    .teachableLearnset = sAzumarillTeachableLearnset, // provisório
+    .teachableLearnset = sBotinhoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_BOTOLABIA}),
 },
 
@@ -180,7 +180,7 @@
     .abilities = { ABILITY_CUTE_CHARM, ABILITY_NONE, ABILITY_WATER_ABSORB },
     .bodyColor = BODY_COLOR_PINK,
     .speciesName = _("Botolábia"),
-    .cryId = CRY_LAPRAS, // provisório
+    .cryId = CRY_BOTOLABIA,
     .natDexNum = NATIONAL_DEX_BOTOLABIA,
     .categoryName = _("Encantado"),
     .height = 20,
@@ -210,7 +210,9 @@
     FOOTPRINT(Dewgong)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sBotolabiaLevelUpLearnset,
-    .teachableLearnset = sPrimarinaTeachableLearnset, // provisório
+    .teachableLearnset = sBotolabiaTeachableLearnset,
+    .formSpeciesIdTable = sBotolabiaFormSpeciesIdTable,
+    .formChangeTable = sBotolabiaFormChangeTable,
 },
 
 [SPECIES_MAPINGOR] =
@@ -233,7 +235,7 @@
     .abilities = { ABILITY_INTIMIDATE, ABILITY_NONE, ABILITY_STENCH },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Mapingor"),
-    .cryId = CRY_URSARING, // provisório
+    .cryId = CRY_MAPINGOR,
     .natDexNum = NATIONAL_DEX_MAPINGOR,
     .categoryName = _("Mapinguari"),
     .height = 26,
@@ -263,7 +265,7 @@
     FOOTPRINT(Ursaring)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sMapingorLevelUpLearnset,
-    .teachableLearnset = sTangrowthTeachableLearnset, // provisório
+    .teachableLearnset = sMapingorTeachableLearnset,
 },
 
 [SPECIES_BOITACHA] =
@@ -286,7 +288,7 @@
     .abilities = { ABILITY_FLASH_FIRE, ABILITY_NONE, ABILITY_CURSED_BODY },
     .bodyColor = BODY_COLOR_BLUE,
     .speciesName = _("Boitacha"),
-    .cryId = CRY_ARBOK, // provisório
+    .cryId = CRY_BOITACHA,
     .natDexNum = NATIONAL_DEX_BOITACHA,
     .categoryName = _("Fogo-Fátuo"),
     .height = 45,
@@ -316,7 +318,9 @@
     FOOTPRINT(Arbok)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sBoitachaLevelUpLearnset,
-    .teachableLearnset = sChandelureTeachableLearnset, // provisório
+    .teachableLearnset = sBoitachaTeachableLearnset,
+    .formSpeciesIdTable = sBoitachaFormSpeciesIdTable,
+    .formChangeTable = sBoitachaFormChangeTable,
 },
 
 [SPECIES_BUMBRASA] =
@@ -339,7 +343,7 @@
     .abilities = { ABILITY_FLASH_FIRE, ABILITY_NONE, ABILITY_DANCER },
     .bodyColor = BODY_COLOR_BLACK,
     .speciesName = _("Bumbrasa"),
-    .cryId = CRY_TAUROS, // provisório
+    .cryId = CRY_BUMBRASA,
     .natDexNum = NATIONAL_DEX_BUMBRASA,
     .categoryName = _("Bumba Boi"),
     .height = 16,
@@ -369,7 +373,9 @@
     FOOTPRINT(Tauros)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sBumbrasaLevelUpLearnset,
-    .teachableLearnset = sTaurosTeachableLearnset, // provisório
+    .teachableLearnset = sBumbrasaTeachableLearnset,
+    .formSpeciesIdTable = sBumbrasaFormSpeciesIdTable,
+    .formChangeTable = sBumbrasaFormChangeTable,
 },
 
 [SPECIES_BONDIM] =
@@ -392,7 +398,7 @@
     .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_LEVITATE },
     .bodyColor = BODY_COLOR_RED,
     .speciesName = _("Bondim"),
-    .cryId = CRY_KLINK, // provisório
+    .cryId = CRY_BONDIM,
     .natDexNum = NATIONAL_DEX_BONDIM,
     .categoryName = _("Bondinho"),
     .height = 6,
@@ -423,7 +429,7 @@
     FOOTPRINT(Magnemite)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sBondimLevelUpLearnset,
-    .teachableLearnset = sMagnetonTeachableLearnset, // provisório
+    .teachableLearnset = sBondimTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_BONDACU}),
 },
 
@@ -447,7 +453,7 @@
     .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_LIGHTNING_ROD },
     .bodyColor = BODY_COLOR_GRAY,
     .speciesName = _("Bondaçu"),
-    .cryId = CRY_GIGALITH, // provisório
+    .cryId = CRY_BONDACU,
     .natDexNum = NATIONAL_DEX_BONDACU,
     .categoryName = _("Morro"),
     .height = 42,
@@ -477,7 +483,7 @@
     FOOTPRINT(Golem)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sBondacuLevelUpLearnset,
-    .teachableLearnset = sGolemTeachableLearnset, // provisório
+    .teachableLearnset = sBondacuTeachableLearnset,
 },
 
 [SPECIES_EQUADIM] =
@@ -500,7 +506,7 @@
     .abilities = { ABILITY_INNER_FOCUS, ABILITY_NONE, ABILITY_FILTER },
     .bodyColor = BODY_COLOR_YELLOW,
     .speciesName = _("Equadim"),
-    .cryId = CRY_SOLROCK, // provisório
+    .cryId = CRY_EQUADIM,
     .natDexNum = NATIONAL_DEX_EQUADIM,
     .categoryName = _("Equador"),
     .height = 9,
@@ -530,7 +536,7 @@
     FOOTPRINT(Solrock)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sEquadimLevelUpLearnset,
-    .teachableLearnset = sSolrockTeachableLearnset, // provisório
+    .teachableLearnset = sEquadimTeachableLearnset,
 },
 
 [SPECIES_LATEXIM] =
@@ -553,7 +559,7 @@
     .abilities = { ABILITY_STICKY_HOLD, ABILITY_NONE, ABILITY_GOOEY },
     .bodyColor = BODY_COLOR_WHITE,
     .speciesName = _("Latexim"),
-    .cryId = CRY_GULPIN, // provisório
+    .cryId = CRY_LATEXIM,
     .natDexNum = NATIONAL_DEX_LATEXIM,
     .categoryName = _("Látex"),
     .height = 3,
@@ -583,7 +589,7 @@
     FOOTPRINT(Gulpin)
     SHADOW(0, 13, SHADOW_SIZE_S)
     .levelUpLearnset = sLateximLevelUpLearnset,
-    .teachableLearnset = sIvysaurTeachableLearnset, // provisório
+    .teachableLearnset = sLateximTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_SERINGOR}),
 },
 
@@ -607,7 +613,7 @@
     .abilities = { ABILITY_STICKY_HOLD, ABILITY_NONE, ABILITY_REGENERATOR },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Seringor"),
-    .cryId = CRY_TREVENANT, // provisório
+    .cryId = CRY_SERINGOR,
     .natDexNum = NATIONAL_DEX_SERINGOR,
     .categoryName = _("Seringueira"),
     .height = 21,
@@ -637,7 +643,9 @@
     FOOTPRINT(Torterra)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sSeringorLevelUpLearnset,
-    .teachableLearnset = sVenusaurTeachableLearnset, // provisório
+    .teachableLearnset = sSeringorTeachableLearnset,
+    .formSpeciesIdTable = sSeringorFormSpeciesIdTable,
+    .formChangeTable = sSeringorFormChangeTable,
 },
 
 [SPECIES_GUAMPARE] =
@@ -660,7 +668,7 @@
     .abilities = { ABILITY_WATER_ABSORB, ABILITY_NONE, ABILITY_REGENERATOR },
     .bodyColor = BODY_COLOR_GREEN,
     .speciesName = _("Guampare"),
-    .cryId = CRY_LUDICOLO, // provisório
+    .cryId = CRY_GUAMPARE,
     .natDexNum = NATIONAL_DEX_GUAMPARE,
     .categoryName = _("Tereré"),
     .height = 8,
@@ -690,7 +698,7 @@
     FOOTPRINT(Lombre)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sGuampareLevelUpLearnset,
-    .teachableLearnset = sLudicoloTeachableLearnset, // provisório
+    .teachableLearnset = sGuampareTeachableLearnset,
 },
 
 [SPECIES_ACAITO] =
@@ -713,7 +721,7 @@
     .abilities = { ABILITY_CHLOROPHYLL, ABILITY_NONE, ABILITY_PRANKSTER },
     .bodyColor = BODY_COLOR_PURPLE,
     .speciesName = _("Açaíto"),
-    .cryId = CRY_SPIRITOMB, // provisório
+    .cryId = CRY_ACAITO,
     .natDexNum = NATIONAL_DEX_ACAITO,
     .categoryName = _("Açaí"),
     .height = 3,
@@ -743,7 +751,7 @@
     FOOTPRINT(Cherubi)
     SHADOW(0, 13, SHADOW_SIZE_S)
     .levelUpLearnset = sAcaitoLevelUpLearnset,
-    .teachableLearnset = sIvysaurTeachableLearnset, // provisório
+    .teachableLearnset = sAcaitoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_TUCACAI}),
 },
 
@@ -767,7 +775,7 @@
     .abilities = { ABILITY_CHLOROPHYLL, ABILITY_NONE, ABILITY_PRANKSTER },
     .bodyColor = BODY_COLOR_PURPLE,
     .speciesName = _("Tucaçaí"),
-    .cryId = CRY_SHIFTRY, // provisório
+    .cryId = CRY_TUCACAI,
     .natDexNum = NATIONAL_DEX_TUCACAI,
     .categoryName = _("Açaizeiro"),
     .height = 24,
@@ -797,7 +805,7 @@
     FOOTPRINT(Shiftry)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sTucacaiLevelUpLearnset,
-    .teachableLearnset = sShiftryTeachableLearnset, // provisório
+    .teachableLearnset = sTucacaiTeachableLearnset,
 },
 
 [SPECIES_MANDALOURO] =
@@ -820,7 +828,7 @@
     .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_MIRROR_ARMOR },
     .bodyColor = BODY_COLOR_YELLOW,
     .speciesName = _("Mandalouro"),
-    .cryId = CRY_BRONZONG, // provisório
+    .cryId = CRY_MANDALOURO,
     .natDexNum = NATIONAL_DEX_MANDALOURO,
     .categoryName = _("Mandala"),
     .height = 13,
@@ -850,7 +858,7 @@
     FOOTPRINT(Claydol)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sMandalouroLevelUpLearnset,
-    .teachableLearnset = sBronzongTeachableLearnset, // provisório
+    .teachableLearnset = sMandalouroTeachableLearnset,
 },
 
 [SPECIES_GINGABAU] =
@@ -873,7 +881,7 @@
     .abilities = { ABILITY_TECHNICIAN, ABILITY_NONE, ABILITY_DANCER },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Gingabau"),
-    .cryId = CRY_HITMONTOP, // provisório
+    .cryId = CRY_GINGABAU,
     .natDexNum = NATIONAL_DEX_GINGABAU,
     .categoryName = _("Berimbau"),
     .height = 15,
@@ -903,7 +911,7 @@
     FOOTPRINT(Hitmontop)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sGingabauLevelUpLearnset,
-    .teachableLearnset = sHitmontopTeachableLearnset, // provisório
+    .teachableLearnset = sGingabauTeachableLearnset,
 },
 
 [SPECIES_JANGADIM] =
@@ -926,7 +934,7 @@
     .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_WIND_RIDER },
     .bodyColor = BODY_COLOR_WHITE,
     .speciesName = _("Jangadim"),
-    .cryId = CRY_CARRACOSTA, // provisório
+    .cryId = CRY_JANGADIM,
     .natDexNum = NATIONAL_DEX_JANGADIM,
     .categoryName = _("Jangada"),
     .height = 14,
@@ -956,7 +964,7 @@
     FOOTPRINT(Blastoise)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sJangadimLevelUpLearnset,
-    .teachableLearnset = sPoliwrathTeachableLearnset, // provisório
+    .teachableLearnset = sJangadimTeachableLearnset,
 },
 
 [SPECIES_CATASSAL] =
@@ -979,7 +987,7 @@
     .abilities = { ABILITY_SAND_STREAM, ABILITY_NONE, ABILITY_WIND_POWER },
     .bodyColor = BODY_COLOR_WHITE,
     .speciesName = _("Catassal"),
-    .cryId = CRY_SIGILYPH, // provisório
+    .cryId = CRY_CATASSAL,
     .natDexNum = NATIONAL_DEX_CATASSAL,
     .categoryName = _("Salineiro"),
     .height = 19,
@@ -1009,7 +1017,7 @@
     FOOTPRINT(Nosepass)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sCatassalLevelUpLearnset,
-    .teachableLearnset = sClaydolTeachableLearnset, // provisório
+    .teachableLearnset = sCatassalTeachableLearnset,
 },
 
 [SPECIES_BILRENDA] =
@@ -1032,7 +1040,7 @@
     .abilities = { ABILITY_ICE_BODY, ABILITY_NONE, ABILITY_TINTED_LENS },
     .bodyColor = BODY_COLOR_WHITE,
     .speciesName = _("Bilrenda"),
-    .cryId = CRY_ARIADOS, // provisório
+    .cryId = CRY_BILRENDA,
     .natDexNum = NATIONAL_DEX_BILRENDA,
     .categoryName = _("Rendeira"),
     .height = 7,
@@ -1062,7 +1070,7 @@
     FOOTPRINT(Ariados)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sBilrendaLevelUpLearnset,
-    .teachableLearnset = sGalvantulaTeachableLearnset, // provisório
+    .teachableLearnset = sBilrendaTeachableLearnset,
 },
 
 [SPECIES_GUERRESPELHO] =
@@ -1085,7 +1093,7 @@
     .abilities = { ABILITY_MAGIC_BOUNCE, ABILITY_NONE, ABILITY_DANCER },
     .bodyColor = BODY_COLOR_YELLOW,
     .speciesName = _("Guerrespelho"),
-    .cryId = CRY_AEGISLASH, // provisório
+    .cryId = CRY_GUERRESPELHO,
     .natDexNum = NATIONAL_DEX_GUERRESPELHO,
     .categoryName = _("Guerreiro"),
     .height = 16,
@@ -1115,7 +1123,7 @@
     FOOTPRINT(Gallade)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sGuerrespelhoLevelUpLearnset,
-    .teachableLearnset = sGalladeTeachableLearnset, // provisório
+    .teachableLearnset = sGuerrespelhoTeachableLearnset,
 },
 
 [SPECIES_ESTANCHAMA] =
@@ -1138,7 +1146,7 @@
     .abilities = { ABILITY_FLASH_FIRE, ABILITY_NONE, ABILITY_UNBURDEN },
     .bodyColor = BODY_COLOR_RED,
     .speciesName = _("Estanchama"),
-    .cryId = CRY_DRIFBLIM, // provisório
+    .cryId = CRY_ESTANCHAMA,
     .natDexNum = NATIONAL_DEX_ESTANCHAMA,
     .categoryName = _("Faísca"),
     .height = 11,
@@ -1168,7 +1176,7 @@
     FOOTPRINT(Shuppet)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sEstanchamaLevelUpLearnset,
-    .teachableLearnset = sTalonflameTeachableLearnset, // provisório
+    .teachableLearnset = sEstanchamaTeachableLearnset,
 },
 
 [SPECIES_CURUPIRO] =
@@ -1191,7 +1199,7 @@
     .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_INFILTRATOR },
     .bodyColor = BODY_COLOR_RED,
     .speciesName = _("Curupyro"),
-    .cryId = CRY_ZARUDE, // provisório
+    .cryId = CRY_CURUPIRO,
     .natDexNum = NATIONAL_DEX_CURUPIRO,
     .categoryName = _("Pés Virados"),
     .height = 13,
@@ -1221,7 +1229,7 @@
     FOOTPRINT(Sceptile)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sCurupiroLevelUpLearnset,
-    .teachableLearnset = sSceptileTeachableLearnset, // provisório
+    .teachableLearnset = sCurupiroTeachableLearnset,
     .isSubLegendary = TRUE,
 },
 
@@ -1245,7 +1253,7 @@
     .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_MARVEL_SCALE },
     .bodyColor = BODY_COLOR_GREEN,
     .speciesName = _("Iarapema"),
-    .cryId = CRY_MILOTIC, // provisório
+    .cryId = CRY_IARAPEMA,
     .natDexNum = NATIONAL_DEX_IARAPEMA,
     .categoryName = _("Mãe do Rio"),
     .height = 32,
@@ -1275,7 +1283,7 @@
     FOOTPRINT(Milotic)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sIarapemaLevelUpLearnset,
-    .teachableLearnset = sMiloticTeachableLearnset, // provisório
+    .teachableLearnset = sIarapemaTeachableLearnset,
     .isSubLegendary = TRUE,
 },
 
@@ -1299,7 +1307,7 @@
     .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_PRANKSTER },
     .bodyColor = BODY_COLOR_BLACK,
     .speciesName = _("Sacirol"),
-    .cryId = CRY_SABLEYE, // provisório
+    .cryId = CRY_SACIROL,
     .natDexNum = NATIONAL_DEX_SACIROL,
     .categoryName = _("Redemoinho"),
     .height = 11,
@@ -1329,7 +1337,7 @@
     FOOTPRINT(Sableye)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sSacirolLevelUpLearnset,
-    .teachableLearnset = sSableyeTeachableLearnset, // provisório
+    .teachableLearnset = sSacirolTeachableLearnset,
     .isSubLegendary = TRUE,
 },
 
@@ -1353,7 +1361,7 @@
     .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_SAND_STREAM },
     .bodyColor = BODY_COLOR_BLACK,
     .speciesName = _("Roraipo"),
-    .cryId = CRY_SEISMITOAD, // provisório
+    .cryId = CRY_RORAIPO,
     .natDexNum = NATIONAL_DEX_RORAIPO,
     .categoryName = _("Tepui"),
     .height = 7,
@@ -1383,7 +1391,7 @@
     FOOTPRINT(Politoed)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sRoraipoLevelUpLearnset,
-    .teachableLearnset = sGolemTeachableLearnset, // provisório
+    .teachableLearnset = sRoraipoTeachableLearnset,
 },
 
 [SPECIES_CUPILUZ] =
@@ -1406,7 +1414,7 @@
     .abilities = { ABILITY_ILLUMINATE, ABILITY_NONE, ABILITY_STATIC },
     .bodyColor = BODY_COLOR_GREEN,
     .speciesName = _("Cupiluz"),
-    .cryId = CRY_VOLBEAT, // provisório
+    .cryId = CRY_CUPILUZ,
     .natDexNum = NATIONAL_DEX_CUPILUZ,
     .categoryName = _("Cupinzeiro"),
     .height = 9,
@@ -1436,7 +1444,7 @@
     FOOTPRINT(Ledian)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sCupiluzLevelUpLearnset,
-    .teachableLearnset = sAmpharosTeachableLearnset, // provisório
+    .teachableLearnset = sCupiluzTeachableLearnset,
 },
 
 [SPECIES_SOUSINHO] =
@@ -1459,7 +1467,7 @@
     .abilities = { ABILITY_ROCK_HEAD, ABILITY_NONE, ABILITY_SHEER_FORCE },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Sousinho"),
-    .cryId = CRY_TYRUNT, // provisório
+    .cryId = CRY_SOUSINHO,
     .natDexNum = NATIONAL_DEX_SOUSINHO,
     .categoryName = _("Pegada"),
     .height = 6,
@@ -1489,7 +1497,7 @@
     FOOTPRINT(Aron)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sSousinhoLevelUpLearnset,
-    .teachableLearnset = sAronTeachableLearnset, // provisório
+    .teachableLearnset = sSousinhoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_SOUSAURO}),
 },
 
@@ -1513,7 +1521,7 @@
     .abilities = { ABILITY_ROCK_HEAD, ABILITY_NONE, ABILITY_SHEER_FORCE },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Sousauro"),
-    .cryId = CRY_TYRANTRUM, // provisório
+    .cryId = CRY_SOUSAURO,
     .natDexNum = NATIONAL_DEX_SOUSAURO,
     .categoryName = _("Dinossauro"),
     .height = 32,
@@ -1543,7 +1551,9 @@
     FOOTPRINT(Aggron)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sSousauroLevelUpLearnset,
-    .teachableLearnset = sTyranitarTeachableLearnset, // provisório
+    .teachableLearnset = sSousauroTeachableLearnset,
+    .formSpeciesIdTable = sSousauroFormSpeciesIdTable,
+    .formChangeTable = sSousauroFormChangeTable,
 },
 
 [SPECIES_PINTUVARA] =
@@ -1566,7 +1576,7 @@
     .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_CURSED_BODY },
     .bodyColor = BODY_COLOR_RED,
     .speciesName = _("Pintuvara"),
-    .cryId = CRY_CAMERUPT, // provisório
+    .cryId = CRY_PINTUVARA,
     .natDexNum = NATIONAL_DEX_PINTUVARA,
     .categoryName = _("Rupestre"),
     .height = 14,
@@ -1596,7 +1606,7 @@
     FOOTPRINT(Camerupt)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sPintuvaraLevelUpLearnset,
-    .teachableLearnset = sClaydolTeachableLearnset, // provisório
+    .teachableLearnset = sPintuvaraTeachableLearnset,
 },
 
 [SPECIES_PANELARO] =
@@ -1619,7 +1629,7 @@
     .abilities = { ABILITY_FLAME_BODY, ABILITY_NONE, ABILITY_STEAM_ENGINE },
     .bodyColor = BODY_COLOR_BLACK,
     .speciesName = _("Panelaro"),
-    .cryId = CRY_TORKOAL, // provisório
+    .cryId = CRY_PANELARO,
     .natDexNum = NATIONAL_DEX_PANELARO,
     .categoryName = _("Panela"),
     .height = 6,
@@ -1649,7 +1659,7 @@
     FOOTPRINT(Baltoy)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sPanelaroLevelUpLearnset,
-    .teachableLearnset = sTorkoalTeachableLearnset, // provisório
+    .teachableLearnset = sPanelaroTeachableLearnset,
 },
 
 [SPECIES_GUARAZINHO] =
@@ -1672,7 +1682,7 @@
     .abilities = { ABILITY_INNER_FOCUS, ABILITY_NONE, ABILITY_TELEPATHY },
     .bodyColor = BODY_COLOR_RED,
     .speciesName = _("Guarazinho"),
-    .cryId = CRY_FENNEKIN, // provisório
+    .cryId = CRY_GUARAZINHO,
     .natDexNum = NATIONAL_DEX_GUARAZINHO,
     .categoryName = _("Lobinho"),
     .height = 5,
@@ -1702,7 +1712,7 @@
     FOOTPRINT(Poochyena)
     SHADOW(0, 13, SHADOW_SIZE_S)
     .levelUpLearnset = sGuarazinhoLevelUpLearnset,
-    .teachableLearnset = sGirafarigTeachableLearnset, // provisório
+    .teachableLearnset = sGuarazinhoTeachableLearnset,
     .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_GUARAPLANO}),
 },
 
@@ -1726,7 +1736,7 @@
     .abilities = { ABILITY_INNER_FOCUS, ABILITY_NONE, ABILITY_MAGIC_BOUNCE },
     .bodyColor = BODY_COLOR_RED,
     .speciesName = _("Guaraplano"),
-    .cryId = CRY_ABSOL, // provisório
+    .cryId = CRY_GUARAPLANO,
     .natDexNum = NATIONAL_DEX_GUARAPLANO,
     .categoryName = _("Planalto"),
     .height = 16,
@@ -1756,7 +1766,7 @@
     FOOTPRINT(Absol)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sGuaraplanoLevelUpLearnset,
-    .teachableLearnset = sGirafarigTeachableLearnset, // provisório
+    .teachableLearnset = sGuaraplanoTeachableLearnset,
 },
 
 [SPECIES_VARGINIX] =
@@ -1779,7 +1789,7 @@
     .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_ANALYTIC },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Varginix"),
-    .cryId = CRY_ELGYEM, // provisório
+    .cryId = CRY_VARGINIX,
     .natDexNum = NATIONAL_DEX_VARGINIX,
     .categoryName = _("Visitante"),
     .height = 12,
@@ -1809,7 +1819,7 @@
     FOOTPRINT(Kadabra)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sVarginixLevelUpLearnset,
-    .teachableLearnset = sMetangTeachableLearnset, // provisório
+    .teachableLearnset = sVarginixTeachableLearnset,
 },
 
 [SPECIES_CAPIVARO] =
@@ -1832,7 +1842,7 @@
     .abilities = { ABILITY_OBLIVIOUS, ABILITY_NONE, ABILITY_UNAWARE },
     .bodyColor = BODY_COLOR_BROWN,
     .speciesName = _("Capivaro"),
-    .cryId = CRY_BIBAREL, // provisório
+    .cryId = CRY_CAPIVARO,
     .natDexNum = NATIONAL_DEX_CAPIVARO,
     .categoryName = _("De Boa"),
     .height = 10,
@@ -1862,7 +1872,9 @@
     FOOTPRINT(Azumarill)
     SHADOW(0, 13, SHADOW_SIZE_M)
     .levelUpLearnset = sCapivaroLevelUpLearnset,
-    .teachableLearnset = sBibarelTeachableLearnset, // provisório
+    .teachableLearnset = sCapivaroTeachableLearnset,
+    .formSpeciesIdTable = sCapivaroFormSpeciesIdTable,
+    .formChangeTable = sCapivaroFormChangeTable,
 },
 
 [SPECIES_AEROARA] =
@@ -1885,7 +1897,7 @@
     .abilities = { ABILITY_DRIZZLE, ABILITY_NONE, ABILITY_PRESSURE },
     .bodyColor = BODY_COLOR_WHITE,
     .speciesName = _("Aeroará"),
-    .cryId = CRY_RAYQUAZA, // provisório
+    .cryId = CRY_AEROARA,
     .natDexNum = NATIONAL_DEX_AEROARA,
     .categoryName = _("Rio Voador"),
     .height = 98,
@@ -1915,7 +1927,7 @@
     FOOTPRINT(Rayquaza)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sAeroaraLevelUpLearnset,
-    .teachableLearnset = sLugiaTeachableLearnset, // provisório
+    .teachableLearnset = sAeroaraTeachableLearnset,
     .isRestrictedLegendary = TRUE,
 },
 
@@ -1939,7 +1951,7 @@
     .abilities = { ABILITY_FILTER, ABILITY_NONE, ABILITY_FILTER },
     .bodyColor = BODY_COLOR_BLUE,
     .speciesName = _("Gralhuca"),
-    .cryId = CRY_STARAPTOR, // provisório
+    .cryId = CRY_GRALHUCA_MEGA,
     .natDexNum = NATIONAL_DEX_GRALHUCA,
     .categoryName = _("Araucária"),
     .height = 28,
@@ -1969,7 +1981,7 @@
     FOOTPRINT(Swellow)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sGralhucaLevelUpLearnset,
-    .teachableLearnset = sDecidueyeTeachableLearnset, // provisório
+    .teachableLearnset = sGralhucaTeachableLearnset,
     .isMegaEvolution = TRUE,
     .formSpeciesIdTable = sGralhucaFormSpeciesIdTable,
     .formChangeTable = sGralhucaFormChangeTable,
@@ -1995,7 +2007,7 @@
     .abilities = { ABILITY_TOUGH_CLAWS, ABILITY_NONE, ABILITY_TOUGH_CLAWS },
     .bodyColor = BODY_COLOR_YELLOW,
     .speciesName = _("Onçalor"),
-    .cryId = CRY_INCINEROAR, // provisório
+    .cryId = CRY_ONCALOR_MEGA,
     .natDexNum = NATIONAL_DEX_ONCALOR,
     .categoryName = _("Onça Brasa"),
     .height = 24,
@@ -2025,7 +2037,7 @@
     FOOTPRINT(Persian)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sOncalorLevelUpLearnset,
-    .teachableLearnset = sIncineroarTeachableLearnset, // provisório
+    .teachableLearnset = sOncalorTeachableLearnset,
     .isMegaEvolution = TRUE,
     .formSpeciesIdTable = sOncalorFormSpeciesIdTable,
     .formChangeTable = sOncalorFormChangeTable,
@@ -2051,7 +2063,7 @@
     .abilities = { ABILITY_PUNK_ROCK, ABILITY_NONE, ABILITY_PUNK_ROCK },
     .bodyColor = BODY_COLOR_BLUE,
     .speciesName = _("Manguebit"),
-    .cryId = CRY_CLAWITZER, // provisório
+    .cryId = CRY_MANGUEBIT_MEGA,
     .natDexNum = NATIONAL_DEX_MANGUEBIT,
     .categoryName = _("Batuque"),
     .height = 20,
@@ -2081,7 +2093,7 @@
     FOOTPRINT(Kingler)
     SHADOW(0, 13, SHADOW_SIZE_L)
     .levelUpLearnset = sManguebitLevelUpLearnset,
-    .teachableLearnset = sSwampertTeachableLearnset, // provisório
+    .teachableLearnset = sManguebitTeachableLearnset,
     .isMegaEvolution = TRUE,
     .formSpeciesIdTable = sManguebitFormSpeciesIdTable,
     .formChangeTable = sManguebitFormChangeTable,

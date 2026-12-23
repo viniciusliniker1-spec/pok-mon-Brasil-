@@ -1,0 +1,57 @@
+gText_BattleTower|TORRE DE BATALHA
+gText_BattleTower2|TORRE DE BATALHA
+gText_BattleTower3|TORRE DE BATALHA
+gText_BattleDome|CÚPULA DE BATALHA
+gText_BattleDome2|CÚPULA DE BATALHA
+gText_BattlePalace|PALÁCIO DE BATALHA
+gText_BattlePalace2|PALÁCIO DE BATALHA
+gText_BattleArena|ARENA DE BATALHA
+gText_BattleArena2|ARENA DE BATALHA
+gText_BattleFactory|FÁBRICA DE BATALHA
+gText_BattleFactory2|FÁBRICA DE BATALHA
+gText_BattlePike|SERPENTE DE BATALHA
+gText_BattlePike2|SERPENTE DE BATALHA
+gText_BattlePyramid|PIRÂMIDE DE BATALHA
+gText_BattlePyramid2|PIRÂMIDE DE BATALHA
+gText_FacilitySingle|{STR_VAR_1}: INDIVIDUAL
+gText_FacilityDouble|{STR_VAR_1}: DUPLA
+gText_FacilityMulti|{STR_VAR_1}: PARCERIA
+gText_FacilityLink|{STR_VAR_1}: CONEXÃO
+gText_BattleTowerAbilitySymbol|Torre - Símbolo do Talento
+gText_BattleDomeTacticsSymbol|Cúpula - Símbolo da Tática
+gText_BattlePalaceSpiritsSymbol|Palácio - Símbolo do Espírito
+gText_BattleArenaGutsSymbol|Arena - Símbolo da Coragem
+gText_BattleFactoryKnowledgeSymbol|Fábrica - Símbolo do Saber
+gText_BattlePikeLuckSymbol|Serpente - Símbolo da Sorte
+gText_BattlePyramidBraveSymbol|Pirâmide - Símbolo da Bravura
+gText_ThereIsNoBattleRecord|Não há batalha gravada.
+gText_CheckFrontierMap|Veja o MAPA DA FRONTEIRA.
+gText_CheckTrainerCard|Veja o CARTÃO DE TREINADOR.
+gText_ViewRecordedBattle|Veja a batalha gravada.
+gText_SymbolsEarned|Símbolos
+gText_BattleRecord|Batalha gravada
+gText_BattlePoints|Pontos Batalha
+gText_BerryCrush|ESPREME-FRUTA
+gText_BerryCrush2|ESPREME-FRUTA
+gText_PokeblocksWithFriends|{POKEBLOCK} COM AMIGOS
+gText_WonContestsWFriends|CONCURSOS COM AMIGOS
+gText_BattlePtsWon|PONTOS DE BATALHA
+gText_BattlePokemon|POKéMON EM LUTA
+gText_BattleTrainers|TREINADORES
+gText_VarietyTagMatch|DUPLAS VARIADAS
+gText_UniqueTagMatch|DUPLAS ÚNICAS
+gText_ExpertTagMatch|DUPLAS DE ELITE
+gText_Var1Berry|FRUTA {STR_VAR_1}
+gText_PressingSpeed|Velocidade:
+gText_Silkiness|Maciez:
+gText_TimesPerSec| vezes/s
+gText_PressesRankings|Quem mais apertou
+gText_CrushingResults|Resultado
+gText_NeatnessRankings|Quem foi mais certinho
+gText_CoopRankings|Quem mais cooperou
+gText_PressingPowerRankings|Quem teve mais força
+gText_PressingSpeedRankings|Quem foi mais rápido
+gText_Var1Players|{STR_VAR_1} JOGADORES
+gText_BerryPickingRecords|RECORDES DA COLHEITA DODRIO
+gText_BerriesPicked|Frutas colhidas:
+gText_BestScore|Melhor pontuação:

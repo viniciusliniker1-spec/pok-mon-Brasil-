@@ -1,0 +1,408 @@
+@BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle
+Aqui se põe à prova a inteligência dos Treinadores! / Boas-vindas à Fábrica de Batalha! / Sou o seu guia no Troca-Troca Individual.
+@BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge
+Quer encarar o Troca-Troca Individual?
+@BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge
+O Troca-Troca Individual é um torneio só com Pokémon alugados. / Primeiro, você pega três Pokémon emprestados. / Com eles, faz uma batalha individual. / Se ganhar, pode trocar um dos seus por um do adversário. / É lutar e trocar. Quem vence sete seguidas ganha Pontos de Batalha. / Para dar uma pausa, salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit
+Ficamos à espera da sua próxima visita.
+@BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode
+Qual nível você quer encarar? Nível 50 ou Nível Livre?
+@BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge
+Antes de começar o desafio, preciso salvar o jogo. Tudo bem?
+@BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping
+Certo, vou guardar os seus Pokémon enquanto você compete.
+@BattleFrontier_BattleFactoryLobby_Text_StepThisWay
+Por aqui, por favor.
+@BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults
+Obrigado por participar! / Vou devolver os seus Pokémon e pegar os alugados. / Também preciso salvar o resultado. Espere um pouco.
+@BattleFrontier_BattleFactoryLobby_Text_ReturnMons
+Vou devolver os seus Pokémon e pegar os alugados.
+@BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins
+Parabéns! Sete vitórias seguidas no Troca-Troca!
+@BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak
+Pelas suas 7 vitórias seguidas, receba estes Pontos de Batalha.
+@BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints
+Opa, opa, opa! / Seus Pontos de Batalha estão no máximo. / Gaste alguns e volte aqui.
+@BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume
+Estávamos à sua espera! / Antes de continuar o desafio, preciso salvar o jogo.
+@BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting
+Sinto dizer, mas da última vez você parou sem salvar. / Por isso foi desclassificado do desafio.
+@BattleFrontier_BattleFactoryLobby_Text_WellReturnMons
+Vamos devolver os seus Pokémon.
+@BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle
+Aqui se põe à prova a inteligência dos Treinadores! / Boas-vindas à Fábrica de Batalha! / Sou o seu guia no Troca-Troca em Dupla.
+@BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge
+Quer encarar o Troca-Troca em Dupla?
+@BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge
+O Troca-Troca em Dupla é um torneio só com Pokémon alugados. / Primeiro, você pega três Pokémon emprestados. / Com eles, faz uma batalha em dupla. / Se ganhar, pode trocar um dos seus por um do adversário. / É lutar e trocar. Quem vence sete seguidas ganha Pontos de Batalha. / Para dar uma pausa, salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead
+Parabéns por vencer o Chefe da Fábrica e ganhar sete seguidas!
+@BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints
+Por tanto conhecimento e esperteza, receba estes Pontos de Batalha.
+@BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave
+Vou trocar os Pokémon alugados pelos seus. / Preciso salvar os dados da batalha. Espere um pouco.
+@BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch
+Quer gravar sua última luta da Fábrica no Passe da Fronteira?
+@BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves
+Ei, você aí! / Está achando que aqui é moleza porque não precisa criar Pokémon? / Eu não contaria com isso, não. / Quem não conhece bem os Pokémon e os golpes não vai longe.
+@BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon
+Troquei por um Pokémon fraco… Eu achava que ele era bom… / Levamos uma lavada…
+@BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons
+Hoje nada deu certo. / Tem que ficar de olho nos Pokémon do rival para ver se prestam.
+@BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints
+Sabe as dicas que o pessoal dá sobre o próximo adversário? / Pois sou um homem feito e não entendo uma!
+@BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried
+Tipo, eu sou forte demais, mas enjoo rápido. Então fico só trocando e lutando, trocando e lutando. / Aí reparei que, de tanto vir, eles mudam os Pokémon alugados.
+@BattleFrontier_BattleFactoryLobby_Text_RulesAreListed
+As regras do Troca-Troca estão escritas aqui.
+@BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading
+Qual parte você quer ler?
+@BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules
+No Troca-Troca, só se usam três Pokémon. / Alugando ou trocando, a equipe não pode ter dois da mesma espécie.
+@BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules
+Só dá para trocar com o Treinador que você acabou de vencer. / E só pelos Pokémon que ele usou.
+@BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules
+A cada vitória, você pode trocar por um Pokémon do adversário vencido. / Com o sétimo Treinador não há troca.
+@BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules
+Preste atenção em duas coisas na hora da troca. / Primeira: não dá para ver os atributos do Pokémon que você vai receber. / Segunda: a sua equipe fica na ordem em que foi alugada. / Essa ordem não muda com as trocas.
+@BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules
+No Nível Livre, os Pokémon alugados e os dos adversários são todos de Nível 100.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection
+Primeiro, vamos guardar os seus Pokémon. / Depois, escolha entre os nossos.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons
+Boa luta! Vamos curar os seus Pokémon!
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent
+Agora é a 2ª luta! Tudo pronto?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor3rdOpponent
+Agora é a 3ª luta! Tudo pronto?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor4thOpponent
+Agora é a 4ª luta! Tudo pronto?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor5thOpponent
+Agora é a 5ª luta! Tudo pronto?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor6thOpponent
+Agora é a 6ª luta! Tudo pronto?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor7thOpponent
+Enfim, a 7ª luta! Tudo pronto?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame
+Quer salvar e parar o jogo por agora?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge
+Quer desistir do Troca-Troca?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent
+Dei uma fuçada sobre o seu próximo adversário.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite
+Parece que esse Treinador não tem um tipo preferido.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady
+O estilo dele parece ser devagar e sempre.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleEndurance
+O estilo dele parece ser de pura resistência.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleHighRisk
+O estilo dele parece ser arriscar tudo para ganhar muito.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleDependsOnFlow
+O estilo dele parece mudar com o rumo da batalha.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleTotalPreparation
+O estilo dele parece ser se preparar bem antes de atacar.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleWeakenFoe
+O estilo dele parece ser enfraquecer o rival logo de cara.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleFlexible
+O estilo dele parece se adaptar a qualquer situação.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleImpossibleToPredict
+O estilo dele parece ser impossível de prever.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleUnrestrained
+O estilo dele parece ser solto, sem amarra nenhuma.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon
+Antes da batalha, quer trocar um Pokémon?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete
+Obrigado! A troca está feita.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay
+Por aqui, por favor!
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait
+Salvando o jogo. Espere um pouco.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle
+Quer gravar sua última batalha no Passe da Fronteira?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_WaitFewMoments
+Com licença! Com licença! Pode esperar um minutinho?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_UnderstoodSirWillDo
+…Hã? O quê?! …Eita! Sim, senhor! É pra já!
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow
+Ufa… Desculpe a demora! / Tenho um recado do Chefe da Fábrica. / Ele falou: “Bora resolver isso! Vem pra cá agora!”
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead
+O Chefe da Fábrica está chamando você. Tudo pronto para enfrentar ele?
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead
+Desculpe mesmo, mas não posso contar nada sobre o Chefe da Fábrica.
+@BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead
+E aí, meu! Eu sou o Norival! Quem toca isso aqui sou eu. Por isso sou o Chefe da Fábrica! / Dei uma olhada nos seus dados do Troca-Troca. / Você até manda bem, mas ainda tem a cabeça quadrada! / Escuta aqui: conhecimento não é só livro e escritório, não. / Só isso, meu… não serve pra nada! / Tem que viver as coisas com o corpo e o coração, tá ligado? / Vou lutar nas mesmas condições que você. / Também vou de Pokémon alugado!
+@BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn
+Espreme esse cérebro até a última gota e vem!
+@BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass
+Norival: Mandou bem, meu! Passa aí o Passe da Fronteira.
+@BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol
+O Símbolo do Saber foi gravado no Passe da Fronteira!
+@BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred
+Heh… Você tem a cabeça boa… / Da próxima vou pegar pesado. Sem dó, entendeu? / E não larga os estudos!
+@BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime
+Norival: Opa, opa! Firmeza? Está estudando direitinho? / …Ué? / Seu olhar está mais firme que da última vez. / Ô loco, isso vai ser bom! Já estou me animando, meu!
+@BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass
+Norival: Mas o quê… Você já passou de mim! / Orra, meu! Me dá aqui esse Passe da Fronteira!
+@BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine
+O Símbolo do Saber ganhou um brilho dourado!
+@BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou
+Pff, meu! / Essa foi a última vez que eu perco pra você! / A gente tem que repetir isso, hein?
+@BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle
+Aqui se põe à prova a tática dos Treinadores! / Boas-vindas à Cúpula de Batalha! / Sou o seu guia no Torneio Individual.
+@BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge
+Quer encarar o Torneio Individual?
+@BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain
+Volte sempre.
+@BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge
+O Torneio Individual é isso mesmo: um torneio de batalhas individuais. / Cada um inscreve três Pokémon. / Em cada luta, um dos três fica de fora. / Os outros dois lutam, um de cada vez. / Escolha a dupla depois de ver o trio do adversário. / Quem vence quatro Treinadores leva o torneio. / O campeão ganha Pontos de Batalha. / Para dar uma pausa, salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge
+Antes de entrar na Cúpula, preciso salvar o jogo. Tudo bem?
+@BattleFrontier_BattleDomeLobby_Text_WhichLevelMode
+O torneio tem dois modos: Nível 50 e Nível Livre. Qual vai ser?
+@BattleFrontier_BattleDomeLobby_Text_SelectThreeMons
+Escolha os três Pokémon que vai inscrever, por favor.
+@BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen
+Com licença! / Faltam três Pokémon que possam participar. / E eles não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsEnd
+Venha falar comigo quando estiver tudo pronto.
+@BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50
+Com licença! / Faltam três Pokémon que possam participar. / Precisam ser três diferentes, de Nível 50 ou menos. / E não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome
+Vou levar você até a Cúpula de Batalha.
+@BattleFrontier_BattleDomeLobby_Text_DidntSaveBeforeQuitting
+Com licença! / Da última vez, você parou o desafio sem salvar. / Por isso foi desclassificado. Sinto muito!
+@BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney
+Parabéns por vencer o Torneio de Batalha!
+@BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize
+Aqui está o prêmio pela sua vitória no torneio.
+@BattleFrontier_BattleDomeLobby_Text_ReceivedPrize
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@BattleFrontier_BattleDomeLobby_Text_BagFullMakeRoom
+Ah, sua Bolsa parece cheia. / Abra espaço nela e venha falar comigo.
+@BattleFrontier_BattleDomeLobby_Text_ThankYouForPlaying
+Obrigado por participar!
+@BattleFrontier_BattleDomeLobby_Text_RecordWillBeSaved
+Vou salvar o seu resultado. Espere um pouco.
+@BattleFrontier_BattleDomeLobby_Text_WeveBeenWaitingForYou
+Estávamos à sua espera!
+@BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge2
+Antes de entrar na Cúpula, preciso salvar o jogo. Tudo bem?
+@BattleFrontier_BattleDomeLobby_Text_WelcomeDoubleBattle
+Aqui se põe à prova a tática dos Treinadores! / Boas-vindas à Cúpula de Batalha! / Sou o seu guia no Torneio em Dupla.
+@BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge
+Quer encarar o Torneio em Dupla?
+@BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge
+O Torneio em Dupla é isso mesmo: um torneio de batalhas em dupla. / Cada um inscreve três Pokémon. / Em cada luta, um dos três fica de fora. / Os outros dois lutam juntos. / Escolha a dupla depois de ver o trio do adversário. / Quem vence quatro Treinadores leva o torneio. / O campeão ganha Pontos de Batalha. / Para dar uma pausa, salve o jogo. / Se parar sem salvar, é desclassificação na certa.
+@BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50
+São os resultados do último Torneio Individual de Nível 50.
+@BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50
+São os resultados do último Torneio em Dupla de Nível 50.
+@BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen
+São os resultados do último Torneio Individual de Nível Livre.
+@BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen
+São os resultados do último Torneio em Dupla de Nível Livre.
+@BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough
+Viu o último torneio? / Quem ganhou, {STR_VAR_1}, joga demais! / Dá uma olhada no resultado na tela do lado do PC.
+@BattleFrontier_BattleDomeLobby_Text_WinnersGainReputation
+Quem ganha vários torneios seguidos aqui vira estrela. / E a fama atrai mais gente forte para a Cúpula. / Craque de verdade é quem continua ganhando mesmo assim.
+@BattleFrontier_BattleDomeLobby_Text_TrashedInFirstRound
+Peguei um dos favoritos logo na primeira fase. / Claro que levei uma lavada…
+@BattleFrontier_BattleDomeLobby_Text_NeedToCheckOpponentCarefully
+Eu teria ganhado se tivesse deixado este Pokémon de fora. / Tem que olhar bem os do adversário antes de escolher os seus.
+@BattleFrontier_BattleDomeLobby_Text_CongratsDefeatedTucker
+Parabéns! / Você venceu o Ás da Cúpula e ganhou o Torneio de Batalha!
+@BattleFrontier_BattleDomeLobby_Text_AwardTheseBattlePoints
+Pela sua tática, que foi uma pintura, receba estes Pontos de Batalha!
+@BattleFrontier_BattleDomeLobby_Text_RecordLastMatch
+Quer gravar sua última luta da Cúpula no Passe da Fronteira?
+@BattleFrontier_BattleDomeLobby_Text_RulesAreListed
+As regras do Torneio de Batalha estão escritas aqui.
+@BattleFrontier_BattleDomeLobby_Text_ReadWhichHeading
+Qual parte você quer ler?
+@BattleFrontier_BattleDomeLobby_Text_ExplainMatchupRules
+As chaves são montadas pela força dos Pokémon de cada Treinador. / Assim, os mais fortes não se enfrentam logo de cara.
+@BattleFrontier_BattleDomeLobby_Text_ExplainTourneyTree
+A tabela do torneio, que chamamos de “Árvore”, pode ser vista com qualquer guia na sala de espera. / Ela mostra várias informações. / Tem o resultado do último torneio, os Pokémon e o estilo de cada Treinador.
+@BattleFrontier_BattleDomeLobby_Text_ExplainDoubleKORules
+Se os dois últimos Pokémon desmaiarem juntos, é nocaute duplo: os juízes analisam a luta e decidem quem venceu.
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound1
+Agora é a sua luta da 1ª fase. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound2
+Agora é a sua luta da 2ª fase. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForSemifinals
+Agora é a sua semifinal. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals
+Agora é a grande final. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons
+Escolha os dois Pokémon que vão lutar.
+@BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay
+Por aqui, por favor.
+@BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth
+Boa luta! / Vou curar os seus Pokémon por completo.
+@BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete
+Acabaram as lutas da 1ª fase. / Estas são as equipes que passaram!
+@BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete
+Acabaram as lutas da 2ª fase. / Estas são as equipes que passaram!
+@BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete
+Acabaram as semifinais. / Estas são as equipes que passaram!
+@BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForRound2
+Parabéns por passar da 1ª fase. / Agora vem a 2ª. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForSemifinals
+Parabéns por chegar à semifinal. / Só sobraram as quatro melhores equipes. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals
+Parabéns por chegar à final. / Falta uma vitória para o título. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer
+Este é o próximo adversário de {PLAYER}.
+@BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound1
+O torneio está na 1ª fase.
+@BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound2
+O torneio está na 2ª fase.
+@BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInSemifinals
+O torneio está na semifinal.
+@BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInFinals
+O torneio está na final.
+@BattleFrontier_BattleDomePreBattleRoom_Text_SaveAndQuitGame
+Quer salvar e parar o jogo por agora?
+@BattleFrontier_BattleDomePreBattleRoom_Text_RetireYourChallenge
+Quer desistir do Torneio de Batalha?
+@BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait
+Salvando o jogo. Espere um pouco.
+@BattleFrontier_BattleDomePreBattleRoom_Text_RecordLastMatch
+Quer gravar sua última luta no Passe da Fronteira?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver
+Parabéns por chegar à final. / Na final, você vai enfrentar Tadeu, o Ás da Cúpula. / Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold
+Parabéns por chegar à final. / Na final, você vai enfrentar Tadeu, o Ás da Cúpula. / Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilverShort
+Agora é a final contra o Tadeu. Tudo pronto?
+@BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGoldShort
+Agora é a final contra o Tadeu. Tudo pronto?
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerHasEnteredDome
+{PLAYER} entra em campo na Cúpula de Batalha!
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTrainer
+{STR_VAR_1}! / {PLAYER} contra {STR_VAR_2}! / Que comece a batalha!
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsWinner
+A vitória é de {PLAYER}! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_TrainerIsWinner
+A vitória é de {STR_VAR_2}! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ
+{PLAYER} levanta a taça do Torneio de Nível 50! / É campeão! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp
+{PLAYER} levanta a taça do Torneio de Nível Livre! / É campeão! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait
+Que final inacreditável, minha gente! Foi nocaute duplo! / Nesse caso, a regra manda: a decisão é dos juízes. / Aguardem enquanto eles analisam a luta.
+@BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer
+Os juízes já decidiram! / A vitória é de… Haja coração! A vitória é de {STR_VAR_1}! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerPlayer
+Os juízes já decidiram! / A vitória é de… Haja coração! A vitória é de {PLAYER}! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_BrightNewHope
+A nova esperança da torcida! /
+@BattleFrontier_BattleDomeBattleRoom_Text_RisingStar
+A estrela que não para de subir! /
+@BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship
+Será que vai direto para o título? /
+@BattleFrontier_BattleDomeBattleRoom_Text_CanAchieveChampionFirstTry
+Será que vem o título logo na primeira tentativa? /
+@BattleFrontier_BattleDomeBattleRoom_Text_CanLossBeAvenged
+Será que hoje vem a revanche da última derrota? /
+@BattleFrontier_BattleDomeBattleRoom_Text_OnFireForChampionship
+Está pegando fogo atrás do primeiro título! /
+@BattleFrontier_BattleDomeBattleRoom_Text_WinHereAdvancesToFinal
+Se vencer aqui, está na final! /
+@BattleFrontier_BattleDomeBattleRoom_Text_WillLongHeldDreamComeTrue
+Será que hoje se realiza o velho sonho do título? /
+@BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion
+Invencível! Só dá título! /
+@BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer
+Será que alguém consegue parar esse talento? /
+@BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer
+Parece que as batalhas foram inventadas para esse craque! /
+@BattleFrontier_BattleDomeBattleRoom_Text_CurrentChampAimingToRetainTitle
+Vem defender o título e manter a taça em casa! /
+@BattleFrontier_BattleDomeBattleRoom_Text_FormerChampHasReturned
+Quem já foi campeão está de volta! /
+@BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned
+A velha garra voltou! /
+@BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals
+Será que confirma o favoritismo e vai à final? /
+@BattleFrontier_BattleDomeBattleRoom_Text_WillFormerChampRegainGlory
+Será que hoje volta a glória perdida? /
+@BattleFrontier_BattleDomeBattleRoom_Text_FeelGlowOfTrueMaster
+Sintam o brilho de quem é mestre de verdade!
+@BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker
+E agora… Quem está no caminho de {PLAYER} rumo ao recorde… / É ele! O único! O chefão da Cúpula! O nosso Ás da Cúpula! Abram alas para o Tadeu!
+@BattleFrontier_BattleDomeBattleRoom_Text_TuckerSilverIntro
+Tadeu: Ahahah! / Tá ouvindo, mermão? Essa galera toda tá doida pra ver a nossa luta! / Ahahah! / Aposto que tu tá tremendo só de lutar comigo! / Mas relaxa, na moral! / Eu sou a estrela nº 1 da Cúpula! Eu, Tadeu, o Ás da Cúpula, vou te banhar com o meu brilho!
+@BattleFrontier_BattleDomeBattleRoom_Text_LetsSeeYourStrategy
+A tua tática! Mostra aí!
+@BattleFrontier_BattleDomeBattleRoom_Text_IncredibleVictorIsPlayer
+Inacreditável! É zebra! É zebra! A vitória é de {PLAYER}!
+@BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker
+A vitória é do Tadeu! O Ás da Cúpula mostrou quem manda! / Parabéns, Tadeu!
+@BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass
+Tadeu: Regra é regra! Deixa eu ver o teu Passe da Fronteira.
+@BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol
+O Símbolo da Tática foi gravado no Passe da Fronteira!
+@BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime
+… … … … … … / Te subestimei feio, mermão. Da próxima não caio nessa de novo…
+@BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched
+Será que a sequência aumenta? Confiança não falta!
+@BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker
+Senhoras e senhores! Meninos, meninas e Pokémon! / Enfim! Enfim, a lenda está de volta! / Vocês sabem o nome dela! O nosso Ás da Cúpula! É ele, o Tadeu!
+@BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro
+Tadeu: Ah… O grito da galera… Esse calor de Maracanã lotado… Não existe lugar melhor… / Pra eles, eu sou o Ás da Cúpula… Carrego os sonhos de todo mundo… Não posso apagar nunca… / Eu tenho que queimar! Mais forte e mais bonito! Tenho que iluminar cada um que veio aqui!
+@BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess
+Vou soltar toda a minha força! Aqui e agora!
+@BattleFrontier_BattleDomeBattleRoom_Text_NeverLostWhenPowerUnleashed
+Tadeu: Tu é sinistro de verdade! / Nunca, nunca eu tinha perdido depois de soltar toda a minha força. / Maneiro demais! Passa aí o teu Passe da Fronteira?
+@BattleFrontier_BattleDomeBattleRoom_Text_TacticsSymbolTookGoldenShine
+O Símbolo da Tática ganhou um brilho dourado!
+@BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter
+Tu é forte, mas, acima de tudo, tem um charme só teu! / Dá pra ver que leva jeito pra estrela, que nem eu. / Já tô contando os dias pro nosso próximo encontro!
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ2
+{PLAYER} levanta a taça do Torneio de Nível 50! / É campeão! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp2
+{PLAYER} levanta a taça do Torneio de Nível Livre! / É campeão! Parabéns!
+@BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker
+É a grande final! / {PLAYER} contra o Ás da Cúpula, Tadeu! / Que comece a batalha!
+@BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker
+Os juízes já decidiram! / A vitória é de… Haja coração! A vitória é do nosso Ás da Cúpula! É do Tadeu! / Parabéns! E obrigado! Uma salva de palmas para o Ás da Cúpula, Tadeu!
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType
+Dizem que esse Treinador manda bem com o tipo Normal.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType
+Dizem que esse Treinador manda bem com o tipo Fogo.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType
+Dizem que esse Treinador manda bem com o tipo Água.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType
+Dizem que esse Treinador manda bem com o tipo Elétrico.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType
+Dizem que esse Treinador manda bem com o tipo Planta.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType
+Dizem que esse Treinador manda bem com o tipo Gelo.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType
+Dizem que esse Treinador manda bem com o tipo Lutador.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType
+Dizem que esse Treinador manda bem com o tipo Venenoso.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType
+Dizem que esse Treinador manda bem com o tipo Terra.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType
+Dizem que esse Treinador manda bem com o tipo Voador.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType
+Dizem que esse Treinador manda bem com o tipo Psíquico.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType
+Dizem que esse Treinador manda bem com o tipo Inseto.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType
+Dizem que esse Treinador manda bem com o tipo Pedra.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType
+Dizem que esse Treinador manda bem com o tipo Fantasma.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType
+Dizem que esse Treinador manda bem com o tipo Dragão.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType
+Dizem que esse Treinador manda bem com o tipo Sombrio.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFairyType
+Dizem que esse Treinador manda bem com o tipo Fada.
+@BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType
+Dizem que esse Treinador manda bem com o tipo Aço.

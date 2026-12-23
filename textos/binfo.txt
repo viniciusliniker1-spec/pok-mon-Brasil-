@@ -1,0 +1,96 @@
+Harsh Sunlight|Sol forte|Golpes de Fogo ficam 50% mais fortes, e os de Água, pela metade.
+Rain|Chuva|Golpes de Água ficam 50% mais fortes, e os de Fogo, pela metade.
+Sandstorm|Tempest. de areia|Quem não é de Pedra, Terra ou Aço perde 1/16 dos PS por turno. Aumenta em 50% a Def. Esp. dos de Pedra.
+Snow|Neve|Aumenta em 50% a Defesa dos Pokémon de Gelo.
+Electric Terrain|Campo Elétrico|Quem está no chão usa golpes Elétricos 30% mais fortes e não dorme.
+Grassy Terrain|Campo de Planta|Quem está no chão usa golpes de Planta 30% mais fortes e recupera 1/16 dos PS por turno.
+Misty Terrain|Campo de Névoa|Golpes de Dragão causam metade do dano em quem está no chão. Quem está no chão não sofre condições nem confusão.
+Trick Room|Sala do Truque|Quem tem menos Velocidade age primeiro.
+Magic Room|Sala Mágica|A maioria dos itens segurados não funciona.
+Wonder Room|Sala Curiosa|A Defesa e a Def. Esp. dos Pokémon ficam trocadas.
+Critical Hit Boost|Crítico aumentado|Os ataques têm mais chance de acerto crítico.
+Confused|Confuso|Por 1 a 4 turnos, tem 1 chance em 3 de se machucar sozinho.
+Infatuation|Apaixonado|Tem 50% de chance de não conseguir atacar enquanto quem causou a paixão estiver em campo.
+Nightmare|Pesadelo|Perde PS a cada turno enquanto dorme.
+Drowsy|Com sono|Vai dormir no fim do próximo turno.
+Encore|Bis|Só pode usar {STR_VAR_1}.
+No Ability|Sem habilidade|A habilidade do Pokémon perde o efeito.
+Unable to Repeat|Sem repetir|Não pode usar o mesmo golpe duas vezes seguidas.
+Tailwind|Vento a favor|Dobra a Velocidade do Pokémon.
+Lucky Chant|Canto da Sorte|Os golpes do rival não dão acerto crítico.
+Grudge|Rancor|Se desmaiar por causa de um golpe, os PP desse golpe vão a 0.
+Healing Prevented|Sem cura|Não recupera PS com golpes, habilidades nem itens.
+-|Exposto|Pode ser atingido por golpes que normalmente não o afetam. Aumentos de Evasão são ignorados.
+Move Disabled|Golpe travado|{STR_VAR_1} não pode ser usado.
+Can't Escape|Sem fuga|O Pokémon não pode ser trocado.
+Lock-On|Na mira|No próximo turno, o golpe não erra se mirar no mesmo alvo.
+Embargo|Embargo|Não pode usar o item que segura, nem receber itens.
+Electric Boost|Carga elétrica|O próximo golpe Elétrico terá o dobro da força.
+Gravity|Gravidade|Aumenta em 67% a Precisão. Voadores e quem flutua ficam no chão. Golpes de voar ou pular não funcionam.
+Mist|Névoa|Os atributos do Pokémon não são reduzidos.
+Safeguard|Proteção|Não sofre condições nem confusão.
+Stealth Rock|Pedras Ocultas|Quem entra na batalha perde 1/8 dos PS. O dano muda conforme a fraqueza do Pokémon a Pedra.
+Stockpiling|Estocando|A Defesa e a Def. Esp. sobem 1 nível para cada vez que estocou.
+Taunted|Provocado|Só pode usar golpes de ataque.
+Telekinesis|Telecinese|Golpes sempre acertam o Pokémon, menos os de nocaute direto. Golpes de Terra não o atingem.
+Magnet Rise|Levitação|Flutua e fica imune a golpes de Terra, Espinhos, Espinhos Tóxicos e Teia Grudenta.
+Toxic Spikes|Espinhos Tóxicos|Quem entra na batalha é envenenado. Com 2 camadas, o veneno é mais grave. Não afeta Voadores nem quem flutua.
+Mud Sport|Banho de Lama|Golpes Elétricos ficam pela metade.
+Wish|Desejo|No fim do próximo turno, quem estiver nesta posição recupera metade dos PS de quem fez o desejo.
+Sticky Web|Teia Grudenta|Quem entra na batalha perde 1 nível de Velocidade. Não afeta Voadores nem quem flutua.
+Ingrained|Enraizado|=
+Cursed|Amaldiçoado|Perde 1/4 dos PS no fim de cada turno.
+Trick-or-Treating|Doce ou Travessura|O Pokémon ganha o tipo Fantasma.
+Light Screen|Tela de Luz|Golpes especiais causam metade do dano. Em dupla, 1/3 a menos.
+Reflect|Refletir|Golpes físicos causam metade do dano. Em dupla, 1/3 a menos.
+Sealing Off|Lacre|Os rivais não podem usar golpes que o autor do lacre também conhece.
+Perishing|Condenado|Vai desmaiar em 3 turnos.
+Spikes|Espinhos|Quem entra na batalha perde 1/8 dos PS. Com 2 ou 3 camadas, o dano aumenta. Não afeta Voadores nem quem flutua.
+Water Sport|Banho de Água|Golpes de Fogo ficam pela metade.
+Destiny Bound|Laço do Destino|Se for derrubado por um rival, o rival cai junto.
+Forest's Curse|Praga da Mata|O Pokémon ganha o tipo Planta.
+Leech Seeded|Semente Sugadora|Perde 1/8 dos PS no fim de cada turno, e o rival que plantou recupera o mesmo tanto.
+Bound|Preso|Por 4 ou 5 turnos, perde 1/8 dos PS por turno e não pode ser trocado.
+Bide|Paciência|Aguenta ataques por dois turnos e depois devolve o dobro do dano.
+Rampaging|Em fúria|Por 2 ou 3 turnos, segue atacando sem poder fazer outra coisa. Depois fica confuso.
+Badly Poisoned|Veneno grave|O dano do veneno cresce a cada turno: 1/16 dos PS, 2/16, 3/16 e assim por diante. Se for trocado, recomeça de 1/16.
+Future Attack|Ataque futuro|Quem estiver nesta posição leva dano 2 turnos depois.
+Uproar|Algazarra|Por 3 turnos, segue atacando sem poder fazer outra coisa. Ninguém em campo consegue dormir.
+Aqua Ring|Anel de Água|Recupera 1/16 dos PS no fim de cada turno.
+Autotomize|Mais leve|O peso diminui e a Velocidade sobe muito.
+Landed|No chão|Está no chão e pode ser atingido por golpes de Terra.
+Fairy Locked|Trava de Fada|Ninguém em campo pode ser trocado até o fim do próximo turno.
+Rainbow|Arco-íris|Os efeitos extras dos golpes acontecem mais.
+Swamp|Pântano|O atoleiro reduz a Velocidade em 75%.
+Sea of Fire|Mar de fogo|Quem não é de Fogo leva dano a cada turno.
+Extremely Harsh Sunlight|Sol de rachar|Reforça golpes de Fogo e protege de golpes de Água.
+Heavy Rain|Toró|Reforça golpes de Água e protege de golpes de Fogo.
+Strong Winds|Ventania|Golpes fortes contra Voadores perdem força.
+Psychic Terrain|Campo Psíquico|Quem está no chão usa golpes Psíquicos 30% mais fortes e é imune a golpes com prioridade.
+Throat Chopped|Sem voz|Não pode usar golpes de som por 2 turnos.
+Aurora Veil|Véu da Aurora|Golpes físicos e especiais causam metade do dano. Em dupla, 1/3 a menos.
+Laser Focus|Foco total|O próximo golpe será crítico com certeza.
+Tar Shot|Coberto de piche|Ficou mais fraco contra golpes de Fogo.
+Octolock|Preso em tentáculos|A Defesa e a Def. Esp. caem a cada turno.
+Wide Open|Guarda aberta|Os golpes do rival não erram e causam o dobro do dano.
+G-Max Wildfire|Queimada G-Max|Quem não é de Fogo leva dano por quatro turnos.
+G-Max Volcalith|Rochas G-Max|Quem não é de Pedra leva dano por quatro turnos.
+G-Max Steelsurge|Aço G-Max|Quem entra na batalha leva dano.
+G-Max Vine Lash|Cipós G-Max|Quem não é de Planta leva dano por quatro turnos.
+G-Max Cannonade|Canhões G-Max|Quem não é de Água leva dano por quatro turnos.
+Fog|Neblina|Todos os golpes perdem Precisão, menos os que nunca erram.
+Salt Cured|Salgado|Perde 1/16 dos PS no fim de cada turno. Se for de Aço ou Água, perde 1/8.
+Syrupy|Melado|A Velocidade cai 1 nível no fim de cada turno.
+Going All Out|Com tudo|O Ataque e o At. Esp. subiram com a torcida do Treinador.
+Hanging Tough|Aguentando firme|A Defesa e a Def. Esp. subiram com a torcida do Treinador.
+-|-|Sem descrição.
+Recharging|Recarregando|Não pode agir por 1 turno.
+Charging|Carregando|Passa 1 turno carregando antes de atacar.
+Sky-High|Nas alturas|A maioria dos golpes não o atinge, menos Trovão, Furacão e parecidos. O campo não o afeta.
+Submerged|Submerso|A maioria dos golpes não o atinge, mas os de onda e redemoinho acertam com o dobro do dano. O campo não o afeta.
+Underground|Debaixo da terra|A maioria dos golpes não o atinge, mas o terremoto acerta com o dobro do dano. O campo não o afeta.
+Concealed|Escondido|Nenhum golpe o atinge, e o campo não o afeta.
+Minimized|Encolhido|Golpes de cair por cima do alvo não erram e causam o dobro do dano.
+Atk/Def Swapped|Ataque/Def. trocados|O Ataque e a Defesa ficaram trocados.
+Flash Fire|Fogo aceso|Os golpes de Fogo ficam 50% mais fortes.
+Micle Berry|Fruta Micle|O próximo golpe tem 20% a mais de Precisão.

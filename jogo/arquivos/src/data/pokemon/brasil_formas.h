@@ -1,7 +1,7 @@
 // Pokémon Brasil: megaevoluções dos iniciais
 static const struct FormChange sGralhucaFormChangeTable[] =
 {
-    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_GRALHUCA_MEGA, ITEM_SCEPTILITE},
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_GRALHUCA_MEGA, ITEM_GRALHUCAITA},
     {FORM_CHANGE_TERMINATOR},
 };
 
@@ -13,7 +13,7 @@ static const u16 sGralhucaFormSpeciesIdTable[] = {
 
 static const struct FormChange sOncalorFormChangeTable[] =
 {
-    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_ONCALOR_MEGA, ITEM_BLAZIKENITE},
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_ONCALOR_MEGA, ITEM_ONCALORITA},
     {FORM_CHANGE_TERMINATOR},
 };
 
@@ -25,7 +25,7 @@ static const u16 sOncalorFormSpeciesIdTable[] = {
 
 static const struct FormChange sManguebitFormChangeTable[] =
 {
-    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_MANGUEBIT_MEGA, ITEM_SWAMPERTITE},
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM, SPECIES_MANGUEBIT_MEGA, ITEM_MANGUEBITITA},
     {FORM_CHANGE_TERMINATOR},
 };
 

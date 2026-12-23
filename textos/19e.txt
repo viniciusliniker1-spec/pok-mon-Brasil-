@@ -1,0 +1,314 @@
+@BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle
+Estou atrás de um Treinador que vá encarar as salas individuais da Torre de Batalha. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleTowerSingle
+Corre lá e encara as salas individuais da Torre de Batalha! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble
+Estou atrás de um Treinador que vá encarar as salas em dupla da Torre de Batalha. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleTowerDouble
+Corre lá e encara as salas em dupla da Torre de Batalha! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti
+Estou atrás de um Treinador que vá encarar as salas em parceria da Torre de Batalha. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleTowerMulti
+Corre lá e encara as salas em parceria da Torre de Batalha! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle
+Estou atrás de um Treinador que vá encarar o Torneio Individual da Cúpula. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleDomeSingle
+Corre lá e encara o Torneio Individual da Cúpula! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble
+Estou atrás de um Treinador que vá encarar o Torneio em Dupla da Cúpula. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleDomeDouble
+Corre lá e encara o Torneio em Dupla da Cúpula! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle
+Estou atrás de um Treinador que vá encarar o Troca-Troca Individual da Fábrica. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleFactorySingle
+Corre lá e encara o Troca-Troca Individual da Fábrica! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble
+Estou atrás de um Treinador que vá encarar o Troca-Troca em Dupla da Fábrica. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble
+Corre lá e encara o Troca-Troca em Dupla da Fábrica! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle
+Estou atrás de um Treinador que vá encarar os salões individuais do Palácio. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle
+Corre lá e encara os salões individuais do Palácio! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble
+Estou atrás de um Treinador que vá encarar os salões em dupla do Palácio. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble
+Corre lá e encara os salões em dupla do Palácio! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattleArena
+Estou atrás de um Treinador que vá encarar o Torneio Mata-Mata da Arena. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattleArena
+Corre lá e encara o Torneio Mata-Mata da Arena! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattlePike
+Estou atrás de um Treinador que vá encarar a Escolha de Batalha da Serpente. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattlePike
+Corre lá e encara a Escolha de Batalha da Serpente! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge3_Text_ChallengeBattlePyramid
+Estou atrás de um Treinador que vá encarar a Aventura de Batalha da Pirâmide. / Mas até agora não vi ninguém com cara de vencedor.
+@BattleFrontier_Lounge3_Text_GetToBattlePyramid
+Corre lá e encara a Aventura de Batalha da Pirâmide! / É ganhar ou ganhar! Não vá pisar na bola! O nosso futuro depende de você!
+@BattleFrontier_Lounge1_Text_BestAspectHP
+Aliás, o que ele tem de melhor, eu diria, são os PS…
+@BattleFrontier_Lounge1_Text_BestAspectAtk
+Aliás, o que ele tem de melhor, eu diria, é o Ataque…
+@BattleFrontier_Lounge1_Text_BestAspectDef
+Aliás, o que ele tem de melhor, eu diria, é a Defesa…
+@BattleFrontier_Lounge1_Text_BestAspectSpAtk
+Aliás, o que ele tem de melhor, eu diria, é o Ataque Especial…
+@BattleFrontier_Lounge1_Text_BestAspectSpDef
+Aliás, o que ele tem de melhor, eu diria, é a Defesa Especial…
+@BattleFrontier_Lounge1_Text_BestAspectSpeed
+Aliás, o que ele tem de melhor, eu diria, é a Velocidade…
+@BattleFrontier_Lounge2_Text_SalonMaidenIsThere
+Aposto que você não sabia! / Lá tem um dos craques que o Olavo chama de Ases da Fronteira. / Quem manda no pedaço é uma Treinadora misteriosa: a Dama do Salão.
+@BattleFrontier_Lounge2_Text_SalonMaidenSilverMons
+Já lutou com a Dama do Salão? / Para medir o adversário, dizem que ela usa: / um Psíquico cheio de poder, um de Fogo que é um vulcão e um Normal que só dorme.
+@BattleFrontier_Lounge2_Text_SalonMaidenGoldMons
+Já lutou com a Dama do Salão à vera? / Quando ela luta com tudo, dizem que usa: / um Dragão com Psíquico, um Elétrico que é o próprio trovão e um Normal que só dorme.
+@BattleFrontier_Lounge2_Text_DomeAceIsThere
+Aposto que você não sabia! / Lá tem um dos craques que o Olavo chama de Ases da Fronteira. / Quem manda no pedaço é um Treinador todo espalhafatoso: o Ás da Cúpula.
+@BattleFrontier_Lounge2_Text_DomeAceSilverMons
+Já lutou com o Ás da Cúpula? / Quando está pegando leve, dizem que ele usa: / um Dragão com Voador, um de Água e Terra e um de Fogo e Voador.
+@BattleFrontier_Lounge2_Text_DomeAceGoldMons
+Já lutou com o Ás da Cúpula à vera? / Quando ele luta com tudo, dizem que usa: / um Dragão que plana, um de Água e Terra e um de Aço e Psíquico.
+@BattleFrontier_Lounge2_Text_FactoryHeadIsThere
+Aposto que você não sabia! / Lá tem um dos craques que o Olavo chama de Ases da Fronteira. / Quem manda no pedaço é um Treinador meio doido: o Chefe da Fábrica.
+@BattleFrontier_Lounge2_Text_FactoryHeadSilverMons
+Já lutou com o Chefe da Fábrica? / Deixa eu pensar… Ele só pega três Pokémon alugados. / Luta quase nas mesmas condições que você.
+@BattleFrontier_Lounge2_Text_FactoryHeadGoldMons
+Já lutou com o Chefe da Fábrica à vera? / Mesmo a sério, ele pega três Pokémon alugados. / Luta quase nas mesmas condições que você.
+@BattleFrontier_Lounge2_Text_PikeQueenIsThere
+Aposto que você não sabia! / Lá tem um dos craques que o Olavo chama de Ases da Fronteira. / Quem manda no pedaço é uma Treinadora de dar medo: a Rainha da Serpente.
+@BattleFrontier_Lounge2_Text_PikeQueenSilverMons
+Já lutou com a Rainha da Serpente? / Quando está de bom humor, dizem que ela usa: / uma cobra Venenosa, um Inseto com Pedra e um de Água lindo de ver.
+@BattleFrontier_Lounge2_Text_PikeQueenGoldMons
+Já lutou com a Rainha da Serpente à vera? / Quando ela luta com tudo, dizem que usa: / uma cobra Venenosa, uma serpente de Aço e Terra e um de Água e Voador bem bravo.
+@BattleFrontier_Lounge2_Text_ArenaTycoonIsThere
+Aposto que você não sabia! / Lá tem um dos craques que o Olavo chama de Ases da Fronteira. / Quem manda no pedaço é uma Treinadora bem gracinha: a Magnata da Arena.
+@BattleFrontier_Lounge2_Text_ArenaTycoonSilverMons
+Já lutou com a Magnata da Arena? / Para medir a força do rival, dizem que ela usa: / um Inseto Lutador de chifre, um Sombrio do luar e uma casca de Inseto com Fantasma.
+@BattleFrontier_Lounge2_Text_ArenaTycoonGoldMons
+Já lutou com a Magnata da Arena à vera? / Quando ela luta com tudo, dizem que usa: / um Sombrio do luar, um Fantasma Venenoso e um cogumelo de Planta e Lutador.
+@BattleFrontier_Lounge2_Text_PalaceMavenIsThere
+Aposto que você não sabia! / Lá tem um dos craques que o Olavo chama de Ases da Fronteira. / Quem manda no pedaço é um Treinador sinistro: o Mestre do Palácio.
+@BattleFrontier_Lounge2_Text_PalaceMavenSilverMons
+Já lutou com o Mestre do Palácio? / Para testar o espírito do rival, dizem que ele usa: / um morcego Venenoso, um Normal preguiçoso e um de Água e Gelo.
+@BattleFrontier_Lounge2_Text_PalaceMavenGoldMons
+Já lutou com o Mestre do Palácio à vera? / Quando ele luta com tudo, dizem que usa: / um de Fogo lendário, um Normal preguiçoso e um de Água lendário.
+@BattleFrontier_Lounge2_Text_PyramidKingIsThere
+Aposto que você não sabia! / Lá tem um dos craques que o Olavo chama de Ases da Fronteira. / Quem manda no pedaço é um Treinador de sangue quente: o Rei da Pirâmide.
+@BattleFrontier_Lounge2_Text_PyramidKingSilverMons
+Já lutou com o Rei da Pirâmide? / Para medir a força do rival, dizem que ele usa: / um gigante de Pedra, um gigante de Gelo e um gigante de Aço.
+@BattleFrontier_Lounge2_Text_PyramidKingGoldMons
+Já lutou com o Rei da Pirâmide à vera? / Quando ele luta com tudo, dizem que usa: / uma ave de Gelo, uma ave Elétrica e uma ave de Fogo.
+@BattleFrontier_Lounge1_Text_PokemonBreederIntro
+Faz 70 anos que crio Pokémon! Sou o criador mais respeitado, uma lenda viva! / Quem tem a minha estrada vê o valor de um Pokémon só de bater o olho. / Você é Treinador. Não tem vontade de saber como são os seus? / Anda! Deixa eu ver o seu Pokémon!
+@BattleFrontier_Lounge1_Text_AverageAbility
+…Hum… / Esse aqui, no geral, eu diria que é mediano.
+@BattleFrontier_Lounge1_Text_BetterThanAverageAbility
+…Hum… / Esse aqui, no geral, eu diria que está acima da média.
+@BattleFrontier_Lounge1_Text_ImpressiveAbility
+…Hum… / Esse aqui, no geral, eu diria que impressiona!
+@BattleFrontier_Lounge1_Text_OutstandingAbility
+…Hum… / Esse aqui, no geral, eu diria que é fora de série!
+@BattleFrontier_Lounge1_Text_StatRelativelyGood
+Nisso ele é até bonzinho. …Hum… É o que eu acho.
+@BattleFrontier_Lounge1_Text_StatImpressive
+Nisso ele impressiona. …Hum… É o que eu acho.
+@BattleFrontier_Lounge1_Text_StatOutstanding
+Nisso ele é fora de série! …Hum… É o que eu acho.
+@BattleFrontier_Lounge1_Text_StatFlawless
+Nisso não tem defeito! É perfeito! …Hum… É o que eu acho.
+@BattleFrontier_Lounge1_Text_NoTimeForMyAdvice
+Como é? Não tem tempo para o meu conselho? / Escute os mais velhos, menino! Quem não ouve conselho ouve coitado!
+@BattleFrontier_Lounge1_Text_HaveBusinessNeedsTending
+Que foi agora? / Estou ocupado! Fica para a próxima!
+@BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon
+Ah, meu jovem! Quer saber do que os seus Pokémon são capazes? / Anda! Deixa eu ver o seu Pokémon!
+@BattleFrontier_Lounge1_Text_EvenICantTell
+Sou entendido, mas nem eu sei dizer nada de um que não saiu do ovo! / Me mostre um Pokémon de verdade!
+@BattleFrontier_Lounge1_Text_SaidMyMonIsOutstanding
+Ele falou que o meu Pokémon é fora de série! Valeu a pena criar com carinho!
+@BattleFrontier_Lounge1_Text_DidntDoAnythingSpecialRaisingIt
+Ele falou que o meu Pokémon é fora de série! Mas eu nem fiz nada de mais…
+@BattleFrontier_Lounge2_Text_FrontierManiacIntro
+Opa! Em matéria de fofoca da Fronteira de Batalha, eu sou o nº 1. / Pode me chamar de Fronteirômano. / Só confirmando: você é Treinador, né? / Então conto com gosto as últimas que ouvi por aí.
+@BattleFrontier_Lounge2_Text_SwingByForTheLatestWord
+Opa! Veio atrás da última fofoca? Ah, tá bom, eu conto!
+@BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight
+E aí? E aí? E aí? / Minha informação ajudou um bocado, né não?
+@BattleFrontier_Lounge2_Text_FacilityIsHottest
+Deixa eu ver… / Parece que o lugar da vez é: {STR_VAR_1}.
+@BattleFrontier_Lounge2_Text_BattleTowerIsHottest
+Deixa eu ver… / Parece que o lugar da vez é a Torre de Batalha: {STR_VAR_1}.
+@BattleFrontier_Lounge2_Text_DoubleBattleAdvice1
+Tem batalha em dupla em vários lugares. / Mas as salas da Torre de Batalha são, tipo assim, o básico! / É lá que se aprende como a dupla funciona aqui na Fronteira.
+@BattleFrontier_Lounge2_Text_DoubleBattleAdvice2
+Fica esperto nessas batalhas. / Dizem que tem gente com tática feita só para dupla.
+@BattleFrontier_Lounge2_Text_DoubleBattleAdvice3
+Quando pegar o jeito da dupla aqui, pense em encarar os outros lugares que também têm.
+@BattleFrontier_Lounge2_Text_MultiBattleAdvice
+Todo tipo de Treinador se junta no Salão de Batalha. / Já pensou topar com um amigo ou um aprendiz? Olhe bem!
+@BattleFrontier_Lounge2_Text_LinkMultiBattleAdvice
+Se está com um amigo, vá para a sala em parceria por conexão. / Com um amigo forte, os rivais também vêm fortes!
+@BattleFrontier_Lounge2_Text_NewsGatheringPower
+Que faro para notícia! Meu mestre não tem igual!
+@BattleFrontier_Lounge2_Text_AmazingPowersOfObservation
+Que olho para tudo! Meu mestre não tem igual!
+@BattleFrontier_Lounge2_Text_AmazingPowerOfPersuasion
+Que lábia! Meu mestre não tem igual!
+@BattleFrontier_Lounge2_Text_ThisPlaceIsScaringMe
+…Que lugar é esse? Estou com medo…
+@BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere
+…O que você quer? / Não está vendo que a gente está ocupado? Não dá para voltar depois?
+@BattleFrontier_Lounge3_Text_YouLookToughExplainGambling
+…Hein? Você tem cara de Treinador bom. / Heheh… Escuta, tenho uma proposta. / A gente tem um bolão aqui, com o que rola na Fronteira de Batalha. / A regra é simples. / Primeiro, escolhemos um dos prédios da Fronteira. / Depois, cada um aposta Pontos de Batalha num Treinador que vai encarar o desafio. / Quem apostou no melhor leva o bolão todo. / Simples, né? Então, é o seguinte…
+@BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe
+Você também sai ganhando. E aí? Que tal entrar nessa por mim?
+@BattleFrontier_Lounge3_Text_SpotMeSomeBattlePoints
+Boa, perfeito! Então, é… Dá para me adiantar uns Pontos de Batalha? / Confia, depois eu mostro a minha gratidão.
+@BattleFrontier_Lounge3_Text_HowMuchCanYouSpot
+Beleza, beleza! E quanto dá para adiantar?
+@BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints
+Ah, não, não! Você não tem tudo isso de Pontos! / Não me faça perder tempo, pô!
+@BattleFrontier_Lounge3_Text_ThanksOffYouGo
+Heheh! Valeu mesmo! Agora vai lá!
+@BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints
+Ah, é você… Foi por pouco… / Odeio dizer isso, mas não tenho como devolver os seus Pontos… / Que sirva de lição para a próxima!
+@BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints
+Olha aí! Salve, craque! / Eu sabia! Eu sabia! Nós dois nos demos bem! / Toma os seus Pontos de volta e, claro, um agrado da minha parte!
+@BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge
+Se quiser outra, lembra de mim!
+@BattleFrontier_Lounge3_Text_NotInterested
+Não quer?! Quem não arrisca não petisca, hein!
+@BattleFrontier_Lounge3_Text_BackedWrongTrainer
+Apostei no Treinador errado de novo! / Vai ver é melhor eu lutar que nem todo mundo…
+@BattleFrontier_Lounge3_Text_TrainerGoodButRattled
+Aquele Treinador… / É bom, mas treme na base. Na Cúpula não dura…
+@BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges
+Esses Treinadores… O que estão fazendo parados? Deviam estar lutando.
+@BattleFrontier_Lounge4_Text_WonderIfInterviewsAiring
+Será que hoje passa entrevista com Treinador forte na TV?
+@BattleFrontier_Lounge4_Text_IfIOpenedRestaurantHere
+Se eu abrisse um boteco aqui, com pastel e caldo de cana, ficava rico na certa.
+@BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles
+Ufa… / Preciso respirar depois de tanta batalha… / Mas nem assim paro de pensar em tática e combinação.
+@BattleFrontier_Lounge5_Text_NatureGirlGreeting
+Hihihi! Eu sei o que os Pokémon estão pensando! / Deixa! Posso ver o seu Pokémon?
+@BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow
+Hum-hum… / Ele disse que gosta de lutar! Luta mesmo cheio de dodói!
+@BattleFrontier_Lounge5_Text_NatureGirlAttackHighDefenseLow
+Hum-hum… / Ele disse que gosta de lutar! Mas, com muito dodói, vai se cuidar!
+@BattleFrontier_Lounge5_Text_NatureGirlAttackHighSupportLow
+Hum-hum… / Ele disse que gosta de lutar! Mas, com muito dodói, fica danadinho!
+@BattleFrontier_Lounge5_Text_NatureGirlDefenseHighAttackLow
+Hum-hum… / Ele disse que gosta de se cuidar! Mas, com muito dodói, parte para cima!
+@BattleFrontier_Lounge5_Text_NatureGirlDefenseHighDefenseLow
+Hum-hum… / Ele disse que gosta de se cuidar! Com dodói ou sem dodói!
+@BattleFrontier_Lounge5_Text_NatureGirlDefenseHighSupportLow
+Hum-hum… / Ele disse que gosta de se cuidar! Mas, com muito dodói, fica danadinho!
+@BattleFrontier_Lounge5_Text_NatureGirlSupportHighAttackLow
+Hum-hum… / Ele disse que gosta de ser danadinho! Mas, com muito dodói, parte para cima!
+@BattleFrontier_Lounge5_Text_NatureGirlSupportHighDefenseLow
+Hum-hum… / Ele disse que gosta de ser danadinho! Mas, com muito dodói, vai se cuidar!
+@BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow
+Hum-hum… / Ele disse que gosta de ser danadinho! Até quando está cheio de dodói!
+@BattleFrontier_Lounge5_Text_NatureGirlEgg
+Que bobo! O Ovo está nanando! Não dá para conversar com ele!
+@BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon
+Que gracinha! A menininha diz que entende os Pokémon!
+@BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound
+Tenho a impressão de que essa menina está dizendo algo bem profundo.
+@BattleFrontier_Lounge5_Text_GirlPlaysAtRedHouseALot
+Eu sei de uma coisa! / Essa menina vive brincando lá na casa vermelha!
+@BattleFrontier_Lounge6_Text_WouldYouLikeToTrade
+Meu Pokémon é um {STR_VAR_2}. Conhece? Ele é um amorzinho. / Esse aqui eu troco com orgulho! / Quer trocar um {STR_VAR_1} pelo meu {STR_VAR_2}?
+@BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt
+Ai, que fofura! Obrigada! Prometo cuidar bem dele! / Ah! Cuida bem do meu {STR_VAR_2} também, viu?
+@BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon
+Ah, desculpa! Eu só troco por um {STR_VAR_1}.
+@BattleFrontier_Lounge6_Text_WellThatsFineToo
+Não quer? Tudo bem também. Volta para visitar a gente.
+@BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined
+Hihi! O Skitty é muito mais fofo do que eu pensava. Adorei!
+@BattleFrontier_Lounge7_Text_LeftTutorIntro
+Buhahaha! / Hoje nem parece, mas eu já fui uma Treinadora e tanto. / Diziam que eu era a beldade mais forte do pedaço, meu bem! / … … … … … … / Que foi? Não acredita, é? / Não sou como aquela gabola ali. Eu tenho talento de verdade! / Quer ver? Posso ensinar golpes especiais e charmosos aos seus Pokémon. / Mas minha aula não é de graça. Que tal pagar com uns Pontinhos de Batalha?
+@BattleFrontier_Lounge7_Text_LeftTutorWelcomeBack
+Buhahaha! / Voltou para aprender golpes especiais e charmosos?
+@BattleFrontier_Lounge7_Text_TeachWhichMove
+Tá bom, tá bom, olha aqui! Qual golpe eu ensino?
+@BattleFrontier_Lounge7_Text_MoveWillBeXBattlePoints
+{STR_VAR_1}, é? Sai por {STR_VAR_2} Pontos de Batalha, tá?
+@BattleFrontier_Lounge7_Text_TeachMoveToWhichMon
+Tá bom, tá bom, agora escolhe qual Pokémon vai aprender.
+@BattleFrontier_Lounge7_Text_HaventGotEnoughPoints
+Mas o quê… Você não tem Pontos que cheguem!
+@BattleFrontier_Lounge7_Text_IllTakeBattlePoints
+Viu como eu sou boa? Passa para cá os seus Pontos, meu bem!
+@BattleFrontier_Lounge7_Text_YouDontWantTo
+Como é? Não quer… / Se quiser ver do que eu sou capaz, volta quando quiser!
+@BattleFrontier_Lounge7_Text_RightTutorIntro
+Ihihihi! / Hoje é difícil de notar, mas eu já fui uma Treinadora fantástica. / Diziam que eu era a nadadora mais invencível da praia, viu? / … … … … … … / Que foi? Não acredita, é? / Não sou como aquela palhaça ali. Eu tenho experiência de verdade! / Quer ver? Posso ensinar golpes duros e bonitos aos seus Pokémon. / Mas minha aula não é de graça. Que tal pagar com uns Pontinhos de Batalha?
+@BattleFrontier_Lounge7_Text_RightTutorWelcomeBack
+Ihihihi! / Veio aprender golpes duros e bonitos?
+@BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong
+Do jeito que uma fala mal da outra, parece que essas duas não se bicam. / Mas, se fosse verdade, não ficavam aqui juntas, né?
+@BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful
+Quando eu era guri, essas duas eram fortes e lindas. / Eram as musas de todo Treinador. / E a idade não tirou nada da habilidade delas. / Os golpes estão até mais afinados. / Mas… não consigo deixar de pensar… / Como o tempo é cruel…
+@BattleFrontier_Lounge8_Text_WhatATrainerNeeds
+Do que um Treinador precisa… / Saber… Tática… Sorte… Coragem… Espírito… Bravura… E habilidade… / Pois eu tenho tudo isso! Ninguém me segura em prédio nenhum! / Hã? Pokémon? O que é isso?
+@BattleFrontier_Lounge8_Text_KnowAboutFrontierBrains
+Já ouviu falar dos Ases da Fronteira? / É como o Olavo chama os sete Treinadores que comandam os sete prédios daqui.
+@BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling
+Uma moça na Torre de Batalha falou que eu tenho muito talento para lutar! / Mas eu gosto mesmo é de Concurso! / Só que no Concurso eu vou mal! / Ter talento e gostar de uma coisa não é igual, né?
+@BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize
+Oi, aqui é o Balcão de Trocas. / Trocamos os seus Pontos de Batalha por lindos prêmios. / Escolha um da lista.
+@BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize
+Escolha um prêmio da lista.
+@BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase
+Você escolheu: {STR_VAR_1}. Está certo?
+@BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC
+Obrigada! Vamos mandar para o PC da sua casa.
+@BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize
+Aqui está o seu prêmio!
+@BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints
+Sinto muito… Seus Pontos não chegam…
+@BattleFrontier_ExchangeServiceCorner_Text_PCIsFull
+Sinto muito… O seu PC parece cheio…
+@BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt
+Sinto muito… Você não tem espaço para levar…
+@BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints
+Muito obrigada. / Volte quando juntar mais Pontos de Batalha.
+@BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant
+Deixa com a mamãe! / O que você quiser eu consigo, meu amor, custe o que custar!
+@BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher
+Com os itens daqui, meus Pokémon vão ficar mais fortes. / Ah, se vão! Pode apostar!
+@BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll
+Hã? Está olhando o quê? / Não gosto que fiquem encarando a minha pelúcia. / Se quer uma, vá ganhar a sua! Não é, Smoochum?
+@BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord
+Sabia disso? / Quanto mais você avança em qualquer prédio, mais Pontos de Batalha eles dão.
+@BattleFrontier_RankingHall_Text_ExplainRankingHall
+Este é o Salão dos Recordes. / Aqui homenageamos os Treinadores que deixaram grandes marcas na Fronteira de Batalha.
+@BattleFrontier_RankingHall_Text_DomePikeFactoryRecords
+Recordes da Cúpula, da Serpente e da Fábrica de Batalha
+@BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords
+Recordes do Palácio, da Arena e da Pirâmide de Batalha
+@BattleFrontier_RankingHall_Text_IsYourNameOnThisList
+Oi, o seu nome está nessa lista?
+@BattleFrontier_RankingHall_Text_WowThatsSuper
+Nossa, que demais! Também vou me esforçar!
+@BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName
+Ah, é? / Se visse o nome de um amigo aí, aposto que ia se esforçar mais!
+@BattleFrontier_RankingHall_Text_MyNamesNotUpThere
+Hum… Meu nome não está aí… / Também, né? Ainda não encarei desafio nenhum.
+@BattleFrontier_Mart_Text_ChaperonGrandson
+Viemos acompanhar o nosso neto. / Mas, já que estamos aqui, vamos levar umas lembrancinhas.
+@BattleFrontier_Mart_Text_ProteinMakeNiceGift
+Bem, o que acha disso? Não é um bom presente? / É…PRO…TE…Í…NA? Parece gostoso, né?
+@BattleFrontier_Mart_Text_FacilitiesDontAllowItems
+Em muitos prédios daqui não pode usar item durante a batalha. / Já não era fácil, e ainda tem essa!
+@BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon
+Tinha alguém aqui com um Pokémon que eu nunca vi. / Na Escola de Treinadores é que não ensinaram. / Onde será que se pega um desses?
+@BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena
+Bora! Próxima parada: Arena de Batalha! Deixa eu pegar os Pokémon certos no PC.
+@BattleFrontier_PokemonCenter_1F_Text_GoingThroughEveryChallenge
+Hihi… Vou encarar todos os desafios só com esse bebê!

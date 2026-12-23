@@ -17,7 +17,7 @@ Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 | SP | Pombicho | Venenoso/Voador | Pombo | Vive de migalhas nas praças. As manchas de tinta em suas penas vêm dos muros onde ele dorme. |
 | SP | Pichombo | Venenoso/Voador | Grafite | Pinta muros inteiros com as asas. Cada bando tem o seu traço, e disputa os prédios mais altos. |
 | AM | Botinho | Água/Fada | Botinho | Nada entre as árvores na época da cheia. Adora música e aparece perto das festas de beira de rio. |
-| AM | Botolábia | Água/Fada | Encantado | Nas noites de junho, sua marca em forma de chapéu brilha. Ninguém resiste ao seu olhar. |
+| AM | Botolabia | Água/Fada | Encantado | Nas noites de junho, sua marca em forma de chapéu brilha. Ninguém resiste ao seu olhar. |
 | RO | Mapingor | Sombrio/Planta | Mapinguari | Gigante da mata de Rondônia. Seu urro afasta quem entra na floresta para derrubar árvores. |
 | RS | Boitacha | Fogo/Fantasma | Fogo-Fátuo | Serpente que protege os campos do Sul contra queimadas. Seus muitos olhos guardam a luz dos dias. |
 | MA | Bumbrasa | Fogo/Fada | Bumba Boi | No Maranhão, ele desaparece no fim de cada São João e renasce no ano seguinte ao som das matracas. |
@@ -55,13 +55,51 @@ Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 | BA | Redengo | Planta/Normal | Rede | Vive deitado entre seus dois coqueiros, na Bahia. Quando resolve levantar, ninguém o segura. |
 
 ## Mega Evoluções
+São 30 no jogo: 19 oficiais e estas 11 nossas.
+
 | Pokémon | Pedra |
 |---|---|
 | Mega Gralhuca | Gralhucita |
 | Mega Onçalor | Onçalorita |
+| Mega Boitacha | Boitachita |
+| Mega Bumbrasa | Bumbrasita |
+| Mega Botolabia | Botolabita |
+| Mega Capivaro | Capivarita |
+| Mega Seringor | Seringorita |
+| Mega Assaltomon | Assaltita |
+| Mega Redengo | Redenguita |
+| Mega Sousauro | Sousaurita |
 | Mega Manguebit | Manguebita |
 
-Os Pokémon oficiais que aparecem no jogo mantêm os nomes deles. Os gritos e a compatibilidade com MTs dos nossos ainda são emprestados de outras espécies.
+Os Pokémon oficiais mantêm os nomes deles. Os 48 nossos e as 11 megas têm grito próprio, sintetizado do zero por `ferramentas/gritos.py`, e golpes que combinam com o desenho.
+
+## Desafio do coordenador
+Antes de lutar com o líder, é preciso passar na tarefa do coordenador, que fica na entrada do Ginásio. Quem já venceu o líder não precisa fazer.
+
+| Cidade | Coordenador | Tarefa |
+|---|---|---|
+| Pedra Grande | Zé Rimador | completar três rimas de cordel |
+| Ilha da Jangada | Contramestre Mola | responder a quatro golpes na roda de capoeira |
+| Nova Faísca | Cidão | entregar três pastéis pela cidade |
+| Águas Quentes | Nonô | fazer o Chá da Casa com a receita que três moradores sabem |
+| Ouro Velho | Tonho | achar a pepita pesada com duas pesagens |
+| Seringal | Cauã | achar três penas de arara |
+| Lança Céu | Cazumbá | adivinhar o número da contagem em quatro palpites |
+| Lagoa Funda | Bagual | vencer a Gralhuca do Minuano, que entra com a aura acesa |
+
+## Provas do Mar
+No litoral há seis provas no estilo de Alola. Cada uma tem uma pergunta da região e um Pokémon Totem, que entra com atributos reforçados e não pode ser capturado. A primeira vitória dá o Anel Z, e cada prova dá três Cristais Z.
+
+| Lugar | Totem | Cristais |
+|---|---|---|
+| Ilha da Jangada | Jangadim | Água, Lutador, Terra |
+| Porto Maré | Parabolejo | Elétrico, Voador, Veneno |
+| Praia da Rota 109 | Redengo | Normal, Planta, Inseto |
+| Baía Bela | Assaltomon | Sombrio, Pedra, Aço |
+| Lança Céu | Bumbrasa | Fogo, Fada, Psíquico |
+| Palafita | Botolabia | Gelo, Fantasma, Dragão |
+
+Na luta, com o cristal no Pokémon, aperte START na hora de escolher o golpe. Tudo isso sai de `ferramentas/desafios.py`.
 
 ## Cenários
 
@@ -72,7 +110,8 @@ Os Pokémon oficiais que aparecem no jogo mantêm os nomes deles. Os gritos e a 
 - **Nova Faísca** virou cidade grande paulistana: asfalto, faixa de pedestre, fliperama de neon, bicicletaria com bicicleta gigante, casa de laje com caixa-d'água, mural da arara, muros grafitados, fiação embolada, Kombi de pastel e orelhão.
 - **Sertão** é um mapa novo, a leste de Arraial do Meio: mandacarus, açude, três treinadores, Pokémon próprios e a casa do Mestre Raimundo, o cordelista.
 - **Rotas 101, 102 e 103** ganharam terra vermelha e ipês.
-- **O resto de Pindorama** usa a geografia do jogo base com cores tropicais, nomes, personagens e história próprios.
+- **Brejo Verde, Cinzal, Águas Quentes, Seringal, Baía Bela, Lança Céu, Lagoa Funda, Palafita e Planalto** ganharam casario próprio (`ferramentas/nove2.py`): sobrado cuiabano, casa goiana, palafita, calçadão carioca com Cristo e sambódromo, casarão de azulejo maranhense, chalé gaúcho e arcos modernistas.
+- **Interiores e o resto das rotas** usam a geografia do jogo base com cores tropicais.
 - **TV**: doze programas brasileiros sorteados (novela, futebol, receita, causos…).
 
 ## Sotaques
@@ -98,3 +137,66 @@ Cada lugar fala do seu jeito. As falas de rua das cidades foram escritas à mão
 | Estrada da Vitória | brasiliense |
 
 Ficam fora das regras: placas, mensagens do sistema, a família, Craudin, os vilões e a Elite dos Quatro, que têm voz própria.
+
+## Trilha
+Cada região tem pelo menos dez faixas instrumentais, geradas por `ferramentas/trilha.py`. A origem de cada uma está na tabela. "Tema original" quer dizer composto para este jogo, no gênero da região: não é uma música conhecida.
+
+| Região | Faixa | Gênero | Origem |
+|---|---|---|---|
+| Centro-Oeste | Catira do Terreiro | catira | tema original no gênero |
+| Centro-Oeste | Cururu da Viola de Cocho | cururu | tema original no gênero |
+| Centro-Oeste | Siriri do Pantanal | siriri | tema original no gênero |
+| Centro-Oeste | Guarânia do Rio Paraguai | guarania | tema original no gênero |
+| Centro-Oeste | Rasqueado Cuiabano | siriri | tema original no gênero |
+| Centro-Oeste | Chamamé Pantaneiro | chamame | tema original no gênero |
+| Centro-Oeste | Moda de Viola do Cerrado | moda | tema original no gênero |
+| Centro-Oeste | Folia do Divino | folia | tema original no gênero |
+| Centro-Oeste | Cavalhada de Mouros e Cristãos | marcha | tema original no gênero |
+| Centro-Oeste | Dança dos Mascarados | polca | tema original no gênero |
+| Nordeste | Baião do Sertão | baiao | tema original no gênero |
+| Nordeste | Vassourinhas | frevo | domínio público: Mathias da Rocha e Joana Batista Ramos |
+| Nordeste | Luar do Sertão | toada2 | domínio público: João Pernambuco (1883-1947) e Catulo da Paixão Cearense (1863-1946) |
+| Nordeste | A Jangada | xote | domínio público: Alberto Nepomuceno (1864-1920) |
+| Nordeste | Iaiá, Você Quer Morrer? | lundu | domínio público: Xisto Bahia (1841-1894) |
+| Nordeste | As Emboladas do Norte | coco | domínio público: João Pernambuco (1883-1947) |
+| Nordeste | Interrogando (jongo) | coco | domínio público: João Pernambuco (1883-1947) |
+| Nordeste | Pó de Mico | baiao | domínio público: João Pernambuco (1883-1947) |
+| Nordeste | Mulher Rendeira | xaxado | cantiga tradicional |
+| Nordeste | Sambalelê | coco | cantiga tradicional |
+| Nordeste | Ciranda, Cirandinha | ciranda | cantiga tradicional |
+| Norte | Carimbó do Ver-o-Rio | carimbo | tema original no gênero |
+| Norte | Siriá do Camarão | carimbo | tema original no gênero |
+| Norte | Lundu Marajoara | lundu | tema original no gênero |
+| Norte | Toada do Boi na Arena | toada | tema original no gênero |
+| Norte | Marabaixo da Beira do Rio | marabaixo | tema original no gênero |
+| Norte | Guitarrada da Palafita | guitarrada | tema original no gênero |
+| Norte | Retumbão da Marujada | retumbao | tema original no gênero |
+| Norte | Xote Bragantino | xote | tema original no gênero |
+| Norte | Banguê do Tocantins | retumbao | tema original no gênero |
+| Norte | Samba de Cacete | marabaixo | tema original no gênero |
+| Norte | Yara (Rasga o Coração) | toada2 | domínio público: Anacleto de Medeiros (1866-1907) |
+| Norte | O Guarany (tema) | marcha | domínio público: Carlos Gomes (1836-1896) |
+| Sudeste | Tico-Tico no Fubá | choro | domínio público: Zequinha de Abreu (1880-1935) |
+| Sudeste | Odeon | choro | domínio público: Ernesto Nazareth (1863-1934) |
+| Sudeste | Brejeiro | maxixe | domínio público: Ernesto Nazareth (1863-1934) |
+| Sudeste | Jura | samba | domínio público: Sinhô (1888-1930) |
+| Sudeste | Flor Amorosa | choro | domínio público: Joaquim Callado (1848-1880) |
+| Sudeste | O Pé de Anjo | marcha | domínio público: Sinhô (1888-1930) |
+| Sudeste | Com que Roupa? | samba | domínio público: Noel Rosa (1910-1937) |
+| Sudeste | Escovado | maxixe | domínio público: Ernesto Nazareth (1863-1934) |
+| Sudeste | O Boêmio | maxixe | domínio público: Anacleto de Medeiros (1866-1907) |
+| Sudeste | Sururu na Cidade | choro | domínio público: Zequinha de Abreu (1880-1935) |
+| Sudeste | Peixe Vivo | toada2 | cantiga tradicional |
+| Sudeste | Escravos de Jó e Cai, Cai, Balão | polca | cantiga tradicional |
+| Sul | Vanerão do Planalto | vanerao | tema original no gênero |
+| Sul | Chamamé da Fronteira | chamame | tema original no gênero |
+| Sul | Milonga do Fogo de Chão | milonga | tema original no gênero |
+| Sul | Xote da Serra | xote | tema original no gênero |
+| Sul | Rancheira do Chimarrão | valsa | tema original no gênero |
+| Sul | Bugio do Mato | bugio | tema original no gênero |
+| Sul | Chimarrita da Lagoa | vanerao | tema original no gênero |
+| Sul | Polca do Galpão | polca | tema original no gênero |
+| Sul | Fandango Caiçara | fandango | tema original no gênero |
+| Sul | Balaio (variações sobre a cantiga) | xote | cantiga tradicional |
+
+Partituras usadas como fonte: [nes-genetic-arranger](https://github.com/GiowGiow/nes-genetic-arranger) (dados CC BY 4.0, com MIDIs do acervo de Beatriz Kauffmann e do PDMX, CC0) e [harmonicon-songs](https://github.com/tcanabrava/harmonicon-songs) (MIT). Os arranjos são nossos.

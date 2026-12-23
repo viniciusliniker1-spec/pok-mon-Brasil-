@@ -1,0 +1,360 @@
+@BattleFrontier_BattleArenaLobby_Text_WelcomeToBattleArena
+Aqui se põe à prova o espírito de luta dos Treinadores! / Boas-vindas à Arena de Batalha! / Sou o seu guia no Torneio Mata-Mata!
+@BattleFrontier_BattleArenaLobby_Text_WishToTakeChallenge
+E então, vai encarar o desafio da Arena de Batalha?
+@BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge
+Ficamos no aguardo do seu desafio!
+@BattleFrontier_BattleArenaLobby_Text_ExplainChallenge
+Na Arena de Batalha acontece o Torneio Mata-Mata. / Cada um entra com três Pokémon. / Eles têm que ser postos na ordem em que vão lutar. / Na batalha, entra um de cada vez, nessa ordem. / Quem entra só sai quando a luta se decide. / Se em três turnos ninguém cair, a decisão vai para o juiz. / Se quiser dar uma pausa no desafio, salve o jogo. / Sem salvar, não dá para continuar depois. / Quem vencer sete Treinadores seguidos ganha Pontos de Batalha.
+@BattleFrontier_BattleArenaLobby_Text_OkayToSave
+Antes de entrar na Arena de Batalha, é preciso salvar. Tudo bem?
+@BattleFrontier_BattleArenaLobby_Text_WhichLevelMode
+A Arena tem dois desafios: Nível 50 e Nível Livre. Qual vai ser?
+@BattleFrontier_BattleArenaLobby_Text_SelectThreeMons
+Muito bem. Agora escolha os seus três Pokémon, por favor.
+@BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen
+Meu caro desafiante! / Faltam os três Pokémon exigidos para entrar. / Eles precisam ser de três espécies diferentes. / E também não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsEnd
+Quando estiver tudo pronto, volte aqui.
+@BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50
+Meu caro desafiante! / Faltam os três Pokémon exigidos para entrar. / Eles precisam ser de três espécies diferentes. / E todos têm que ser de Nível 50 ou menos. / E também não podem segurar itens iguais. / Ovos{STR_VAR_1}.
+@BattleFrontier_BattleArenaLobby_Text_GuideYouToArena
+Vou levar você até a Arena de Batalha.
+@BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown
+Meu caro desafiante! / Você desligou sem salvar o jogo, não foi? / É uma pena, mas isso desclassificou você do desafio. / Claro que dá para começar outro do zero.
+@BattleFrontier_BattleArenaLobby_Text_CongratsOnSevenWins
+Parabéns pela bela sequência de sete vitórias!
+@BattleFrontier_BattleArenaLobby_Text_RecordAchievement
+Seu feito será registrado. Espere enquanto eu salvo o jogo.
+@BattleFrontier_BattleArenaLobby_Text_PresentYouWithPrize
+Em homenagem às suas 7 vitórias seguidas, receba este prêmio.
+@BattleFrontier_BattleArenaLobby_Text_ReceivedPrize
+{PLAYER} recebeu o prêmio: {STR_VAR_1}.
+@BattleFrontier_BattleArenaLobby_Text_BagFullReturnForPrize
+Ué? Sua Bolsa parece cheia. / Abra espaço e volte para buscar o prêmio.
+@BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave
+Obrigado pela participação! / Espere enquanto eu salvo o jogo.
+@BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge2
+Ficamos no aguardo do seu próximo desafio!
+@BattleFrontier_BattleArenaLobby_Text_LookingForwardToArrivalSaveGame
+Estávamos à sua espera. / Antes de ir para a Arena, preciso salvar o jogo. Um momento.
+@BattleFrontier_BattleArenaLobby_Text_RecordLastMatch
+Quer gravar sua última luta da Arena no Passe da Fronteira?
+@BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack
+Perdi na decisão do juiz… / Acho que só ficar na defesa e não atacar foi furada…
+@BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked
+Ganhei na decisão! / Acertar golpe atrás de golpe deu certo, bah!
+@BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw
+Nossa luta deu empate. / Quando o tempo acabou, os dois Pokémon estavam com quase os mesmos PS.
+@BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant
+Na Arena, a ordem dos Pokémon é tudo. / Se o primeiro tem uma fraqueza, ponha em segundo alguém que bata forte em quem ganha dele. / Assim se monta uma equipe das boas.
+@BattleFrontier_BattleArenaLobby_Text_RulesAreListed
+As regras do Torneio Mata-Mata estão escritas aqui.
+@BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading
+Qual parte você quer ler?
+@BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules
+O Torneio Mata-Mata tem regras próprias. / Cada luta dura só três turnos. / Se ninguém cair em três turnos, a decisão vai para o juiz. / O juiz escolhe o vencedor pelo jeito que cada Pokémon lutou. / E não dá para trocar de Pokémon até a luta ser decidida.
+@BattleFrontier_BattleArenaLobby_Text_ExplainMindRules
+O primeiro critério é a “Mente”: mede quem foi mais ofensivo. / Conta quantas vezes o Treinador mandou atacar.
+@BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules
+O segundo critério é a “Técnica”: mede o bom uso dos golpes. / Se o golpe funciona, a nota sobe. / Se o golpe falha, a nota desce. / Em ataques, sobe se for supereficaz e desce se for pouco eficaz. / Golpes de proteção não aumentam a nota. / E errar por causa da proteção do rival não diminui a nota.
+@BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules
+O terceiro critério é o “Corpo”: mede os PS que sobraram no fim. / Compara os PS do começo da luta com os que restaram.
+@BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon
+Uma vitória sobre a Magnata da Arena e sete Treinadores vencidos! / Parabéns pelo desafio esplêndido!
+@BattleFrontier_BattleArenaLobby_Text_PleaseAcceptBattlePoints
+Pelo seu espírito incansável, aceite estes Pontos de Batalha.
+@BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer
+Juiz: A vitória é de {PLAYER}!
+@BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent
+Juiz: A vitória é de {STR_VAR_1}!
+@BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored
+Seus Pokémon vão ser curados por completo.
+@BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent
+Agora vem o 2º adversário! Tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent
+Agora vem o 3º adversário! Tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent
+Agora vem o 4º adversário! Tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent
+Agora vem o 5º adversário! Tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent
+Agora vem o 6º adversário! Tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent
+Agora vem o 7º adversário! Tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown
+Quer salvar o jogo e parar por agora?
+@BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge
+Quer desistir do Torneio Mata-Mata?
+@BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait
+Salvando o jogo. Espere um pouco.
+@BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle
+Quer gravar sua última batalha no Passe da Fronteira?
+@BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon
+Meu caro desafiante! / Sua habilidade é de cair o queixo! / Agora queremos que enfrente a nossa líder, a Magnata da Arena!
+@BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon
+É a luta contra a Magnata da Arena! Tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta
+Juiz: É a Magnata da Arena! Abram alas para a Greta!
+@BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger
+Greta: Bah, tchê! / …Peraí, tu que és o desafio?
+@BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight
+Ah, é? Hum… Hmhm…
+@BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy
+Não sei nem como dizer… Sendo bem sincera, tu parece meio fraco. Tens certeza que me aguentas? / Hum… / Tá bom, tchê! Vamos começar de leve!
+@BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle
+Bora! Quero ver tu acender o meu fogo de peleia!
+@BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll
+Greta: Ai, peraí! Não é que tu és forte mesmo? / Gostei de ti! Me mostra o teu Passe da Fronteira.
+@BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol
+O Símbolo da Coragem foi gravado no Passe da Fronteira!
+@BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime
+Hum… / A próxima vai ser tri divertida! Mal posso esperar!
+@BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain
+Greta: Bah, até que enfim! Tu chegaste até mim! / Eu já estava preocupada com a demora! Queria demais lutar contigo de novo!
+@BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady
+… … … E aí, tudo pronto?
+@BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort
+Não aceito corpo mole! Te prepara para uma surra daquelas!
+@BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted
+Vamos, seu juiz! Começa logo essa peleia!
+@BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway
+Greta: Aaaah! Me atropelaste! Mostra o teu Passe da Fronteira!
+@BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine
+O Símbolo da Coragem ganhou um brilho dourado!
+@BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose
+Grrr! Que raiva que me dá! / Se a gente lutar de novo, eu não perco! Não te esquece! Tchau!
+@BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay
+É a sua primeira vez aqui? Venha por aqui, por favor!
+@BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier
+A linha de frente das batalhas Pokémon! Boas-vindas à Fronteira de Batalha!
+@BattleFrontier_ReceptionGate_Text_IssueFrontierPass
+Quem vem pela primeira vez ganha o Passe da Fronteira. / Ele vale em todos os prédios da Fronteira de Batalha. / Aqui está!
+@BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass
+{PLAYER} recebeu o Passe da Fronteira.
+@BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass
+{PLAYER} guardou o Cartão de Treinador no Passe da Fronteira.
+@BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier
+Aproveite tudo que a Fronteira de Batalha tem para oferecer!
+@BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame
+???: Olha só quem está aqui! {PLAYER}{KUN}! Você veio mesmo!
+@BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay
+Guia: Seu Olavo! Bom dia para o senhor!
+@BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere
+Olavo: Que alegria ver você aqui, de verdade! / Vá com calma e conheça tudo. / E claro, sinta o gosto da batalha na sua forma mais pura. / Eu também moro aqui. Quando der, passa lá em casa para um café.
+@BattleFrontier_ReceptionGate_Text_YourGuideToFacilities
+Sou o guia dos prédios da Fronteira de Batalha.
+@BattleFrontier_ReceptionGate_Text_LearnAboutWhich2
+Sobre qual deles você quer saber?
+@BattleFrontier_ReceptionGate_Text_BattleTowerInfo
+A Torre de Batalha é a torre gigante, símbolo da Fronteira. / Tem salas para batalhas individuais, em dupla, em parceria e por conexão.
+@BattleFrontier_ReceptionGate_Text_BattleDomeInfo
+A Cúpula de Batalha é o prédio enorme em forma de ovo. / Lá acontecem os Torneios de Batalha. / Tem torneio individual e em dupla.
+@BattleFrontier_ReceptionGate_Text_BattlePalaceInfo
+O Palácio de Batalha é o prédio vermelho à direita da Fronteira. / Tem salões para batalhas individuais e em dupla.
+@BattleFrontier_ReceptionGate_Text_BattleArenaInfo
+A Arena de Batalha parece uma academia de luta e fica no centro, à direita. / Lá acontece o Torneio Mata-Mata.
+@BattleFrontier_ReceptionGate_Text_BattleFactoryInfo
+A Fábrica de Batalha é o prédio grande mais perto daqui. / Lá acontece o Troca-Troca, com Pokémon alugados. / Tem modo individual e em dupla.
+@BattleFrontier_ReceptionGate_Text_BattlePikeInfo
+A Serpente de Batalha é o prédio com cara de cobra, no centro, à esquerda. / Lá acontece a Escolha de Batalha.
+@BattleFrontier_ReceptionGate_Text_BattlePyramidInfo
+A Pirâmide de Batalha é aquela pirâmide imensa. / Lá acontece a Aventura de Batalha.
+@BattleFrontier_ReceptionGate_Text_RankingHallInfo
+O Salão dos Recordes fica perto da Torre de Batalha. / Lá estão as melhores marcas de quem encarou os desafios da Fronteira.
+@BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo
+O Balcão de Trocas fica perto da Torre de Batalha. / Lá você troca seus Pontos de Batalha por prêmios de primeira.
+@BattleFrontier_ReceptionGate_Text_YourGuideToRules
+Eu explico as regras que valem para todos os desafios da Fronteira de Batalha.
+@BattleFrontier_ReceptionGate_Text_LearnAboutWhat
+O que você quer saber?
+@BattleFrontier_ReceptionGate_Text_LevelModeInfo
+Todo desafio da Fronteira tem dois modos: Nível 50 e Nível Livre.
+@BattleFrontier_ReceptionGate_Text_Level50Info
+No modo Nível 50 entram Pokémon até o Nível 50. / Mas atenção: nenhum adversário vai ter Pokémon abaixo desse nível. / É a porta de entrada da Fronteira de Batalha. / Sugerimos que você comece por ele.
+@BattleFrontier_ReceptionGate_Text_OpenLevelInfo
+No Nível Livre, não há limite de nível. / O nível dos adversários acompanha o dos seus Pokémon. / Mas nenhum deles vai ter Pokémon abaixo do Nível 60.
+@BattleFrontier_ReceptionGate_Text_MonEntryInfo
+Quase todo Pokémon pode participar dos desafios. / Só não valem Ovos e certas espécies. / O número de Pokémon depende do prédio. / Em nenhum deles é permitido repetir a espécie.
+@BattleFrontier_ReceptionGate_Text_HoldItemsInfo
+Nos desafios da Fronteira, os Pokémon não podem segurar itens iguais. / Confira antes de entrar se cada um está com um item diferente.
+@BattleFrontier_ReceptionGate_Text_YourGuideToFrontierPass
+Eu explico como funciona o Passe da Fronteira.
+@BattleFrontier_ReceptionGate_Text_LearnAboutWhich1
+Sobre o que você quer saber?
+@BattleFrontier_ReceptionGate_Text_SymbolsInfo
+A Fronteira de Batalha tem sete prédios. / Quem se destaca pode ganhar um símbolo em cada um. / Para isso, é preciso vencer muitos Treinadores seguidos ou ganhar vários torneios. / Fácil não é. Boa sorte!
+@BattleFrontier_ReceptionGate_Text_RecordedBattleInfo
+Dá para gravar uma batalha no seu Passe da Fronteira. / Pode ser uma batalha com os amigos. / Ou uma daqui da Fronteira, menos da Serpente e da Pirâmide. / No fim da batalha, você escolhe se quer gravar.
+@BattleFrontier_ReceptionGate_Text_BattlePointsInfo
+Pontos de Batalha são o prêmio de quem luta bem na Fronteira. / Você pode trocar por prêmios no Balcão de Trocas.
+@BattleFrontier_OutsideWest_Text_LongDreamedAboutBattleFrontier
+A Fronteira de Batalha… Sonhei a vida toda com um lugar assim.
+@BattleFrontier_OutsideWest_Text_BattleDomeSign2
+CÚPULA DE BATALHA|Vire um craque imbatível!
+@BattleFrontier_OutsideWest_Text_QuestionMarkUnderConstruction
+??????|Em obras!
+@BattleFrontier_OutsideWest_Text_BattleDomeSign
+CÚPULA DE BATALHA|O caminho do craque invencível!
+@BattleFrontier_OutsideWest_Text_BattleFactorySign
+FÁBRICA DE BATALHA|Ache os Pokémon mais fortes!
+@BattleFrontier_OutsideWest_Text_BattlePikeSign
+SERPENTE DE BATALHA|Escolha um dos três caminhos!
+@BattleFrontier_OutsideWest_Text_ThisIsBattleTower
+Esta é a Torre de Batalha. / Os Treinadores trazem seus melhores Pokémon para lutas eliminatórias.
+@BattleFrontier_OutsideWest_Text_MayISeeYourTicket
+Oi, veio pegar a balsa? Posso ver o seu bilhete?
+@BattleFrontier_OutsideWest_Text_MustHaveTicketToBoard
+{PLAYER} não tem o bilhete… / Sinto muito, viu? / Sem bilhete não dá para embarcar.
+@BattleFrontier_OutsideWest_Text_WhereWouldYouLikeToGo
+{PLAYER} mostrou o bilhete. / Perfeito! É só isso mesmo! / E para onde vai ser?
+@BattleFrontier_OutsideWest_Text_SlateportItIs
+Então é Porto Maré!
+@BattleFrontier_OutsideWest_Text_LilycoveItIs
+Então é Baía Bela!
+@BattleFrontier_OutsideWest_Text_SailWithUsAnotherTime
+Volte para navegar com a gente!
+@BattleFrontier_OutsideWest_Text_PleaseBoardFerry
+Suba na balsa e aguarde a partida.
+@BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo
+Então, para onde vai ser?
+@BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends
+Lá na rua eu ganho de todo mundo. Mas aqui… só levo surra!
+@BattleFrontier_OutsideWest_Text_CantFindBattleTower
+Quero ir na Torre de Batalha, mas nem com o mapa eu acho, sô! / Esse lugar é grande demais da conta!
+@BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere
+Eu queria chegar já lutando, visse? / Mas a balsa me deixou enjoado… Urrrgh…
+@BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere
+Não é qualquer um que entra aqui, não. / Só vem quem já provou que é forte. / Por isso muito Treinador nem sabe que a Fronteira existe.
+@BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons
+Ô, mano… / Certeza que dá para entrar no desafio sem ter nenhum Pokémon?
+@BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons
+Hã… Deve dar, meu. / Eu acho… / Lembra daquele grandão bravo? Ele falou: “Eu empresto os Pokémon!”
+@BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons
+Ali é a Fábrica de Batalha. Dá para alugar Pokémon forte. / Mas eu fico pensando: quem será que cria esses Pokémon de aluguel?
+@BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper
+Tenho medo de entrar na Serpente por causa do Seviper… / M-mas já que vim até aqui, vou encarar tudo! …Ai, que arrepio…
+@BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge
+Oba! Ganhei! Agora vou encarar a Serpente de Batalha!
+@BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling
+Acho que sou o único aqui que, vai saber por quê, prefere pescar a lutar. / Oi? Aqui não dá peixe? Ô, desgosto…
+@BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol
+Hoje eu só paro de lutar quando ganhar um símbolo. Tô nem aí!
+@BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome
+Ora, vai para a Cúpula de Batalha? / Boa sorte! Que nós dois avancemos até nos encontrarmos lá.
+@BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa
+Vô, é aqui! A Cúpula de Batalha é aqui! Vai lá e arrebenta, vô!
+@BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe
+Então essa é a tal da Cúpula? Não vou perder para velho engomado! / Mas cadê a entrada disso?
+@BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo
+Até outro dia, aqui não tinha nada. / E olha isso agora! Vou trazer mainha para ver.
+@BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier
+Enfim cheguei à Fronteira de Batalha! / Com meu charme e meu talento, vou dar o que falar!
+@BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople
+Nhoc, nhoc… / Essa praça só tem gente forte, né? / Nhoc, nhoc…
+@BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike
+Croc, nhoc… / Outro dia topei com uma moça lá na Serpente de Batalha. / Tinha um olhar brabo que só vendo. / Croc, nhoc… / Ela gritou: “Para de comer!” e me deu uma surra. / Foi de arrepiar o cabelo, sô. / Croc, nhoc…
+@BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet
+Quê? Isso não é nada, menina! / Da última vez que torci, ele olhou nos meus olhos e saiu até faísca!
+@BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering
+O quêêê?! Pfff! / Isso só aconteceu porque você estava do meu lado! / O Ás da Cúpula olhou por causa do MEU grito!
+@BattleFrontier_OutsideWest_Text_DomeAceIsMine
+Xiu! Parem com esse auê! / Torcida de ocasião que vá torcer para Líder de Ginásio! / O Ás da Cúpula é meu! Meu único ídolo!
+@BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers
+Está vendo aquelas pessoas brigando ali? / Nem parece, mas já foram Treinadoras das boas. / Eram fortes demais, e famosas. / Até que um Treinador acabou com elas num torneio. / A surra foi tão grande que se apaixonaram por ele. / Agora são só fãs. Todo dia vão torcer lá na Cúpula.
+@BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier
+Ouvi dizer que viram um Pokémon de cauda bem comprida por aqui. / Deve ser uma fofura… / Ah, o desafio que espere! Vou atrás desse bichinho!
+@BattleFrontier_OutsideEast_Text_BattleTowerSign
+TORRE DE BATALHA|Mantenha as vitórias!
+@BattleFrontier_OutsideEast_Text_BattlePalaceSign
+PALÁCIO DE BATALHA|Fique de olho nos Pokémon!
+@BattleFrontier_OutsideEast_Text_BattleArenaSign
+ARENA DE BATALHA|Que venham as equipes fortes!
+@BattleFrontier_OutsideEast_Text_BattlePyramidSign
+PIRÂMIDE DE BATALHA|Avance na Aventura!
+@BattleFrontier_OutsideEast_Text_RankingHallSign
+SALÃO DOS RECORDES|Mire numa nova marca!
+@BattleFrontier_OutsideEast_Text_ExchangeCornerSign
+BALCÃO DE TROCAS|Troque seus Pontos de Batalha!
+@BattleFrontier_OutsideEast_Text_BattleTowerFeelsSpecial
+Nossa! É enorme! / A Torre de Batalha tem algo de especial. É diferente das outras.
+@BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier
+Meu grande sonho é vencer a Fronteira E a Liga Pokémon. / E se eu conseguir… / Eu… eu vou perguntar se a Mimi, minha vizinha, quer ser minha amiga!
+@BattleFrontier_OutsideEast_Text_PyramidTooHarsh
+Essa Pirâmide é osso! Não chego no topo de jeito nenhum! / Já que não tem jeito, será que dá para escalar por fora?
+@BattleFrontier_OutsideEast_Text_ThriveInDarkness
+Eu cresço no escuro… Sim… E o que me merece? Só a Pirâmide de Batalha… / Que tal vagar comigo no breu, no mais completo desespero?
+@BattleFrontier_OutsideEast_Text_PutTogetherUltimateTeam
+Fiquei uma semana sem dormir, mas montei a equipe perfeita! / Não tem como perder, sério mesmo. Partiu invadir a Arena!
+@BattleFrontier_OutsideEast_Text_DidScottBringYouHere
+O Olavo também trouxe você? Qual é a desse cara? / Dizem que ele sabe achar Treinador bom, mas… / Eu nunca vi ele lutar.
+@BattleFrontier_OutsideEast_Text_BelieveInYouBuddy
+Zigue! Eu acredito em você, amigão! / Se ganhar, faço o petisco que você quiser!
+@BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody
+Dizem que sou intrometida, mas é mais forte que eu. / Seu boné está torto! Olha o lixo no chão! Ih, já é hora da janta! / Não sei se aguento só ficar olhando lá no Palácio…
+@BattleFrontier_OutsideEast_Text_OnceBeatGymLeader
+Não dou nada hoje, mas já ganhei de um Líder de Ginásio. / Vai ver é hora de tentar a glória de novo.
+@BattleFrontier_OutsideEast_Text_FastOnBikeAndBattles
+Sou ligeiro na bike e na batalha também, mermão. / Ganho num piscar de olhos!
+@BattleFrontier_OutsideEast_Text_BetterThanDaddyAtPokemon
+Eu sou melhor que o papai em Pokémon.
+@BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy
+Vai, minha princesa! Ganha umas para o papai! / Você puxou a sua mãe: vai mandar em todo mundo!
+@BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena
+Foi um custo chegar aqui, mas ouvi que tinha uma moça linda na Arena. / E sabe o que eu achei? / Um monte de lutador suado e fedido!
+@BattleFrontier_OutsideEast_Text_SometimesImportantOldManInThere
+Às vezes vejo um senhor importante entrar ali. / Ele tem uns Pokémon da hora. E parece ser gente boa.
+@BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid
+Conhece a lenda da Pirâmide de Batalha? / Quando um Treinador valente buscar o topo dourado, surgirá um homem entre os homens. / Não conhece? Claro que não! Acabei de inventar! / O que quer dizer? Ah, isso eu não conto!
+@BattleFrontier_OutsideEast_Text_GotWipedOut
+Pô! Eu nunca tinha perdido na vida! / E levei uma lavada sem dó! / E ainda me dizem que não tenho talento?! Pô!
+@BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower
+Ele topou com um Treinador forte demais na Torre de Batalha. / Agora olha a situação… / Se for lá, vá com cuidado, viu?
+@BattleFrontier_OutsideEast_Text_EnoughBattlePointsForDoll
+Isso! Juntei os Pontos de Batalha! / Vou trocar por mais uma pelúcia gigante!
+@BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere
+Ah, então esse é o Salão dos Recordes! / Quero entrar para a história como supercampeão e ter meu nome aqui.
+@BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou
+Com você do meu lado, meu dengo, eu posso tudo.
+@BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome
+Ai, meu xodó, você é maravilhoso! / Ai, não aguento mais esperar! / Vamos agora para uma sala de batalha em parceria! / Juntinhos, a força do nosso amor vence qualquer um. / Vai cair todo mundo na nossa frente, feito dominó!
+@BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers
+A Fronteira de Batalha não é só para Treinador forte. / Parece que chamaram gente com todo tipo de talento. / Esse Olavo… / Vai ver construiu isso aqui com um plano maior…
+@BattleFrontier_OutsideEast_Text_OddTreeHereSeemsToWiggle
+Com licença, meu jovem. Você enxerga bem? / Tem uma árvore esquisita ali na frente, e para mim ela está se mexendo.
+@BattleFrontier_OutsideEast_Text_OnceAnOddTreePastHere
+Com licença, meu jovem. Você tem boa memória? / Eu acho que tinha uma árvore esquisita ali na frente.
+@BattleFrontier_OutsideEast_Text_StickyMonWithLongTail
+Eu… eu vi! / Tinha um Pokémon meio grudento, de cauda comprida, lá na frente! / Estava escondido na pedra, me encarando!
+@BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier
+Olavo: Entra, entra! Fica à vontade! Heheh… Não repara no aperto. / {PLAYER}{KUN}, agora sim, oficialmente: boas-vindas à Fronteira de Batalha. / Isso aqui é o meu sonho. Levou anos e anos, mas enfim saiu do papel.
+@BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal
+Pensando bem, foi uma estrada longa… / Saí de casa sozinho atrás de Treinadores fortes. / Ninguém imagina o tempo e o suor que isso custou.
+@BattleFrontier_ScottsHouse_Text_HaveThisAsMementoOfOurPathsCrossing
+Mas isso já passou. Para que ficar remoendo? / Só quero que você lute até o coração dizer chega. / {PLAYER}{KUN}, fica com isso de lembrança das vezes que a gente se cruzou na estrada.
+@BattleFrontier_ScottsHouse_Text_ExplainBattlePoints
+Olavo: Seus Pontos de Batalha aparecem no Passe da Fronteira. / Quanto melhor você for aqui, mais pontos vai juntar. / Use como quiser: dá até para trocar por itens.
+@BattleFrontier_ScottsHouse_Text_ExpectingGreatThings
+Eu boto a maior fé em você!
+@BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers
+Olavo: Cada Treinador é de um jeito e leva a sua vida. / Mas na hora da batalha, tanto faz quem a pessoa é. / Ali todo mundo é igual! / É dessa pureza que eu gosto. / Por isso rodo o país todo atrás de quem luta a sério e convido para cá.
+@BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain
+Olavo: Já topou com algum Ás da Fronteira? / Ou melhor: já ganhou símbolo de algum? / Escolhi um por um, os Treinadores mais fortes que existem. / Mas aposto que até eles vão levar um susto com você!
+@BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier
+Olavo: Você não vive só de batalha, né? / Se não me engano, também está fazendo uma Pokédex. / Pois adivinha só! / Dá para achar Pokémon selvagem por aqui na Fronteira… Fufufu!
+@BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols
+Olavo: Está gostando da Fronteira de Batalha? / …Peraí… Eita! / O seu Passe! Você juntou todos os símbolos de prata! / Isso é mais que impressionante! Eu sabia que você era forte! / Não costumo fazer isso, mas hoje é um dia especial! / Fica com isso aqui. Sei que vai usar bem.
+@BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols
+Olavo: Tomara que esteja curtindo tudo aqui na Fronteira. / …Peraí… Não acredito nos meus olhos! / O seu Passe! Você juntou todos os símbolos de ouro! / Isso é mais que fenomenal! Você é incrível, como eu desconfiava! / … … … … … … / {PLAYER}, você tem que aceitar isso! / Acho que vai saber dar valor ao meu presente!
+@BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere
+Modéstia à parte, reconheço um bom Treinador de longe. / Que bom que eu trouxe você para cá!
+@BattleFrontier_ScottsHouse_Text_BerryPocketStuffed
+O seu bolso de frutas está lotado.
+@BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow
+Olavo: Fiquei sabendo! Você mandou na Torre de Batalha! Mais de 50 Treinadores seguidos? / Que beleza! Isso aqui é seu!
+@BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow
+Olavo: Minha nossa! Você atropelou a Torre de Batalha! Mais de 100 Treinadores seguidos? / Isso é um absurdo de bom! Tem que ficar com isso!
+@BattleFrontier_ScottsHouse_Text_ExpectingToHearEvenGreaterThings
+Agora vou esperar notícias maiores ainda de você!
+@BattleFrontier_ScottsHouse_Text_ComeBackForThisLater
+Opa, se já está com muita coisa, volta depois para buscar.

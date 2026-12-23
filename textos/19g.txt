@@ -1,0 +1,734 @@
+@gText_ApprenticePleaseTeach0
+Você é… {PLAYER}? Ai! Snif… buá… / Ai! D-desculpa… Fico tão nervoso que choro… / Eu sou o {STR_VAR_1} e sou seu fã, {PLAYER}. / Meu sonho era encontrar você e perguntar tudo sobre Pokémon. / Por favor, {PLAYER}! Me ensina!
+@gText_ApprenticeRejectTeaching0
+Buááá! Por favorzinho! Eu tô até chorando… Me ensina, vai!
+@gText_ApprenticeWhichLevelMode0
+Buá! Que emoção! / Na Torre de Batalha tem Nível 50 e Nível Livre, né? / Qual combina mais comigo?
+@gText_ApprenticeLevelModeThanks0
+{STR_VAR_1}? Entendido! É para lá que eu vou! / Snif… Muito obrigado, viu…
+@gText_ApprenticeWhichMonFirst0
+Snif… Oi, {PLAYER}… / Preciso de um Pokémon para abrir a batalha. / Qual destes você escolheria?
+@gText_ApprenticeWhichMon0
+Snif… Oi, {PLAYER}… / Estou na dúvida entre criar {STR_VAR_1} ou {STR_VAR_2}. / Qual dos dois você acha melhor?
+@gText_ApprenticeWhichMove0
+Snif… Oi, {PLAYER}… / Quero ensinar um golpe a {STR_VAR_1}. / {STR_VAR_2} ou {STR_VAR_3}: qual você recomenda?
+@gText_ApprenticeWhatHeldItem0
+Snif… Oi, {PLAYER}… / Quero que {STR_VAR_1} segure um item bom. / Qual você daria?
+@gText_ApprenticePickWinSpeech0
+Snif… Oi, {PLAYER}… / Quero dizer uma coisa bonita quando ganhar uma batalha. / Tem alguma frase boa para mim?
+@gText_ApprenticeMonFirstThanks0
+Buá! Que emoção! Começar com {STR_VAR_1}? Entendi! / Snif… Muito obrigado, viu…
+@gText_ApprenticeMonThanks0
+Buá! Que emoção! Então vai ser {STR_VAR_1}! / Snif… Muito obrigado, viu…
+@gText_ApprenticeMoveThanks0
+Buá! Que emoção! {STR_VAR_1} é melhor, então? Vou ensinar esse! / Snif… Muito obrigado, viu…
+@gText_ApprenticeThanksHeldItem0
+Buá! Que emoção! {STR_VAR_1}, então? Vou atrás de um! / Snif… Muito obrigado, viu…
+@gText_ApprenticeThanksNoHeldItem0
+Buá! Que emoção! Sem item, então. Vou fazer assim! / Snif… Muito obrigado, viu…
+@gText_ApprenticeItemAlreadyRecommended0
+Esse eu já conheço: {STR_VAR_1}. Queria outro. / Ou é melhor {STR_VAR_2} ficar sem nada?
+@gText_ApprenticeHoldNothing0
+Quer dizer que {STR_VAR_1} vai sem item?
+@gText_ApprenticeWinSpeechThanks0
+{STR_VAR_1} / Buá! Que emoção! Perfeito! Vou decorar! / Aprendi muito com você, {PLAYER}. / Quando a gente se encontrar de novo, vai ser para lutar!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Intro
+Meu nome é {STR_VAR_3}. / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Snif… Faz dupla comigo, por favor!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Accept
+Sério? Jura? Buááá, que alegria! / Desculpa o choro… Vou fazer a inscrição! Não sai daí!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Reject
+Snif… Buááá…
+@gText_ApprenticePleaseTeach1
+Caraca! Você é {PLAYER}, né? Você é forte pra caramba, né? / Eu sou o {STR_VAR_1}! Virei Treinador agorinha! / Por favor, {PLAYER}! Me ensina tudo de ser Treinador!
+@gText_ApprenticeRejectTeaching1
+Ah, por quê? Por favor! Por favorzinho! Me ensina, vai!
+@gText_ApprenticeWhichLevelMode1
+Oba! Demais! / Quero encarar a Torre, mas empaquei no começo. / Vou de Nível 50 ou de Nível Livre?
+@gText_ApprenticeLevelModeThanks1
+{STR_VAR_1}, então? Vou dar tudo lá! / Valeu por me ensinar!
+@gText_ApprenticeWhichMonFirst1
+Oba! É {PLAYER}! / Dizem que quem entra primeiro decide a batalha. / Dos que eu tenho, com qual eu começo?
+@gText_ApprenticeWhichMon1
+Oba! É {PLAYER}! / Não durmo pensando nisso: {STR_VAR_1} ou {STR_VAR_2}? / Me ajuda a escolher?
+@gText_ApprenticeWhichMove1
+Oba! É {PLAYER}! / É sobre os golpes de {STR_VAR_1}. / Estou entre {STR_VAR_2} e {STR_VAR_3}. Qual é melhor?
+@gText_ApprenticeWhatHeldItem1
+Oba! É {PLAYER}! / Você dá itens para os Pokémon segurarem? / Qual seria bom para {STR_VAR_1}?
+@gText_ApprenticePickWinSpeech1
+Oba! É {PLAYER}! / Quando eu ganhar, o que eu grito? / Pensa numa frase caprichada!
+@gText_ApprenticeMonFirstThanks1
+Oba! Demais! {STR_VAR_1} na frente, então? Vou fazer assim! / Valeu por me ensinar!
+@gText_ApprenticeMonThanks1
+Oba! Demais! {STR_VAR_1}? Vou já atrás de um bem forte! / Valeu por me ensinar!
+@gText_ApprenticeMoveThanks1
+Oba! Demais! Então fica {STR_VAR_1}! / Valeu por me ensinar!
+@gText_ApprenticeThanksHeldItem1
+Oba! Demais! Então é {STR_VAR_1} que eu vou usar! / Valeu por me ensinar!
+@gText_ApprenticeThanksNoHeldItem1
+Oba! Demais! Então está decidido: sem item! / Valeu por me ensinar!
+@gText_ApprenticeItemAlreadyRecommended1
+Mas {STR_VAR_1} já me indicaram antes… Queria um item diferente. / Ou {STR_VAR_2} não precisa segurar nada?
+@gText_ApprenticeHoldNothing1
+Ué? Então {STR_VAR_1} não precisa segurar nada?
+@gText_ApprenticeWinSpeechThanks1
+{STR_VAR_1} / Oba! Demais! Que frase! É minha agora! / Vou sair por aí lutando. Quem sabe não enfrento você, {PLAYER}? / Até lá!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Intro
+Oba! Demais! / Eu sou o {STR_VAR_3}, aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Bora fazer dupla! Bora, bora!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Accept
+Oba! Vou correndo fazer a inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Reject
+Ah, por quê? Eu queria tanto, {PLAYER}!
+@gText_ApprenticePleaseTeach2
+É… Você é {PLAYER}? Meu nome é {STR_VAR_1}. / Quero ser Treinador, mas não sei por onde começar… / Como você é famoso, pensei em pedir um conselho. / {PLAYER}, me dá uma ajuda?
+@gText_ApprenticeRejectTeaching2
+Ah, mas… / Eu quero mesmo ser Treinador! / Por favor, responde às minhas perguntas?
+@gText_ApprenticeWhichLevelMode2
+Certo, entendi! / Minha primeira dúvida é sobre a Torre de Batalha. / Nível 50 ou Nível Livre: qual eu devo encarar?
+@gText_ApprenticeLevelModeThanks2
+Então é {STR_VAR_1}! Decidido! / Até a próxima!
+@gText_ApprenticeWhichMonFirst2
+Oi, {PLAYER}! / Dos meus Pokémon, qual deve entrar primeiro na batalha?
+@gText_ApprenticeWhichMon2
+Oi, {PLAYER}! / Quero um Pokémon novo no time: {STR_VAR_1} ou {STR_VAR_2}? / Com qual você ficaria?
+@gText_ApprenticeWhichMove2
+Oi, {PLAYER}! / {STR_VAR_1} pode aprender {STR_VAR_2} ou {STR_VAR_3}. / Qual dos dois eu ensino?
+@gText_ApprenticeWhatHeldItem2
+Oi, {PLAYER}! / {STR_VAR_1} está de mãos vazias. / Que item combina com ele?
+@gText_ApprenticePickWinSpeech2
+Oi, {PLAYER}! / Está tudo pronto, menos uma coisa: a frase da vitória! / Inventa uma para mim?
+@gText_ApprenticeMonFirstThanks2
+Certo, entendi! Então {STR_VAR_1} abre a batalha! / Até a próxima!
+@gText_ApprenticeMonThanks2
+Certo, entendi! {STR_VAR_1} é melhor, então? Vou criar um! / Até a próxima!
+@gText_ApprenticeMoveThanks2
+Certo, entendi! {STR_VAR_1}? Vou ensinar já! / Até a próxima!
+@gText_ApprenticeThanksHeldItem2
+Certo, entendi! {STR_VAR_1}? Entendido! Vou procurar! / Até a próxima!
+@gText_ApprenticeThanksNoHeldItem2
+Certo, entendi! Entendi! Vai sem nada mesmo! / Até a próxima!
+@gText_ApprenticeItemAlreadyRecommended2
+{STR_VAR_1}? Esse já me ensinaram. Tem outro? / Ou {STR_VAR_2} vai sem item mesmo?
+@gText_ApprenticeHoldNothing2
+Então é para {STR_VAR_1} não segurar nada?
+@gText_ApprenticeWinSpeechThanks2
+{STR_VAR_1} / Certo, entendi! Adorei! Vou falar isso! / Obrigado por tudo até aqui! Agora vou lutar por esse mundo afora! / Na próxima, a gente se vê em batalha!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Intro
+Meu nome é {STR_VAR_3}. / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Quer fazer dupla comigo?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Accept
+Muito obrigado! Vou já fazer a inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Reject
+{PLAYER}, eu queria tanto fazer dupla com você…
+@gText_ApprenticePleaseTeach3
+Ué? Você é… Não, não pode ser. / Alguém como eu, topar com {PLAYER}? Imagina. / …É você mesmo? Nem acredito! / Depois de uma coisa boa assim, só pode vir desgraça… / …Desculpa… Eu sou a… {STR_VAR_1}… / Não tenho nada de especial, pode esquecer meu nome… / Sonhava em pedir um conselho a você. / Mas você não ia querer, né? / …Ou será que ia?
+@gText_ApprenticeRejectTeaching3
+Eu sabia… Quem ia querer ensinar alguém como eu… / Mas… Não dava mesmo, nem um pouquinho?
+@gText_ApprenticeWhichLevelMode3
+Ah… Tem certeza? Então tá… / Minha primeira dúvida é sobre a Torre de Batalha. / Nível 50 ou Nível Livre: qual eu devo encarar?
+@gText_ApprenticeLevelModeThanks3
+Então é {STR_VAR_1}! Decidido! / Desculpa tomar o seu tempo… Obrigada…
+@gText_ApprenticeWhichMonFirst3
+Ah… {PLAYER}… Lembrou de mim… / Dos meus Pokémon, qual deve entrar primeiro na batalha?
+@gText_ApprenticeWhichMon3
+Ah… {PLAYER}… Lembrou de mim… / Quero um Pokémon novo no time: {STR_VAR_1} ou {STR_VAR_2}? / Com qual você ficaria?
+@gText_ApprenticeWhichMove3
+Ah… {PLAYER}… Lembrou de mim… / {STR_VAR_1} pode aprender {STR_VAR_2} ou {STR_VAR_3}. / Qual dos dois eu ensino?
+@gText_ApprenticeWhatHeldItem3
+Ah… {PLAYER}… Lembrou de mim… / {STR_VAR_1} está de mãos vazias. / Que item combina com ele?
+@gText_ApprenticePickWinSpeech3
+Ah… {PLAYER}… Lembrou de mim… / Está tudo pronto, menos uma coisa: a frase da vitória! / Inventa uma para mim?
+@gText_ApprenticeMonFirstThanks3
+Ah… Tem certeza? Então tá… Então {STR_VAR_1} abre a batalha! / Desculpa tomar o seu tempo… Obrigada…
+@gText_ApprenticeMonThanks3
+Ah… Tem certeza? Então tá… {STR_VAR_1} é melhor, então? Vou criar um! / Desculpa tomar o seu tempo… Obrigada…
+@gText_ApprenticeMoveThanks3
+Ah… Tem certeza? Então tá… {STR_VAR_1}? Vou ensinar já! / Desculpa tomar o seu tempo… Obrigada…
+@gText_ApprenticeThanksHeldItem3
+Ah… Tem certeza? Então tá… {STR_VAR_1}? Entendido! Vou procurar! / Desculpa tomar o seu tempo… Obrigada…
+@gText_ApprenticeThanksNoHeldItem3
+Ah… Tem certeza? Então tá… Entendi! Vai sem nada mesmo! / Desculpa tomar o seu tempo… Obrigada…
+@gText_ApprenticeItemAlreadyRecommended3
+{STR_VAR_1}? Esse já me ensinaram. Tem outro? / Ou {STR_VAR_2} vai sem item mesmo?
+@gText_ApprenticeHoldNothing3
+Então é para {STR_VAR_1} não segurar nada?
+@gText_ApprenticeWinSpeechThanks3
+{STR_VAR_1} / Ah… Tem certeza? Então tá… Adorei! Vou falar isso! / Obrigada por tudo até aqui! Agora vou lutar por esse mundo afora! / Na próxima, a gente se vê em batalha!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Intro
+Ah… Tem certeza? Então tá… / Eu sou a {STR_VAR_3}, aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Você não ia querer uma dupla como eu, né…
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Accept
+Hã? Eu?! Tem certeza? / Então… Vou fazer a inscrição… Se eu não tropeçar…
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Reject
+Ah… Eu sabia que não era boa o bastante…
+@gText_ApprenticePleaseTeach4
+Ah! Você é {PLAYER}, né? / Falaram que você manda bem! / Eu sou a {STR_VAR_1}! Vou ser sua amiga! / Sabia que só com o que ensinam na Escola não se ganha na Fronteira? / Então eu deixo você me dar conselho. Vai aceitar, claro?
+@gText_ApprenticeRejectTeaching4
+Hein? Está me dizendo não? / Pensa bem! Você vai aceitar, claro?
+@gText_ApprenticeWhichLevelMode4
+Hum! Era o que eu ia dizer! / Na Torre de Batalha tem Nível 50 e Nível Livre, né? / Qual combina mais comigo?
+@gText_ApprenticeLevelModeThanks4
+{STR_VAR_1}? Entendido! É para lá que eu vou! / Pode voltar, eu deixo você me ensinar!
+@gText_ApprenticeWhichMonFirst4
+Ah, {PLAYER}! Demorou, hein! / Preciso de um Pokémon para abrir a batalha. / Qual destes você escolheria?
+@gText_ApprenticeWhichMon4
+Ah, {PLAYER}! Demorou, hein! / Estou na dúvida entre criar {STR_VAR_1} ou {STR_VAR_2}. / Qual dos dois você acha melhor?
+@gText_ApprenticeWhichMove4
+Ah, {PLAYER}! Demorou, hein! / Quero ensinar um golpe a {STR_VAR_1}. / {STR_VAR_2} ou {STR_VAR_3}: qual você recomenda?
+@gText_ApprenticeWhatHeldItem4
+Ah, {PLAYER}! Demorou, hein! / Quero que {STR_VAR_1} segure um item bom. / Qual você daria?
+@gText_ApprenticePickWinSpeech4
+Ah, {PLAYER}! Demorou, hein! / Quero dizer uma coisa bonita quando ganhar uma batalha. / Tem alguma frase boa para mim?
+@gText_ApprenticeMonFirstThanks4
+Hum! Era o que eu ia dizer! Começar com {STR_VAR_1}? Entendi! / Pode voltar, eu deixo você me ensinar!
+@gText_ApprenticeMonThanks4
+Hum! Era o que eu ia dizer! Então vai ser {STR_VAR_1}! / Pode voltar, eu deixo você me ensinar!
+@gText_ApprenticeMoveThanks4
+Hum! Era o que eu ia dizer! {STR_VAR_1} é melhor, então? Vou ensinar esse! / Pode voltar, eu deixo você me ensinar!
+@gText_ApprenticeThanksHeldItem4
+Hum! Era o que eu ia dizer! {STR_VAR_1}, então? Vou atrás de um! / Pode voltar, eu deixo você me ensinar!
+@gText_ApprenticeThanksNoHeldItem4
+Hum! Era o que eu ia dizer! Sem item, então. Vou fazer assim! / Pode voltar, eu deixo você me ensinar!
+@gText_ApprenticeItemAlreadyRecommended4
+Esse eu já conheço: {STR_VAR_1}. Queria outro. / Ou é melhor {STR_VAR_2} ficar sem nada?
+@gText_ApprenticeHoldNothing4
+Quer dizer que {STR_VAR_1} vai sem item?
+@gText_ApprenticeWinSpeechThanks4
+{STR_VAR_1} / Hum! Era o que eu ia dizer! Perfeito! Vou decorar! / Aprendi muito com você, {PLAYER}. / Quando a gente se encontrar de novo, vai ser para lutar!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Intro
+Meu nome é {STR_VAR_3}. / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Você vai fazer dupla comigo, claro?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Accept
+Claro que sim! Escolheu bem! / Eu cuido da inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Reject
+Hein? Por que não? Você não entende nada de gente!
+@gText_ApprenticePleaseTeach5
+E aí, {PLAYER}! Você é famoso! Me chama de {STR_VAR_1}! Prazer! / Sou triatleta, treino e ainda crio Pokémon. / E tem trabalho, soneca, aula de forró… / Com essa correria, tá difícil virar um bom Treinador. / Então eu tenho uma proposta! / Se a gente se topou, não foi à toa. Que tal me dar umas dicas de vez em quando?
+@gText_ApprenticeRejectTeaching5
+Pô, abri espaço na agenda só pra isso! / Reconsidera aí, vai!
+@gText_ApprenticeWhichLevelMode5
+Fechou! Anotado na agenda! / Quero encarar a Torre, mas empaquei no começo. / Vou de Nível 50 ou de Nível Livre?
+@gText_ApprenticeLevelModeThanks5
+{STR_VAR_1}, então? Vou dar tudo lá! / Valeu! Fui, que eu tô atrasado!
+@gText_ApprenticeWhichMonFirst5
+Fala, {PLAYER}! Tô na correria! / Dizem que quem entra primeiro decide a batalha. / Dos que eu tenho, com qual eu começo?
+@gText_ApprenticeWhichMon5
+Fala, {PLAYER}! Tô na correria! / Não durmo pensando nisso: {STR_VAR_1} ou {STR_VAR_2}? / Me ajuda a escolher?
+@gText_ApprenticeWhichMove5
+Fala, {PLAYER}! Tô na correria! / É sobre os golpes de {STR_VAR_1}. / Estou entre {STR_VAR_2} e {STR_VAR_3}. Qual é melhor?
+@gText_ApprenticeWhatHeldItem5
+Fala, {PLAYER}! Tô na correria! / Você dá itens para os Pokémon segurarem? / Qual seria bom para {STR_VAR_1}?
+@gText_ApprenticePickWinSpeech5
+Fala, {PLAYER}! Tô na correria! / Quando eu ganhar, o que eu grito? / Pensa numa frase caprichada!
+@gText_ApprenticeMonFirstThanks5
+Fechou! Anotado na agenda! {STR_VAR_1} na frente, então? Vou fazer assim! / Valeu! Fui, que eu tô atrasado!
+@gText_ApprenticeMonThanks5
+Fechou! Anotado na agenda! {STR_VAR_1}? Vou já atrás de um bem forte! / Valeu! Fui, que eu tô atrasado!
+@gText_ApprenticeMoveThanks5
+Fechou! Anotado na agenda! Então fica {STR_VAR_1}! / Valeu! Fui, que eu tô atrasado!
+@gText_ApprenticeThanksHeldItem5
+Fechou! Anotado na agenda! Então é {STR_VAR_1} que eu vou usar! / Valeu! Fui, que eu tô atrasado!
+@gText_ApprenticeThanksNoHeldItem5
+Fechou! Anotado na agenda! Então está decidido: sem item! / Valeu! Fui, que eu tô atrasado!
+@gText_ApprenticeItemAlreadyRecommended5
+Mas {STR_VAR_1} já me indicaram antes… Queria um item diferente. / Ou {STR_VAR_2} não precisa segurar nada?
+@gText_ApprenticeHoldNothing5
+Ué? Então {STR_VAR_1} não precisa segurar nada?
+@gText_ApprenticeWinSpeechThanks5
+{STR_VAR_1} / Fechou! Anotado na agenda! Que frase! É minha agora! / Vou sair por aí lutando. Quem sabe não enfrento você, {PLAYER}? / Até lá!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Intro
+Fechou! Anotado na agenda! / Eu sou o {STR_VAR_3}, aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Bora fazer dupla? Tenho cinco minutos!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Accept
+Fechou! / Vou correndo fazer a inscrição. Literalmente!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Reject
+Abri espaço na agenda pra isso! Ô, dá um tempo!
+@gText_ApprenticePleaseTeach6
+Mentira! Não acredito! Você é {PLAYER} de verdade? / Aaah, que máximo! Eu sou a {STR_VAR_1}, prazer! / Todo mundo só fala de você! / Ah! Tive uma ideia genial! Vou pegar conselho com você e ficar forte! / Não é genial? Vai, me ajuda!
+@gText_ApprenticeRejectTeaching6
+Aah, que maldade! Vai, por favor! / É uma ótima ideia, eu juro!
+@gText_ApprenticeWhichLevelMode6
+Adorei! Arrasou! / Quero encarar a Torre, mas empaquei no começo. / Vou de Nível 50 ou de Nível Livre?
+@gText_ApprenticeLevelModeThanks6
+{STR_VAR_1}, então? Vou dar tudo lá! / Valeu! Beijo, até mais!
+@gText_ApprenticeWhichMonFirst6
+Oiii, {PLAYER}! Que bom ver você! / Dizem que quem entra primeiro decide a batalha. / Dos que eu tenho, com qual eu começo?
+@gText_ApprenticeWhichMon6
+Oiii, {PLAYER}! Que bom ver você! / Não durmo pensando nisso: {STR_VAR_1} ou {STR_VAR_2}? / Me ajuda a escolher?
+@gText_ApprenticeWhichMove6
+Oiii, {PLAYER}! Que bom ver você! / É sobre os golpes de {STR_VAR_1}. / Estou entre {STR_VAR_2} e {STR_VAR_3}. Qual é melhor?
+@gText_ApprenticeWhatHeldItem6
+Oiii, {PLAYER}! Que bom ver você! / Você dá itens para os Pokémon segurarem? / Qual seria bom para {STR_VAR_1}?
+@gText_ApprenticePickWinSpeech6
+Oiii, {PLAYER}! Que bom ver você! / Quando eu ganhar, o que eu grito? / Pensa numa frase caprichada!
+@gText_ApprenticeMonFirstThanks6
+Adorei! Arrasou! {STR_VAR_1} na frente, então? Vou fazer assim! / Valeu! Beijo, até mais!
+@gText_ApprenticeMonThanks6
+Adorei! Arrasou! {STR_VAR_1}? Vou já atrás de um bem forte! / Valeu! Beijo, até mais!
+@gText_ApprenticeMoveThanks6
+Adorei! Arrasou! Então fica {STR_VAR_1}! / Valeu! Beijo, até mais!
+@gText_ApprenticeThanksHeldItem6
+Adorei! Arrasou! Então é {STR_VAR_1} que eu vou usar! / Valeu! Beijo, até mais!
+@gText_ApprenticeThanksNoHeldItem6
+Adorei! Arrasou! Então está decidido: sem item! / Valeu! Beijo, até mais!
+@gText_ApprenticeItemAlreadyRecommended6
+Mas {STR_VAR_1} já me indicaram antes… Queria um item diferente. / Ou {STR_VAR_2} não precisa segurar nada?
+@gText_ApprenticeHoldNothing6
+Ué? Então {STR_VAR_1} não precisa segurar nada?
+@gText_ApprenticeWinSpeechThanks6
+{STR_VAR_1} / Adorei! Arrasou! Que frase! É minha agora! / Vou sair por aí lutando. Quem sabe não enfrento você, {PLAYER}? / Até lá!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Intro
+Meu nome é {STR_VAR_3}. / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / E aí, vamos juntos?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Accept
+Aê! Que tudo! / Fica aí que eu faço a inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Reject
+Aah, que maldade! Eu vim bem recomendada, viu?
+@gText_ApprenticePleaseTeach7
+Perdão, mas… Você é {PLAYER}? / Eu sou {STR_VAR_1}. É um prazer enorme. / Faz tempo que admiro você… / … … … … … … / É… Espero não incomodar com este pedido, mas… / Posso ser sua aprendiz, {PLAYER}?
+@gText_ApprenticeRejectTeaching7
+Ah… Estou pedindo demais, não é? / Mas eu gostaria tanto… Não poderia repensar?
+@gText_ApprenticeWhichLevelMode7
+Que conselho mais sábio… / Minha primeira dúvida é sobre a Torre de Batalha. / Nível 50 ou Nível Livre: qual eu devo encarar?
+@gText_ApprenticeLevelModeThanks7
+Então é {STR_VAR_1}! Decidido! / Sou muito grata. Até breve.
+@gText_ApprenticeWhichMonFirst7
+Que alegria rever você, {PLAYER}… / Dos meus Pokémon, qual deve entrar primeiro na batalha?
+@gText_ApprenticeWhichMon7
+Que alegria rever você, {PLAYER}… / Quero um Pokémon novo no time: {STR_VAR_1} ou {STR_VAR_2}? / Com qual você ficaria?
+@gText_ApprenticeWhichMove7
+Que alegria rever você, {PLAYER}… / {STR_VAR_1} pode aprender {STR_VAR_2} ou {STR_VAR_3}. / Qual dos dois eu ensino?
+@gText_ApprenticeWhatHeldItem7
+Que alegria rever você, {PLAYER}… / {STR_VAR_1} está de mãos vazias. / Que item combina com ele?
+@gText_ApprenticePickWinSpeech7
+Que alegria rever você, {PLAYER}… / Está tudo pronto, menos uma coisa: a frase da vitória! / Inventa uma para mim?
+@gText_ApprenticeMonFirstThanks7
+Que conselho mais sábio… Então {STR_VAR_1} abre a batalha! / Sou muito grata. Até breve.
+@gText_ApprenticeMonThanks7
+Que conselho mais sábio… {STR_VAR_1} é melhor, então? Vou criar um! / Sou muito grata. Até breve.
+@gText_ApprenticeMoveThanks7
+Que conselho mais sábio… {STR_VAR_1}? Vou ensinar já! / Sou muito grata. Até breve.
+@gText_ApprenticeThanksHeldItem7
+Que conselho mais sábio… {STR_VAR_1}? Entendido! Vou procurar! / Sou muito grata. Até breve.
+@gText_ApprenticeThanksNoHeldItem7
+Que conselho mais sábio… Entendi! Vai sem nada mesmo! / Sou muito grata. Até breve.
+@gText_ApprenticeItemAlreadyRecommended7
+{STR_VAR_1}? Esse já me ensinaram. Tem outro? / Ou {STR_VAR_2} vai sem item mesmo?
+@gText_ApprenticeHoldNothing7
+Então é para {STR_VAR_1} não segurar nada?
+@gText_ApprenticeWinSpeechThanks7
+{STR_VAR_1} / Que conselho mais sábio… Adorei! Vou falar isso! / Obrigada por tudo até aqui! Agora vou lutar por esse mundo afora! / Na próxima, a gente se vê em batalha!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Intro
+Que conselho mais sábio… / Eu sou a {STR_VAR_3}, aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Aceita, por favor, fazer dupla comigo?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Accept
+Ah… Que alegria! Prometo dar o meu melhor! / Cuido já da inscrição. Aguarde, por favor!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Reject
+Eu tinha tanta esperança de ir com você, {PLAYER}…
+@gText_ApprenticePleaseTeach8
+Aaai! {PLAYER}! Falou comigo! E-eu vou desmaiar! / Meu nome é {STR_VAR_1}! Virei Treinadora agorinha! / Conhecer você, um nome tão famoso, que sonho! / Ai, ai, já sei! Posso pedir um favorzão? / Me aceita como aprendiz! Quero aprender com você!
+@gText_ApprenticeRejectTeaching8
+Buáá! Não tem dó de mim? / Me ensina, vai! Por favor, por favor!
+@gText_ApprenticeWhichLevelMode8
+Aaai, que lindo! Vou fazer! / Na Torre de Batalha tem Nível 50 e Nível Livre, né? / Qual combina mais comigo?
+@gText_ApprenticeLevelModeThanks8
+{STR_VAR_1}? Entendido! É para lá que eu vou! / Aaai, obrigada! Obrigada!
+@gText_ApprenticeWhichMonFirst8
+Aaai! {PLAYER}! É você! / Preciso de um Pokémon para abrir a batalha. / Qual destes você escolheria?
+@gText_ApprenticeWhichMon8
+Aaai! {PLAYER}! É você! / Estou na dúvida entre criar {STR_VAR_1} ou {STR_VAR_2}. / Qual dos dois você acha melhor?
+@gText_ApprenticeWhichMove8
+Aaai! {PLAYER}! É você! / Quero ensinar um golpe a {STR_VAR_1}. / {STR_VAR_2} ou {STR_VAR_3}: qual você recomenda?
+@gText_ApprenticeWhatHeldItem8
+Aaai! {PLAYER}! É você! / Quero que {STR_VAR_1} segure um item bom. / Qual você daria?
+@gText_ApprenticePickWinSpeech8
+Aaai! {PLAYER}! É você! / Quero dizer uma coisa bonita quando ganhar uma batalha. / Tem alguma frase boa para mim?
+@gText_ApprenticeMonFirstThanks8
+Aaai, que lindo! Vou fazer! Começar com {STR_VAR_1}? Entendi! / Aaai, obrigada! Obrigada!
+@gText_ApprenticeMonThanks8
+Aaai, que lindo! Vou fazer! Então vai ser {STR_VAR_1}! / Aaai, obrigada! Obrigada!
+@gText_ApprenticeMoveThanks8
+Aaai, que lindo! Vou fazer! {STR_VAR_1} é melhor, então? Vou ensinar esse! / Aaai, obrigada! Obrigada!
+@gText_ApprenticeThanksHeldItem8
+Aaai, que lindo! Vou fazer! {STR_VAR_1}, então? Vou atrás de um! / Aaai, obrigada! Obrigada!
+@gText_ApprenticeThanksNoHeldItem8
+Aaai, que lindo! Vou fazer! Sem item, então. Vou fazer assim! / Aaai, obrigada! Obrigada!
+@gText_ApprenticeItemAlreadyRecommended8
+Esse eu já conheço: {STR_VAR_1}. Queria outro. / Ou é melhor {STR_VAR_2} ficar sem nada?
+@gText_ApprenticeHoldNothing8
+Quer dizer que {STR_VAR_1} vai sem item?
+@gText_ApprenticeWinSpeechThanks8
+{STR_VAR_1} / Aaai, que lindo! Vou fazer! Perfeito! Vou decorar! / Aprendi muito com você, {PLAYER}. / Quando a gente se encontrar de novo, vai ser para lutar!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Intro
+Meu nome é {STR_VAR_3}. / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Aaai, faz dupla comigo, por favor!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Accept
+Aaai! Que dia feliz! / Vou voando fazer a inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Reject
+Buáá! Não tem dó de mim? Mas até assim você é demais…
+@gText_ApprenticePleaseTeach9
+Uai! Será que é… Ocê é {PLAYER}?! Aquele Treinador famoso? Mas é muita sorte, sô! / Prazer, eu sou o {STR_VAR_1}! / Tava caçando um professor de Pokémon. / E ocê me aparece bem na hora! / Então tá combinado! Me aceita de aprendiz!
+@gText_ApprenticeRejectTeaching9
+Uai, mas por quê? Vim de tão longe! / Ajuda esse caipira aqui, vai!
+@gText_ApprenticeWhichLevelMode9
+Eita, que beleza! / Na Torre de Batalha tem Nível 50 e Nível Livre, né? / Qual combina mais comigo?
+@gText_ApprenticeLevelModeThanks9
+{STR_VAR_1}? Entendido! É para lá que eu vou! / Fico devendo um queijo pra você! Até!
+@gText_ApprenticeWhichMonFirst9
+Opa, {PLAYER}! Mas que sorte a minha, sô! / Preciso de um Pokémon para abrir a batalha. / Qual destes você escolheria?
+@gText_ApprenticeWhichMon9
+Opa, {PLAYER}! Mas que sorte a minha, sô! / Estou na dúvida entre criar {STR_VAR_1} ou {STR_VAR_2}. / Qual dos dois você acha melhor?
+@gText_ApprenticeWhichMove9
+Opa, {PLAYER}! Mas que sorte a minha, sô! / Quero ensinar um golpe a {STR_VAR_1}. / {STR_VAR_2} ou {STR_VAR_3}: qual você recomenda?
+@gText_ApprenticeWhatHeldItem9
+Opa, {PLAYER}! Mas que sorte a minha, sô! / Quero que {STR_VAR_1} segure um item bom. / Qual você daria?
+@gText_ApprenticePickWinSpeech9
+Opa, {PLAYER}! Mas que sorte a minha, sô! / Quero dizer uma coisa bonita quando ganhar uma batalha. / Tem alguma frase boa para mim?
+@gText_ApprenticeMonFirstThanks9
+Eita, que beleza! Começar com {STR_VAR_1}? Entendi! / Fico devendo um queijo pra você! Até!
+@gText_ApprenticeMonThanks9
+Eita, que beleza! Então vai ser {STR_VAR_1}! / Fico devendo um queijo pra você! Até!
+@gText_ApprenticeMoveThanks9
+Eita, que beleza! {STR_VAR_1} é melhor, então? Vou ensinar esse! / Fico devendo um queijo pra você! Até!
+@gText_ApprenticeThanksHeldItem9
+Eita, que beleza! {STR_VAR_1}, então? Vou atrás de um! / Fico devendo um queijo pra você! Até!
+@gText_ApprenticeThanksNoHeldItem9
+Eita, que beleza! Sem item, então. Vou fazer assim! / Fico devendo um queijo pra você! Até!
+@gText_ApprenticeItemAlreadyRecommended9
+Esse eu já conheço: {STR_VAR_1}. Queria outro. / Ou é melhor {STR_VAR_2} ficar sem nada?
+@gText_ApprenticeHoldNothing9
+Quer dizer que {STR_VAR_1} vai sem item?
+@gText_ApprenticeWinSpeechThanks9
+{STR_VAR_1} / Eita, que beleza! Perfeito! Vou decorar! / Aprendi muito com você, {PLAYER}. / Quando a gente se encontrar de novo, vai ser para lutar!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Intro
+Eita, que beleza! / Eu sou o {STR_VAR_3}, aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Bora fazer dupla, sô?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Accept
+Eita, trem bão! / Peraí que eu vou fazer a inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Reject
+Nóóó! {PLAYER}, ocê é osso duro, hein!
+@gText_ApprenticePleaseTeach10
+Ih, você é {PLAYER}, né? A polícia tava atrás de você! / … … … Mentira, claro! / Eu sou o {STR_VAR_1}. Não parece, mas sou o Campeão! …Mentira também! / Agora, sem mentira: eu sou ruim de batalha. / Que tal virar meu mestre de Pokémon?
+@gText_ApprenticeRejectTeaching10
+Ah, é? Então vou contar pra sua mãe! / …Mentira! Mas me ensina, vai!
+@gText_ApprenticeWhichLevelMode10
+Isso eu já sabia! …Mentira, sabia não! / Quero encarar a Torre, mas empaquei no começo. / Vou de Nível 50 ou de Nível Livre?
+@gText_ApprenticeLevelModeThanks10
+{STR_VAR_1}, então? Vou dar tudo lá! / Valeu! Vou te pagar um milhão! …Mentira!
+@gText_ApprenticeWhichMonFirst10
+Ih, {PLAYER}! Seu sapato tá desamarrado! …Mentira! / Dizem que quem entra primeiro decide a batalha. / Dos que eu tenho, com qual eu começo?
+@gText_ApprenticeWhichMon10
+Ih, {PLAYER}! Seu sapato tá desamarrado! …Mentira! / Não durmo pensando nisso: {STR_VAR_1} ou {STR_VAR_2}? / Me ajuda a escolher?
+@gText_ApprenticeWhichMove10
+Ih, {PLAYER}! Seu sapato tá desamarrado! …Mentira! / É sobre os golpes de {STR_VAR_1}. / Estou entre {STR_VAR_2} e {STR_VAR_3}. Qual é melhor?
+@gText_ApprenticeWhatHeldItem10
+Ih, {PLAYER}! Seu sapato tá desamarrado! …Mentira! / Você dá itens para os Pokémon segurarem? / Qual seria bom para {STR_VAR_1}?
+@gText_ApprenticePickWinSpeech10
+Ih, {PLAYER}! Seu sapato tá desamarrado! …Mentira! / Quando eu ganhar, o que eu grito? / Pensa numa frase caprichada!
+@gText_ApprenticeMonFirstThanks10
+Isso eu já sabia! …Mentira, sabia não! {STR_VAR_1} na frente, então? Vou fazer assim! / Valeu! Vou te pagar um milhão! …Mentira!
+@gText_ApprenticeMonThanks10
+Isso eu já sabia! …Mentira, sabia não! {STR_VAR_1}? Vou já atrás de um bem forte! / Valeu! Vou te pagar um milhão! …Mentira!
+@gText_ApprenticeMoveThanks10
+Isso eu já sabia! …Mentira, sabia não! Então fica {STR_VAR_1}! / Valeu! Vou te pagar um milhão! …Mentira!
+@gText_ApprenticeThanksHeldItem10
+Isso eu já sabia! …Mentira, sabia não! Então é {STR_VAR_1} que eu vou usar! / Valeu! Vou te pagar um milhão! …Mentira!
+@gText_ApprenticeThanksNoHeldItem10
+Isso eu já sabia! …Mentira, sabia não! Então está decidido: sem item! / Valeu! Vou te pagar um milhão! …Mentira!
+@gText_ApprenticeItemAlreadyRecommended10
+Mas {STR_VAR_1} já me indicaram antes… Queria um item diferente. / Ou {STR_VAR_2} não precisa segurar nada?
+@gText_ApprenticeHoldNothing10
+Ué? Então {STR_VAR_1} não precisa segurar nada?
+@gText_ApprenticeWinSpeechThanks10
+{STR_VAR_1} / Isso eu já sabia! …Mentira, sabia não! Que frase! É minha agora! / Vou sair por aí lutando. Quem sabe não enfrento você, {PLAYER}? / Até lá!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Intro
+Corre! Hoje é o último dia da Torre! / … … … … … … Mentira! / Eu sou o {STR_VAR_3}, aprendiz nº mil de {STR_VAR_1}! Mentira, sou o nº {STR_VAR_2}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Se topar, eu te dou um barco! …Mentira! Mas topa?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Accept
+Não quero mais! …Mentira! / Vou já fazer a inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Reject
+Que frieza! Vou derrubar essa Torre! / …Mentira, né!
+@gText_ApprenticePleaseTeach11
+Ahoy, minha gente! O marujo tá presente! / Sou o {STR_VAR_1}, repentista do mar! Minha vida é rimar! / Agora é você, quero conhecer! / Já sei, já sei! {PLAYER} é o nome, e na luta não some! / Falei com nove hoje, e você fechou dez! Me ajoelho aos seus pés! / Pra comemorar, venha me ensinar!
+@gText_ApprenticeRejectTeaching11
+Não diz que não! Dói no coração! / Vai, camarada, me dá essa mãozada!
+@gText_ApprenticeWhichLevelMode11
+Rimou, colou! O marujo gostou! / Minha primeira dúvida é sobre a Torre de Batalha. / Nível 50 ou Nível Livre: qual eu devo encarar?
+@gText_ApprenticeLevelModeThanks11
+Então é {STR_VAR_1}! Decidido! / Valeu, meu irmão! Tá no meu coração!
+@gText_ApprenticeWhichMonFirst11
+Ô, {PLAYER}, chega mais! Tô com o verso no cais! / Dos meus Pokémon, qual deve entrar primeiro na batalha?
+@gText_ApprenticeWhichMon11
+Ô, {PLAYER}, chega mais! Tô com o verso no cais! / Quero um Pokémon novo no time: {STR_VAR_1} ou {STR_VAR_2}? / Com qual você ficaria?
+@gText_ApprenticeWhichMove11
+Ô, {PLAYER}, chega mais! Tô com o verso no cais! / {STR_VAR_1} pode aprender {STR_VAR_2} ou {STR_VAR_3}. / Qual dos dois eu ensino?
+@gText_ApprenticeWhatHeldItem11
+Ô, {PLAYER}, chega mais! Tô com o verso no cais! / {STR_VAR_1} está de mãos vazias. / Que item combina com ele?
+@gText_ApprenticePickWinSpeech11
+Ô, {PLAYER}, chega mais! Tô com o verso no cais! / Está tudo pronto, menos uma coisa: a frase da vitória! / Inventa uma para mim?
+@gText_ApprenticeMonFirstThanks11
+Rimou, colou! O marujo gostou! Então {STR_VAR_1} abre a batalha! / Valeu, meu irmão! Tá no meu coração!
+@gText_ApprenticeMonThanks11
+Rimou, colou! O marujo gostou! {STR_VAR_1} é melhor, então? Vou criar um! / Valeu, meu irmão! Tá no meu coração!
+@gText_ApprenticeMoveThanks11
+Rimou, colou! O marujo gostou! {STR_VAR_1}? Vou ensinar já! / Valeu, meu irmão! Tá no meu coração!
+@gText_ApprenticeThanksHeldItem11
+Rimou, colou! O marujo gostou! {STR_VAR_1}? Entendido! Vou procurar! / Valeu, meu irmão! Tá no meu coração!
+@gText_ApprenticeThanksNoHeldItem11
+Rimou, colou! O marujo gostou! Entendi! Vai sem nada mesmo! / Valeu, meu irmão! Tá no meu coração!
+@gText_ApprenticeItemAlreadyRecommended11
+{STR_VAR_1}? Esse já me ensinaram. Tem outro? / Ou {STR_VAR_2} vai sem item mesmo?
+@gText_ApprenticeHoldNothing11
+Então é para {STR_VAR_1} não segurar nada?
+@gText_ApprenticeWinSpeechThanks11
+{STR_VAR_1} / Rimou, colou! O marujo gostou! Adorei! Vou falar isso! / Obrigado por tudo até aqui! Agora vou lutar por esse mundo afora! / Na próxima, a gente se vê em batalha!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Intro
+Sou o {STR_VAR_3}, e não tem outro igual! Marujo de verso e de sal! / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Pode confiar em mim, meu rei!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Bora fazer par? É vencer e rimar!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Accept
+Aí, sim, meu irmão! Vou fazer a inscrição!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Reject
+Ô, {PLAYER}, que gelo! Me arrepiou o cabelo!
+@gText_ApprenticePleaseTeach12
+Ei, você não é {PLAYER}? Falo com você ou não falo? Ih, já tô falando! / Assustou? Então deixa eu me apresentar! / Pode me chamar de {STR_VAR_1}, a maior estrela da guitarra! / Tá me ouvindo? Alô, som! Tá me ouvindo! / Hoje é meu dia de sorte, então lá vai o pedido! / {PLAYER}, me deixa ser da sua banda! Me ensina tudo!
+@gText_ApprenticeRejectTeaching12
+Vai me deixar sem palco? Que desafinada! / Toca essa comigo, {PLAYER}! Vai!
+@gText_ApprenticeWhichLevelMode12
+Uhuu! Isso é música pros meus ouvidos! / Minha primeira dúvida é sobre a Torre de Batalha. / Nível 50 ou Nível Livre: qual eu devo encarar?
+@gText_ApprenticeLevelModeThanks12
+Então é {STR_VAR_1}! Decidido! / Valeu! Toca o bis na próxima!
+@gText_ApprenticeWhichMonFirst12
+Uhuu! {PLAYER}, chegou a plateia! / Dos meus Pokémon, qual deve entrar primeiro na batalha?
+@gText_ApprenticeWhichMon12
+Uhuu! {PLAYER}, chegou a plateia! / Quero um Pokémon novo no time: {STR_VAR_1} ou {STR_VAR_2}? / Com qual você ficaria?
+@gText_ApprenticeWhichMove12
+Uhuu! {PLAYER}, chegou a plateia! / {STR_VAR_1} pode aprender {STR_VAR_2} ou {STR_VAR_3}. / Qual dos dois eu ensino?
+@gText_ApprenticeWhatHeldItem12
+Uhuu! {PLAYER}, chegou a plateia! / {STR_VAR_1} está de mãos vazias. / Que item combina com ele?
+@gText_ApprenticePickWinSpeech12
+Uhuu! {PLAYER}, chegou a plateia! / Está tudo pronto, menos uma coisa: a frase da vitória! / Inventa uma para mim?
+@gText_ApprenticeMonFirstThanks12
+Uhuu! Isso é música pros meus ouvidos! Então {STR_VAR_1} abre a batalha! / Valeu! Toca o bis na próxima!
+@gText_ApprenticeMonThanks12
+Uhuu! Isso é música pros meus ouvidos! {STR_VAR_1} é melhor, então? Vou criar um! / Valeu! Toca o bis na próxima!
+@gText_ApprenticeMoveThanks12
+Uhuu! Isso é música pros meus ouvidos! {STR_VAR_1}? Vou ensinar já! / Valeu! Toca o bis na próxima!
+@gText_ApprenticeThanksHeldItem12
+Uhuu! Isso é música pros meus ouvidos! {STR_VAR_1}? Entendido! Vou procurar! / Valeu! Toca o bis na próxima!
+@gText_ApprenticeThanksNoHeldItem12
+Uhuu! Isso é música pros meus ouvidos! Entendi! Vai sem nada mesmo! / Valeu! Toca o bis na próxima!
+@gText_ApprenticeItemAlreadyRecommended12
+{STR_VAR_1}? Esse já me ensinaram. Tem outro? / Ou {STR_VAR_2} vai sem item mesmo?
+@gText_ApprenticeHoldNothing12
+Então é para {STR_VAR_1} não segurar nada?
+@gText_ApprenticeWinSpeechThanks12
+{STR_VAR_1} / Uhuu! Isso é música pros meus ouvidos! Adorei! Vou falar isso! / Obrigado por tudo até aqui! Agora vou lutar por esse mundo afora! / Na próxima, a gente se vê em batalha!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Intro
+Meu nome é {STR_VAR_3}. / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Uhuu! Bora fazer esse dueto?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Accept
+Uhuu! Vai ser um showzaço! / Vou inscrever a banda!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Reject
+Vai me deixar solo? {PLAYER}, quebrou a minha corda!
+@gText_ApprenticePleaseTeach13
+Ô, você aí! Faz uma massagem no meu ombro? / …Isso, aí! Ai, ai! Aaah, que alívio! / Eu sou o {STR_VAR_1}. Treino caratê, mas meu corpo não aguenta… / Resolvi ficar forte lutando com Pokémon. / Você é {PLAYER}, né? O Campeão da Liga? / Escuta, me dá uns conselhos?
+@gText_ApprenticeRejectTeaching13
+Ai… Isso doeu mais que as minhas costas… / Cof! Tem certeza? Me ajuda, vai!
+@gText_ApprenticeWhichLevelMode13
+Ai! Boa! Cof! / Na Torre de Batalha tem Nível 50 e Nível Livre, né? / Qual combina mais comigo?
+@gText_ApprenticeLevelModeThanks13
+{STR_VAR_1}? Entendido! É para lá que eu vou! / Valeu… Cof! Vou tomar um chá.
+@gText_ApprenticeWhichMonFirst13
+Cof! Oi, {PLAYER}… Ai, minhas costas… / Preciso de um Pokémon para abrir a batalha. / Qual destes você escolheria?
+@gText_ApprenticeWhichMon13
+Cof! Oi, {PLAYER}… Ai, minhas costas… / Estou na dúvida entre criar {STR_VAR_1} ou {STR_VAR_2}. / Qual dos dois você acha melhor?
+@gText_ApprenticeWhichMove13
+Cof! Oi, {PLAYER}… Ai, minhas costas… / Quero ensinar um golpe a {STR_VAR_1}. / {STR_VAR_2} ou {STR_VAR_3}: qual você recomenda?
+@gText_ApprenticeWhatHeldItem13
+Cof! Oi, {PLAYER}… Ai, minhas costas… / Quero que {STR_VAR_1} segure um item bom. / Qual você daria?
+@gText_ApprenticePickWinSpeech13
+Cof! Oi, {PLAYER}… Ai, minhas costas… / Quero dizer uma coisa bonita quando ganhar uma batalha. / Tem alguma frase boa para mim?
+@gText_ApprenticeMonFirstThanks13
+Ai! Boa! Cof! Começar com {STR_VAR_1}? Entendi! / Valeu… Cof! Vou tomar um chá.
+@gText_ApprenticeMonThanks13
+Ai! Boa! Cof! Então vai ser {STR_VAR_1}! / Valeu… Cof! Vou tomar um chá.
+@gText_ApprenticeMoveThanks13
+Ai! Boa! Cof! {STR_VAR_1} é melhor, então? Vou ensinar esse! / Valeu… Cof! Vou tomar um chá.
+@gText_ApprenticeThanksHeldItem13
+Ai! Boa! Cof! {STR_VAR_1}, então? Vou atrás de um! / Valeu… Cof! Vou tomar um chá.
+@gText_ApprenticeThanksNoHeldItem13
+Ai! Boa! Cof! Sem item, então. Vou fazer assim! / Valeu… Cof! Vou tomar um chá.
+@gText_ApprenticeItemAlreadyRecommended13
+Esse eu já conheço: {STR_VAR_1}. Queria outro. / Ou é melhor {STR_VAR_2} ficar sem nada?
+@gText_ApprenticeHoldNothing13
+Quer dizer que {STR_VAR_1} vai sem item?
+@gText_ApprenticeWinSpeechThanks13
+{STR_VAR_1} / Ai! Boa! Cof! Perfeito! Vou decorar! / Aprendi muito com você, {PLAYER}. / Quando a gente se encontrar de novo, vai ser para lutar!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Intro
+Ai! Boa! Cof! / Eu sou o {STR_VAR_3}, aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Cof! Quer fazer dupla comigo?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Accept
+Oba! Cof! / Vou fazer a inscrição… devagarinho.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Reject
+Não quer? {PLAYER}, acho que a gente ia bem junto. Cof!
+@gText_ApprenticePleaseTeach14
+É… Hum… {PLAYER}…? / Por favor, não me olhe assim. Fico sem jeito. / E-eu sou o {STR_VAR_1}. / Tenho vergonha de dizer, mas exploro ruínas antigas. / E mais vergonha ainda de dizer que adoro a Fronteira. / {PLAYER}, você tem fama de forte… / É difícil falar, mas queria pedir uma coisa. / Você me ensinaria?
+@gText_ApprenticeRejectTeaching14
+Ai, que vergonha… Eu não devia ter pedido… / M-mas… será que não dá mesmo?
+@gText_ApprenticeWhichLevelMode14
+A-ah… Entendi. Fiquei até vermelho… / Quero encarar a Torre, mas empaquei no começo. / Vou de Nível 50 ou de Nível Livre?
+@gText_ApprenticeLevelModeThanks14
+{STR_VAR_1}, então? Vou dar tudo lá! / O-obrigado… Não repare em mim, viu…
+@gText_ApprenticeWhichMonFirst14
+A-ah, {PLAYER}… Que vergonha encontrar você… / Dizem que quem entra primeiro decide a batalha. / Dos que eu tenho, com qual eu começo?
+@gText_ApprenticeWhichMon14
+A-ah, {PLAYER}… Que vergonha encontrar você… / Não durmo pensando nisso: {STR_VAR_1} ou {STR_VAR_2}? / Me ajuda a escolher?
+@gText_ApprenticeWhichMove14
+A-ah, {PLAYER}… Que vergonha encontrar você… / É sobre os golpes de {STR_VAR_1}. / Estou entre {STR_VAR_2} e {STR_VAR_3}. Qual é melhor?
+@gText_ApprenticeWhatHeldItem14
+A-ah, {PLAYER}… Que vergonha encontrar você… / Você dá itens para os Pokémon segurarem? / Qual seria bom para {STR_VAR_1}?
+@gText_ApprenticePickWinSpeech14
+A-ah, {PLAYER}… Que vergonha encontrar você… / Quando eu ganhar, o que eu grito? / Pensa numa frase caprichada!
+@gText_ApprenticeMonFirstThanks14
+A-ah… Entendi. Fiquei até vermelho… {STR_VAR_1} na frente, então? Vou fazer assim! / O-obrigado… Não repare em mim, viu…
+@gText_ApprenticeMonThanks14
+A-ah… Entendi. Fiquei até vermelho… {STR_VAR_1}? Vou já atrás de um bem forte! / O-obrigado… Não repare em mim, viu…
+@gText_ApprenticeMoveThanks14
+A-ah… Entendi. Fiquei até vermelho… Então fica {STR_VAR_1}! / O-obrigado… Não repare em mim, viu…
+@gText_ApprenticeThanksHeldItem14
+A-ah… Entendi. Fiquei até vermelho… Então é {STR_VAR_1} que eu vou usar! / O-obrigado… Não repare em mim, viu…
+@gText_ApprenticeThanksNoHeldItem14
+A-ah… Entendi. Fiquei até vermelho… Então está decidido: sem item! / O-obrigado… Não repare em mim, viu…
+@gText_ApprenticeItemAlreadyRecommended14
+Mas {STR_VAR_1} já me indicaram antes… Queria um item diferente. / Ou {STR_VAR_2} não precisa segurar nada?
+@gText_ApprenticeHoldNothing14
+Ué? Então {STR_VAR_1} não precisa segurar nada?
+@gText_ApprenticeWinSpeechThanks14
+{STR_VAR_1} / A-ah… Entendi. Fiquei até vermelho… Que frase! É minha agora! / Vou sair por aí lutando. Quem sabe não enfrento você, {PLAYER}? / Até lá!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Intro
+Meu nome é {STR_VAR_3}. / Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon1
+Com os conselhos de {STR_VAR_3}, criei um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Que vergonha… Mas quer fazer dupla comigo?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Accept
+O-obrigado! Que vergonha… / Vou fazer a inscrição, não olhe para mim!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Reject
+A-ah… Que vergonha… Finja que eu não pedi…
+@gText_ApprenticePleaseTeach15
+Hum? Você parece {PLAYER}… Mas é de verdade? / Pode me chamar de {STR_VAR_1}. / Ando pensando em ser aprendiz de um Treinador forte. / Que sorte você aparecer! …É {PLAYER} mesmo, não é? / Bem, se for de verdade, está ótimo. Só quero que me aceite como aprendiz.
+@gText_ApprenticeRejectTeaching15
+Hum? Está recusando? Você é mesmo {PLAYER}? / Pense outra vez, por gentileza.
+@gText_ApprenticeWhichLevelMode15
+Hum. Você falou, está falado. / Quero encarar a Torre, mas empaquei no começo. / Vou de Nível 50 ou de Nível Livre?
+@gText_ApprenticeLevelModeThanks15
+{STR_VAR_1}, então? Vou dar tudo lá! / Muito grato. Se é que você é você.
+@gText_ApprenticeWhichMonFirst15
+Hum? É {PLAYER}… Mas de verdade mesmo? / Dizem que quem entra primeiro decide a batalha. / Dos que eu tenho, com qual eu começo?
+@gText_ApprenticeWhichMon15
+Hum? É {PLAYER}… Mas de verdade mesmo? / Não durmo pensando nisso: {STR_VAR_1} ou {STR_VAR_2}? / Me ajuda a escolher?
+@gText_ApprenticeWhichMove15
+Hum? É {PLAYER}… Mas de verdade mesmo? / É sobre os golpes de {STR_VAR_1}. / Estou entre {STR_VAR_2} e {STR_VAR_3}. Qual é melhor?
+@gText_ApprenticeWhatHeldItem15
+Hum? É {PLAYER}… Mas de verdade mesmo? / Você dá itens para os Pokémon segurarem? / Qual seria bom para {STR_VAR_1}?
+@gText_ApprenticePickWinSpeech15
+Hum? É {PLAYER}… Mas de verdade mesmo? / Quando eu ganhar, o que eu grito? / Pensa numa frase caprichada!
+@gText_ApprenticeMonFirstThanks15
+Hum. Você falou, está falado. {STR_VAR_1} na frente, então? Vou fazer assim! / Muito grato. Se é que você é você.
+@gText_ApprenticeMonThanks15
+Hum. Você falou, está falado. {STR_VAR_1}? Vou já atrás de um bem forte! / Muito grato. Se é que você é você.
+@gText_ApprenticeMoveThanks15
+Hum. Você falou, está falado. Então fica {STR_VAR_1}! / Muito grato. Se é que você é você.
+@gText_ApprenticeThanksHeldItem15
+Hum. Você falou, está falado. Então é {STR_VAR_1} que eu vou usar! / Muito grato. Se é que você é você.
+@gText_ApprenticeThanksNoHeldItem15
+Hum. Você falou, está falado. Então está decidido: sem item! / Muito grato. Se é que você é você.
+@gText_ApprenticeItemAlreadyRecommended15
+Mas {STR_VAR_1} já me indicaram antes… Queria um item diferente. / Ou {STR_VAR_2} não precisa segurar nada?
+@gText_ApprenticeHoldNothing15
+Ué? Então {STR_VAR_1} não precisa segurar nada?
+@gText_ApprenticeWinSpeechThanks15
+{STR_VAR_1} / Hum. Você falou, está falado. Que frase! É minha agora! / Vou sair por aí lutando. Quem sabe não enfrento você, {PLAYER}? / Até lá!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Intro
+Hum. Você falou, está falado. / Eu sou o {STR_VAR_3}, aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon1
+{STR_VAR_3} me ajudou a escolher! Tenho um {STR_VAR_2} com {STR_VAR_1} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Gostaria de fazer dupla comigo? De verdade?
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Accept
+Hum! De verdade? Ótimo! / Vou fazer a inscrição.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Reject
+Hum? Por que recusar? Isso é brincadeira, não é?
+@gText_ApprenticeChallenge0
+Snif… Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}… Que nervoso…
+@gText_ApprenticeChallenge2
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Aceite o meu desafio!
+@gText_ApprenticeChallenge6
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}! Prazer!
+@gText_ApprenticeChallenge12
+Uhuu! Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}!
+@gText_ApprenticeChallenge13
+Cof! Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}. Prazer! Cof!
+@gText_ApprenticeChallenge14
+Que vergonha… Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon1
+Com os conselhos de {STR_VAR_1}, trouxe um {STR_VAR_3} com {STR_VAR_2} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Por favor, faça dupla comigo.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Accept
+Obrigado! Vou já fazer a inscrição.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Reject
+{PLAYER}, eu queria tanto fazer dupla com você…
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Intro
+Sou aprendiz nº {STR_VAR_2} de {STR_VAR_1}. Pode me chamar de {STR_VAR_3}!
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon1
+Com os conselhos de {STR_VAR_1}, trouxe um {STR_VAR_3} com {STR_VAR_2} e
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon2Ask
+um {STR_VAR_2} com {STR_VAR_1}. / Por favor, faça dupla comigo.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Accept
+Obrigado! Vou já fazer a inscrição.
+@BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Reject
+{PLAYER}, eu queria tanto fazer dupla com você…
