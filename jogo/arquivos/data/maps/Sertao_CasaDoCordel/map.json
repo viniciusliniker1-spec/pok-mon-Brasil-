@@ -1,7 +1,7 @@
 {
   "id": "MAP_SERTAO_CASA_DO_CORDEL",
   "name": "Sertao_CasaDoCordel",
-  "layout": "LAYOUT_HOUSE1",
+  "layout": "LAYOUT_HOUSE1_CASA_NE",
   "music": "MUS_DESERT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SERTAO",

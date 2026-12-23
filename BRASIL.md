@@ -111,7 +111,10 @@ Na luta, com o cristal no Pokémon, aperte START na hora de escolher o golpe. Tu
 - **Sertão** é um mapa novo, a leste de Arraial do Meio: mandacarus, açude, três treinadores, Pokémon próprios e a casa do Mestre Raimundo, o cordelista.
 - **Rotas 101, 102 e 103** ganharam terra vermelha e ipês.
 - **Brejo Verde, Cinzal, Águas Quentes, Seringal, Baía Bela, Lança Céu, Lagoa Funda, Palafita e Planalto** ganharam casario próprio (`ferramentas/nove2.py`): sobrado cuiabano, casa goiana, palafita, calçadão carioca com Cristo e sambódromo, casarão de azulejo maranhense, chalé gaúcho e arcos modernistas.
-- **Interiores e o resto das rotas** usam a geografia do jogo base com cores tropicais.
+- **Casas por dentro** mudam conforme a região (`ferramentas/casas.py`): caquinho e calçadão no Sudeste, ladrilho, rede e xilogravura no Nordeste, tijolo e fogão a lenha no Centro-Oeste, tábua de araucária e cuco no Sul, madeira e esteira no Norte. Tem filtro de barro no armário e pinguim na geladeira.
+- **Crianças e nadadores** têm visual brasileiro (`ferramentas/criancas.py`), incluindo a menina da boia de capivara, no mapa e na batalha.
+- **O resto das rotas** usa a geografia do jogo base com cores tropicais.
+- **Pokédex**: todas as descrições e categorias, inclusive as dos Pokémon originais, estão em português (`textos/23_pokedex_*.txt`).
 - **TV**: doze programas brasileiros sorteados (novela, futebol, receita, causos…).
 
 ## Sotaques

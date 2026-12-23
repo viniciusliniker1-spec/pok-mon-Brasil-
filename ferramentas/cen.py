@@ -27,14 +27,14 @@ def carrega():
     d=open(S+'z.bin','rb').read(); ns=re.findall(r'const int Z_(\w+)',t); v=struct.unpack(f'<{len(ns)}i',d)
     c=dict(zip(ns,v)); json.dump(c,open(cache,'w')); return c
 C=carrega()
-def roda(nome,passos,mode=2,mapa=None,x=0,y=0,gender=0,lvl=50,elvl=50,party=(),enemy=0,held=0,flags=(),vars={},items=(),moves=(),trainer=0):
+def roda(nome,passos,mode=2,mapa=None,x=0,y=0,gender=0,lvl=50,elvl=50,party=(),enemy=0,held=0,flags=(),vars={},items=(),moves=(),trainer=0,nada=0):
     r=bytearray(open(G+'pokeemerald.gba','rb').read()); o=r.index(b'BRCFG01\0')
     g=n=0
     if mapa: m=const(mapa); g,n=m>>8,m&255
     L=lambda a,k:[const(z) for z in a]+[0]*(k-len(a))
     vv=sum([[const(a),b] for a,b in vars.items()],[]); vv+=[0]*(40-len(vv))
     b=struct.pack('<8sBBbbbbBB',b'BRCFG01\0',mode,gender,g,n,x,y,lvl,elvl)
-    b+=struct.pack('<6H4H40H40H12H4H',*L(party,6),const(enemy),const(held),const(trainer),0,*L(flags,40),*vv,*L(items,12),*L(moves,4))
+    b+=struct.pack('<6H4H40H40H12H4H',*L(party,6),const(enemy),const(held),const(trainer),nada,*L(flags,40),*vv,*L(items,12),*L(moves,4))
     r[o:o+len(b)]=b; p=f'{S}v/{nome}.gba'; open(p,'wb').write(r)
     subprocess.run([S+'h',p,f'{S}v/{nome}_']+passos,timeout=110); os.remove(p)
 def folha(nome,fs,cols=4):

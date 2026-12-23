@@ -13,6 +13,7 @@
 #include "safari_zone.h"
 #include "play_time.h"
 #include "string_util.h"
+#include "m4a.h"
 #include "constants/items.h"
 #include "pokemon.h"
 #include "pokedex.h"
@@ -28,13 +29,13 @@ static bool32 BrTest(void)
     if (gBrCfg.mode == 0) return FALSE;
     ResetSafariZoneFlag();
     NewGameInitData(); gSaveBlock2Ptr->playerGender = gBrCfg.gender; StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("Jaci"));
-    gSaveBlock2Ptr->optionsTextSpeed = 2;
+    gSaveBlock2Ptr->optionsTextSpeed = 2; gSaveBlock2Ptr->optionsBattleStyle = 1; gSaveBlock2Ptr->optionsBattleSceneOff = 1;
     ZeroPlayerPartyMons();
-    for (i = 0; i < 6 && gBrCfg.party[i]; i++) { CreateRandomMon(&gParties[B_TRAINER_PLAYER][i], gBrCfg.party[i], gBrCfg.lvl); }
+    for (i = 0; gBrCfg.mode != 5 && i < 6 && gBrCfg.party[i]; i++) { CreateRandomMon(&gParties[B_TRAINER_PLAYER][i], gBrCfg.party[i], gBrCfg.lvl); }
     it = gBrCfg.held; if (it) SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM, &it);
     for (i = 0; i < 4 && gBrCfg.moves[i]; i++) SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][0], gBrCfg.moves[i], i);
     CalculatePlayerPartyCount();
-    for (i = 0; i < 6 && gBrCfg.party[i]; i++) { GetSetPokedexFlag(SpeciesToNationalPokedexNum(gBrCfg.party[i]), FLAG_SET_SEEN); GetSetPokedexFlag(SpeciesToNationalPokedexNum(gBrCfg.party[i]), FLAG_SET_CAUGHT); }
+    for (i = 0; gBrCfg.mode != 5 && i < 6 && gBrCfg.party[i]; i++) { GetSetPokedexFlag(SpeciesToNationalPokedexNum(gBrCfg.party[i]), FLAG_SET_SEEN); GetSetPokedexFlag(SpeciesToNationalPokedexNum(gBrCfg.party[i]), FLAG_SET_CAUGHT); }
     for (i = 0; i < 40; i++) if (gBrCfg.flags[i] & 0x8000) FlagClear(gBrCfg.flags[i] & 0x7FFF); else if (gBrCfg.flags[i]) FlagSet(gBrCfg.flags[i]);
     for (i = 0; i < 20; i++) if (gBrCfg.vars[i][0]) VarSet(gBrCfg.vars[i][0], gBrCfg.vars[i][1]);
     for (i = 0; i < 12; i++) if (gBrCfg.items[i]) AddBagItem(gBrCfg.items[i], 5);
@@ -46,8 +47,10 @@ static bool32 BrTest(void)
         SetMainCallback2(CB2_InitBattle);
         return TRUE;
     }
+    if (gBrCfg.mode == 5) { m4aSongNumStart(gBrCfg.party[0]); SetMainCallback2(CB2_BrIdle); return TRUE; }
     if (gBrCfg.mode == 3) { gCB2_AfterEvolution = CB2_BrIdle; BeginEvolutionScene(&gParties[B_TRAINER_PLAYER][0], gBrCfg.enemy, TRUE, 0); return TRUE; }
     if (gBrCfg.mode == 4) { gMain.savedCallback = CB2_BrIdle; TRAINER_BATTLE_PARAM.opponentA = gBrCfg.trainer; gBattleTypeFlags = BATTLE_TYPE_TRAINER; BrNPC(&gParties[B_TRAINER_OPPONENT_A][0], gBrCfg.trainer); SetMainCallback2(CB2_InitBattle); return TRUE; }
+    if (gBrCfg.nada == 9) for (i = 1; i < NATIONAL_DEX_COUNT; i++) { GetSetPokedexFlag(i, FLAG_SET_SEEN); GetSetPokedexFlag(i, FLAG_SET_CAUGHT); } if (gBrCfg.nada == 9) EnableNationalPokedex();
     ResetInitialPlayerAvatarState();
     PlayTimeCounter_Start();
     ScriptContext_Init();

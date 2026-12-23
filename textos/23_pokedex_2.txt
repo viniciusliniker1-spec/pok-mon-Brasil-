@@ -1,0 +1,350 @@
+351|Quanto mais come, mais forte fica o fogo da barriga. Com raiva, a chama aumenta de vez.
+352|Conhece muitos golpes. Acende os punhos no queixo em chamas para dar socos de fogo. Ama os amigos.
+353|Empunha uma chama em forma de lança de serpente e corre para salvar os companheiros em perigo.
+354|A concha da barriga não serve só para a luta: também quebra fruta dura. É feita como as suas garras.
+355|Com treino duro, domina o golpe das duas conchas. Cada um tem o seu próprio estilo.
+356|Uma só espadada derruba o rival. Para a maioria, basta uma encarada para dar medo.
+357|De coração duro e lâmina ligeira, esta forma rara nasceu da evolução na região de Hisui.
+358|Muito cauteloso, reveza a guarda do ninho. Com comida nas bochechas, vigia por dias.
+359|Faz os olhos e o corpo brilharem para atordoar o inimigo. Enxerga muito bem no escuro.
+360|Encara rival forte com coragem. Como não late à toa, faz sucesso com quem mora em apartamento.
+361|Seu pelo preto cresce sem parar. Dá trabalho, porque a tosa sai cara demais.
+362|É esperto, bonzinho e valente. Nunca ataca gente, e tem pais que o deixam cuidando das crianças.
+363|Tem carinha de santo, mas é pura malandragem. Rouba por diversão, e a vítima ainda perdoa.
+364|Encanta pela elegância e pelo pelo bonito. Some e aparece do nada, correndo quieto pela noite.
+365|Vive no fundo da mata. É bom de achar fruta e divide tudo com os amigos.
+366|Tem pavio curto e ataca girando a cauda cheia de espinhos. A folha da cabeça é amarga que só.
+367|O fogo do topete chega a 300 graus. Esperto, assa a fruta antes de comer. Gosta de ajudar o povo.
+368|Adora doce, que vira energia para o seu fogo. Espalha brasas da cabeça e da cauda para queimar o rival.
+369|A água do topete é cheia de vitaminas. Rega as plantas com a cauda, e elas crescem que é uma beleza.
+370|Solta pela cauda um jato d'água que fura até parede de concreto. Gosta de água bem limpa.
+371|Aparece para quem está tendo pesadelo e come o sonho ruim. Vive flutuando no ar.
+372|A névoa da testa é feita de sonhos dos outros. A cor muda conforme o sonho que comeu.
+373|É tão esquecido que espera uma nova ordem mesmo depois de receber uma. Vive em praças, em bando.
+374|Vá para onde for, sempre sabe onde fica o ninho. Por isso volta para o Treinador de qualquer lugar.
+375|Só o macho tem penacho, mas a fêmea voa melhor. Só se apega ao próprio Treinador.
+376|A crina brilha quando solta eletricidade. Conversam entre si pelo ritmo das piscadas.
+377|Quando corre a toda, ouve-se trovão. Bravo, é um perigo: solta raios da crina para todo lado.
+378|O buraco de seis lados é a orelha. Anda atrás dos sons e, se eles param, se assusta e cai.
+379|Um pedaço do seu cristal move cem caminhões. Quando está bem de saúde, o miolo fica para fora.
+380|Solta uma energia terrível feita com a luz do sol. Mas não consegue atirar de noite nem na chuva.
+381|Vive em mata escura e caverna. Dorme grudado na parede pelo nariz e deixa uma marca de coração.
+382|Quem escuta as ondas do macho apaixonado fica de bom humor na mesma hora.
+383|Gira o corpo e cava a 50 km/h. Daria uma boa corrida com um carro andando lá em cima.
+384|Faz ninhos feito labirintos a 100 metros de fundo. Atrapalha o metrô, mas ajuda nas obras.
+385|Junta os braços e a cabeça e gira a toda. Desse jeito, destrói qualquer coisa.
+386|Tem um ouvido incrível. Com as orelhas, sabe o que o outro sente e até quando o ovo vai chocar.
+387|Solta uma onda que acalma todo mundo. Quem toca em suas segundas antenas cai num sono profundo.
+388|Aparece nas obras para dar uma força. Leva sempre uma tora e, conforme cresce, troca por outra maior.
+389|Malha carregando viga de aço. É tão forte que nem um grupo de lutadores tira ele do lugar.
+390|Usa pilares de concreto como bengala. Em vez de só força, aproveita o giro deles nos golpes.
+391|Vibra as bochechas e faz sons que a gente não ouve. É assim que conversa e avisa do perigo.
+392|Vive na água e na terra. Quando vibra os calombos, faz ondas ou treme o chão feito terremoto.
+393|Vibra os calombos dos punhos para o soco ficar mais forte. Os da cabeça soltam um líquido que paralisa.
+394|Quando aperta a faixa, fica mais forte. Faz a sua com cipó e troca conforme melhora.
+395|De longe se ouvem seus socos nas pedras da montanha. Fica bravo com quem atrapalha o treino.
+396|Costura folhas com o fio da boca e faz a própria roupa. É o mascote dos estilistas.
+397|Transforma folha seca em adubo. A mata onde vive é sempre verdinha.
+398|Aquece os ovos com folhas fermentadas. Também costura roupinhas quentes para os Sewaddle.
+399|Sente as vibrações do ar com as antenas e acha a presa. É muito agressivo.
+400|Fica parado juntando energia para evoluir. Se é atacado, gira feito roda e bate no inimigo com tudo.
+401|Ligeiro, persegue o inimigo e chifra sem parar. No fim, acaba com ele com veneno mortal.
+402|Seu veneno mortal brilha de leve. Ele mexe com a cabeça do Scolipede e o deixa mais cruel.
+403|Quando acha outros iguais, todos se grudam. Se juntam muitos, parece uma nuvem de chuva.
+404|Vem com o vento e entra nas casas. Enche tudo de algodão, dá risadinha e vai embora.
+405|Com poda em dia, cresce fofinha e viçosa. Suas folhas amargas animam quem come.
+406|Até Treinador experiente sofre para fazer sua flor abrir. Sem bom cuidado, ela murcha.
+407|De viver na neve funda da serra, ficou com pernas fortes. O perfume da coroa anima quem está perto.
+408|Já foi comida comum. Sua carne é gordinha e faz sucesso com os jovens. É bravo e agressivo.
+409|Vive em cardume da mesma cor. Seu pior inimigo é o cardume vermelho. A carne é leve e suave.
+410|Esta forma antiga é parecida com as outras, mas tem um jeito muito mais manso.
+411|Veste a alma dos amigos que morreram subindo o rio. Nos rios de Hisui, ninguém ganha dele.
+412|A alma dos companheiros cobre seu corpo e o empurra rio acima, até na pior correnteza.
+413|Fica escondido na areia e morde a perna de quem passa distraído. Adora comer Trapinch.
+414|Anda em grupo pequeno. A película dos olhos o faz enxergar bem até na noite mais escura.
+415|É muito violento e não deixa a presa escapar. A mordida é tão forte que amassa um carro.
+416|Com o fogo aceso, não para quieto. Quando ele baixa, recolhe os braços e as pernas e dorme.
+417|Ferido numa luta feroz, vira estátua de pedra. Aí medita e continua a lutar com a mente.
+418|Ferido, para de se mexer. Fica duro feito pedra, medita e afia a mente e o espírito.
+419|Quanto mais frio, mais animado. Congela o próprio sopro e faz bolas de neve para brincar de guerra.
+420|Em dia de nevasca, desce até onde o povo mora. Guarda comida na bola de neve da cabeça e leva para casa.
+421|Fica assim quando está furioso. Só para de cuspir fogo quando a raiva passa, mesmo derretendo.
+422|Vive em lugar seco. Quando dança, faz som de maraca, e os outros fogem de susto.
+423|Abre um buraco numa pedra do seu tamanho. Se ela quebra, fica nervoso até achar outra.
+424|Briga feio por território. Perde quem tiver a pedra quebrada, e daí começa a enfraquecer.
+425|A pele estica feito borracha. Puxa até o pescoço para se proteger. É cabeça-dura de verdade.
+426|O bando bate em quem invade sua área. O chefe é o que tem a maior crista, e todos o respeitam.
+427|A Megaevolução deixou a pele solta branca, dura e flexível. O gênio esquentado é o mesmo.
+428|É o guarda de uma cidade antiga e voa sempre pela mesma rota. Ataca invasores com a mente.
+429|Nasceu da alma de gente enterrada em túmulos antigos. A máscara era o rosto que tinha em vida.
+430|Ladrão de túmulo que confunde com caixão de verdade acaba preso lá dentro. É coberto de ouro puro.
+431|Uma placa de barro amaldiçoada tomou conta do Yamask. Dizem que ela suga seu poder das trevas.
+432|Uma pintura antiga guardava uma maldição. Depois de absorver a alma de um Yamask, começou a andar.
+433|Seria o avô das tartarugas. Viveu em mares quentes há 100 milhões de anos e voltou de um fóssil.
+434|Vive no mar e na terra. A mandíbula é tão forte que mastiga viga de aço e pedra junto com a presa.
+435|Seria o avô de todas as aves, mas não sabia voar. Andava pulando de copa em copa.
+436|São espertos e caçam em equipe: um encurrala a presa e o outro mergulha em cima.
+437|Come lixo até ficar cheio e depois arrota gás venenoso. Quem respira vai parar no hospital.
+438|Cuidado com o veneno do braço direito. Uma gotinha já basta para passar muito mal.
+439|Solta gás venenoso pela boca e pelos dedos. Se ele envolve você, o veneno chega até os ossos.
+440|Para se proteger, disfarça-se de gente ou de Pokémon. Costuma virar uma criança calada.
+441|É muito unido ao seu bando. Engana os inimigos e esconde a toca com paisagens falsas.
+442|Tira poder do rancor, que sobe da cabeça e toma a forma do inimigo. É assim que põe a mágoa para fora.
+443|Ataca com um rancor tão forte que rasga até o próprio corpo. Nem liga para isso.
+444|Gosta de tudo limpinho. Cumprimenta os outros esfregando a cauda, sempre bem escovada.
+445|O pelo branco é uma delícia de passar a mão. Um óleo especial repele a poeira e desvia até soco.
+446|Encara gente e Pokémon sem piscar, como se visse algo que ninguém vê. As fitas aumentam seu poder.
+447|Tira força das estrelas e hipnotiza pessoas e Pokémon. Muita gente conta que já foi levada por ela.
+448|Seu poder dobra o espaço e mostra estrelas distantes. Quando descobre quanto seu Treinador vai viver, chora.
+449|Coberto por um líquido especial, vive em qualquer lugar. Conversa por telepatia.
+450|Tem o cérebro dividido em dois. Quando os dois pensam igual, o poder chega ao máximo.
+451|Controla com a mente os braços de líquido. Quando dão as mãos, os cérebros formam uma rede.
+452|É um ótimo mergulhador. Nada melhor do que voa e come, feliz, o musgo que acha debaixo d'água.
+453|Apesar de elegante, bate as asas com força e voa milhares de quilômetros. O do meio é o líder.
+454|Seu sopro é de 50 graus abaixo de zero. Faz nevar à sua volta. No calorão, toda casa quer um.
+455|Existe desde a Era do Gelo. Congela o rival com pó de gelo e depois quebra com uma cabeçada.
+456|Cada cabeça tem um cérebro. Quando concordam, sopram uma nevasca. Faz nuvens de neve por dentro.
+457|O cheiro muda com a estação. No começo da primavera, é doce, suave e calmante.
+458|Para que não entrem na roça, muita gente põe Lycanroc de guarda, seu inimigo natural.
+459|O cheiro muda com a estação. Nesta forma, é um docinho suave que fica no nariz.
+460|O cheiro muda com a estação. Na forma de inverno, quase não tem cheiro nenhum.
+461|As plantas dos chifres mudam com a estação e anunciam a primavera. O líder tem chifres magníficos.
+462|Quanto maiores os galhos e as folhas dos chifres, mais majestoso ele é.
+463|Na forma de outono, têm pavio curto. Os machos brigam entre si o tempo todo.
+464|Tem muito fã por aí, mas esta forma de inverno não é das mais populares.
+465|Plana com a pele que parece uma capa. Assa frutas e insetos com o choque das bochechas e come.
+466|Com medo, cospe ácido no inimigo. Por algum motivo, evolui quando está junto de Shelmet.
+467|Veste a casca que tomou de Shelmet e luta com duas lanças. A armadura de aço protege o corpo todo.
+468|Parece uma Poké Bola para atrair os outros e soltar esporos venenosos. Ninguém sabe por que é assim.
+469|Dança balançando os chapéus parecidos com Poké Bolas para atrair a presa. Pouca gente cai nessa.
+470|Quem ele enrola com os braços de véu é levado para a toca, a 8 km de fundo, e não volta mais.
+471|Anda soltando a água do mar que engole. Dizem que no fundo há um castelo de navios que afundou.
+472|Quando acha um Pokémon ferido, abraça e leva até a praia. A película do corpo cura feridas.
+473|Não faz a própria eletricidade. Gruda em Pokémon grandes e suga a estática deles.
+474|Faz teias elétricas que atordoam. Com a presa paralisada, come com toda a calma do mundo.
+475|Fica no teto das cavernas sugando o ferro da pedra. Se é ameaçado, dispara uma chuva de espinhos.
+476|Luta girando três tentáculos espinhudos. Seus espinhos de aço reduzem uma rocha a cascalho.
+477|São dois num só. Cada engrenagem só encaixa no seu par; com qualquer outra, não funciona.
+478|Lança a engrenagem pequena girando em alta velocidade. Se ela não volta, ele corre perigo.
+479|O miolo vermelho guarda energia. Gira a toda para carregar e depois dispara tudo pelos espinhos.
+480|Anda em cardume. Um sozinho mal dá choque, mas o grupo junto solta uma descarga poderosa.
+481|É um comilão. Enrola-se na presa, paralisa com o choque das manchas e então morde.
+482|Sai do mar se arrastando com os braços. Pega a presa na praia e puxa para a água.
+483|Gera 10 vezes mais eletricidade que antes. Solta tudo pelos falsos Eelektrik feitos de muco.
+484|Aperta o cérebro do inimigo e dá uma dor de cabeça terrível. Teria vindo de um óvni que caiu no deserto.
+485|Mexe na memória dos outros. Parece conversar piscando os três dedos, mas ninguém decifrou.
+486|Faz luz e finge ser guia, mas suga a vida de quem vai atrás. É esse o combustível da sua chama.
+487|Todo mundo tem medo dele. Anda pela cidade atrás das almas de quem morreu para alimentar seu fogo.
+488|Sua chama queima a alma e deixa só o corpo. Balança o fogo dos braços e hipnotiza o inimigo.
+489|Um de seus olhos é uma janela para o além. Suga o ódio e transforma em poder.
+490|Marca seu território riscando as árvores com a presa. Se quebra, logo nasce outra mais dura.
+491|Sua presa parte pedra. Como não cresce de novo, afia com cuidado nas pedras do rio.
+492|É bonzinho, mas não perdoa invasor. As presas cortam viga de aço e continuam afiadas.
+493|Vive com o nariz escorrendo. Quando está bem de saúde, o catarro é grudento e o gelo sai mais forte.
+494|Congela o próprio sopro e faz presas e garras de gelo. Nada muito bem e pesca em mares gelados.
+495|Nasce nas nuvens de neve. Com calor, vira vapor e some; com frio, volta a ser gelo.
+496|Quando é atacado, fecha a tampa da casca. Evolui com uma energia elétrica junto de Karrablast.
+497|Se seca, enfraquece, por isso se enrola em películas. É muito leve e luta feito ninja.
+498|Espera escondido na lama da praia. Quando alguém pisa, dá um choque. E faz isso sorrindo!
+499|Fica na lama com a boca de fora para atrair a presa. Quando ela chega, fecha as barbatanas de aço.
+500|Domina golpes em sequência. Se falta força, compensa na quantidade. Concentrado, fica mais rápido.
+501|Usa o pelo dos braços como chicote. É tão rápido que ninguém vê o golpe chegar.
+502|Esquenta tomando sol nas asas. Se o corpo esfria, não se mexe mais. Caça com garras afiadas.
+503|Acham que foi criado pela ciência de um povo antigo e misterioso. Funciona há milhares de anos.
+504|Um povo antigo o criou para proteger a todos. Sem o selo do peito, sua energia sai de controle.
+505|A Megaevolução agitou a energia que há dentro dele. Pode explodir a qualquer momento.
+506|Ataca em grupo com as lâminas do corpo, sem ligar para os ferimentos. Afia tudo nas pedras do rio.
+507|Sem dó, manda um bando de Pawniard cercar a presa. Luta para ser o chefe; se perde, é expulso.
+508|Comanda um exército enorme, mas não é bom de estratégia. Vai na base da força bruta mesmo.
+509|O pelo fofo amortece até a própria cabeçada, que é forte o bastante para tirar um trem dos trilhos.
+510|Fura a presa com as garras e depois bica. Também come fruta, mas gosta mesmo é de carne.
+511|Valente guerreiro do céu, luta pelos amigos mesmo ferido. Consegue voar carregando um carro.
+512|Esta ave enorme e feroz sai para caçar soltando um grito de guerra de gelar o sangue.
+513|Ainda não voa: espera as asas crescerem. Protege o traseiro com ossos que Mandibuzz juntou.
+514|Enfeita-se com ossos para atrair os machos, mas nunca ninguém viu um macho.
+515|Puxa o ar pela cauda, transforma em fogo e usa como língua. Derrete a casca de Durant e come o recheio.
+516|Cava ninhos na serra. Cada um tem sua tarefa para espantar Heatmor, seu inimigo natural.
+517|Não enxerga, então tromba em tudo e come o que se mexe. É perigoso chegar perto.
+518|Quando acaba com a comida de um lugar, vai para outro. Manda a cabeça que comer mais.
+519|Cruel, voa com seis asas. As cabeças dos braços não têm cérebro. As três comem e destroem tudo.
+520|Acreditavam que nasceu do sol. Solta fogo pelos chifres e evolui dentro de um casulo de chamas.
+521|Quando as cinzas do vulcão taparam o céu, apareceu e salvou todos do frio, no lugar do sol.
+522|Tem corpo e coração de aço. Nas lendas, lutou contra as pessoas para proteger os Pokémon. É calmo.
+523|Conta a lenda que destruiu um castelo para proteger os Pokémon que perderam a casa na guerra.
+524|Seus chifres cortam feito lâmina. Nas lendas, girava como um redemoinho e confundia o inimigo.
+525|Solta tanta energia pela cauda que faz temporal e leva casas embora. Cruza o céu a 300 km/h.
+526|Exemplo da chamada mudança de forma. Já foi visto cruzando o oceano deste jeito.
+527|Solta raios enormes pela cauda. Por onde passa, deixa tudo queimado.
+528|Reduz os inimigos a nada com uma chuva de raios que sai das esferas da cauda.
+529|Aparece nas lendas. O fogo da cauda queima tudo em volta. Ajuda quem quer um mundo de verdade.
+530|Pokémon lendário que pode queimar o mundo com raios. Ajuda quem tem ideais fortes.
+531|A energia da cauda deixa a terra fértil e a colheita farta. É o Guardião das Roças.
+532|Voa pelo céu nesta forma e traz fartura para a terra. O povo tem muita fé nele.
+533|Espera um herói que complete seu corpo com verdade ou ideais. Congelou quando perdeu a energia.
+534|Como têm os mesmos genes, Kyurem absorveu Reshiram. Agora usa a força do fogo e do gelo.
+535|Como têm os mesmos genes, Kyurem absorveu Zekrom. Agora usa a força do raio e do gelo.
+536|Decidido, enche-se de força e fica mais rápido. Cruza o mundo correndo sobre rios e mares.
+537|O poder escondido no corpo cobriu o chifre e o transformou numa espada que corta tudo.
+538|Sua melodia deixa quem ouve alegre ou triste. Muita música famosa nasceu das suas canções.
+539|Canta com uma técnica especial que mexe com o sentimento de quem escuta.
+540|Os espinhos da cabeça são macios. Quando faz força, ficam tão duros que furam até pedra.
+541|Tromba nos amigos para endurecer a casca. É bonzinho e não começa briga, mas sabe revidar.
+542|Protege os amigos com o próprio corpo. Com os punhos na frente do rosto, aguenta até uma bomba.
+543|Tem armadura reforçada e vontade de proteger a qualquer custo. As duas são fortíssimas.
+544|Anda mastigando um graveto para ter energia. Sopra ar quente pelas orelhas para assustar o rival.
+545|Leva um graveto na cauda. Quando puxa, ele pega fogo, e a chama serve de sinal para os amigos.
+546|Olha a chama do cajado, concentra-se e vê o futuro. Queima os inimigos com poder psíquico.
+547|Gira galhos em chamas para ofuscar o rival e depois solta uma bola de fogo gigante.
+548|Cobre a pele com espuma para se proteger. Parece tranquilo, mas está de olho em tudo.
+549|Joga pedrinhas cobertas de espuma e acerta uma latinha a 30 metros. Ninguém é mais ligeiro.
+550|Gira uma estrela ninja gigante até flutuar e se agarra nela de ponta-cabeça para pegar de surpresa.
+551|Suas orelhas são pás. De tanto cavar, ficam tão fortes que cortam raiz grossa. Cava a noite toda.
+552|Com as orelhas fortes, quebra até rocha dura. Ajuda muito na obra e, depois, fica à toa.
+553|É simpático e fácil de treinar. Mas, na briga, vira uma fera e não perdoa quem invade seu canto.
+554|Solta brasas pelo bico e põe fogo no mato. Depois pega quem sai correndo assustado.
+555|Na empolgação da luta, solta brasas pelas penas. Acaba com a presa com um chute colossal.
+556|O desenho das asas depende de onde nasceu. Este vem de terras geladas. Espalha pó venenoso na luta.
+557|O desenho das asas depende de onde nasceu. Este vem de terras com neve. Espalha pó venenoso na luta.
+558|O desenho das asas depende de onde nasceu. Este vem de onde o frio é cruel. Espalha pó venenoso na luta.
+559|O desenho das asas depende de onde nasceu. Este vem de terras a perder de vista. Espalha pó venenoso na luta.
+560|O desenho das asas depende de onde nasceu. Este vem de terras bem verdes. Espalha pó venenoso na luta.
+561|O desenho das asas depende de onde nasceu. Este vem de onde há quatro estações. Espalha pó venenoso na luta.
+562|O desenho das asas depende de onde nasceu. Este vem de campos floridos. Espalha pó venenoso na luta.
+563|O desenho das asas depende de onde nasceu. Este vem de terras com muito sol. Espalha pó venenoso na luta.
+564|O desenho das asas depende de onde nasceu. Este vem de onde sopra a brisa do mar. Espalha pó venenoso na luta.
+565|O desenho das asas depende de onde nasceu. Este vem de lugares com muitas ilhas. Espalha pó venenoso na luta.
+566|O desenho das asas depende de onde nasceu. Este vem de onde chove pouco. Espalha pó venenoso na luta.
+567|O desenho das asas depende de onde nasceu. Este vem de terras secas. Espalha pó venenoso na luta.
+568|O desenho das asas depende de onde nasceu. Este vem de onde correm grandes rios. Espalha pó venenoso na luta.
+569|O desenho das asas depende de onde nasceu. Este vem de onde chove demais. Espalha pó venenoso na luta.
+570|O desenho das asas depende de onde nasceu. Este vem de terras tropicais. Espalha pó venenoso na luta.
+571|O desenho das asas depende de onde nasceu. Este vem de terras cheias de luz. Espalha pó venenoso na luta.
+572|O desenho das asas depende de onde nasceu. Este vem de onde é sempre verão. Espalha pó venenoso na luta.
+573|O desenho das asas depende de onde nasceu. Este vem de florestas tropicais. Espalha pó venenoso na luta.
+574|O desenho das asas depende de onde nasceu. Este vem de uma terra misteriosa. Espalha pó venenoso na luta.
+575|O desenho das asas depende de onde nasceu. Este vem de uma terra especial. Espalha pó venenoso na luta.
+576|Sai do bando e vai viver sozinho para ficar mais forte. É esquentado e briga por qualquer coisa.
+577|O macho com a maior juba de fogo é o líder. As fêmeas protegem os filhotes e ameaçam quem chega perto.
+578|Cospe chamas de mais de 10.000 graus. Balança a grande juba de fogo para proteger os amigos.
+579|Este anda numa flor vermelha. Mal nasce e já sai voando atrás de uma flor de que goste.
+580|Solta vários golpes usando o poder escondido nas flores. Tem um carinho especial pelas amarelas.
+581|Recebe força das flores e dá energia em troca. Gosta mais das alaranjadas.
+582|Gosta mais das flores azuis. Flutua com a força da sua flor e vai balançando de leve pelo ar.
+583|Quando a tarde cai, procura um canto cheio de flores brancas como a dela e dorme ali.
+584|Usa a luz vermelha para passar energia às flores e despertar o poder que há nelas.
+585|Desperta o poder das flores amarelas e o usa nos golpes para se proteger.
+586|É em sintonia com as flores alaranjadas que consegue tirar mais poder.
+587|Quando acha plantas murchando, leva todas para o seu canto e cuida delas.
+588|Se alguém estraga um canteiro, ataca sem dó. Cuida com carinho das flores brancas.
+589|A flor que segura não nasce mais em lugar nenhum. Dizem que guarda um poder terrível.
+590|Faz um jardim lindo no seu território. Tira poder das flores vermelhas do pescoço.
+591|Luta com o poder das flores amarelas. Castiga sem dó quem pisa nas plantas.
+592|Há muito tempo, os donos dos castelos criavam Florges com carinho para cuidar dos jardins.
+593|A tinta azul já foi caríssima. Por isso, um quadro de Florges azul vale uma fortuna.
+594|O jardim feito por uma Florges branca é enfeitado com flores de todas as cores.
+595|A Flor Eterna absorveu toda a energia da Megaevolução e agora ataca os inimigos sozinha.
+596|Com sol e água, nem precisa comer: as folhas das costas fazem energia. É muito manso.
+597|Sente o humor do Treinador pela mão no chifre, e assim correm como um só. Vive na serra.
+598|A folha na boca não serve para nada, é só para fazer pose. É arteiro e dá trabalho a iniciante.
+599|Tem uma força descomunal. Quem quer ser seu Treinador precisa conversar com os punhos.
+600|Seu poder psíquico pode mandar tudo pelos ares em 100 metros. As orelhas seguram essa força.
+601|O macho gosta de proteger. É para defender a si ou aos amigos que solta todo o seu poder.
+602|A fêmea é mais egoísta e brava. Se não ganha o que quer, perturba com seus poderes psíquicos.
+603|Aperta ou estica qualquer coisa com a mente. Vence dobrando o próprio espaço.
+604|Quem pega no cabo tem o braço enrolado por um pano azul e perde toda a energia da vida.
+605|Quando evolui, vira duas espadas. Nem um mestre da esgrima consegue parar seus golpes.
+606|Em defesa, usa o corpo de aço e um campo de força para diminuir o dano de qualquer golpe.
+607|Era uma vez um rei que tinha um Aegislash. O Pokémon sugou sua vida, e o reino caiu junto.
+608|As damas de antigamente levavam um no lugar do perfume. O cheiro muda conforme o que come.
+609|O cheiro é tão forte que, se o Treinador não gostar, nem consegue andar do lado dele.
+610|Como só come doce, o pelo ficou igual a algodão-doce. Prende o rival com fios brancos e grudentos.
+611|Percebe até o cheiro mais fraquinho. Com esse faro, ajuda os confeiteiros na cozinha.
+612|Pisca as luzes do corpo e tira a vontade de lutar do rival. Aproveita e foge para se esconder.
+613|Hipnotiza a presa, enrola com os tentáculos e acaba com ela. Obriga os outros a fazer o que quer.
+614|Usa luzes coloridas para trocar a memória e o jeito dos outros, e assim manda neles.
+615|Estica e encolhe para pular com a pedra junto. Come as algas que chegam à praia.
+616|Cada mão e cada pé pensa sozinho e se mexe como quer. Mas quase sempre obedece à cabeça.
+617|Usa os muitos braços para brincar com o rival. Quem mais trabalha é a cabeça.
+618|Finge ser alga podre para se esconder enquanto junta força. Espirra veneno em quem chega perto.
+619|Seu veneno fura casco de navio. Contam que barco que entra no mar dele nunca mais volta.
+620|Cospe um líquido que faz as células crescerem sem controle. É veneno mortal para todos, menos para ele.
+621|Solta água como tiro de pistola usando o gás do corpo. De perto, quebra até pedra grande.
+622|Solta água pela garra e corre a mais de 100 km/h. Dispara balas de canhão feitas de água.
+623|Vive no deserto. Faz energia tomando sol e nem precisa comer.
+624|Um só gera luz para um arranha-céu. Usa a eletricidade nos músculos para correr mais.
+625|A mordida é tão forte que mastiga um carro. Se algo não lhe agrada, faz birra e quebra tudo.
+626|Sua mandíbula rasgava chapa de metal feito papel. No mundo antigo, ninguém ganhava dele.
+627|Veio de um pedaço congelado há mais de 100 milhões de anos. Vivia no frio, sem predadores.
+628|Com os cristais do corpo, faz um muro de gelo num instante ou prende o inimigo dentro dele.
+629|Controla o corpo no ar com as asas. De tão bom de luta, encara grandões como Machamp.
+630|A Megaevolução inchou todos os seus músculos. Vive fazendo pose para mostrar a força.
+631|Os bigodes são antenas. Com ondas elétricas, conversa com os outros a longas distâncias.
+632|Nasceu do calor e da pressão no fundo da terra. Defende-se com raios que saem das joias.
+633|Seu muco melequento é sua proteção. Quem encosta precisa lavar muito bem as mãos.
+634|Seu muco derrete tudo. Como não tem dente, espirra na presa, espera dissolver e sorve.
+635|De tão mansinho, zombam dele. Mas quem abusa leva chifrada e uma bela rabada.
+636|É meio tristonho. O casco de metal surgiu do muco misturado ao ferro da água de Hisui.
+637|Detesta ficar só e é um grude. Se quem ele ama se afasta, chora de raiva e quebra tudo.
+638|Junta chaves. Balança todas para assustar o inimigo e entra nas casas para roubar mais.
+639|Conta a lenda que um chá feito com as folhas verdes da cabeça cura qualquer doença.
+640|Comanda as outras árvores pelas raízes. Quem corta árvore na mata dele leva uma maldição mortal.
+641|A luz que sai dos buracos da abóbora hipnotiza e controla quem olha para ela.
+642|Ao levar almas para o além, os pequenos preferem as das crianças.
+643|Ao levar almas para o além, os grandes preferem as dos adultos.
+644|Os gigantes gostam das almas de gente que também era grandona.
+645|De madrugada, solta gritos de arrepiar. Dizem que são os lamentos das almas do outro mundo.
+646|Um Pumpkaboo pequeno vira um Gourgeist pequeno. O tamanho passa de pai para filho.
+647|Um Pumpkaboo grande vira um Gourgeist grande. O tamanho passa de pai para filho.
+648|Um Pumpkaboo gigante vira um Gourgeist gigante. O tamanho passa de pai para filho.
+649|Defende-se com o gelo do corpo e conserta as rachaduras com ar frio. Vive em bando na serra nevada.
+650|Com vários Bergmite nas costas, parece um porta-aviões de gelo. Esmaga o que estiver na frente.
+651|A armadura de gelo do queixo é mais dura que aço e quebra pedra com facilidade.
+652|Vive em caverna escura. Suas ondas ultrassônicas deixam tonto até um lutador fortão.
+653|Voa em noite sem lua e ataca presa distraída. As ondas das orelhas viram rocha em cascalho.
+654|No fim da vida, abre as asas, brilha em vermelho, suga a vida de todos em volta e vira um casulo.
+655|É a forma perfeita de Zygarde. Do buraco no peito sai uma energia que acaba com tudo.
+656|Na pior das crises, Megaevolui com a emoção das pessoas e acalma tudo com um poder sem igual.
+657|É um Carbink que se transformou de repente. Dizem que é a coisa mais linda do mundo. Cria diamantes.
+658|Sem impurezas, brilha tanto que não dá para olhar direto. É a Princesa Real Cor-de-Rosa.
+659|Com o poder selado, ficou bem pequeno. Leva as coisas para um lugar secreto pelos anéis.
+660|É a verdadeira forma de Hoopa. Seus anéis dobram o espaço e pegam qualquer coisa do mundo.
+661|Solta vapor pelos braços das costas e some na névoa. Vive em montanhas onde ninguém pisa.
+662|De dia, junta energia com a luz do sol; de noite, sai voando sem fazer barulho até o alvo.
+663|É vaidoso e passa o tempo arrumando as penas. Se elas se sujam, nem consegue lutar.
+664|Frio e cauteloso, atira flechas de pena. Acerta uma pedrinha a mais de 100 metros.
+665|O ar guardado nas penas protege do frio terrível de Hisui.
+666|Lambe-se e junta pelo na barriga. Depois põe fogo no pelo e cospe. O golpe muda conforme a tosse.
+667|Tem um sino de fogo no pescoço, que toca quando cospe chamas. Com um soco, entorta barra de ferro.
+668|É violento e egoísta. Se não está a fim, finge que nem ouviu a ordem do Treinador.
+669|Faz balões com o nariz e joga nos inimigos. Treina muito para fazer bolhas cada vez maiores.
+670|Cuida dos amigos. Quando o Treinador está triste, dança com balões de água para animar.
+671|Comanda seus balões de água cantando. A melodia passa de geração em geração.
+672|Come frutas e usa as sementes como munição, atirando pela boca. Faz ninho em buraco de árvore.
+673|Entorta o bico para fazer vários sons e tira o sossego dos vizinhos. Guarda sementes no bico.
+674|Na luta, o gás do bico pega fogo e dispara sementes com força para quebrar pedra.
+675|Morde tudo com suas presas. Vive atrás de comida e, no fim da tarde, cai no sono onde estiver.
+676|Fica perto dos Pokémon elétricos para as aves não atacarem. Normalmente vive debaixo da terra.
+677|Faz eletricidade com o que come e guarda no corpo. No acampamento, todo mundo quer ter um.
+678|Protege o ponto fraco com as pinças e procura uma brecha para socar. Quando perde, espuma e desmaia.
+679|Queria chegar ao topo, mas se perdeu e foi parar na neve. Aguentando o frio, evoluiu e ficou peludo.
+680|Com um soquinho de leve, esfarela concreto. Seus punhos são cobertos por gelo grosso.
+681|Conquista o inimigo com uma dança cheia de paixão e, na distração, queima tudo com fogo.
+682|Bebeu néctar amarelo. Chega perto com passinhos ágeis e nocauteia com socos elétricos.
+683|Bebeu néctar rosa. Eleva a mente com uma dança suave e depois solta sua energia psíquica.
+684|Encanta o rival com uma dança elegante. Quando ele baixa a guarda, recebe uma maldição.
+685|Voa em volta de quem tem a aura parecida com a das flores. Sabe qual flor está para abrir.
+686|É calmo e controlado. Chega rápido perto da presa e corta com as pedras da crina.
+687|Corta quem chega perto com a crina de pedra. Se não gosta da ordem, desobedece até o Treinador.
+688|É calmo e feroz ao mesmo tempo. Dizem que esta é a forma mais difícil de criar.
+689|Sozinho, é muito fraquinho. Só encara o inimigo quando junta o cardume.
+690|Diante de rival forte, todos entram em formação. Mas, se apanham, cada um foge para um lado.
+691|Anda pela praia e pelo fundo do mar. O coral da cabeça de Corsola é seu banquete cinco estrelas.
+692|Seu veneno dói por três dias e três noites. Mesmo depois da cura, ainda deixa sequelas.
+693|A lama nos cascos dá firmeza para correr. Passa o dia comendo terra e brincando no barro.
+694|Seu coice pesado e enlameado é a melhor arma. Transforma caminhão em sucata sem suar.
+695|Sai da água atrás de comida. Quando acha inimigo ou presa, bate com a bolha da cabeça.
+696|De dia, dorme tomando luz. Tem um cheirinho doce que atrai os Cutiefly para o mato onde se esconde.
+697|De dia, cochila sugando a raiz das árvores. À noite, acorda e sai atrás de outra.
+698|À noite, é perigoso entrar na mata dele. Quem se confunde com as luzes nunca mais acha o caminho.
+699|Queima líquidos do corpo e faz um gás doce e venenoso. Quando o inimigo fica tonto, ataca.
+700|Tem carinha fofa, mas bravo derruba até lutador profissional. É muito perigoso!
