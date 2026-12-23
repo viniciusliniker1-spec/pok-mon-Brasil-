@@ -1,0 +1,196 @@
+#LittlerootTown
+CanUsePCToStoreItems|No PC ocê guarda item e até Pokémon, sô! / Essa tar de ciência é coisa de doido!
+BirchSpendsDaysInLab|O Prof. Jacarandá passa dia e mais dia socado no laboratório e, de repente, some no meio do mato pra modo de pesquisar. / Será que esse homem armoça em casa?
+IfYouGoInGrassPokemonWillJumpOut|Ó, ó, ó! / Se ocê entrar no mato arto, pula Pokémon brabo em riba docê!
+DangerousIfYouDontHavePokemon|É um perigo sair por aí sem um Pokémon seu, sô.
+CanYouGoSeeWhatsHappening|Ei, ô de casa! / Tem Pokémon brabo lá fora! Dá pra escutar a gritaria daqui! / Eu queria espiar, mas num tenho nenhum Pokémon… / Ocê num vai lá dar uma oiada pra mim?
+YouSavedBirch|Ocê sarvou o Prof. Jacarandá! Eita, que alívio, sô!
+GoodLuckCatchingPokemon|Vai sair pra pegar Pokémon? Vai com Deus, sô!
+#OldaleTown
+SavingMyProgress|Tô moída, sô! Vou descansar um tiquinho, então tô sarvando o meu progresso.
+IWorkAtPokemonMart|Ô, moço bão! Eu trabaio no PokéMercado. / Vem comigo um instantinho?
+ThisIsAPokemonMart|Este é o PokéMercado. É só caçar o teiado azul. / Nóis vende de tudo, até Poké Bola pra pegar Pokémon. / Toma, leva isto. É agrado da casa.
+PotionExplanation|A Poção serve a quarquer hora. No meio do mato, ela vale mais que um Centro Pokémon, sô.
+WaitDontComeInHere|Eita! Peraí! Num pisa aqui, não, sô! / Acabei de achar o rastro de um Pokémon raríssimo! / Espera eu terminar de desenhar.
+DiscoveredFootprints|Acabei de achar o rastro de um Pokémon raríssimo, sô! / Espera eu terminar de desenhar.
+FinishedSketchingFootprints|Terminei o desenho do rastro! / Só que… era o rastro da minha própria butina.
+#PetalburgCity
+WhereIsWally|Uai, cadê o nosso Tico? / Já tá quase na hora de sair pro Brejo Verde…
+AreYouRookieTrainer|Uai, cê começou agora como Treinador? / Sabe o que todo Treinador faz quando chega numa cidade? / Vai logo ver que trem de Ginásio que tem nela!
+ThisIsPetalburgGym|Tá veno? Esse aqui é o Ginásio de Ouro Velho, sô.
+WaterReflection|Nó, minha cara aparece na água! / Será um sorriso cheio de esperança… / Ou é aquele silêncio de quem tá com medo? / E na sua cara, uai, o que que a água mostra?
+FullPartyExplanation|Cê já tem seis Pokémon e pega mais um, né? / Ele vai direto pruma Caixa, lá no PC. Trem chique, sô!
+AreYouATrainer|Com licença, sô! / Pelo jeitim docê, deixa eu adivinhar: cê é Treinador Pokémon?
+WellMaybeNot|… … … … … … / Uai, acho que não. Sua roupa tá limpa demais da conta. / Ou começou ontem, ou tá só passeano.
+ImLookingForTalentedTrainers|Eu ando por aí caçano Treinador bão. A empresa paga bem demais da conta. / Desculpa tomar o seu tempo, viu?
+#RustboroCity
+WeShortenItToDevon|Mandacaru Indústria e Comércio… Aqui o povo só chama de Mandacaru, visse? / Eles fabricam tudo que é troço que presta.
+SneakyLookingManWentAroundCorner|Oxente, um homem suspeito? / Agora que tu falou, passou um cabra esquisito dobrando a esquina.
+HaveYouChallengedGym|Já desafiasse o Ginásio? / Quando pega a primeira Insígnia, o cabra entende o tamanho da caminhada.
+HeyThatsRustborosGymBadge|Vixe, é a Insígnia de Pedra Grande! / Pra mim, é a mais arretada de todas.
+YoureNewAroundHere|Oxente, nunca te vi por aqui! / Viesse estudar na Escola de Treinadores, foi?
+GymLeaderIsntEasyWithFire|Desafiei a Líder, mas… / Com Pokémon de Fogo é arrocho, visse? / Fogo contra Pedra é dar murro em ponta de faca.
+MrBrineyWalksInTheTunnel|O velho jangadeiro, Seu Dorival, mora numa casinha na praia, visse? / De vez em quando ele vai espairecer lá no túnel.
+MrBrineyLovesPeeko|O velho jangadeiro, Seu Dorival, mora numa casinha na praia. / Disse que ia a Porto Maré comprar um agrado pra Pipa. / Eita, homem pra amar aquela ave!
+WowYouHavePokemon|Oxe, tu tem Pokémon! / Quando eu crescer, também vou me danar no mundo com os meus!
+CatchRarePokemonIfIGoToSchool|A Escola de Treinadores! / Se eu estudar ali, será que pego Pokémon raro no mole, mole?
+PokemonCanChangeLookFromExp|De tanto brigar, às vezes o Pokémon muda de cara, visse?
+PokemonChangeShape|Oxente, o Pokémon muda de forma? Se fosse comigo, eu caía pra trás!
+TradePokemonGrowFast|Pokémon que veio de troca cresce ligeiro que só a gota! / Mas, sem certas Insígnias, ele pode não obedecer, visse?
+OutOfTheWay|Arreda! Sai da frente, vai!
+WaitDontTakeMyGoods|Peraí, seu cabra safado! Por favooor! / Devolve a minha encomenda!
+HelpMeIWasRobbed|Oxente, é tu! / Foi tu que me salvasse na mata de Ouro Velho! / Me acode de novo! A Progresso S.A. levou a encomenda da Mandacaru! / Se eu não recuperar aquilo… tô lascado, vou pro olho da rua.
+ShadyCharacterTookOffTowardsTunnel|O cabra correu pras bandas do túnel, eu acho.
+YouGotItThankYou|E aí? E a encomenda? / Eita, tu conseguisse! Recuperasse tudinho! / Tu é arretado mesmo! / Já sei! Fica com mais uma Grande Bola!
+YoureLoadedWithItems|Tua mochila tá entupida, visse? Não cabe nem esta Grande Bola.
+YouCanHave2On2Battle|Tu sabia? / Dá pra brigar em dupla mesmo sem companhia, visse? / Se dois Treinadores te virem na mesma hora, e tu tiver dois ou mais Pokémon, os dois desafiam juntos. / Já pensasse vencer dois duma lapada só?
+#DewfordTown
+TinyIslandCommunity|Macho, a Ilha da Jangada é um ovo! Se uma moda pega aqui, no outro dia tá todo mundo dentro.
+GettingItchToFish|Aqui é que é canto bom de pescar, macho. Num deu uma coceirinha, não?
+GiveYouOneOfMyRods|Aí, sim, bichim! / Vou te dar uma das minhas varas.
+ThrowInFishingAdvice|E ainda leva de brinde uns conselho de pescador! / Fica de frente pra água e usa a vara. / Te aquieta… Se fisgar, puxa! / Às vez vem de primeira. Mas peixe grande pede jeito: puxa na hora certa, macho.
+ThatsTooBadThen|Ah, é? Pois paciência, macho.
+HowsYourFishing|E aí, macho véi! Como é que tá a pescaria?
+GreatHaulInSomeBigOnes|Arre égua, que beleza! Pega um dos graúdo! E sem história de pescador, viu?
+FishingAdvice|Armaria, num desanima, não! Vou te dar uns conselho. / Fica de frente pra água e usa a vara. / Te aquieta… Se fisgar, puxa! / Às vez vem de primeira. Mas peixe grande pede jeito: puxa na hora certa, macho.
+XIsTheBiggestHappeningThingRight|Eu vivo ligado em tudo que tá bombando, macho. / Já ouviu falar de “{STR_VAR_1}”? / Mas é claro que já! / Arre égua, “{STR_VAR_1}” é a febre do momento! / Na tua terra também só se fala em “{STR_VAR_1}”, né não?
+TellMeWhatsNewAndIn|Hein? Num é mais a moda? / Pois então me diz, macho: o que é que tá bombando?
+OfCourseIKnowAboutThat|Hein? “{STR_VAR_2}”? / … … / …É… Mas é claro! Eu já sabia! Sabia desde o comecim! / “{STR_VAR_2}”, né? / É isso mermo! “{STR_VAR_2}” é bom que só! / Tava pensando que eu num conhecia? / “{STR_VAR_1}” já era, é do tempo da minha avó. / Agora é a vez de “{STR_VAR_2}”, macho!
+XHuhIThinkYIsCool|Hum… “{STR_VAR_2}”, é? / Sei não, macho. Pra mim, “{STR_VAR_1}” ainda é o que há.
+HearOfAnyTrendsComeShareWithMe|Pois se tu ouvir falar de alguma moda nova, vem me contar, viu?
+YeahDefinitionOfInRightNow|Pois é isso mermo, macho! / “{STR_VAR_1}” é o que há!
+#SlateportCity
+EnergyGuruSellWhatYouNeed|Colé, meu rei! Eu sou o Guru da Energia! Tenho tudo que você precisa, viu?
+OhYourPokemon|Oxe! O seu {STR_VAR_1}…
+PleaseGiveItThisEffortRibbon|Se esforçou que foi uma beleza, viu? / Ele merece esta Fita do Esforço.
+GoForItLittleHarder|Falta suar mais um tiquinho, meu rei. / Quando chegar lá, dou um presente ao seu Pokémon.
+EffortRibbonLooksGoodOnIt|Ó paí, ó! A Fita do Esforço ficou massa no seu {STR_VAR_1}!
+WonderIfLighthouseStartlesPokemon|A luz do farol chega longe que só, meu rei! / Será que não assusta os Pokémon do mar?
+SeaweedFullOfLife|Ó paí, ó, freguês! / A alga daqui é fresquinha e cheia de vida. / Tá tão viva que parece que vai pular em você, viu?
+HowTownIsBornAndGrows|Onde a água é limpa, tem fartura. / Onde tem fartura, junta gente. E onde junta gente, nasce uma feira. / É assim que uma cidade começa, meu rei.
+SlateportWonderfulPlace|Fazer feira sentindo o cheiro do mar… / Porto Maré é massa demais, viu?
+BuyBricksSoDecorWontGetDirty|Boneco e almofada no chão fica tudo sujo, viu? / Vou comprar uns tijolos pra deixar tudo no alto.
+GoingToCompeteInBattleTent|Oxe! Eu também vou lutar na Tenda de Batalha! / Só falta eu pegar um Pokémon!
+BushedHikingFromMauville|Ô, meu Deus… Tô só o bagaço… / Vim andando de Nova Faísca. E ô cidade grande da zorra! / Se eu soubesse, tinha vindo de bicicleta.
+EveryoneCallsHimCaptStern|O Estrela, que fundou o museu, também comanda uma equipe que explora o fundo do mar. / Por isso todo mundo chama ele de Capitão, viu?
+WhatsLongLineOverThere|Oxe, que fila da zorra é aquela?
+VisitedMuseumOften|Quando eu era pivete, vivia no museu. / Saía de lá sonhando com os mistérios do mar.
+QuitPushing|Oxe, sem empurrar! Não tá vendo a fila, não?
+SeaIsSoWet|O mar é tão grande, painho… / Será que foi feito das lágrimas dos Pokémon?
+SinkOldBoats|Sabe o que fazem com navio velho, meu rei? / Afundam no mar, pra virar casa de Pokémon.
+BuyTooMuch|Toda vez que eu venho aqui, gasto mais do que devia. Misericórdia!
+GetNameRaterToHelpYou|Pra mudar o apelido do seu Pokémon, procure o Avaliador de Nomes, viu?
+CantChangeTradeMonName|Pokémon de troca não pode mudar de apelido, viu? / Ali tá o carinho do primeiro Treinador.
+BattleTentBuiltRecently|Abriram uma Tenda de Batalha em Porto Maré, viu? / Ginásio é bom, mas a Tenda também é massa. / Monte um time retado pra lá!
+CaptSternBeingInterviewed|Pensei que era gente famosa, pra pedir um autógrafo. / Mas oxe, quem tá dando entrevista é o Capitão Estrela?
+InterviewerSoCool|Que repórter linda da zorra! / Quando eu crescer, vou ser jornalista internacional!
+SternSaysDiscoveredSomething|O Capitão disse que acharam um negócio no fundo do mar. / Que será, hein?
+CaptainComeBackWithBigFish|Oxe, que zoada é essa? / O Capitão voltou com um peixão lá do fundo, foi?
+AmIOnTV|Colé! Mainha! Tô na TV?
+CaptainsACelebrity|Entrevista pra TV! O Capitão é barril dobrado!
+#MauvilleCity
+ThankYouNotEnoughToBattle|Valeu, {PLAYER}. Ser Treinador é mó trampo, né, meu? / Não basta ter Pokémon e mandar lutar. Tem muito mais do que isso, mano.
+NurseHurtMonBackToHealth|Meu, batalha de Pokémon é da hora e tal… / Mas, se o seu se machucar, é você que tem que cuidar, tá ligado?
+AllSortsOfPeopleComeThrough|Meu, as estradas daqui vão pra tudo que é lado. / Por isso passa todo tipo de gente. Parece até a Rodoviária do Tietê!
+RydelVeryGenerous|Já colou na loja do Zé Magrela, meu? / O cara é o mais mão-aberta da cidade.
+PokemonCanJumpYouOnBike|Mano, nem de bike você escapa dos Pokémon selvagens.
+ExplainTV|E aí, mano, você vê TV? / Estrearam uns programas mó da hora. / Outro dia vi uns parças meus na TV, do nada, meu! / Às vezes filmam a gente sem avisar. / Queria tanto aparecer… / Sempre que trombar uma TV, dá um confere!
+BeenCheckingOutTV|E aí, mano, tem visto TV?
+#VerdanturfTown
+ManTryingToDigTunnel|Meu pai que contou. / O túnel tá cheio de Pokémon medroso. / Se tem barulho, eles faz um escarcéu, vôte! / Aí parou a obra. / Mas tem um moço cavucando sozinho!
+ManDugTunnelForLove|Vôte! Tinha um homem que cavucou um túnel por amor. / Num entendi direito, mas achei bonito demais!
+AirCleanHere|O vento daqui nunca traz a cinza do vulcão, viu, guri? / O ar é limpo que é digoreste! Faz bem até pra quem tem a saúde fraca.
+MakeBattleTentDebut|Eu e meu Pokémon tamo ganhando tudo, xômano! / Resolvi estrear na Tenda de Batalha daqui.
+GuyTryingToBustThroughCave|Viu a caverna ali do lado do PokéMercado? / Tem um moço lá quebrando pedra pra varar do outro lado. / Tchá por Deus, tomara que consiga… Pedra Grande ia ficar pertinho.
+EasyToGetToRustboroNow|Vôte! A caverna do lado do PokéMercado virou túnel! / Agora dá pra ir a Pedra Grande comprar as novidades da Mandacaru.
+#FallarborTown
+ShadyCharactersCozmosHome|Tem trem errado aconteceno, e eu num tô gostano! / Vi uns sujeito esquisito entrano e saino da casa do Prof. Cosme Zito…
+RegionKnownForMeteors|Essa região é famosa pelos meteoro desde o tempo dos antigo. / Diz que foi uma pedra do céu que abriu a Cachoeira dos Meteoros. É mole, sô?
+MyPreciousAzurill|Ó procê vê! É a minha Azurill, minha lindeza! / É lisinha, fofinha e macia dimais da conta!
+HaveYouChallengedFlannery|Uai, já desafiou a Jurema, Líder de Águas Quentes? / O avô dela era famoso, já foi da Elite dos Quatro. / Essa menina vai longe também, viu?
+#LavaridgeTown
+HaveEggWillYouTakeIt|Tenho um Ovo aqui, meu fi. / Tentei chocar na areia quente, mas num deu conta, não… / Diz que ele precisa passear mais os outro Pokémon. / Cê é Treinador, né? Seus Pokémon têm uma vida! / Quer levar esse Ovo?
+HopeYoullWalkPlentyWithEgg|Que trem bão! Anda bastante mais ele, viu?
+NoRoomForThisEgg|Ih, cê tá com Pokémon dimais. Num cabe o Ovo, não…
+AsYouWishThen|Uai, cê que sabe… / Se mudar de ideia, tô aqui.
+EverySoOftenEggFoundAtDayCare|De vez em quando aparece um Ovo na creche. / É o que o povo conta, uai.
+HotSpringsNeverRunDry|Nóis tira água quente à vontade, e nunca acaba. / Parece trem de mágica, né? / É que o vulcão esquenta a água debaixo do chão.
+PokemonNippedBackside|Ficar enterrada nessa areia quente… Ai, ai… / Trem bão dimais… / Uai? Aaai! / Um Pokémon beliscou meu traseiro!
+OhYouLikeHotSprings|Uai, cê gosta de água quente? / Tão novim! Quem diria, sô.
+BatheInHotSpringsEveryDay|Eu tomo banho nas água quente todo dia. / Quero ser uma Líder forte e bonita que nem a Jurema!
+IfPokemonInHotSprings|Se puser Pokémon na água, vai dar um trem feio, sô. / Banho elétrico, banho de espuma, banho de lava…
+HotSpringsClaims|Diz que essa água cura nervoso, dor nas costa, dor de cotovelo e até farta de dinheiro…
+#FortreeCity
+SawGiganticPokemonInSky|Ninguém acredita em mim, maninho, mas eu vi uma serpente mais grande feita de nuvem! / Ela foi se torcendo pelo céu, pras bandas da Rota 131. / Olha já… Snif… Tu tá com cheiro de fumaça. / Andou mexendo com vulcão, foi?
+SomethingBlockingGym|Quero ir no Ginásio, mano, mas tem um troço empatando o caminho. / E olha que eu treinei até o tucupi lá na Rota 120…
+ThisTimeIllBeatWinona|Trouxe o Pokémon que é o meu orgulho. Desta vez eu ganho da Iracema, tu vai ver!
+TreesGrowByDrinkingRainwater|A terra bebe a chuva, e a árvore bebe da terra, mana… / Seringal só existe porque aqui tem água e chão.
+EveryoneHealthyAndLively|Aqui a gente mora em cima das árvores, maninho. / Deve ser por isso que todo mundo é forte e disposto. / Até eu me sinto uma curumim de novo!
+BugPokemonComeThroughWindow|Morar em árvore é bom, mano. / Mas às vezes entra carapanã… digo, Pokémon Inseto, pela janela. Égua, que susto!
+PokemonThatEvolveWhenTraded|Olha já! Tem Pokémon que evolui quando é trocado! Foi o que me contaram.
+#LilycoveCity
+WailmerLeapOutOfWater|Aí, Wailmer! Sai da água, mermão! Pula!
+GetLostMessingUpTraining|Qual foi? Tá perdido, parceiro? / Tu tá atrapalhando o treinamento. Mete o pé!
+ContestHallInTown|Aqui na cidade tem um Teatro de Concursos, tá ligado? / Vem Pokémon bem cuidado do Brasil inteiro. / Caraca, maior emoção!
+StrangeCaveInCove|Aí, já viu aquela gruta sinistra no canto da baía?
+GoingToMoveDeleterForHMs|Vou ensinar uns golpes maneiros ao meu Pokémon pro Concurso. / Primeiro, o Apagador de Golpes vai tirar as MOs dele, morô?
+ImFromKanto|Eu vim lá de Kanto. / Pindorama é linda, com tanta água e tanto verde! / Já aprendi até a falar “mermão”! Falei certo? / Será que aqui há Pokémon que não existem em nenhum outro lugar?
+TeamAquaBeenTrainingWailmer|A Progresso S.A. tá treinando uns Wailmer na baía, mermão. / E a gente, que é marinheiro, não consegue sair com os barcos! Maior vacilo!
+SomeonePuntedTeamAquaOut|Aí, tá sabendo? / Alguém botou a Progresso S.A. pra ralar! / Os Wailmer meteram o pé da baía, e a gente já pode navegar!
+SomeoneStoleMyPokemon|Eu tava tirando um cochilo na pousada, ouvindo as ondas… / Quando levaram o meu Pokémon, mermão! / Quem foi? Foi a Progresso S.A.? Foi?
+MissingPokemonCameBack|Caraca! O meu Pokémon… voltou, e eu nem me liguei!
+SeaRemainsForeverYoung|A gente fica velho e enrugado, meu filho, mas o mar continua novinho… / Hohoho…
+SixtyYearsAgoHusbandProposed|Foi aqui nesse calçadão que o meu marido me pediu em casamento, há sessenta anos. O mar continua uma coisa linda. / Hihihi…
+TeamAquaRenovatedCavern|Aí, tu conhece a gruta sinistra da baía? / Era natural, mas a tal da Progresso S.A. chegou e meteu uma obra. / O anúncio deles diz “amigos da natureza”! / Ah, para! O que eles dizem e o que fazem não tem nada a ver!
+TeamAquaLotGoneForGood|A gruta da baía… / Demorei a me ligar, mas tá vazia. / Aquele bonde da Progresso S.A. ralou peito de vez.
+DoYouKnowAboutBerryBlender|Aí, tu conhece o Liquidificador de Frutas?
+FasterSpinBetterPokeblocks|Quanto mais gente ajuda, mais rápido ele gira, tá ligado? / E, quanto mais rápido, mais maneiro sai o {POKEBLOCK}.
+ExplainBerryBlender|É pra fazer um docinho chamado {POKEBLOCK}, mermão. / Com um {POKEBLOCK} maneiro, o Pokémon fica muito mais bonito.
+HeardTowerCalledSkyPillar|Tão dizendo que tem uma torre sinistra no meio do mar. / O nome é Pilar do Céu, morô?
+SawTallTowerOnRoute131|Caraca, vi uma torre altona lá pela Rota 131. / Será que é…?
+#MossdeepCity
+WantKingsRockStevenGaveMe|O Ciro me deu isto, mas não sei pra que serve, não. / Acho que se chama Pedra do Rei. Tu quer, pequeno?
+YouCanKeepIt|Hem-hem! Pra que tu quer isso? Que gente esquisita. / Pode ficar, mas não conta pro Ciro, viu?
+StevensHouseOverThere|A casa do Ciro é bem ali, ó!
+WhatToDoWithWeirdRock|Tá vendo? Tu também acha! O que é que a gente faz com uma pedra dessas, hem?
+WailmerWatching|Perto de Lança Céu dá pra ver Wailmer selvagem, pequena. / O nome disso é… Como era mesmo… / Obs, obs, obs… / Observação de Wailmer!
+SpaceCenterLaunchingRockets|Éguas, pequeno! O Centro Espacial lança cada foguetão aqui da ilha!
+MossdeepTargetedByMagma|Um amigo marinheiro contou que a Progresso S.A. abriu filial em Baía Bela. / E que alguém chegou lá e varreu foi todo mundo! / Mas quem anda rondando Lança Céu é a Coivara, pequeno. / Se tu quiser saber o que eles querem, vai no Centro Espacial.
+FeelReliefOnLand|Sou marinheiro, então gosto é do mar. / Mas sabe, pequeno? Pisar em terra depois de uma viagem longa dá um alívio só!
+NiceIfWorldCoveredByFlowers|Não ia ser bom, pequeno? / Se o mundo todo fosse verde e florido que nem esta ilha?
+SurfExhilarating|Viajar de navio é bom. / Mas atravessar o mar surfando num Pokémon… / Éguas! Isso, sim, é viagem! Tu não acha?
+SpecialSpaceCenterRock|Essa pedra é especial pro povo do Centro Espacial, pequeno. / Botaram ela aqui pro foguete voar em segurança. / Quando tu faz um pedido, usa o quê? Estrela cadente? / Eu amarro fitinha no pulso, com três nós.
+SootopolisNewGymLeader|Aaah… Que delícia, a onda molhando o pé… / Falando em onda, tu conhece a Lagoa Funda, pequeno? / Parece que o Ginásio de lá tem Líder novo. / Dizem que ele foi mestre do Iberê.
+#SootopolisCity
+PhysicallyFitLivingHere|Bah, mergulhar na lagoa, subir e descer escada o dia inteiro… / Quem mora aqui nem precisa de academia, tchê.
+GiantPokemonSuddenlyAppeared|Bah! Dois Pokémon gigantes apareceram no meio da cidade! / Eu nunca vi nada assim, tchê! / Por que tão se batendo desse jeito? / Por que não podem ser amigos?
+WhatIsThatGreenPokemon|Capaz! Que serpente é aquela, tchê?!
+WhereDidLegendariesGo|O Curupyro e a Iarapema… Pra onde foram, tchê? / Será que vão causar seca ou enchente noutro lugar?
+TwoPokemonArentAngry|Não sei por quê, mas acho que eles não tão com raiva, tchê. / Acho que tão é com medo…
+FlyingMonStoppedRampage|Bah, aquele Pokémon desceu do céu e acalmou os outros dois…
+WonderWhatWorldIsLike|Eu… nunca saí desta cidade. / Como será o mundo do outro lado deste céu redondo, hein, tchê?
+ThisIsWicked|Bah! Que tri!
+ThatWasWicked|Bah! Foi tri demais!
+GoRedAndBlueMon|Vai, bicho do fogo! Te puxa, moça da água!
+DoYouKnowMonNames|… … … … … … / Bah, guri, tu sabe o nome daqueles Pokémon?
+GreenOneSettlesThings|Eu queria saber quem ia ganhar, o da mata ou a da água. E não é que uma serpente resolveu a peleia? / Bah, que reviravolta!
+SeeingLegendWithOwnEyes|Os antigos diziam que a mata e o rio nasceram de uma peleia de Pokémon. / Pois eu tô vendo com estes olhos, tchê! / Barbaridade! Nunca pensei em ver uma coisa dessas!
+SawLegendWithOwnEyes|Os antigos diziam que a mata e o rio nasceram de uma peleia de Pokémon. / Pois eu vi com estes olhos, tchê! / Barbaridade! Nunca pensei em ver uma coisa dessas!
+BigPokemonFighting|Bah! Um Pokémon grandão tá peleando com outro grandão! / Alguém faz eles pararem!
+PrettyMonCameFromSky|Bah, um Pokémon lindo desceu do céu…
+SootopolisWillBeWrecked|Ai, não! Vão destruir a Lagoa Funda, tchê!
+SootopolisDidntGetWrecked|Bah, a Lagoa Funda tá inteirinha!
+NoOrdinaryTourist|Hum! Veio até a Lagoa Funda? Turista comum tu não é, vivente. / Mas também não precisa te achar.
+AwakenedPokemonClash|Barbaridade… / Foi preciso acordar um terceiro Pokémon pra acalmar os outros dois…
+SootopolisSkyBeautiful|A Lagoa Funda nasceu dentro da cratera de um vulcão, tchê. / Olhando pra cima, só se vê uma roda de céu. / É por isso que o céu daqui é o mais bonito. Bom de olhar tomando um mate.
+GiganticPokemonFight|Com dois Pokémon desse tamanho peleando, a gente não pode fazer nada, tchê.
+FearedWorstWhenPokemonFlewDown|Quando o terceiro desceu, eu pensei: bah, agora acabou tudo.
+NightSkyFavoriteScenery|Uma roda de céu à noite, na boca do vulcão… / E dentro dela as estrelas piscam como se fossem gente… Bah, é a minha vista preferida.
+WeatherWentWild|De manhã fazia sol, mas… / De repente escureceu e caiu um toró de renguear cusco, com raio e trovão! / O tempo endoidou, tchê! / Será culpa daqueles Pokémon?
+YouBroughtFlyingMon|Bah! / Foi tu quem trouxe aquela serpente? / Mas que coisa tri!
+#PacifidlogTown
+FastRunningCurrent|Égua, entre Palafita e Porto Maré a correnteza é forte, viu? / Quem sai surfando pode ir parar é noutro canto, mano.
+NeatHousesOnWater|Olha só, que pai d’égua! As casas ficam em cima da água! / Eu nasci aqui, mana!
+SkyPillarTooScary|O Pilar do Céu? / …Ah, aquela torre altona, mais pra lá. / Tu é doido? Eu é que não subo! Tenho medo de altura, mano. / Fico aqui embaixo, em Palafita, que tá só o filé.
+#Sertao
+Menino|Oxente, o açude encheu! Fazia três ano que eu num via tanta água. / Minha avó disse que foi um rio que passou avoando.

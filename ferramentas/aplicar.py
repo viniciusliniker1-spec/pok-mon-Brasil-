@@ -13,4 +13,4 @@ for f,d in m.items():
 shutil.copytree(f'{R}/jogo/arquivos',B,dirs_exist_ok=True); print('ok',len(m))
 
 import subprocess
-for x in('relva.py','mapas_br.py','pedra.py','porto.py'): subprocess.run([sys.executable,x],cwd=f'{R}/ferramentas',env={**os.environ,'JOGO':os.path.abspath(B)},check=True)
+for x in('relva.py','mapas_br.py','pedra.py','porto.py','ilha.py','faisca.py'): subprocess.run([sys.executable,x],cwd=f'{R}/ferramentas',env={**os.environ,'JOGO':os.path.abspath(B)},check=True)

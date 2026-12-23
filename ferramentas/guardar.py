@@ -8,7 +8,8 @@ if os.path.isdir(f'{R}/jogo/arquivos'): shutil.rmtree(f'{R}/jogo/arquivos')
 for l in g('diff','--name-status','--no-renames',BASE,'HEAD',text=True).stdout.splitlines():
     st,f=l.split('\t'); p=f'{J}/{f}'
     if f=='BRASIL.md': continue
-    if st=='M' and (f.startswith(('data/tilesets/','data/layouts/')) and f.endswith(('.pal','.png','.bin')) or f.startswith('graphics/field_effects/palettes/')): ger.append(f); continue  # refeitos por relva.py, mapas_br.py, pedra.py e porto.py
+    if st=='M' and (f.startswith(('data/tilesets/','data/layouts/')) and f.endswith(('.pal','.png','.bin')) or f.startswith('graphics/field_effects/palettes/')): ger.append(f); continue  # refeitos por relva.py, mapas_br.py, pedra.py, porto.py, ilha.py e faisca.py
+    if f.startswith(tuple(f'data/tilesets/secondary/{d}/' for d in('nova_faisca','faisca_rotas','faisca_sul'))): ger.append(f); continue  # criados por faisca.py
     if st=='D': out[f]=None; continue
     d=open(p,'rb').read(); binf=b'\0' in d[:8000] or f.endswith(('.png','.bin','.pal'))
     if st=='A' or (f.startswith(('graphics/pokemon/','data/layouts/','data/tilesets/')) or any(x in f for x in ('brendan','may.p','groudon','kyogre','rayquaza'))):

@@ -68,7 +68,33 @@ Os Pokémon oficiais que aparecem no jogo mantêm os nomes deles. Os gritos e a 
 - **Vila Cafundó, Arraial do Meio e Ouro Velho** foram redesenhadas: casarões coloniais, igrejas, chafariz, terra vermelha, ipês-amarelos, coqueiros e bandeirinhas.
 - **Pedra Grande** virou cidade serrana de fachadas art déco (as platibandas), com a sede modernista da Mandacaru, calçada paulistana, ipês-roxos, coreto e a pedra gravada que dá nome à cidade.
 - **Porto Maré** virou porto antigo: sobrados coloridos, mercado de ferro, forte com o museu, farol listrado, estaleiro de saveiros, jangadas, feira de lona e calçadão de ondas.
+- **Ilha da Jangada** virou praia cearense: coqueiral, palhoças, casa com telhado de barco emborcado, falésias coloridas, rede entre coqueiros e jangada na areia.
+- **Nova Faísca** virou cidade grande paulistana: asfalto, faixa de pedestre, fliperama de neon, bicicletaria com bicicleta gigante, casa de laje com caixa-d'água, mural da arara, muros grafitados, fiação embolada, Kombi de pastel e orelhão.
 - **Sertão** é um mapa novo, a leste de Arraial do Meio: mandacarus, açude, três treinadores, Pokémon próprios e a casa do Mestre Raimundo, o cordelista.
 - **Rotas 101, 102 e 103** ganharam terra vermelha e ipês.
 - **O resto de Pindorama** usa a geografia do jogo base com cores tropicais, nomes, personagens e história próprios.
 - **TV**: doze programas brasileiros sorteados (novela, futebol, receita, causos…).
+
+## Sotaques
+
+Cada lugar fala do seu jeito. As falas de rua das cidades foram escritas à mão (`textos/17_sotaques.txt`); casas, lojas, rotas e treinadores seguem as regras de `ferramentas/sotaque.py`.
+
+| Lugar | Sotaque |
+|---|---|
+| Vila Cafundó, Arraial do Meio, Rotas 101 a 103 | caipira |
+| Ouro Velho e a mata, Rota 104 | mineiro |
+| Pedra Grande, Rotas 115 e 116 | paraibano e pernambucano |
+| Ilha da Jangada, Rotas 106 e 107 | cearense |
+| Porto Maré, Rotas 108 e 109 | baiano |
+| Nova Faísca, Rotas 110, 117 e 118 | paulistano |
+| Brejo Verde | cuiabano |
+| Cinzal, Águas Quentes, Rotas 113 e 114 | goiano |
+| Sertão, Rotas 111 e 112 | sertanejo |
+| Seringal, Rotas 119, 120 e 123 | amazonense |
+| Baía Bela, Rotas 121, 122 e 124 | carioca |
+| Lança Céu, Rotas 125 e 127 | maranhense |
+| Lagoa Funda, Rotas 126 e 128 | gaúcho |
+| Palafita, Rotas 129 a 134 | paraense |
+| Estrada da Vitória | brasiliense |
+
+Ficam fora das regras: placas, mensagens do sistema, a família, Craudin, os vilões e a Elite dos Quatro, que têm voz própria.

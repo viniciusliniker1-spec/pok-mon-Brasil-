@@ -29,11 +29,11 @@ Sertao_EventScript_Placa::
 	end
 
 Sertao_Text_SeverinoIntro:
-	.string "Severino: Tá vendo esse gibão de\n"
-	.string "couro? Aguenta espinho e pancada!$"
+	.string "Severino: Tá vendo esse gibão de couro?\n"
+	.string "Aguenta espinho e pancada, cabra!$"
 
 Sertao_Text_SeverinoDerrota:
-	.string "Severino: Mas não aguentou você!$"
+	.string "Severino: Mas num aguentou você!$"
 
 Sertao_Text_SeverinoDepois:
 	.string "Severino: No Sertão tudo parece seco,\n"
@@ -41,18 +41,18 @@ Sertao_Text_SeverinoDepois:
 
 Sertao_Text_RosinhaIntro:
 	.string "Rosinha: Fui buscar água no açude e\n"
-	.string "achei foi uma batalha!$"
+	.string "achei foi uma batalha, visse?$"
 
 Sertao_Text_RosinhaDerrota:
 	.string "Rosinha: Oxente! Que força!$"
 
 Sertao_Text_RosinhaDepois:
-	.string "Rosinha: Os Sousinho gostam de lama.\n"
-	.string "Por isso vivem perto do açude.$"
+	.string "Rosinha: Os Sousinho gostam de lama. Por\n"
+	.string "isso vivem perto do açude, visse?$"
 
 Sertao_Text_FossilinoIntro:
 	.string "Fossilino: Procuro pegadas e pinturas\n"
-	.string "antigas. E encontrei um rival!$"
+	.string "antigas. E encontrei um rival, cabra!$"
 
 Sertao_Text_FossilinoDerrota:
 	.string "Fossilino: Virei peça de museu…$"
@@ -69,10 +69,10 @@ Sertao_Text_Vaqueiro:
 	.string "em Pindorama.$"
 
 Sertao_Text_Menino:
-	.string "O açude encheu! Fazia três anos que\n"
-	.string "eu não via tanta água.\p"
+	.string "Oxente, o açude encheu! Fazia três ano\n"
+	.string "que eu num via tanta água.\p"
 	.string "Minha avó disse que foi um rio que\n"
-	.string "passou voando.$"
+	.string "passou avoando.$"
 
 Sertao_Text_Placa:
 	.string "SERTÃO\n"
