@@ -53,6 +53,21 @@ Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 | RJ | Assaltomon | Sombrio/Aço | Arrastão | Dois quatis e uma moto viva. Quando a garupa levanta a mão, segure bem o celular e a marmita. |
 | RJ | Nóion | Elétrico/Sombrio | Paranoico | Não dorme há dias e jura que está sendo seguido. Troca tudo o que tem por um rolo de fio de cobre. |
 | BA | Redengo | Planta/Normal | Rede | Vive deitado entre seus dois coqueiros, na Bahia. Quando resolve levantar, ninguém o segura. |
+| SP | Coxinhoto | Normal/Fogo | Salgadinho | Pintinho empanado que nasceu em uma padaria de São Paulo. Sai do óleo quentinho e pede carinho. |
+| SP | Coxinhão | Normal/Fogo | Boteco | Galo dono de boteco. Rega os golpes com pimenta e só fecha a conta depois da última luta. |
+| SP | Pastelvento | Voador/Fogo | Feira Livre | Voa de barraca em barraca nas feiras de domingo. Por dentro é puro vento, e um pouco de queijo. |
+| MG | Queijim | Pedra/Fada | Queijinho | Matuto e desconfiado, espia tudo de debaixo do chapéu. Fica mais forte a cada dia de cura. |
+| MG | Queijorro | Pedra/Fada | Canastra | Curado por anos na Serra da Canastra. Seu escudo é a tábua de frios, e ninguém sai sem provar. |
+| MG | Coadorzão | Fantasma/Água | Cafezinho | Coador de pano assombrado. Aparece às três da tarde e não deixa ninguém dormir, nem de noite. |
+| SC | Francaleia | Água/Gelo | Baleia Mansa | Todo inverno vem ao Sul ter filhote. Quando canta, a geada desce da serra até a areia da praia. |
+| AC | Folhapo | Planta/Venenoso | Sapinho | Esconde-se debaixo de uma folha nas matas do Acre. Se alguém pisa perto, finge que é salada. |
+| AC | Kambolha | Planta/Venenoso | Kambô | O leite em suas costas dá coragem, dizem os antigos da floresta. Mexer sem respeito faz mal. |
+| BA | Berimico | Lutador/Normal | Mico-Leão | Mico de juba dourada do sul da Bahia. Aprendeu capoeira pendurado nos pés de cacau. |
+| AL | Galocampo | Voador/Lutador | Galo-Campina | Canta no alto do mandacaru para avisar que a chuva vem. Peita qualquer um que duvide dele. |
+| RN | Camarsal | Água/Pedra | Camarão | Criado nas salinas potiguares, usa placas de sal como colete. Foge de quem aparece com limão. |
+| SE | Guaiazul | Água/Terra | Guaiamum | Caranguejo azul do mangue de Aracaju. Guarda a toca e só sai para batucar com as pinças. |
+| MS | Tuiuvento | Água/Voador | Tuiuiú | Ave símbolo do Pantanal. Abre as asas na vazante e o vento leva a chuva para onde falta. |
+| lenda | Lobisério | Sombrio/Fogo | Lobisomem | Sétimo filho de sete irmãos. Na lua cheia, corre sete cemitérios antes de o galo cantar. |
 
 ## Mega Evoluções
 São 30 no jogo: 19 oficiais e estas 11 nossas.
@@ -71,7 +86,7 @@ São 30 no jogo: 19 oficiais e estas 11 nossas.
 | Mega Sousauro | Sousaurita |
 | Mega Manguebit | Manguebita |
 
-Os Pokémon oficiais mantêm os nomes deles. Os 48 nossos e as 11 megas têm grito próprio, sintetizado do zero por `ferramentas/gritos.py`, e golpes que combinam com o desenho.
+Os Pokémon oficiais mantêm os nomes deles. Os 63 nossos e as 11 megas têm grito próprio, sintetizado do zero por `ferramentas/gritos.py`, e golpes que combinam com o desenho.
 
 ## Desafio do coordenador
 Antes de lutar com o líder, é preciso passar na tarefa do coordenador, que fica na entrada do Ginásio. Quem já venceu o líder não precisa fazer.

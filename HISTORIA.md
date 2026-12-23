@@ -31,3 +31,17 @@ Pedra (Aurora), Berimbau (Mestre Dendê), Dínamo (Seu Faísca), Fogueira (Jurem
 Elite dos 4: Ferrugem, Dandara, Catarina e Jaú. Campeão: Iberê.
 
 Antes de cada líder há o desafio do coordenador do Ginásio, e no litoral há as seis Provas do Mar, com Totem e Cristais Z (detalhes em `BRASIL.md`).
+
+## O Caderno da Vó Sinhá: as tramas das lendas
+Com duas Insígnias, a **Vó Sinhá**, em Arraial do Meio, abre o Caderno e vai indicando onde há lenda precisando de ajuda. As tramas 2 a 5 também começam direto na cidade de cada uma.
+
+| Trama | Começa em | O que acontece | Encontro | Prêmio |
+|---|---|---|---|---|
+| 1. O Arteiro | Arraial do Meio | Juntar peneira (Rota 102) e garrafa (Ouro Velho) para pegar quem anda sumindo com tudo | Sacirol, Rota 101 | Ovo da Sorte |
+| 2. A Cobra de Fogo | Cinzal | A Coivara queima o cerrado na Rota 113 e acorda a guardiã, que não perdoa quem corre ou encara | Boitachá, Rota 114 | Carvão |
+| 3. O Sétimo Filho | Brejo Verde | O caçula da Dona Nhá some na lua cheia, mas ele não é o lobisomem | Lobisério, Rota 117 (único lugar para capturar) | Óculos Escuros |
+| 4. O Guardião da Mata | Seringal | Rastros de pés virados levam à motosserra de El Progresso | Mapingor, Rota 120 | Semente Milagrosa |
+| 5. O Canto da Mãe do Rio | Baía Bela | Um pescador enfeitiçado e um pente de ouro roubado, que foi parar na feira de Porto Maré | Iarapema (conversa) | Água Mística |
+| 6. O Conselho das Lendas | Rota 101 | Todas se reúnem para a última prova e falam dos três mais antigos: o Sol, a Lua e o Trovão | Sacirol | Bola Mestra |
+
+Quem perde ou sai no meio pode tentar de novo. O estado fica em `VAR_BR_LENDA_1` a `6`, e o roteiro sai de `ferramentas/lendas.py`.

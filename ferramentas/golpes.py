@@ -46,6 +46,18 @@ M=[
 ('PERDEU_PLAYBOY','Perdeu, Playboy','Passa de moto e leva o','item do alvo.','DARK','F',75,100,10,'EFFECT_STEAL_ITEM',dict(makesContact='TRUE'),'fumaca','Thief',dict(ASSALTOMON=23)),
 ('FIO_DE_COBRE','Fio de Cobre','Descarga do poste. Pode','subir o At. Esp.','ELECTRIC','E',85,100,10,[st('spAtk',1,30,True)],{},'faiscas','Discharge',dict(NOION=36)),
 ('COCO_NA_CUCA','Coco na Cuca','Derruba um coco que pode','fazer o alvo recuar.','GRASS','F',90,100,10,[ef('FLINCH',30)],{},'folhas','SeedBomb',dict(REDENGO=31)),
+('OLEO_QUENTE','Óleo Quente','Fritura caprichada que pode','queimar o alvo.','FIRE','F',85,100,10,[ef('BURN',30)],dict(makesContact='TRUE'),'fumaca','FlareBlitz',dict(COXINHOTO=22,COXINHAO=22)),
+('PASTEL_DE_VENTO','Pastel de Vento','Sopro quente de feira que','aumenta a Velocidade.','FLYING','E',75,100,15,[st('speed',1,100,True)],{},'vento','AirCutter',dict(PASTELVENTO=30)),
+('CURA_MINEIRA','Queijada','Peso de queijo curado que','aumenta a Defesa.','ROCK','F',80,100,10,[st('defense',1,100,True)],dict(makesContact='TRUE'),'pedras','RockSlide',dict(QUEIJIM=27,QUEIJORRO=27)),
+('CAFE_DAS_TRES','Café das Três','Café passado na hora. Pode','subir o At. Esp.','GHOST','E',85,100,10,[st('spAtk',1,30,True)],{},'fumaca','ShadowBall',dict(COADORZAO=31)),
+('CANTO_DA_BALEIA','Canto Franco','Canto gelado do Sul que','reduz a Velocidade.','ICE','E',85,100,10,[st('speed',1,100)],dict(soundMove='TRUE'),'notas','AuroraBeam',dict(FRANCALEIA=36)),
+('VACINA_DO_SAPO','Vacina do Sapo','Kambô que envenena de','verdade o alvo.','POISON','E',70,100,10,[ef('TOXIC',50)],{},'bolhas','SludgeBomb',dict(FOLHAPO=24,KAMBOLHA=24)),
+('RABO_DE_ARRAIA','Rabo de Arraia','Chute de ponta-cabeça que','ataca primeiro.','FIGHTING','F',60,100,15,[],dict(makesContact='TRUE',priority=1),'notas','RollingKick',dict(BERIMICO=27)),
+('CANTO_DE_CHUVA','Peitada do Galo','Peita o alvo no ar e pode','subir o Ataque.','FLYING','F',85,100,10,[st('attack',1,30,True)],dict(makesContact='TRUE'),'vento','SkyAttack',dict(GALOCAMPO=30)),
+('SAL_GROSSO','Sal Grosso','Placas de sal que ferem o','alvo todo turno.','ROCK','F',60,100,10,[ef('SALT_CURE')],{},'pedras','RockThrow',dict(CAMARSAL=30)),
+('BATUQUE_DE_PINCA','Pata de Guaiamum','Pinçada de mangue com alta','chance crítica.','WATER','F',85,95,10,[],dict(makesContact='TRUE',criticalHitStage=1),'bolhas','Crabhammer',dict(GUAIAZUL=30)),
+('VAZANTE','Vazante','Leva a cheia do Pantanal.','Pode recuar o alvo.','WATER','E',85,100,10,[ef('FLINCH',20)],{},'vento','Surf',dict(TUIUVENTO=30)),
+('SETIMO_FILHO','Sétimo Filho','Ataque da lua cheia que','aumenta o Ataque.','DARK','F',85,100,10,[st('attack',1,30,True)],dict(makesContact='TRUE'),'fogo','Crunch',dict(LOBISERIO=1)),
 ]
 PRE=dict(
 notas=['createvisualtask AnimTask_MusicNotesRainbowBlend, 2','playsewithpan SE_M_SING, SOUND_PAN_ATTACKER']+sum([[f'createsprite gSlowFlyingMusicNotesSpriteTemplate, ANIM_ATTACKER, 2, {a}, 0, {b}, 0','delay 5'] for a,b in ((0,0),(1,1),(2,3),(3,0))],[])+['waitforvisualfinish','createvisualtask AnimTask_MusicNotesClearRainbowBlend, 2'],
