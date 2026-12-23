@@ -56,7 +56,7 @@ H={
 'MAXIE_MOSSDEEP':[('Mightyena',42),('Estanchama',43),('Panelaro',43),('Camerupt',44,'',28)],
 'ARCHIE':[('Mightyena',41),('Golbat',41),('Jangadim',42),('Sharpedo',43,'',28)],
 }
-NM={'ROXANNE':'Aurora','BRAWLY':'Dendê','WATTSON':'Faísca','FLANNERY':'Jurema','NORMAN':'Bento','WINONA':'Iracema','TATE&LIZA':'Os Gêmeos','JUAN':'Januário','SIDNEY':'Ferrugem','PHOEBE':'Dandara','GLACIA':'Catarina','DRAKE':'Jaú','WALLACE':'Iberê','STEVEN':'Ciro','MAXIE':'Brasa','ARCHIE':'Valério','TABITHA':'Tição','COURTNEY':'Labareda','SHELLY':'Lucrécia','MATT':'Turbina','WALLY':'Tico','BRENDAN':'Caju','MAY':'Caju'}
+NM={'ROXANNE':'Aurora','BRAWLY':'Dendê','WATTSON':'Faísca','FLANNERY':'Jurema','NORMAN':'Bento','WINONA':'Iracema','TATE&LIZA':'Os Gêmeos','JUAN':'Januário','SIDNEY':'Ferrugem','PHOEBE':'Dandara','GLACIA':'Catarina','DRAKE':'Jaú','WALLACE':'Iberê','STEVEN':'Ciro','MAXIE':'Brasa','ARCHIE':'Valério','TABITHA':'Tição','COURTNEY':'Labareda','SHELLY':'Lucrécia','MATT':'Turbina','WALLY':'Tico','BRENDAN':'Craudin','MAY':'Craudin'}
 b=re.split(r'(?m)^=== (\w+) ===\n',t); out=[b[0]]; feito=set(); ch=0
 for i in range(1,len(b),2):
     n,x=b[i],b[i+1]; hd,*ms=re.split(r'\n\n',x.rstrip('\n')); k=n.replace('TRAINER_','')

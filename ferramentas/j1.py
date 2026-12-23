@@ -28,7 +28,7 @@ b.ate(5,2); b.vira(U); b.tap(A,60); sh('relogio')
 mash(10); sh('relogio2'); b.tap(U,60); mash(12); mash(8,B); sh('hora')
 b.k(0,300);usa(7,2,U,'sala'); mash(40,B); sh('tv')
 usa(8,8,D,'fora')
-usa(14,9,U,'vizinha'); mash(20,B); sh('mae do Caju')
+usa(14,9,U,'vizinha'); mash(20,B); sh('mae do Craudin')
 usa(2,3,U,'quarto caju'); 
 b.ate(4,4); b.vira(R_); mash(14,A); sh('caju fala'); mash(20,B); b.k(0,200)
 usa(1,2,U,'desce'); usa(2,8,D,'rua')

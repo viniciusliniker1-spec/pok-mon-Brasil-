@@ -16,7 +16,7 @@ O jogo usa a estrutura de eventos do Pokémon Emerald, com lugares, personagens,
 
 ## Quem é quem
 - **Você:** boné, camiseta amarela e mochila verde, ou cabelo cacheado e camisa amarela amarrada. Mora com a **Mainha**; o **Painho (Bento)** é líder em Ouro Velho.
-- **Prof. Jacarandá**, que resolve tudo com café, e **Caju**, seu rival, que também é da família do professor.
+- **Prof. Jacarandá**, que resolve tudo com café, e **Craudin**, seu rival, que também é da família do professor.
 - **Tico**, menino tímido que vira grande treinador. **Seu Dorival** e a **Pipa** levam você de barco. **Ciro Rocha** entrega o Mega Anel.
 
 ## Quem ameaça Pindorama

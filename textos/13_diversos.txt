@@ -165,13 +165,13 @@ Você já recebeu o Pokémon prometido. Melhor deixar os outros em paz.
 @LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon
 Ah, você não tem espaço para este Pokémon.
 @LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere
-Caju: {PLAYER}, e depois disso… O que você vai fazer? / Vai continuar lutando e melhorando? / Ou vai tentar completar a Pokédex Nacional? / Eu vou ficar aqui ajudando o Professor.
+Craudin: {PLAYER}, e depois disso… O que você vai fazer? / Vai continuar lutando e melhorando? / Ou vai tentar completar a Pokédex Nacional? / Eu vou ficar aqui ajudando o Professor.
 @LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly
-Caju: Em vez de colecionar Pokémon, prefiro criar com calma aquele que eu escolhi.
+Craudin: Em vez de colecionar Pokémon, prefiro criar com calma aquele que eu escolhi.
 @LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier
-Caju: Ah, oi, {PLAYER}! Já foi naquele lugar, a Fronteira de Batalha?
+Craudin: Ah, oi, {PLAYER}! Já foi naquele lugar, a Fronteira de Batalha?
 @LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier
-Caju: Ei, {PLAYER}! Já foi naquele lugar, a Fronteira de Batalha?
+Craudin: Ei, {PLAYER}! Já foi naquele lugar, a Fronteira de Batalha?
 @LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall
 … … … … … … … … … … … Bip! / Olavo: Oi, oi, {PLAYER}! Sou eu, o Olavo. / Estou a bordo do Pororoca. É bom demais estar no mar! / Aliás… / Tem um lugar que eu queria convidar você para conhecer. / Se tiver interesse, pegue o navio em Porto Maré ou em Baía Bela. / Conto os detalhes quando a gente se encontrar. Estou esperando! / … … … … … … … … … … … Clique!
 @SSTidalRooms_Text_TakeRestOnBed

@@ -1,0 +1,160 @@
+// Pokémon Brasil: Pokémon dos estados, guardiões e formas mega
+[SPECIES_ASSALTOMON] =
+{
+    .baseHP        = 70,
+    .baseAttack    = 108,
+    .baseDefense   = 75,
+    .baseSpAttack  = 55,
+    .baseSpDefense = 65,
+    .baseSpeed     = 122,
+    .types = MON_TYPES(TYPE_DARK, TYPE_STEEL),
+    .catchRate = 60,
+    .expYield = 170,
+    .evYield_Speed = 2,
+    .genderRatio = PERCENT_FEMALE(50),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_FAST,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+    .abilities = { ABILITY_PICKPOCKET, ABILITY_NONE, ABILITY_UNBURDEN },
+    .bodyColor = BODY_COLOR_BROWN,
+    .speciesName = _("Assaltomon"),
+    .cryId = CRY_REVAVROOM, // provisório
+    .natDexNum = NATIONAL_DEX_ASSALTOMON,
+    .categoryName = _("Arrastão"),
+    .height = 15,
+    .weight = 1300,
+    .description = COMPOUND_STRING(
+        "Dois quatis e uma moto viva. Quando\n"
+        "a garupa levanta a mão, segure bem o\n"
+        "celular e a marmita."),
+    .pokemonScale = 256,
+    .pokemonOffset = 0,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Assaltomon,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Assaltomon,
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Assaltomon,
+    .shinyPalette = gMonShinyPalette_Assaltomon,
+    .iconSprite = gMonIcon_Assaltomon,
+    .iconPalIndex = 5,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Linoone)
+    SHADOW(0, 13, SHADOW_SIZE_L)
+    .levelUpLearnset = sAssaltomonLevelUpLearnset,
+    .teachableLearnset = sMightyenaTeachableLearnset, // provisório
+},
+
+[SPECIES_NOION] =
+{
+    .baseHP        = 62,
+    .baseAttack    = 70,
+    .baseDefense   = 58,
+    .baseSpAttack  = 96,
+    .baseSpDefense = 64,
+    .baseSpeed     = 115,
+    .types = MON_TYPES(TYPE_ELECTRIC, TYPE_DARK),
+    .catchRate = 90,
+    .expYield = 158,
+    .evYield_Speed = 2,
+    .genderRatio = PERCENT_FEMALE(50),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_FAST,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+    .abilities = { ABILITY_ANTICIPATION, ABILITY_NONE, ABILITY_RUN_AWAY },
+    .bodyColor = BODY_COLOR_GRAY,
+    .speciesName = _("Nóion"),
+    .cryId = CRY_PAWMO, // provisório
+    .natDexNum = NATIONAL_DEX_NOION,
+    .categoryName = _("Paranoico"),
+    .height = 11,
+    .weight = 98,
+    .description = COMPOUND_STRING(
+        "Não dorme há dias e jura que está\n"
+        "sendo seguido. Troca tudo o que tem\n"
+        "por um rolo de fio de cobre."),
+    .pokemonScale = 300,
+    .pokemonOffset = 6,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Noion,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Noion,
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Noion,
+    .shinyPalette = gMonShinyPalette_Noion,
+    .iconSprite = gMonIcon_Noion,
+    .iconPalIndex = 3,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Linoone)
+    SHADOW(0, 13, SHADOW_SIZE_M)
+    .levelUpLearnset = sNoionLevelUpLearnset,
+    .teachableLearnset = sManectricTeachableLearnset, // provisório
+},
+
+[SPECIES_REDENGO] =
+{
+    .baseHP        = 125,
+    .baseAttack    = 88,
+    .baseDefense   = 92,
+    .baseSpAttack  = 60,
+    .baseSpDefense = 85,
+    .baseSpeed     = 20,
+    .types = MON_TYPES(TYPE_GRASS, TYPE_NORMAL),
+    .catchRate = 75,
+    .expYield = 165,
+    .evYield_HP = 2,
+    .genderRatio = PERCENT_FEMALE(50),
+    .eggCycles = 20,
+    .friendship = STANDARD_FRIENDSHIP,
+    .growthRate = GROWTH_MEDIUM_FAST,
+    .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+    .abilities = { ABILITY_THICK_FAT, ABILITY_NONE, ABILITY_REGENERATOR },
+    .bodyColor = BODY_COLOR_BROWN,
+    .speciesName = _("Redengo"),
+    .cryId = CRY_KOMALA, // provisório
+    .natDexNum = NATIONAL_DEX_REDENGO,
+    .categoryName = _("Rede"),
+    .height = 9,
+    .weight = 320,
+    .description = COMPOUND_STRING(
+        "Vive deitado entre seus dois\n"
+        "coqueiros, na Bahia. Quando resolve\n"
+        "levantar, ninguém o segura."),
+    .pokemonScale = 300,
+    .pokemonOffset = 6,
+    .trainerScale = 256,
+    .trainerOffset = 0,
+    .frontPic = gMonFrontPic_Redengo,
+    .frontPicSize = MON_COORDS_SIZE(64, 64),
+    .frontPicYOffset = 0,
+    .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+    .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+    .backPic = gMonBackPic_Redengo,
+    .backPicSize = MON_COORDS_SIZE(64, 64),
+    .backPicYOffset = 0,
+    .backAnimId = BACK_ANIM_V_SHAKE,
+    .palette = gMonPalette_Redengo,
+    .shinyPalette = gMonShinyPalette_Redengo,
+    .iconSprite = gMonIcon_Redengo,
+    .iconPalIndex = 5,
+    .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+    FOOTPRINT(Slaking)
+    SHADOW(0, 13, SHADOW_SIZE_M)
+    .levelUpLearnset = sRedengoLevelUpLearnset,
+    .teachableLearnset = sLudicoloTeachableLearnset, // provisório
+},
+

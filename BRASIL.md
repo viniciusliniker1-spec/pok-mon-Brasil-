@@ -50,6 +50,9 @@ Tabela gerada dos dados do jogo por `ferramentas/doc.py`.
 | MG | Varginix | Psíquico/Aço | Visitante | Foi visto em um terreno baldio de Minas. É tímido, come minério e já provou pão de queijo. |
 | BR | Capivaro | Normal/Água | De Boa | Nada tira sua paz. Todos os Pokémon gostam dele, e brigas acabam quando ele se senta no meio. |
 | lendário | Aeroará | Água/Voador | Rio Voador | Os rios voadores são seu corpo. Carrega a chuva da Amazônia para o país inteiro desde o começo. |
+| RJ | Assaltomon | Sombrio/Aço | Arrastão | Dois quatis e uma moto viva. Quando a garupa levanta a mão, segure bem o celular e a marmita. |
+| RJ | Nóion | Elétrico/Sombrio | Paranoico | Não dorme há dias e jura que está sendo seguido. Troca tudo o que tem por um rolo de fio de cobre. |
+| BA | Redengo | Planta/Normal | Rede | Vive deitado entre seus dois coqueiros, na Bahia. Quando resolve levantar, ninguém o segura. |
 
 ## Mega Evoluções
 | Pokémon | Pedra |
@@ -63,6 +66,8 @@ Os Pokémon oficiais que aparecem no jogo mantêm os nomes deles. Os gritos e a 
 ## Cenários
 
 - **Vila Cafundó, Arraial do Meio e Ouro Velho** foram redesenhadas: casarões coloniais, igrejas, chafariz, terra vermelha, ipês-amarelos, coqueiros e bandeirinhas.
+- **Pedra Grande** virou cidade serrana de fachadas art déco (as platibandas), com a sede modernista da Mandacaru, calçada paulistana, ipês-roxos, coreto e a pedra gravada que dá nome à cidade.
+- **Porto Maré** virou porto antigo: sobrados coloridos, mercado de ferro, forte com o museu, farol listrado, estaleiro de saveiros, jangadas, feira de lona e calçadão de ondas.
 - **Sertão** é um mapa novo, a leste de Arraial do Meio: mandacarus, açude, três treinadores, Pokémon próprios e a casa do Mestre Raimundo, o cordelista.
 - **Rotas 101, 102 e 103** ganharam terra vermelha e ipês.
 - **O resto de Pindorama** usa a geografia do jogo base com cores tropicais, nomes, personagens e história próprios.

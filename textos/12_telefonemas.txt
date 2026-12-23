@@ -481,69 +481,69 @@ Jaú: Essa voz… É {PLAYER}? Parece que vai bem… / Soube que agora existe um
 @MatchCall_Text_Wallace
 Iberê: Olá, {PLAYER}. Você conheceu o Ciro? / Ele é… na verdade, um Treinador incrível. / Mas é uma alma diferente, que quase não luta. / Prefere procurar pedras raras. / Aposto que está cavando alguma gruta ou serra por aí. / Mas o que será uma pedra rara? Só me vem à cabeça um Meteorito…
 @MatchCall_Text_MayRayquazaCall
-… … … … … … … … … … … Bip! / Caju: Oi, {PLAYER}! / Eu estava em Palafita agora há pouco. / Vi uma arara gigante, toda luminosa, voando lá no alto. / Eu… nunca vi nada igual. / O que será que era? Será uma grande descoberta? / … … … … … … … … … … … Clique!
+… … … … … … … … … … … Bip! / Craudin: Oi, {PLAYER}! / Eu estava em Palafita agora há pouco. / Vi uma arara gigante, toda luminosa, voando lá no alto. / Eu… nunca vi nada igual. / O que será que era? Será uma grande descoberta? / … … … … … … … … … … … Clique!
 @MatchCall_Text_BrendanRayquazaCall
-… … … … … … … … … … … Bip! / Caju: Ei, {PLAYER}! Acabei de passar por Palafita. / Vi uma arara enorme, toda luminosa, cruzando o céu. / Nunca vi nada tão incrível. / Queria que você tivesse visto, {PLAYER}. / … … … … … … … … … … … Clique!
+… … … … … … … … … … … Bip! / Craudin: Ei, {PLAYER}! Acabei de passar por Palafita. / Vi uma arara enorme, toda luminosa, cruzando o céu. / Nunca vi nada tão incrível. / Queria que você tivesse visto, {PLAYER}. / … … … … … … … … … … … Clique!
 @MatchCall_Text_May1
-Caju: Oi, {PLAYER}! / O Seu Dorival se aposentou, mas às vezes ainda vejo ele no mar com a Pipa. / Deve amar o mar até hoje.
+Craudin: Oi, {PLAYER}! / O Seu Dorival se aposentou, mas às vezes ainda vejo ele no mar com a Pipa. / Deve amar o mar até hoje.
 @MatchCall_Text_May2
-Caju: Oi, {PLAYER}! / Sabe que até Ouro Velho e a Ilha da Jangada têm Ginásio? / E Porto Maré, que é um portão, não tem. / Quando construírem um lá, vou me candidatar a Líder.
+Craudin: Oi, {PLAYER}! / Sabe que até Ouro Velho e a Ilha da Jangada têm Ginásio? / E Porto Maré, que é um portão, não tem. / Quando construírem um lá, vou me candidatar a Líder.
 @MatchCall_Text_May3
-Caju: Oi, {PLAYER}! / Lembra do Cortador, lá de Pedra Grande? Ele tinha uma casa lá, lembra? / Pois descobri que o irmão mais novo mora em Nova Faísca. / Adivinha como chamam ele? / … … … … … … … … … … … … / Quebra-Pedra!
+Craudin: Oi, {PLAYER}! / Lembra do Cortador, lá de Pedra Grande? Ele tinha uma casa lá, lembra? / Pois descobri que o irmão mais novo mora em Nova Faísca. / Adivinha como chamam ele? / … … … … … … … … … … … … / Quebra-Pedra!
 @MatchCall_Text_May4
-Caju: {PLAYER}? / O Túnel da Esperança… Deram esse nome porque o povo esperou anos para ligar Pedra Grande a Brejo Verde.
+Craudin: {PLAYER}? / O Túnel da Esperança… Deram esse nome porque o povo esperou anos para ligar Pedra Grande a Brejo Verde.
 @MatchCall_Text_May5
-Caju: {PLAYER}, tudo bem? / Estou na Rota 111. / Vou descansar na casa de uma velhinha. / Ela mora logo ao norte do deserto.
+Craudin: {PLAYER}, tudo bem? / Estou na Rota 111. / Vou descansar na casa de uma velhinha. / Ela mora logo ao norte do deserto.
 @MatchCall_Text_May6
-Caju: Oi, {PLAYER}! / Sabia da Torre da Miragem, no deserto? / Dizem que ela aparece e some, que nem miragem. / Queria tanto ver.
+Craudin: Oi, {PLAYER}! / Sabia da Torre da Miragem, no deserto? / Dizem que ela aparece e some, que nem miragem. / Queria tanto ver.
 @MatchCall_Text_May7
-Caju: {PLAYER}, iuhu! Estou na Rota 119. / Tem um riozão aqui, e chove todo dia. / Me molhei inteira!
+Craudin: {PLAYER}, iuhu! Estou na Rota 119. / Tem um riozão aqui, e chove todo dia. / Me molhei inteira!
 @MatchCall_Text_May8
-Caju: {PLAYER}, oi. / O Monte das Almas é um memorial aos Pokémon que já partiram. / Deve ser por isso que é cheio de Pokémon Fantasma!
+Craudin: {PLAYER}, oi. / O Monte das Almas é um memorial aos Pokémon que já partiram. / Deve ser por isso que é cheio de Pokémon Fantasma!
 @MatchCall_Text_May9
-Caju: Oi, {PLAYER}! / Eu ia para a fonte de Águas Quentes. / Mas no caminho, na Trilha das Pedras, dei de cara com uns tipos esquisitos. Que clima pesado!
+Craudin: Oi, {PLAYER}! / Eu ia para a fonte de Águas Quentes. / Mas no caminho, na Trilha das Pedras, dei de cara com uns tipos esquisitos. Que clima pesado!
 @MatchCall_Text_May10
-Caju: Oi, {PLAYER}! Viu o jornal? / Dizem que o Capitão Estrela descobriu a Morada da Iara na expedição de submarino.
+Craudin: Oi, {PLAYER}! Viu o jornal? / Dizem que o Capitão Estrela descobriu a Morada da Iara na expedição de submarino.
 @MatchCall_Text_May11
-Caju: Oi, {PLAYER}! Não é bacana? / Mesmo sem barco, dá para cruzar o mar com um golpe de Pokémon. / E sabia que tem mais? / Tem um golpe que leva a gente ao fundo do mar.
+Craudin: Oi, {PLAYER}! Não é bacana? / Mesmo sem barco, dá para cruzar o mar com um golpe de Pokémon. / E sabia que tem mais? / Tem um golpe que leva a gente ao fundo do mar.
 @MatchCall_Text_May12
-Caju: Oi, {PLAYER}! Tomara que esteja tudo bem! / Já ficou no mar sem achar passagem para o outro lado? / Tenta mergulhar e seguir as valas do fundo. / Do outro lado, é só subir. Fácil!
+Craudin: Oi, {PLAYER}! Tomara que esteja tudo bem! / Já ficou no mar sem achar passagem para o outro lado? / Tenta mergulhar e seguir as valas do fundo. / Do outro lado, é só subir. Fácil!
 @MatchCall_Text_May13
-Caju: Oi, {PLAYER}! / Como vai? Está enchendo a Pokédex? / Ouvi um boato de que existem Pokémon de lenda, antiquíssimos. São três! / Adoraria ver pelo menos um…
+Craudin: Oi, {PLAYER}! / Como vai? Está enchendo a Pokédex? / Ouvi um boato de que existem Pokémon de lenda, antiquíssimos. São três! / Adoraria ver pelo menos um…
 @MatchCall_Text_May14
-Caju: {PLAYER}! Fiquei sabendo! / Você venceu o Líder de Lagoa Funda? / Então falta pouco, né?
+Craudin: {PLAYER}! Fiquei sabendo! / Você venceu o Líder de Lagoa Funda? / Então falta pouco, né?
 @MatchCall_Text_May15
-Caju: Não tem mais um Treinador em Pindorama que não conheça você, {PLAYER}! / Quando conto que somos amigos, todo mundo se espanta!
+Craudin: Não tem mais um Treinador em Pindorama que não conheça você, {PLAYER}! / Quando conto que somos amigos, todo mundo se espanta!
 @MatchCall_Text_Brendan1
-Caju: Ei, {PLAYER}! / O Seu Dorival se aposentou, mas às vezes ainda vejo ele no mar com a Pipa. / Acho que ainda ama o mar.
+Craudin: Ei, {PLAYER}! / O Seu Dorival se aposentou, mas às vezes ainda vejo ele no mar com a Pipa. / Acho que ainda ama o mar.
 @MatchCall_Text_Brendan2
-Caju: Ei, {PLAYER}! / Não entendo por que Ouro Velho e a Ilha da Jangada têm Ginásio. / É que Porto Maré, que é um portão, não tem! / Quando construírem um lá, vou me candidatar a Líder.
+Craudin: Ei, {PLAYER}! / Não entendo por que Ouro Velho e a Ilha da Jangada têm Ginásio. / É que Porto Maré, que é um portão, não tem! / Quando construírem um lá, vou me candidatar a Líder.
 @MatchCall_Text_Brendan3
-Caju: E aí, {PLAYER}! / Lembra do Cortador, lá de Pedra Grande? Ele tinha uma casa lá, né? / Pois o irmão mais novo dele mora em Nova Faísca. / Adivinha como chamam ele? / … … … … … … … … … … … … / Quebra-Pedra!
+Craudin: E aí, {PLAYER}! / Lembra do Cortador, lá de Pedra Grande? Ele tinha uma casa lá, né? / Pois o irmão mais novo dele mora em Nova Faísca. / Adivinha como chamam ele? / … … … … … … … … … … … … / Quebra-Pedra!
 @MatchCall_Text_Brendan4
-Caju: Essa voz… {PLAYER}? / O Túnel da Esperança tem esse nome porque o povo esperou anos para ligar Pedra Grande a Brejo Verde. / Sabia disso?
+Craudin: Essa voz… {PLAYER}? / O Túnel da Esperança tem esse nome porque o povo esperou anos para ligar Pedra Grande a Brejo Verde. / Sabia disso?
 @MatchCall_Text_Brendan5
-Caju: {PLAYER}, beleza? / Ei, estou na Rota 111. / Vou descansar na casa de uma velhinha, ao norte do deserto. / Se passar por aqui, faz uma visita para ela.
+Craudin: {PLAYER}, beleza? / Ei, estou na Rota 111. / Vou descansar na casa de uma velhinha, ao norte do deserto. / Se passar por aqui, faz uma visita para ela.
 @MatchCall_Text_Brendan6
-Caju: Ei, {PLAYER}! / Sabia da Torre da Miragem, no deserto? / Dizem que só aparece de vez em quando, que nem miragem. / Queria ver isso!
+Craudin: Ei, {PLAYER}! / Sabia da Torre da Miragem, no deserto? / Dizem que só aparece de vez em quando, que nem miragem. / Queria ver isso!
 @MatchCall_Text_Brendan7
-Caju: Quem é? Ah, {PLAYER}? Adivinha? Estou na Rota 119. / Tem um riozão aqui, e chove o tempo todo. / Fiquei encharcado!
+Craudin: Quem é? Ah, {PLAYER}? Adivinha? Estou na Rota 119. / Tem um riozão aqui, e chove o tempo todo. / Fiquei encharcado!
 @MatchCall_Text_Brendan8
-Caju: {PLAYER}! / O Monte das Almas é um memorial aos Pokémon que já partiram. / Deve ser por isso que é cheio de Pokémon Fantasma!
+Craudin: {PLAYER}! / O Monte das Almas é um memorial aos Pokémon que já partiram. / Deve ser por isso que é cheio de Pokémon Fantasma!
 @MatchCall_Text_Brendan9
-Caju: E aí, {PLAYER}. / Eu voltava para a fonte de Águas Quentes. / Mas na Trilha das Pedras dei de cara com uns tipos mal-encarados. / Aquela gente… Acho que era da Coivara.
+Craudin: E aí, {PLAYER}. / Eu voltava para a fonte de Águas Quentes. / Mas na Trilha das Pedras dei de cara com uns tipos mal-encarados. / Aquela gente… Acho que era da Coivara.
 @MatchCall_Text_Brendan10
-Caju: Oi, {PLAYER}! Viu o jornal? / Dizem que o Capitão Estrela descobriu a Morada da Iara na expedição de submarino.
+Craudin: Oi, {PLAYER}! Viu o jornal? / Dizem que o Capitão Estrela descobriu a Morada da Iara na expedição de submarino.
 @MatchCall_Text_Brendan11
-Caju: E aí, {PLAYER}! Não é demais? / Mesmo sem barco, dá para cruzar o mar com um golpe de Pokémon. / E tem um golpe que leva a gente ao fundo do mar. / Rapaz, Pokémon faz de tudo!
+Craudin: E aí, {PLAYER}! Não é demais? / Mesmo sem barco, dá para cruzar o mar com um golpe de Pokémon. / E tem um golpe que leva a gente ao fundo do mar. / Rapaz, Pokémon faz de tudo!
 @MatchCall_Text_Brendan12
-Caju: Opa, {PLAYER}! Tudo firme? / Já ficou no mar sem achar passagem para o outro lado? / Tenta mergulhar e seguir as valas do fundo. / Do outro lado, é só subir. Simples!
+Craudin: Opa, {PLAYER}! Tudo firme? / Já ficou no mar sem achar passagem para o outro lado? / Tenta mergulhar e seguir as valas do fundo. / Do outro lado, é só subir. Simples!
 @MatchCall_Text_Brendan13
-Caju: E aí, {PLAYER}! / Como vai? A Pokédex está enchendo? / Ouvi um boato de que existem Pokémon de lenda, antiquíssimos. E não é um: são três! / Adoraria pegar pelo menos um…
+Craudin: E aí, {PLAYER}! / Como vai? A Pokédex está enchendo? / Ouvi um boato de que existem Pokémon de lenda, antiquíssimos. E não é um: são três! / Adoraria pegar pelo menos um…
 @MatchCall_Text_Brendan14
-Caju: {PLAYER}! Fiquei sabendo! / Você venceu o Líder de Lagoa Funda? Demais! / Agora falta bem pouquinho!
+Craudin: {PLAYER}! Fiquei sabendo! / Você venceu o Líder de Lagoa Funda? Demais! / Agora falta bem pouquinho!
 @MatchCall_Text_Brendan15
-Caju: Não tem um Treinador em Pindorama que não conheça você, {PLAYER}! / Quando conto que somos amigos, todo mundo fica com inveja!
+Craudin: Não tem um Treinador em Pindorama que não conheça você, {PLAYER}! / Quando conto que somos amigos, todo mundo fica com inveja!
 @MatchCall_Text_Wally1
 Tico: Ah, {PLAYER}! / A minha saúde está melhor, e já aguento mais. / Tomara que eu vire um Treinador como você logo, {PLAYER}!
 @MatchCall_Text_Wally2
