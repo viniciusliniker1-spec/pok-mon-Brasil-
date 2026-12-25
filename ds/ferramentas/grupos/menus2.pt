@@ -1,0 +1,492 @@
+0 ENVENENADO
+1 PARALISADO
+2 DORMINDO
+3 QUEIMADO
+4 CONGELADO
+5 SAIR
+6 LUTA SIMPLES
+7 LUTA EM DUPLA
+8 LUTA MISTA
+9 LUTA A QUATRO
+10 INFO
+11 ENTRAR NO GRUPO
+12 VIRAR LÍDER
+13 Andar atual
+14 ESTILO
+15 BELEZA
+16 FOFURA
+17 DUREZA
+18 ESPERTEZA
+19 TROCAR
+20 VOLTAR
+21 SALÃO DA FAMA
+22 DESLIGAR
+23 CONFIRMAR
+24 REGRAS
+25 SIM
+26 NÃO
+27 FOGO
+28 ÁGUA
+29 PLANTA
+30 BATALHAR
+31 ADUBAR
+32 PLANTAR FRUTA
+33 SORTEAR
+34 PC DE ALGUÉM
+35 PC DA JANETE
+36 PC DE {0}
+37 PC DO CARVALHO
+38 PC DO JACARANDÁ
+39 GUARDAR POKéMON
+40 PEGAR POKéMON
+41 MOVER POKéMON
+42 MOVER ITENS
+43 COMPARAR POKéMON
+44 ATÉ MAIS!
+45 CAIXA POSTAL
+46 CÁPSULAS
+47 DESLIGAR
+48 Guarde os Pokémon do seu time nas Caixas do sistema.
+49 Coloque no seu time os Pokémon guardados nas Caixas.
+50 Organize os Pokémon das Caixas e do seu time.
+51 Organize os itens que os Pokémon das Caixas e do time seguram.
+52 Compare lado a lado dois Pokémon das Caixas ou do time.
+53 Sair do Sistema de Caixas Pokémon.
+54 Dá para guardar até 20 Cartas.
+55 Monte ou edite cápsulas para enfeitar as Poké Bolas.
+56 Desligar o seu PC.
+57 O BÁSICO
+58 TIPOS DE CONCURSO
+59 NÍVEIS DE CONCURSO
+60 NÍVEL NORMAL
+61 NÍVEL GRANDE
+62 NÍVEL ULTRA
+63 NÍVEL MESTRE
+64 CONCURSO DE ESTILO
+65 CONCURSO DE BELEZA
+66 CONCURSO DE FOFURA
+67 CONCURSO DE ESPERTEZA
+68 CONCURSO DE DUREZA
+69 MIRANTE
+70 50 Fichas{CURSOR_X 60}$1.000
+71 500 Fichas{CURSOR_X 60}$10.000
+72 NÃO, VALEU
+73 QUAL OFERECER?
+74 QUAL PROCURAR?
+75 ENTENDI!
+76 {0}{2}{CURSOR_X 90}Nv. {1}
+77 DIREITA
+78 ESQUERDA
+79 GIRAR
+80 RECORDES
+81 DESAFIAR
+82 SIMPLES
+83 DUPLA
+84 CONTINUAR
+85 DESCANSAR
+86 DESISTIR
+87 VER LÍDERES
+88 DESAFIAR SALA ANTERIOR
+89 REGISTRAR AMIGO?
+90 EXPLICA DE NOVO
+91 ÂMBAR VELHO
+92 FÓSSIL HÉLICE
+93 FÓSSIL DOMO
+94 FÓSSIL RAIZ
+95 FÓSSIL GARRA
+96 FÓSSIL ESCUDO
+97 FÓSSIL CRÂNIO
+98 LUTAS PARA DOIS
+99 LUTAS PARA QUATRO
+100 CUMPRIMENTAR
+101 CONVERSAR
+102 PAPO
+103 VISUAL
+104 DANÇA
+105 ATUAÇÃO
+106 TREINO
+107 BANDEIRAS
+108 ESFERAS
+109 ARMADILHAS
+110 OBJETOS
+111 TESOUROS
+112 ÁREA 1
+113 ÁREA 2
+114 ÁREA 3
+115 ÁREA 4
+116 ÁREA 5
+117 ÁREA 6
+118 CACO VERMELHO
+119 CACO AZUL
+120 CACO AMARELO
+121 CACO VERDE
+122 {0} Fichas
+123 REGRAS BÁSICAS
+124 SHOW DE CAPTURA
+125 SOLTAR POKéMON
+126 SOLTAR 2
+127 ENTRAR
+128 ILHA DO FERRO
+129 ILHA LUA CHEIA
+130 ILHA LUA NOVA
+131 ILHA DA JANGADA
+132 SERRA GEADA
+133 ÁGUA FRESCA{CURSOR_X 80}$200
+134 GUARANÁ{CURSOR_X 80}$300
+135 LIMONADA{CURSOR_X 80}$350
+136 ADUBO RÁPIDO{CURSOR_X 90}$200
+137 ADUBO ÚMIDO{CURSOR_X 90}$200
+138 ADUBO FIRME{CURSOR_X 90}$200
+139 ADUBO GRUDENTO{CURSOR_X 90}$200
+140 Nada, obrigado.
+141 O que você indica?
+142 {0} PB
+143 {0}{CURSOR_X 96}{1}PB
+144 RELÓGIO DIGITAL
+145 CRONÔMETRO
+146 CALCULADORA
+147 BLOCO DE NOTAS
+148 RELÓGIO DE PONTEIRO
+149 ARTE EM PONTOS
+150 LISTA POKéMON
+151 MEDIDOR DE AMIZADE
+152 DETECTOR DE ITENS
+153 CONTADOR
+154 CONTADOR DE PASSOS
+155 OLHO NA CRECHE
+156 ROLETA
+157 CARA OU COROA
+158 TESTE DE GOLPES
+159 TESTE DE COMBINAÇÃO
+160 DESPERTADOR
+161 TIMER DE COZINHA
+162 MAPA DE MARCAS
+163 BUSCA-FRUTA
+164 TROCA-COR
+165 CALENDÁRIO
+166 BUSCA-SINAL
+167 PLACAR DO TREINADOR
+168 HISTÓRICO POKéMON
+169 PARTE 1
+170 PARTE 2
+171 PARTE 3
+172 BOLA CREPÚSCULO
+173 BOLA CURA
+174 BOLA RÁPIDA
+175 BOLA MERGULHO
+176 A CRIAÇÃO DO ESPAÇO
+177 POKéMON MÍTICOS
+178 CORRENTE VERMELHA
+179 GRAVAR
+180 CACOS VERMELHOS
+181 CACOS AZUIS
+182 CACOS AMARELOS
+183 CACOS VERDES
+184 Oi! Seja muito bem-vindo ao Centro Pokémon.¶A gente cuida dos seus Pokémon cansados até eles ficarem novinhos em folha.¶Quer deixar seus Pokémon descansarem?
+185 Certo, vou ficar com os seus Pokémon um instantinho.
+186 Obrigada por esperar.¶Seus Pokémon estão novinhos em folha.
+187 Volte sempre!
+188 Oi! Seja muito bem-vindo ao Centro Pokémon.¶A gente cuida dos seus Pokémon cansados até eles ficarem novinhos em folha.¶Quer deixar...
+189 E-esse Cartão de Treinador!¶Que brilho! E quantas estrelas!¶Já vi muito Treinador com Cartão de Prata...¶Mas ninguém tinha chegado aqui com um desses.¶Por favor, {0}, me dá a honra de cuidar dos seus Pokémon?
+190 Que bom te ver, {0}! O de sempre, não é?
+191 Com todo o prazer, fico com os seus Pokémon um instantinho.
+192 Obrigada por esperar.
+193 Seus Pokémon podem estar com Pokérus.¶Pouco se sabe do Pokérus: é um bichinho microscópico que gruda nos Pokémon.¶Dizem que, enquanto dura, o Pokémon cresce que é uma beleza.
+194 {0} não tem mais Pokémon em condições de lutar!¶A vista de {0} escureceu!
+195 Quer salvar o jogo?
+196 Já existe um jogo salvo. Pode gravar por cima?
+197 Salvando... Não desligue o aparelho.
+198 {0} salvou o jogo.
+199 Atenção! Já existe outro jogo salvo.¶Se você salvar agora, a outra aventura, com itens e Pokémon, vai se perder inteira.¶Quer mesmo salvar agora e gravar por cima do outro jogo?
+200 Erro ao salvar.
+201 Já existe um jogo salvo. Não é possível salvar.¶Veja os detalhes no Manual de Instruções.¶Aperte Cima + SELECT + Botão B na tela de título se quiser apagar o jogo salvo.
+202 Salvando muitos dados... Não desligue o aparelho.
+203 Quer dar um apelido a {0}?
+204 {0} ganhou o app {1} do Pokétch.
+205 Ganhou {0}!
+206 {0} instalou o app no Pokétch.
+207 Que pena! A Mochila está cheia...
+208 {0} ganhou {COLOR 2}{1}{COLOR 0}!
+209 {0} ganhou {COLOR 1}{1}{COLOR 0}!
+210 {0} guardou {1} no Bolso {COLOR 2}{2}{COLOR 0}.
+211 {0} guardou {1} na Caixa de Moda.
+212 {0} ligou o PC.
+213 Qual PC você quer acessar?
+214 O Sistema de Caixas Pokémon foi acessado.
+215 Acessou o PC de {0}.
+216 As palavras do Jacarandá ecoaram... {0}! Tudo tem sua hora e seu lugar! Mas não agora.
+217 Opa, pode chegar! O que vai ser hoje?
+218 Prontinho! Todo mundo feliz e com saúde! Boa sorte e se cuida!
+219 Mainha: {0}! Que bom que você voltou, meu bem.¶Pelo jeito, foi aventura que não acaba mais lá fora.¶Descansa um tiquinho, que saco vazio não para em pé.¶... ...
+220 Mainha: Oxente, que beleza! Você e seus Pokémon estão com uma cara ótima.¶Ah, o Professor Jacarandá me contou uma coisa.¶Disse que a energia do Pokémon se mede em PS, os Pontos de Saúde.¶Se os PS baixarem, é só passar em qualquer Centro Pokémon.¶E quem vai longe, se for esperto, leva Poção do PokéMart na bolsa.¶Me dá orgulho, meu bem! E se cuida, viu?
+221 Mainha: Oxente, que beleza! Você e seus Pokémon estão com uma cara ótima.¶Ah, {0}, se os PS acabarem, o Pokémon desmaia.¶Quando estiverem baixos, corre para casa antes disso.¶Um descansinho aqui e ele fica novinho em folha.¶Vai lá, meu bem, me dá orgulho! E se cuida, viu?
+222 Primeiro, vamos cuidar dos seus Pokémon.
+223 Seus Pokémon estão novinhos em folha.
+224 Quando os PS dos seus Pokémon baixarem, passe num Centro Pokémon.¶Se for viajar para longe, leve umas Poções do PokéMart.¶Boa sorte nessa estrada!
+225 Tem um cheirinho doce no ar...
+226 A casca está toda lambuzada de Mel...
+227 Passar Mel na casca?
+228 A casca ficou lambuzada de Mel.
+229 Não há Cartas na Caixa Postal.
+230 A mensagem da Carta vai se perder. Pegar de volta mesmo assim?
+231 Nem uma beliscadinha...
+232 O Pokémon escapou...
+233 Puxou a linha cedo demais...
+234 Fisgou um Pokémon!
+235 {0} resistiu ao veneno. O veneno passou!
+236 É um duto que renova o ar dos túneis subterrâneos.
+237 Parece que não tem nada aqui...
+238 O cheirinho doce sumiu por algum motivo...
+239 Subir na Bicicleta?
+240 Descer da Bicicleta?
+241 Ué?
+242 {0} saiu do Ovo!
+243 Quer dar um apelido a {0}, que acabou de nascer?
+244 O efeito do Repelente acabou...
+245 Ganhou {0} {1}!
+246 Desculpa aí.¶Estamos em obras lá embaixo. Não pode entrar.¶Volte mais tarde, por favor.
+247 O app {COLOR 2}Relógio Digital{COLOR 0} mostra a hora certa.
+248 O app {COLOR 2}Calculadora{COLOR 0} faz contas de até dez algarismos.
+249 O app {COLOR 2}Bloco de Notas{COLOR 0} serve para anotar coisas rapidinho.
+250 O app {COLOR 2}Contador de Passos{COLOR 0} conta os passos que você deu.
+251 O app {COLOR 2}Lista Pokémon{COLOR 0} mostra como está o seu time.
+252 O app {COLOR 2}Medidor de Amizade{COLOR 0} mostra quais Pokémon gostam de você.
+253 O app {COLOR 2}Detector de Itens{COLOR 0} acha itens que não dá para ver.
+254 O app {COLOR 2}Busca-Fruta{COLOR 0} mostra onde há Frutas maduras.
+255 O app {COLOR 2}Olho na Creche{COLOR 0} mostra os Pokémon deixados na Creche.
+256 O app {COLOR 2}Histórico Pokémon{COLOR 0} mostra os últimos Pokémon que você conseguiu.
+257 O app {COLOR 2}Contador{COLOR 0} conta até 9.999.
+258 O app {COLOR 2}Relógio de Ponteiro{COLOR 0} mostra a hora certa.
+259 O app {COLOR 2}Mapa de Marcas{COLOR 0} deixa pôr marcas no mapa.
+260 O app {COLOR 2}Busca-Sinal{COLOR 0} mostra se há conexão sem fio por perto.
+261 O app {COLOR 2}Cara ou Coroa{COLOR 0} ajuda a decidir sem briga.
+262 O app {COLOR 2}Teste de Golpes{COLOR 0} mostra como os golpes se saem.
+263 O app {COLOR 2}Calendário{COLOR 0} mostra o mês e guarda suas datas.
+264 O app {COLOR 2}Arte em Pontos{COLOR 0} solta a imaginação de quem desenha.
+265 O app {COLOR 2}Roleta{COLOR 0} deixa você montar a sua própria roleta.
+266 O app {COLOR 2}Placar do Treinador{COLOR 0} acompanha os recordes do Poké Radar.
+267 O app {COLOR 2}Timer de Cozinha{COLOR 0} marca até 99 minutos.
+268 O app {COLOR 2}Troca-Cor{COLOR 0} muda a cor da tela do Pokétch.
+269 O app {COLOR 2}Teste de Combinação{COLOR 0} mostra se dois Pokémon se dão bem.
+270 O app {COLOR 2}Cronômetro{COLOR 0} marca o tempo certinho.
+271 O app {COLOR 2}Despertador{COLOR 0} funciona no sistema de 24 horas.
+272 Ganhou {0}.
+273 {0} foi para o PC do subterrâneo.
+274 Há palavras gravadas atrás da Placa...¶“Quando o universo nasceu, seus cacos viraram esta Placa.”
+275 Há palavras gravadas atrás da Placa...¶“A força dos gigantes vencidos corre nesta Placa.”
+276 Há palavras gravadas atrás da Placa...¶“Dois seres, do tempo e do espaço, se soltaram do Primeiro.”
+277 Há palavras gravadas atrás da Placa...¶“Três seres nasceram para amarrar o tempo e o espaço.”
+278 Há palavras gravadas atrás da Placa...¶“Dois fazem a matéria, três fazem o espírito, e o mundo toma forma.”
+279 Há palavras gravadas atrás da Placa...¶“O Primeiro respirava sozinho antes de o universo chegar.”
+280 Há palavras gravadas atrás da Placa...¶“A força das Placas é repartida entre os Pokémon.”
+281 Há palavras gravadas atrás da Placa...¶“Quem é digno da Placa tira força da Placa que carrega.”
+282 Sem Selos, não dá para usar as Cápsulas.
+283 Salvando o jogo de novo... Não desligue o aparelho.
+284 Bom dia! Seja muito bem-vindo ao Centro Pokémon.¶A gente cuida dos seus Pokémon cansados até eles ficarem novinhos em folha.¶Quer deixar seus Pokémon descansarem?
+285 A Flauta Azul de {0} está fazendo um som!¶Quer tocar a Flauta Azul?
+286 {0} tocou a Flauta Azul.
+287 Surgiu uma escada brilhante!
+288 O som da Flauta Azul se perdeu no ar...¶Parece que não adianta tocar a Flauta Azul aqui...
+289 Veja no golpe que você quer ensinar quais Cacos são necessários.
+290 Sua Mochila está cheia.¶Não deu para tirar o Orbe Platinado, então você não pode entrar.
+291 Os dados do seu Salão da Fama estão corrompidos.¶Eles se consertam quando você entrar de novo no Salão da Fama.
+292 Parece que dá para cortar esta árvore! Quer cortar?
+293 {0} usou Cortar!
+294 Parece que dá para cortar esta árvore!
+295 Parece que dá para quebrar esta pedra. Quer quebrar?
+296 É uma pedra dura, mas parece que dá para quebrar.
+297 {0} usou Esmagar Pedra!
+298 É uma pedra enorme, mas parece que dá para empurrar.¶Quer usar a força?
+299 É uma pedra enorme, mas parece que dá para empurrar.
+300 Agora dá para empurrar as pedras.
+301 {0} usou Força!
+302 Com a força de {0}, agora dá para empurrar as pedras!
+303 A água é de um azul profundo... Quer navegar?
+304 {0} usou Surfar!
+305 Não dá para navegar quando tem alguém junto com você.
+306 Uma neblina fechada cobre tudo... Quer limpar a neblina?
+307 {0} limpou a neblina!
+308 Uma neblina fechada cobre tudo... Será que dá para limpar?
+309 A parede é cheia de pedras... Quer escalar?
+310 {0} usou Escalada!
+311 A parede é cheia de pedras... Será que dá para escalar?
+312 Não dá para escalar quando tem alguém junto com você.
+313 É uma cachoeira enorme. Quer subir?
+314 {0} usou Cachoeira.
+315 Uma parede de água despenca com um rugido.
+316 {0} usou Clarão!
+457 Seu nome?{YESNO 0}
+458 Apelido de {0}?{YESNO 0}
+459 Nome da Caixa?{YESNO 0}
+460 Nome do seu amigo?{YESNO 0}
+461 Digite o Código de Amigo.{YESNO 0}
+462 Nome do grupo?{YESNO 0}
+463 Agradecer a quem?{YESNO 0}
+464 Grupo
+465 NOME:
+466 INSÍGNIAS:
+467 POKéDEX:
+468 TEMPO:
+469 Jan
+470 Fev
+471 Mar
+472 Abr
+473 Mai
+474 Jun
+475 Jul
+476 Ago
+477 Set
+478 Out
+479 Nov
+480 Dez
+481 Nº ID
+482 NOME
+483 GRANA
+484 POKéDEX
+485 PONTOS
+486 TEMPO
+487 INÍCIO DA AVENTURA
+488 1º SALÃO DA FAMA
+489 CONEXÕES
+490 LUTAS CONECTADAS
+491 TROCAS CONECTADAS
+317 Treinador
+387 Treinador
+318 Moleque
+388 Moleque
+319 Menina
+389 Menina
+320 Escoteiro
+390 Escoteiro
+321 Escoteira
+391 Escoteira
+322 Pega-Inseto
+392 Pega-Inseto
+323 Florista
+393 Florista
+324 Gêmeas
+394 Gêmeas
+325 Mochileiro
+395 Mochileiro
+326 Lutadora
+396 Lutadora
+327 Pescador
+397 Pescador
+328 Ciclista
+398 Ciclista
+329 Capoeirista
+399 Capoeirista
+330 Artista
+400 Artista
+331 Criador
+401 Criador
+332 Boiadeira
+402 Boiadeira
+333 Corredor
+403 Corredor
+334 PokéFã
+404 PokéFã
+335 PokéCriança
+405 PokéCriança
+336 Namorados
+406 Namorados
+337 Craque
+407 Craque
+338 Garçonete
+408 Garçonete
+339 Veterano
+409 Veterano
+340 Traquinas
+410 Traquinas
+341 Domador
+411 Domador
+342 Passareiro
+412 Passareiro
+343 Dupla Craque
+413 Dupla Craque
+344 Mauricinho
+414 Mauricinho
+345 Patricinha
+415 Patricinha
+346 Cavalheiro
+416 Cavalheiro
+347 Madame
+417 Madame
+348 Beldade
+418 Beldade
+349 Colecionador
+419 Colecionador
+350 Policial
+420 Policial
+351 Guarda-Mata
+421 Guarda-Mata
+352 Cientista
+422 Cientista
+353 Nadador♂
+423 Nadador♂
+354 Nadadora♀
+424 Nadadora♀
+355 Banhista
+425 Banhista
+356 Marujo
+426 Marujo
+357 Irmãos
+427 Irmãos
+358 Arqueólogo
+428 Arqueólogo
+359 Vidente
+429 Vidente
+360 Detetive
+430 Detetive
+361 Violeiro
+431 Violeiro
+362 Esquiador
+432 Esquiador
+363 Motoqueiro
+433 Motoqueiro
+364 Palhaço
+434 Palhaço
+365 Peão de Obra
+435 Peão de Obra
+366 Estudante
+436 Estudante
+367 Líder
+437 Líder
+368 Elite dos 4
+438 Elite dos 4
+369 Campeão
+439 Campeão
+370 Pai e Filha
+440 Pai e Filha
+371 Vaqueiro
+441 Vaqueiro
+372 Capataz
+442 Capataz
+373 El Progresso
+443 El Progresso
+374 Sombrinha
+444 Sombrinha
+375 Garçom
+445 Garçom
+376 Repórteres
+446 Repórteres
+377 Cinegrafista
+447 Cinegrafista
+378 Repórter
+448 Repórter
+379 Musa
+449 Musa
+380 Don
+450 Don
+381 Barão da Torre
+451 Barão da Torre
+382 Copeira
+452 Copeira
+383 Dama do Salão
+453 Dama do Salão
+384 Chefe da Fábrica
+454 Chefe da Fábrica
+385 Astro do Fliper
+455 Astro do Fliper
+386 Mordomo
+456 Mordomo

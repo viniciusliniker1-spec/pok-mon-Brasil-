@@ -1,0 +1,417 @@
+# start_menu options_menu bag main_menu_options battle_bag battle_party main_menu_alerts bag_pocket_names pokemon_stat_names status_condition_names party_menu pokemon_summary_screen
+POKéDEX
+POKéMON
+BAG
+SAVE
+OPTIONS
+EXIT
+CHAT
+RETIRE
+SAFARI BALLS
+PARK BALLS
+Stock: {0}
+POKéMON DIAMOND
+POKéMON PEARL
+TEXT SPEED
+BATTLE SCENE
+BATTLE STYLE
+SOUND
+BUTTON MODE
+FRAME
+CONFIRM
+SLOW
+MID
+FAST
+ON
+OFF
+SHIFT
+SET
+STEREO
+MONO
+NORMAL
+START = X
+TYPE 1
+TYPE 2
+TYPE 3
+TYPE 4
+TYPE 5
+TYPE 6
+TYPE 7
+TYPE 8
+TYPE 9
+TYPE 10
+TYPE 11
+TYPE 12
+TYPE 13
+TYPE 14
+TYPE 15
+TYPE 16
+TYPE 17
+TYPE 18
+TYPE 19
+TYPE 20
+CLOSE
+Choose one of three text-display speeds.
+Choose between seeing or not seeing Pokémon battle animations.
+Choose between battle rules on replacing a fallen Pokémon.
+Choose the game’s sound mode.
+Choose one of three sets of button settings.
+Choose the text-window design.
+Switch to the selected settings?
+YES
+NO
+Return to the game.
+USE
+TRASH
+REGISTER
+GIVE
+CHECK TAG
+WALK
+CANCEL
+CHECK
+DESELECT
+CLOSE BAG
+{0} is selected.
+Move the {0} where?
+The {0} can’t be held.
+Throw away how many {0}(s)?
+Threw away {1} {0}.
+Is it OK to throw away {1} {0}?
+You can’t dismount your Bike here.
+Your Coins: {0}
+Booted up a TM.{WAIT 3}{WAIT 4}
+Booted up an HM.{WAIT 3}{WAIT 4}
+It contained {0}.¶Teach {0} to a Pokémon?
+{0} used the {1}.
+Since a Repel’s effects still linger, you can’t use this now.
+{0} used the {1}.¶Wild Pokémon will be lured.
+{0} used the {1}.¶Wild Pokémon will be repelled.
+The Box is full.
+No.{0}{1}
+{0}? Oh, no. I can’t buy that.
+{0}? How many would you like to sell?
+I can pay ${0}. Would that be OK?
+Turned over the {0} and received ${1}.
+MONEY
+Yes
+No
+PP
+POWER
+ACCURACY
+CATEGORY
+Seals: {0}
+Accessories: {0} Backdrops: {1}
+Close Bag
+PLANT
+OPEN
+Saved Battle Points {0} BP
+TYPE
+A Key Item in the Bag can be assigned to this button for instant use.
+The battery has run dry! For it to recharge, you need to walk another {0} steps.
+The grassy patch remained quiet...
+No. of Poffins:
+Please choose the Berry you want to cook from your Bag.
+You can’t use that when you have someone with you.
+There’s nothing to be caught here...
+CONTINUE
+NEW GAME
+MYSTERY GIFT
+LINK WITH POKéMON RANGER
+MIGRATE FROM RUBY
+MIGRATE FROM SAPPHIRE
+MIGRATE FROM LEAFGREEN
+MIGRATE FROM FIRERED
+MIGRATE FROM EMERALD
+PEDOMETER
+CONNECT TO Wii
+NINTENDO WFC SETTINGS
+PLAYER
+TIME
+BADGES
+Wii MESSAGE SETTINGS
+HP/PP
+RESTORE
+STATUS
+HEALERS
+BATTLE ITEMS
+POKé BALLS
+Item used last
+It won’t do any good to use that!
+{0} is getting pumped!
+{0}’s Attack rose!
+{0}’s Special Attack rose!
+{0}’s Speed rose!
+{0}’s Special Defense rose!
+{0}’s Defense rose!
+{0}’s accuracy rose!
+The {0} was used!
+It’s no good! It’s impossible to aim when there are two Pokémon!
+There is no room left in the PC!
+{1}’s effect prevents the item’s use on {0}!
+It’s no good! It’s impossible to aim at a Pokémon that’s not in sight!
+Choose a Pokémon.
+Use on which Pokémon?
+SUMMARY
+CHECK MOVES
+No item held
+Lv.
+NEXT LV
+HP
+ATTACK
+DEFENSE
+SP. ATK
+SP. DEF
+SPEED
+PHYSICAL
+SPECIAL
+APPEAL PTS
+FORGET
+HM moves can’t be forgotten now.
+{0} is already in battle!
+{0} has no energy left to battle!
+{0} can’t be switched out!
+An Egg can’t battle!
+You can’t switch {0}’s Pokémon with one of yours!
+It won’t have any effect.
+{0}’s HP was restored by {1} point(s).
+{0} was cured of its poisoning.
+{0} was cured of paralysis.
+{0}’s burn was healed.
+{0} was thawed out.
+PP was restored.
+{0} recovered from fainting!
+{0} became healthy.
+{0} snapped out of its confusion.
+{0} got over its infatuation.
+{0} woke up.
+{0} has already been selected.
+Restore which move?
+A Recruitment Message arrived from a Pokémon Ranger. You may receive a {COLOR 1}MANAPHY Egg{COLOR 0} from the Pokémon Ranger! On the next screen, select {COLOR 1}LINK WITH POKéMON RANGER{COLOR 0}. Press the A Button to advance.
+A Mystery Gift signal has been located! You may receive a Mystery Gift! At the next screen, select {COLOR 1}Mystery Gift{COLOR 0}. Press the A Button to advance.
+A Recruitment Message arrived from a Pokémon Ranger. However, to communicate with the Pokémon Ranger, you must get farther into your adventure and obtain a Pokédex first. Press the A Button to advance.
+A Mystery Gift signal has been located. However, to receive a Mystery Gift, you must get farther into your adventure and obtain a Pokédex first. Press the A Button to advance.
+{COLOR 1}WARNING! {COLOR 0}There is already another saved game file. If you start an adventure now, you will not be able to save it. Press Up + SELECT + B Button on the title screen if you want to erase the current saved game file. A Button: Begin adventure B Button: Return to the menu
+ITEMS
+MEDICINE
+TMs & HMs
+BERRIES
+MAIL
+KEY ITEMS
+Attack
+Defense
+Speed
+Sp. Atk
+Sp. Def
+accuracy
+evasiveness
+Max. HP
+sleep
+poison
+burn
+paralysis
+frozen
+confusion
+infatuation
+Move to where?
+Give to which Pokémon?
+Teach which Pokémon?
+Choose Pokémon and confirm.
+Do what with {0}?
+Do what with an item?
+Do what with the Mail?
+Boost the PP of which move?
+Set this customized Ball?
+Send the removed Mail to your PC?
+The Mail was sent to your PC.
+If the Mail is removed, its written message will be lost. Is that OK?
+Your PC’s Mailbox is full.
+Mail was taken from the Pokémon.
+{0} wants to learn the move {1}.¶However, {0} already knows four moves.¶Should a move be deleted and replaced with {1}?
+Stop trying to teach {1}?
+{0} did not learn the move {1}.
+Which move should be forgotten?
+1, {PAUSE 20}2, and{PAUSE 20}... {PAUSE 20}... {PAUSE 20}... Poof!{WAIT 3}{WAIT 5}¶{0} forgot how to use {1}.¶And...
+{0} learned {1}!{WAIT 4}{WAIT 2}
+{0} and {1} are not compatible.¶{1} can’t be learned.
+{0} already knows {1}.
+{0} regained health.
+{0}’s PP increased.
+{0}’s base {1} rose!
+This can’t be used until a new Badge is obtained.
+Must remove Mail before the Pokémon is allowed to hold an item.
+{0} is already holding {1}.¶Would you like to switch the two items?
+{0} isn’t holding anything.
+Received the {1} from {0}.
+The Bag is full.
+The {1} was taken and replaced with the {2}.
+No more than two Pokémon may enter.
+You’re already surfing.
+You can’t use that here.
+Two Pokémon are needed.
+{0} became more friendly.¶However, its base {1} fell!
+{0} adores you!¶Its base {1} fell!
+{0} became more friendly.¶Its base {1} can’t go lower.
+{0} was given the {1} to hold.
+Three Pokémon are needed.
+Four Pokémon are needed.
+Five Pokémon are needed.
+Six Pokémon are needed.
+No more than one Pokémon may enter.
+No more than three Pokémon may enter.
+No more than four Pokémon may enter.
+No more than five Pokémon may enter.
+Mail was transferred from the Mailbox.
+This Pokémon is holding an item. It cannot hold Mail.
+The Ball Capsule was set.
+Two capsules can’t be set.
+This can’t be used on that Pokémon.
+Not enough HP...
+SWITCH
+ITEM
+READ
+TAKE
+STORE
+ENTER
+NO ENTRY
+NOT ENTERED
+BANNED
+FIRST
+SECOND
+THIRD
+FOURTH
+FIFTH
+SIXTH
+ABLE!
+UNABLE!
+LEARNED
+Identical Pokémon are not permitted.
+Some Pokémon are holding identical items.
+The total of all party members’ levels has gone over {0}.
+MAX HP
+{0} was elevated to Lv. {1}.{WAIT 4}{WAIT 2}
+The Ball Capsule will be detached. Will that be OK?
+Please select an Egg.
+What will you do with the Egg?
+You must use the same kind of Pokémon.
+{0} changed Forme!
+{0} cannot hold {1}!
+The {0} cannot be given here.
+Item
+None
+POKéMON INFO
+Pokédex No.
+Name
+Type
+OT
+ID No.
+Exp. Points
+To Next Lv.
+TRAINER MEMO
+{COLOR 2}Hardy{COLOR 0} nature.
+{COLOR 2}Lonely{COLOR 0} nature.
+{COLOR 2}Brave{COLOR 0} nature.
+{COLOR 2}Adamant{COLOR 0} nature.
+{COLOR 2}Naughty{COLOR 0} nature.
+{COLOR 2}Bold{COLOR 0} nature.
+{COLOR 2}Docile{COLOR 0} nature.
+{COLOR 2}Relaxed{COLOR 0} nature.
+{COLOR 2}Impish{COLOR 0} nature.
+{COLOR 2}Lax{COLOR 0} nature.
+{COLOR 2}Timid{COLOR 0} nature.
+{COLOR 2}Hasty{COLOR 0} nature.
+{COLOR 2}Serious{COLOR 0} nature.
+{COLOR 2}Jolly{COLOR 0} nature.
+{COLOR 2}Naive{COLOR 0} nature.
+{COLOR 2}Modest{COLOR 0} nature.
+{COLOR 2}Mild{COLOR 0} nature.
+{COLOR 2}Quiet{COLOR 0} nature.
+{COLOR 2}Bashful{COLOR 0} nature.
+{COLOR 2}Rash{COLOR 0} nature.
+{COLOR 2}Calm{COLOR 0} nature.
+{COLOR 2}Gentle{COLOR 0} nature.
+{COLOR 2}Sassy{COLOR 0} nature.
+{COLOR 2}Careful{COLOR 0} nature.
+{COLOR 2}Quirky{COLOR 0} nature.
+{1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Met at Lv. {3}.
+{1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Apparently met at Lv. {3}.
+{1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Arrived at Lv. {3}.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg obtained. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg hatched.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg obtained. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg apparently hatched.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg received. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg hatched.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg received. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg apparently hatched.
+{1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Had a fateful encounter at Lv. {3}.
+{1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Apparently had a fateful encounter at Lv. {3}.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg obtained. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg hatched. Fateful encounter.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg obtained. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg apparently hatched. Fateful encounter.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg arrived. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg hatched. Fateful encounter.
+{6} {7}, 20{5} {COLOR 2}{8}{COLOR 0} Egg arrived. {1} {2}, 20{0} {COLOR 2}{4}{COLOR 0} Egg apparently hatched. Fateful encounter.
+Likes {COLOR 2}spicy{COLOR 0} food.
+Likes {COLOR 2}dry{COLOR 0} food.
+Likes {COLOR 2}sweet{COLOR 0} food.
+Likes {COLOR 2}bitter{COLOR 0} food.
+Likes {COLOR 2}sour{COLOR 0} food.
+Happily eats anything.
+Loves to eat.
+Often dozes off.
+Often scatters things.
+Scatters things often.
+Likes to relax.
+Proud of its power.
+Likes to thrash about.
+A little quick tempered.
+Likes to fight.
+Quick tempered.
+Sturdy body.
+Capable of taking hits.
+Highly persistent.
+Good endurance.
+Good perseverance.
+Likes to run.
+Alert to sounds.
+Impetuous and silly.
+Somewhat of a clown.
+Quick to flee.
+Highly curious.
+Mischievous.
+Thoroughly cunning.
+Often lost in thought.
+Very finicky.
+Strong willed.
+Somewhat vain.
+Strongly defiant.
+Hates to lose.
+Somewhat stubborn.
+{6} {7}, 20{5} A mysterious Pokémon Egg received from {COLOR 2}{8}{COLOR 0}.
+{6} {7}, 20{5} A mysterious Pokémon Egg obtained in {COLOR 2}{8}{COLOR 0}.
+{6} {7}, 20{5} A very mysterious Pokémon Egg obtained at {COLOR 1}{8}{COLOR 0}.
+{6} {7}, 20{5} A very mysterious Pokémon Egg that came from {COLOR 2}{8}{COLOR 0}.
+“The Egg Watch” Sounds can be heard coming from inside! It will hatch soon!
+“The Egg Watch” It appears to move occasionally. It may be close to hatching.
+“The Egg Watch” What will hatch from this? It doesn’t seem close to hatching.
+“The Egg Watch” It looks like this Egg will take a long time to hatch.
+POKéMON SKILLS
+Ability
+CONDITION
+SHEEN
+BATTLE MOVES
+INFO
+OK
+CONTEST MOVES
+APPEAL POINTS
+Close window.
+FAVORITE FOOD
+Likes it {COLOR 2}spicy{COLOR 0}.
+Likes it {COLOR 2}dry{COLOR 0}.
+Likes it {COLOR 2}sweet{COLOR 0}.
+Likes it {COLOR 2}bitter{COLOR 0}.
+Likes it {COLOR 2}sour{COLOR 0}.
+Eats anything.
+Coolness was enhanced!
+Toughness was enhanced!
+Beauty was enhanced!
+Cuteness was enhanced!
+Smartness was enhanced!
+Nothing changed!
+It won’t eat any more...
+RIBBONS
+No. of Ribbons:

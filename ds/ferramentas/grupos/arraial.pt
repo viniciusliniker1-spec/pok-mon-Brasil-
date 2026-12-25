@@ -1,0 +1,176 @@
+0 Iara: Ô, até que enfim! Vem comigo, faz favor! O professor tá esperando!
+1 É aqui, ó! O nosso Laboratório de Pesquisa Pokémon!¶Bora entrar...
+2 Caíque: Opa! Tava te esperando, uai! Vem comigo. O professor quer te ver.
+3 Tá vendo? Esse é o nosso Laboratório de Pesquisa Pokémon.¶É só a gente entrar e...
+4 {SIZE 200}Tum!!{SIZE 100}
+5 {0}: Mas que...¶Ah, é você, {1}!¶Aquele velho... Bravo ele nem é, mas é doido de pedra! E me fez tomar três cafés!¶Ah, deixa pra lá, {1}. Tô vazando. Falou!
+6 Iara: Nossa, o que foi isso, sô?¶Esse seu amigo tem formiga no sapato, só pode.¶Bom, enfim... Vamo entrar.
+7 Caíque: Que trem foi esse?!¶Esse seu amigo vive com pressa, né?¶Enfim... Bora entrar.
+8 Jacarandá: Tenho uma coisa boa aqui. Leve isto também.
+9 Jacarandá: Isso é uma Máquina Técnica. Essa aí tem o golpe Retorno.¶Uma Máquina Técnica, ou MT, ensina um golpe ao Pokémon na hora.¶Mas lembre-se: cada MT só funciona uma vez.¶O Retorno fica mais forte quanto mais o seu Pokémon gosta de você.¶Usar ou não a MT, isso é com você.¶Vá com o meu desejo de que a sua jornada seja boa. E com um cafezinho tomado!
+10 Iara: Nó! Nem sabia que o professor tinha MT.¶Será que ele foi Treinador quando era moço...?
+11 Caíque: Uai, essa eu não sabia... O professor tem MT...?¶Daqui a pouco ele conta que ganhava torneio quando era moço.
+12 Então tá, {1}, vou te mostrar os trem tudo.¶Já tenho mais estrada como Treinadora e ajudo o professor faz tempo.¶Vem atrás de mim!
+13 Esse prédio de teiado vermeio é o Centro Pokémon.¶É aqui que cuidam dos Pokémon que se machucam na luta.¶Quase toda cidade tem um.
+14 Esse de teiado azul aqui é o PokéMart.¶É a venda onde a gente compra e vende item e remédio.¶{0}, como você tá começando, eles ainda não vendem muita coisa pra você.¶Mas não esquenta a cabeça com isso, não!
+15 Ah, é mesmo! {0}...¶Não tem que avisar em casa que você vai ajudar o Prof. Jacarandá com a Pokédex?¶Pode ser que você vá pra longe, então é bom alguém ficar sabendo.¶Ah, mas antes passa no Centro Pokémon e cuida dos seus Pokémon.¶Aí a estrada assusta bem menos. Tchau, viu!
+16 Ô, {1}! Deixa eu te mostrar uns trem por aqui. Vem atrás de mim!
+17 Esse prédio de teiado vermeio é o Centro Pokémon.¶Se o seu Pokémon se machucar na luta, é aqui que cuidam dele.¶Quase toda cidade tem um.
+18 E esse aqui, de teiado azul, é o PokéMart.¶É a venda onde a gente compra e vende tudo quanto é item.¶{0}, como você tá começando, eles não vão te vender muita coisa.¶Mas não esquenta, viu?
+19 Ah, é, uai! {0}...¶Você devia avisar em casa que tá ajudando o Prof. Jacarandá com a Pokédex.¶Às vezes a gente vai longe demais da conta, então é bom avisar.¶Ah, mas primeiro passa no Centro Pokémon e cuida dos seus Pokémon.¶Aí fica seguro. Então tá, até mais!
+20 Nossa Senhora! Pokémon é bão demais, sô!¶Dá pra lutar e deixar eles mais forte!¶Eu queria ter um! Ô trem bão!
+21 Esse trem na sua mão!¶É uma Pokédex, num é?!¶Agora você vai ver tudo quanto é Pokémon! Ô sorte!
+22 Pra num esquecer o que aconteceu até agora, é mió eu salvar...¶Pronto! Agora posso descansar um tiquim.
+23 O Professor Jacarandá vortô pra cidade!¶Faz o quê, uns quatro ano que ele tinha saído, sô.¶Diz que tava pesquisando lá pra outras banda esse tempo tudo.
+24 Arraial do Meio|Nem lá, nem cá: bem no meio!
+25 Laboratório de Pesquisa Pokémon
+26 Casa de {0}
+27 Aqui tem de tudo um tiquim!|PokéMart
+28 Cuide dos seus Pokémon!|Centro Pokémon
+29 Ah, então o Jacarandá vortô? Aquilo é que é homem estudado, sô.¶Ele mexe com Pokémon desde que eu era menino.¶Agora meu fio e meu neto ajuda ele nos estudo.
+30 Nossa! Cê tem uma Pokédex Nacional? Mas que trem chique, sô!¶O Jacarandá deve tá num contentamento só. Vai ajudar demais na pesquisa.¶Mas ó, vou te contar uma coisa...¶Nesse mundo tem 300... Não, 400...¶Que nada, sô! Tem muito mais Pokémon do que isso!
+31 Quem é você?¶...¶Ah... Você que é {0}?¶Uai, é você que tá fazendo o trem da Pokédex pro professor!¶Nó! Igualzim minha irmã! Vai com tudo!
+32 Quem é você?¶...¶Ah... Você que é {0}?¶É você que tá fazendo o trem da Pokédex pro professor!¶Nó! Igualzim meu irmão! Vai com tudo!
+33 Ó, oi, {0}!¶Deu na TV que apareceu Pokémon que nem formigueiro num lugar aí!¶É bão demais pra encher sua Pokédex!
+34 Deixa eu ver... Que que a TV falou mesmo...?¶{1}! Diz que tá cheim de {2} por lá!¶{0}, corre, sô!¶Quero ver você passar a minha irmã Iara!
+35 Deixa eu ver... Que que a TV falou mesmo...?¶{1}! Diz que tá cheim de {2} por lá!¶{0}, corre, sô!¶Quero ver você passar o meu irmão Caíque!
+36 {0} olhou a tela do PC.¶Regra da Aventura nº 1: O Botão X abre o menu!¶Regra da Aventura nº 2: Guarde seu progresso com SALVAR.¶Não tem mais nada aqui...
+37 Pokémon vai ficando forte é lutando com outro Pokémon.¶Mas no começo vai devagar, sô, que o santo é de barro.¶Passa sempre no Centro Pokémon enquanto eles sobe de nível.
+38 Treinador bão é aquele que num deixa o Pokémon desmaiar por falta de PS.
+39 Se o Pokémon ficar sem PS, num luta mais.¶Tô comprando um tanto de Poção pra isso num acontecer!
+40 Se aparecer aquele Pokémon que você quer demais da conta, joga uma Poké Bola!¶Eu num saio de casa sem uma!
+41 Fala com aquela moça boa ali do balcão e entrega seus Pokémon.¶Num instantim ela deixa eles novim em folha!
+42 Tá vendo aquele PC ali? Aquele azul, todo chique?¶Se você tem Pokémon, pode usar de graça.
+43 O andar de cima de todo Centro Pokémon é o Clube de Comunicação Pokémon.¶Lá dá pra se divertir um tanto com os amigo.
+44 Que tipo de assinatura no Cartão faz o povo rir, hein?
+45 Professor: Ora, ora, veja só quem chegou.¶{0}, não é? Vamos dar uma olhada no seu Pokémon.
+46 ...¶Hum... Entendi...¶Este Pokémon parece bem feliz.
+47 Ora, ora!¶Você já fez o seu Pokémon evoluir?!
+48 Hum!¶Deixar {0} com você foi mesmo uma boa escolha!
+49 Professor: E então, quer dar um apelido a ele?
+50 Professor: Hum, entendi... E está feliz com esse apelido?
+51 Professor: Quando vi vocês dois entrando no mato alto sem Pokémon, quase derrubei o meu café.¶Pensei: que crianças mais sem juízo!¶Mas agora o meu espanto é outro.¶Já existe um laço entre você e esse Pokémon.¶É uma honra ter conhecido você.¶E aposto que {0} pensa a mesma coisa.¶Por isso eu peço: cuide bem do seu {0}.
+52 Iara: Que bom que você trata bem os Pokémon!¶Se não tratasse, eu ia ter que... Ah, é mió nem falar...
+53 Caíque: Que bom que você trata bem os Pokémon, sô.¶Se não tratasse... Nem quero pensar.
+54 Professor: A-ham! Vamos ao que interessa.¶Tenho um pedido para lhe fazer.
+55 Primeiro, deixe eu me apresentar direito.¶Meu nome, como você sabe, é Jacarandá. Eu estudo os Pokémon.¶Quero saber exatamente quais Pokémon vivem em Pindorama.¶Para isso, é preciso juntar dados com a Pokédex.¶E é isso que eu quero lhe pedir.¶Vou confiar esta Pokédex a você.¶Você registra nela todos os Pokémon de Pindorama para mim?
+56 Jacarandá: ...|...¶...|...¶Eu consigo ficar horas aqui calado. Tenho paciência e a garrafa de café está cheia.¶Vou perguntar de novo, {0}.¶Quero confiar esta Pokédex a você.¶Você registra nela todos os Pokémon de Pindorama para mim?
+57 Jacarandá: Hum!¶Assim é que se fala!
+58 {0} ganhou a {COLOR 1}Pokédex{COLOR 0}!
+59 Jacarandá: Essa Pokédex é tecnologia de primeira.¶Ela registra sozinha os dados de cada Pokémon que você encontra.¶{0}, vá a todo canto e conheça todos os Pokémon desta terra!
+60 Iara: Eu também tenho uma, ó!
+61 Caíque: Eu tenho uma Pokédex igualzim à sua.
+62 Jacarandá: Quando você andou pela Rota 201 com o seu Pokémon, o que sentiu?¶Já vivi 60 anos. E até hoje o coração dispara quando|estou com um Pokémon.¶Pois saiba que existem Pokémon sem conta neste mundo.¶Ou seja: a mesma quantidade de emoção espera por você lá fora!¶Agora vá!¶{0}, a sua grande aventura começa agora mesmo!
+63 Jacarandá: Vá em frente!¶{0}, a sua grande aventura está esperando!
+64 Iara: O primeiro Pokémon que eu conheci foi {1}!¶Se você tivesse escolhido {1} na Rota 201, a gente tava igual!¶Não que faça diferença, mas...¶Enfim, eu sou a Iara.¶Eu também ajudo o professor a encher a Pokédex.¶Então a gente é parecido, uai.¶Eu só saí na frente um tiquim.¶Vou gostar demais de te ensinar as coisas. Prazer, {0}!
+65 Caíque: O professor pediu ajuda, então eu também tô enchendo a Pokédex.¶Quer dizer que a gente tá no mesmo barco.¶Depois eu te ensino uns trem, tá?
+66 Eu sou o pai de {0}.¶No que precisar pro serviço do professor, pode contar comigo, sô.¶Hahaha. Eu sei que a gente pode contar com você!
+67 O Professor Jacarandá fez uma Pokédex nova junto com um professor de Kanto.¶Ah, meu nome é Rosane.¶É uma honra demais ajudar o nosso professor!
+68 Regra da Aventura nº 1: O Botão X abre o menu.
+69 Regra da Aventura nº 2: Guarde seu progresso com SALVAR.
+70 Está abarrotada de livros sobre tudo quanto é Pokémon.
+71 Há muito livro e muito relatório de pesquisa sobre Pokémon. Alguns têm marca de xícara.
+72 Jacarandá: Ah, {0}!¶Veio me mostrar como anda a Pokédex?
+73 Hum...¶Então você já viu {0} Pokémon.
+74 O que foi?¶Não vá me dizer que viu tão poucos que ficou com vergonha de mostrar!
+75 Excelente trabalho, {0}!¶Os Pokémon de Pindorama vão entrando na sua Pokédex.¶Isso ajuda muito o meu estudo sobre a evolução dos Pokémon...
+76 Jacarandá: Hum! {0}, eu estava esperando por você!¶Você conheceu todos os Pokémon que existem em Pindorama!¶Isso vai ajudar demais o meu estudo sobre a evolução dos Pokémon...
+77 Carvalho: Saudações, Professor Jacarandá! Quanto tempo!¶Vou lhe contar: de Kanto até Pindorama é chão que não acaba mais.¶Mas, se é para conhecer Pokémon novo, não existe distância para gente como nós.
+78 Jacarandá: Ora, se não é o meu velho colega, o Professor Carvalho!¶Eu devia esperar isso da maior autoridade do mundo em Pokémon!¶A gente sempre brincava: “Onde tem Pokémon, tem Carvalho!”¶Que bom ver que isso não mudou nadinha!
+79 Professor Carvalho, deixe eu lhe apresentar quem me ajuda por aqui.¶Foi quem encheu todas as páginas da Pokédex de Pindorama para mim.
+80 Carvalho: Ah, muito prazer! Como você ouviu, meu nome é Carvalho.¶O Professor Jacarandá anda falando muito de você.¶Só faltou soltar foguete.¶E vejo que era verdade. Não, era até pouco!¶Além disso, você chegou na hora certinha.¶É que eu vim aqui fazer um favor ao Professor Jacarandá.¶Ele me pediu para trazer os dados da Pokédex Nacional.¶Então, já que você está aqui, deixe eu pôr o Modo Nacional na sua Pokédex.¶Afinal, este mundo tem Pokémon que não acaba mais!
+81 A Pokédex de {0} ganhou o Modo Nacional!
+82 Carvalho: Completar a Pokédex Nacional não vai ser moleza, não.¶Mas tenho certeza de que você vai se esforçar de verdade por nós!
+83 Jacarandá: Pode ficar tranquilo, {0} dá conta do recado.¶A propósito, Professor Carvalho, o que mais o trouxe até aqui?
+84 Carvalho: Ah, sim. Ouvi dizer que o Parque dos Amigos abriu.¶Se não me engano, fica no fim da Rota 221.¶O parque tem um sistema especial que atrai Pokémon de todas as regiões.¶Vim conferir se o sistema está funcionando direito.
+85 {0}, visite o Parque dos Amigos também, viu?¶Opa! Se eu não correr, chego atrasado na reunião!¶Foi um prazer ver vocês dois! Até mais!
+86 Jacarandá: Lá vai ele, na correria de sempre. Nem tomou o café...
+87 Agora, {0}...¶Tenho aqui um presente por você ter completado a Pokédex de Pindorama.
+88 Jacarandá: Esse é o Radar Pokémon, ou Poké Radar, para os íntimos.¶Ele mostra em que moita tem Pokémon escondido.¶Eu preparei para os meus ajudantes completarem a Pokédex de Pindorama, mas você foi mais rápido que todos!¶Vai ser muito útil para encher a Pokédex Nacional.
+89 Jacarandá: O mundo é imenso. Existem muito mais Pokémon.¶Ou seja: ainda há muita emoção esperando por você!
+90 {0} olhou o PC.¶A tela está cheia de palavra difícil. Não dá para entender nadinha.
+91 O material de pesquisa está guardado com todo o cuidado.
+92 A geladeira está cheia de doce de leite, goiabada e queijo! Hummm...
+93 Mas que trem de doido!¶Pensa só... Registrar tudo quanto é Pokémon de Pindorama!¶Já {0}, em compensação...¶Enfim, você ajudou demais a pesquisa do professor sobre evolução!
+94 É isso mesmo.¶O Professor Jacarandá estuda a Pokédex junto com o Professor Carvalho.¶O Professor Carvalho é mais novo que o Professor Jacarandá.
+95 Jacarandá: {1}! Você voltou!¶Eu... Eu estou sem palavras!¶Você conseguiu! Conseguiu mesmo!¶Em 60 anos de vida, o meu coração nunca bateu tão forte. E olha que eu tomo muito café!
+96 Iara: O professor ficou ligando pra todo mundo depois que você saiu.¶Ele ficou preocupado demais, {1}...¶Procurou tudo quanto é conhecido atrás de ajuda e...¶{1}, que bom te ver bem! Que bom que você voltou!
+97 Caíque: Depois que você saiu, o professor ligou pra Deus e o mundo.¶Ele ficou preocupado demais com você, {1}.¶Foi atrás de conhecido, juntou gente pra ajudar...¶Mas nem precisou, {1}. Bão demais te ver bem.
+98 Jacarandá: Ah, sim, eu tinha uma coisa para lhe dizer.¶Os três Pokémon das lagoas parecem ter voltado para casa.¶E então, como vão as coisas?¶E a Pokédex...?¶Hum! Já são {1}! ... E as Insígnias?¶Ora! Já tem sete! Só falta a do Ginásio de Nova Faísca.¶Hum! Se já chegou até aqui, por que não ganhar a última?¶E por que não desafiar a Liga Pokémon?¶Vai abrir os seus horizontes como nunca.¶Fora a chance de conhecer ainda mais Pokémon.
+99 Jacarandá: Ah, sim, {0}.¶Se encontrar o Iberê, mande um abraço meu.
+100 Eu... eu tô de queixo caído, sô!¶Fiquei tremendo que nem quando meu fio nasceu!¶Ô, mas viver é bão demais!
+101 Ouvir do professor o que tava acontecendo me deu um arrepio...¶Mas ele garantiu que você ia dar um jeito em tudo.¶Eu acreditei que você ia conseguir, e olha você aí!
+102 Iara: {1}?!¶Você avisou em casa que tá ajudando o professor?¶... Não avisou, né?¶Eu sei que você quer ver tudo quanto é Pokémon logo.¶Mas não deixa a sua mãe preocupada, sem saber de você, não.
+103 Iara: Vai lá contar em casa que você tá ajudando o professor.¶Quanto antes, melhor, viu?
+104 Iara: Ah, é mesmo!¶{1}, ainda não te mostrei como se captura um Pokémon.¶Vou pegar um pra você ver. Presta atenção, tá?
+105 Iara: Hihi... Viu só? Bão demais, né?¶Na verdade, o certo é baixar mais os PS do que eu baixei.¶É importante deixar os PS do Pokémon bem lá embaixo.¶Porque Pokémon com saúde é difícil demais de pegar.¶Ah, e também fica mais fácil se você fizer ele dormir ou coisa assim com um golpe.¶Toma, {0}, pra você começar: cinco Poké Bolas!
+106 Com muito Pokémon junto, a viagem longa fica mais segura.¶E é bem mais divertido viajar com os amigos, uai.¶Bom, tenho que ir. Tchau, viu!
+107 Caíque: {1}?!¶Você avisou em casa que tá ajudando o professor?¶... Aposto que não, né?¶Eu sei que você quer ver tudo quanto é Pokémon logo.¶Mas não deixa a sua mãe preocupada assim, sô.
+108 Caíque: Vai lá contar em casa que o professor pediu a sua ajuda.¶E vai agora, viu?
+109 Caíque: {1}, você sabe capturar Pokémon?¶Vou pegar um pra você ver. Presta atenção, tá?
+110 Caíque: E é assim que se faz.¶Na verdade, eu devia ter baixado mais os PS dele.¶É isso: o importante é baixar os PS do Pokémon o máximo que der.¶Pokémon com saúde não é fácil de pegar, não.¶Ah, é. Também fica mais fácil se um Pokémon seu fizer ele dormir ou coisa assim.¶Toma, {0}, cinco Poké Bolas pra você começar.
+111 Com muito Pokémon junto, você consegue ir mais longe.¶Aí tem mais chance de encontrar outros Pokémon.¶Até mais, sô!
+112 Tem Pokémon que só aparece de manhã.¶E tem uns que só sai de noite.¶Vou caçar até ver tudo!
+113 Rota 202|Arraial do Meio
+114 Rota 202|Ouro Velho
+115 Dicas do Treinador!¶Todo Pokémon que participa da batalha ganha Pontos de Exp.!¶Quanto mais o seu Pokémon luta, mais forte ele fica.
+116 Iara: Oi, {0}! Tava te esperando.¶Deixa eu te mostrar como funciona o Poké Radar.¶Bora, sem enrolar. Quando você usa o Poké Radar...
+117 Iara: Viu? Reparou no mato alto balançando?¶Tem Pokémon naquela moita.¶Se você entrar lá, ele pula pra fora na hora.
+118 Agora vem a parte boa.¶Se você vir outra moita balançando mais longe, entra nela.¶Vai aparecer o mesmo Pokémon de antes.¶Se quiser continuar achando o mesmo Pokémon, é bom usar uns Repelentes.
+119 Caíque: {0}.¶Deixa eu te explicar como funciona o Poké Radar.¶Vamo testar. Quando você usa o Poké Radar...
+120 Caíque: Ali! Viu o mato alto balançando?¶Tem Pokémon naquela moita.¶Entra lá que ele pula pra fora.
+121 Agora, o mais esquisito.¶Se outra moita balançar lá longe, é o mesmo tipo de Pokémon que tá escondido nela.¶Então, se você quer ver sempre o mesmo Pokémon, vale a pena usar uns Repelentes.
+122 Rota 219|Prainha do Arraial
+123 {0}: Aí sim! Chegamos na lagoa!¶Se prepara, que a gente vai pegar aquele Pokémon lendário.¶Confia em mim. Ele tá aqui. Tá até na placa!
+124 Lagoa do Boto à frente¶Diz a lenda que nesta lagoa mora o Pokémon chamado “O Ser da Emoção”.¶É por causa dele que a gente sente tristeza e alegria.
+125 {0}: O que tá pegando...?
+126 ... El tiempo que corre... ... El espacio que crece...¶Un día, todo esto vai ser mío... Yo soy Don Valerio. Grava este nombre...¶Hasta lá, dorme enquanto puedes, Pokémon lendário del fundo de la lagoa...
+127 Permiso, che. Sai del camino.
+128 {0}: Que cara esquisito! E esse sotaque aí?
+129 Bora, {1}! Vamos pegar aquele Pokémon lendário!
+130 Kyauuun!
+131 {0}: ! Você ouviu isso, {1}?!¶Foi o grito do Pokémon lendário! Só pode ser!¶É a nossa chance! Bora pegar ele!
+132 ... Peraí! Como é que é...?!¶A gente não trouxe nada!¶Poké Bola, sabe? P-O-K-É, com acento, Bola!¶Sem Poké Bola não dá pra pegar Pokémon nem levar junto!¶... Será que o Prof. Jacarandá dá umas pra gente se pedir?¶Lembra do que ele falou, né?¶Era pra passar no laboratório se precisasse de alguma coisa.¶Bora, {1}! Quem chegar por último é a mulher do padre!¶Até o laboratório do professor, no Arraial do Meio!
+133 Jacarandá: Hummm...¶Nada de Pokémon lendário, nada de estranho...¶{0}, como estava a Lagoa da Iara? Alguma novidade?¶O quê? Só está indo para lá agora? Mais ligeiro, que o café esfria!
+134 Jacarandá: {0}, como estava a Lagoa da Iara? Alguma novidade?¶O quê? Só está indo para lá agora? Mais ligeiro, que o café esfria!
+135 Iara: {0}, como tava a Lagoa da Iara? Tem até o meu nome, ó!¶Aqui tá tudo certo. A lagoa não mudou nadinha.¶Se bem que Pokémon lendário a gente também não achou...
+136 Caíque: Opa, {0}! Como tá a Lagoa da Iara?¶Aqui tá tudo certo. A lagoa tá igualzim sempre.¶E Pokémon lendário que é bom, nada...
+137 Bem-vindo ao Coliseu do Clube de Comunicação Pokémon.¶Aqui você pode lutar com seus amigos.
+138 Qual Modo de Batalha você quer jogar?
+139 Existem quatro Modos de Batalha.¶A Luta Simples é para dois Treinadores com um ou mais Pokémon cada.¶Cada Treinador põe um Pokémon em campo por vez.¶A Luta em Dupla é para dois Treinadores com dois ou mais Pokémon cada.¶Cada Treinador põe dois Pokémon em campo por vez.¶A Luta Mista é para dois Treinadores com três Pokémon cada.¶Cada Treinador escolhe um Pokémon do rival, mistura|com o próprio time e só então luta.¶A Luta a Quatro é para quatro Treinadores com um ou mais Pokémon cada.¶Cada Treinador põe um Pokémon em campo por vez.
+140 Para a Luta em Dupla, você precisa de pelo menos dois Pokémon.
+141 Quer salvar o jogo?
+142 Volte sempre.
+143 Erro de comunicação.¶Refaça a inscrição desde o começo, por favor.
+144 Decidam qual dos dois vai ser o líder.¶O outro jogador deve escolher “ENTRAR NO GRUPO”.
+145 Decidam qual dos quatro vai ser o líder do grupo.¶Os outros devem escolher “ENTRAR NO GRUPO”.
+146 Escolha o líder para a Luta a Quatro.
+147 Pedimos a {0} para registrar você no grupo. Aguarde.
+148 {0} respondeu: “Não...”
+149 {0} aceitou você no grupo.
+150 Luta a Quatro! Esperando os outros membros!
+151 Luta a Quatro! Esperando a conexão de outro jogador.
+152 Cancelar a Luta a Quatro com estes membros?
+153 {0} chamou você.
+154 Todo mundo chegou. Entrem na sala, por favor.
+155 Bem-vindo à Sala da União do Clube Sem Fio Pokémon.¶Aqui você pode encontrar muitos Treinadores.¶Quer entrar na sala?
+156 Na Sala da União ficam os jogadores perto de você que também entraram na sala.¶Você pode lutar um contra um com dois Pokémon de até Nv. 30.¶Ou trocar seus Pokémon com outro Treinador.¶Também dá para misturar recordes ou desenhar com os outros.¶E dá para bater papo com quem está na sala.¶... Ou achar amigos tocando nas palavras faladas.¶Quer entrar na sala?
+157 Já existe um jogo salvo. Pode gravar por cima?
+158 Salvando... Não desligue o aparelho.
+159 {0} salvou o jogo.
+160 Aproveite a Sala da União.
+161 Aqui você pode assinar o verso do seu Cartão de Treinador.
+162 Quer assinar o seu Cartão de Treinador?
+163 Aqui você pode assinar o verso do seu Cartão de Treinador.¶A assinatura aparece para os outros na Sala da União.¶Se você fizer uma assinatura nova, a antiga some. Fique de olho nisso.
+164 Qual conjunto de regras você quer usar?
+165 Você precisa de pelo menos {1} Pokémon dentro das regras da Copa {0}.
+166 Copa {0}
+167 VOLTAR
+168 CONFIRMAR
+169 REGRAS
+170 Não dá para formar um time dentro das regras da|Copa {0} com limite de {1} níveis no total.
+171 SEM RESTRIÇÕES
+172 A Comunicação Sem Fio do DS vai ser ligada.
+173 Para a Luta a Quatro, você precisa de pelo menos três Pokémon.
+174 Para a Luta Mista, você precisa de pelo menos três Pokémon.
+175 Você tem pelo menos um Pokémon que não pode entrar.

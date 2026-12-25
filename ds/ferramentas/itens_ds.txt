@@ -1,0 +1,26 @@
+JOURNAL = Diário = Caderno que guarda, dia a dia, tudo o que você viveu na viagem.
+GALACTIC_KEY = Chave Progresso = Cartão que abre as portas da base do El Progresso. Quem perde leva bronca em espanhol.
+LOOT_SACK = Saco de Carga = Saco grande e forte para levar o que se cata na mina de carvão.
+WORKS_KEY = Chave da Usina = Chave grande que abre a Usina dos Ventos. Estava com um capanga do El Progresso.
+SEAL_BAG = Saco de Selos = Saquinho com dez Selos para enfeitar Poké Bolas.
+FASHION_CASE = Estojo Fashion = Estojo chique para guardar os Acessórios dos Pokémon.
+SUITE_KEY = Chave da Suíte = Chave de uma suíte do hotel de luxo da lagoa. Vive sumindo, ninguém sabe por quê.
+COUPON_1 = Cupom 1 = Cupom para trocar por um Pokétch. São três ao todo.
+COUPON_2 = Cupom 2 = Cupom para trocar por um Pokétch. São três ao todo.
+COUPON_3 = Cupom 3 = Cupom para trocar por um Pokétch. São três ao todo.
+POINT_CARD = Cartão de Pontos = Cartão que mostra os Pontos de Batalha que você ganhou.
+OLD_CHARM = Patuá Antigo = Patuá muito velho, para levar à anciã de Palafita.
+EXPLORER_KIT = Kit Explorador = Bolsa cheia de ferramentas para explorar o Subterrâneo.
+POFFIN_CASE = Pote de Poffin = Pote para guardar os Poffins feitos com Frutas.
+RED_CHAIN = Corrente Rubra = Corrente mítica que prenderia os lendários que criaram Pindorama.
+RULE_BOOK = Livro de Regras = Lista as regras das batalhas. Nas batalhas em rede, você escolhe qual usar.
+SEAL_CASE = Álbum de Selos = Guarda os Selos que enfeitam as cápsulas das Poké Bolas.
+VS_RECORDER = Gravador VS = Aparelho que grava as batalhas entre amigos ou nas Batalhas da Fronteira.
+PAL_PAD = Caderneta = Caderneta para anotar os amigos e os Códigos de Amigo.
+AZURE_FLUTE = Flauta Celeste = Flauta de um som que não parece deste mundo. Ninguém sabe quem a fez.
+MEMBER_CARD = Cartão de Sócio = Cartão para entrar na pousada de Porto Maré. A última data nele é de 50 anos atrás.
+MAGMA_STONE = Pedra de Magma = Pedra formada em magma fervente que depois endureceu. O magma ainda está lá dentro.
+OAKS_LETTER = Carta do Carvalho = Carta do Prof. Carvalho. Ele pede que você vá até a Rota 224.
+SPRAYDUCK = Regador Pato = Regador em forma de Psyduck. Ajuda as Frutas a crescerem na terra fofa.
+LUNAR_WING = Asa Lunar = Pena que brilha como a lua. Dizem que espanta pesadelos.
+SECRETPOTION = Poção Secreta = Remédio feito em Porto Maré. Cura até a pior dor de cabeça.

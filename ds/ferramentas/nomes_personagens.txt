@@ -1,0 +1,4 @@
+Rowan=Prof. Jacarandá; Oak=Prof. Carvalho; Mom=Mainha; Barry=Craudin; Lucas=Caíque; Dawn=Iara; Cynthia=Iberê (campeão); avó de Celestic=Vó Sinhá
+Cyrus=Don Valerio; Mars=Lucrecia; Jupiter=La Milonga; Saturn=El Tanque; Charon=Doctor Chamuyo; Team Galactic=El Progresso; Grunt=Capanga; Looker=Olheiro
+Roark=Aurora (Pedra Grande, pedra); Gardenia=Iracema (Seringal); Fantina=Cosme e Damião (Baía Bela); Maylene=Mestre Dendê (Lança Céu); Crasher Wake=Januário (Lagoa Funda); Byron=Bento (Porto Maré, Painho); Candice=Jurema (Serra Geada); Volkner=Seu Faísca (Nova Faísca)
+Aaron=Ferrugem; Bertha=Catarina; Flint=Jaú; Lucian=Dandara; Bebe=Janete; Cheryl=Clara; Mira=Mirela; Riley=Ramiro; Marley=Morgana; Buck=Breno

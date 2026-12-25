@@ -1,0 +1,543 @@
+0 {0} ganhou {1} Pontos de Exp.!
+1 {0} ganhou um bônus: {1} Pontos de Exp.!
+2 {0} subiu para o Nv. {1}!
+3 {0} aprendeu {1}!
+4 {0} quer aprender {1}.
+5 Mas {0} não pode saber mais de quatro golpes.
+6 Apagar um golpe para abrir espaço para {1}?
+7 {0} esqueceu {2}.
+8 Desistir de aprender {1}?
+9 {0} não aprendeu {1}.
+10 Usar o próximo Pokémon?
+11 {0} errou o ataque!
+12 {0} errou o ataque!
+13 {0} se protegeu!
+14 {0} escapou do dano com {1}!
+15 {0} escapa de golpes de Terra com {1}!
+16 {0} desviou do ataque!
+17 Não afeta {0}...
+18 {0} desmaiou!
+19 {0} ganhou ${1} pela vitória!
+20 {0} deixou cair ${1} no susto!
+21 {0} pagou ${1} a quem venceu.
+22 {0} não tem mais Pokémon em condições de lutar!
+23 A vista de {0} escureceu!
+24 ... ... ... ...
+25 {0} impede a fuga com {1}!
+26 Não dá para fugir!
+27 {0} não pode fugir!
+28 Acertou {0} vez(es)!
+29 {0} pegou no sono!
+30 {1} de {0} fez {2} dormir!
+31 {0} já está dormindo!
+32 {0} não foi afetado!
+33 {0} foi envenenado!
+34 {1} de {0} envenenou {2}!
+35 {0} sofre com o veneno!
+36 {0} já está envenenado.
+37 {0} foi gravemente envenenado!
+38 {0} teve a energia sugada!
+39 {0} se queimou!
+40 {1} de {0} queimou {2}!
+41 {0} sofre com a queimadura!
+42 {0} já está queimado.
+43 {0} congelou!
+44 {1} de {0} congelou {2}!
+45 {0} está congelado!
+46 {0} descongelou!
+47 {1} descongelou {0}!
+48 {0} está paralisado! Talvez não consiga se mexer!
+49 {1} de {0} paralisou {2}! Pode travar!
+50 {0} está paralisado! Não consegue se mexer!
+51 {0} já está paralisado!
+52 {0} se curou da paralisia!
+53 O sonho de {0} foi devorado!
+54 {1} de {0} não sobe mais!
+55 {1} de {0} não desce mais!
+56 O efeito de {0} acabou para o seu time!
+57 O efeito de {0} acabou!
+58 {0} está confuso!
+59 {0} voltou a si!
+60 {0} ficou confuso!
+61 {0} já está confuso!
+62 {0} se apaixonou!
+63 {0} está de paixão por {1}!
+64 O amor deixou {0} paradinho!
+65 {0} foi soprado para longe!
+66 {0} virou do tipo {1}!
+67 {0} recuou de medo!
+68 {0} recuperou a saúde!
+69 Os PS de {0} estão cheios!
+70 {0} aumentou a Defesa Especial do seu time!
+71 {0} aumentou a Defesa Especial do time!
+72 {0} aumentou um pouco a Defesa Especial do seu time!
+73 {0} aumentou um pouco a Defesa Especial do time!
+74 {0} aumentou a Defesa do seu time!
+75 {0} aumentou a Defesa do time!
+76 {0} aumentou um pouco a Defesa do seu time!
+77 {0} aumentou um pouco a Defesa do time!
+78 Um véu místico cobriu o seu time!
+79 Um véu místico cobriu o time inimigo!
+80 {0} está protegido pela Salvaguarda!
+81 A Salvaguarda do seu time acabou!
+82 A Salvaguarda do inimigo acabou!
+83 {0} foi dormir!
+84 {0} dormiu e ficou novinho em folha!
+85 {0} levantou um redemoinho!
+86 {0} absorveu luz!
+87 {0} encolheu a cabeça!
+88 {0} se cobriu de uma luz forte!
+89 {0} voou bem alto!
+90 {0} se enfiou debaixo da terra!
+91 {0} se escondeu debaixo da água!
+92 {0} deu um salto!
+93 {1} espremeu {0}!
+94 {0} ficou preso no redemoinho!
+95 {0} ficou preso na areia!
+96 {1} enrolou {0}!
+97 {1} abocanhou {0}!
+98 {0} sofre com {1}!
+99 {0} se soltou de {1}!
+100 {0} passou direto e se estatelou!
+101 A névoa cobriu o seu time!
+102 A névoa cobriu o time inimigo!
+103 {0} está protegido pela Névoa!
+104 {0} está se animando!
+105 {0} sofreu com o próprio impacto!
+106 {0} castiga {1}!
+107 O efeito de {0} acabou para o seu time!
+108 O efeito de {0} acabou!
+109 {0} foi semeado!
+110 {0} desviou do ataque!
+111 A semente suga a saúde de {0}!
+112 {0} está num sono pesado.
+113 {0} acordou!
+114 A algazarra acordou {0}!
+115 A algazarra acordou {0}!
+116 {0} começou uma algazarra!
+117 {0} está fazendo algazarra!
+118 {0} se acalmou.
+119 {0} estocou {1}!
+120 {0} não consegue estocar mais nada!
+121 Mas {0} não consegue dormir com essa algazarra!
+122 Mas a algazarra não deixa {0} dormir!
+123 {0} ficou acordado graças a {1}!
+124 {0} está guardando energia!
+125 {0} soltou toda a energia!
+126 {0} ficou confuso de tanto cansaço!
+127 {0} catou ${1} do chão!
+128 {0} não foi afetado!
+129 {0} se transformou em {1}!
+130 {0} fez um substituto!
+131 {0} já tem um substituto!
+132 O substituto levou o golpe por {0}!
+133 O substituto de {0} sumiu!
+134 {0} precisa recarregar!
+135 A raiva de {0} está crescendo!
+136 {1} de {0} foi bloqueado!
+137 {0} não está mais bloqueado!
+138 {0} teve que dar bis!
+139 O bis de {0} acabou!
+140 {0} mirou em {1}!
+141 {0} rascunhou {1}!
+142 {0} quer levar o rival junto!
+143 {0} levou {1} junto!
+144 Tirou {2} PP de {1} de {0}!
+145 {0} roubou {2} de {1}!
+146 {0} não pode mais fugir!
+147 {0} começou a ter um pesadelo!
+148 {0} está preso num pesadelo!
+149 {0} deu parte dos PS e jogou uma praga em {1}!
+150 {0} sofre com a praga!
+151 Espinhos se espalharam pelos pés do seu time!
+152 Espinhos se espalharam pelos pés do time inimigo!
+153 {0} se machucou nos espinhos!
+154 {0} identificou {1}!
+155 A contagem final de {0} caiu para {1}!
+156 {0} se preparou para aguentar!
+157 {0} aguentou o tranco!
+158 Magnitude {0}!
+159 {0} deu parte dos PS e subiu o Ataque ao máximo!
+160 {0} copiou as mudanças de atributo de {1}!
+161 {0} se livrou de {2} de {1}!
+162 {0} soprou {1} para longe!
+163 {0} fugiu da batalha!
+164 {0} previu um ataque!
+165 {0} recebeu o golpe {1}!
+166 {0} escolheu {1} como destino!
+167 Ataque de {0}!
+168 {0} virou o centro das atenções!
+169 {0} começou a carregar energia!
+170 {0} virou {1}!
+171 {0} voltou ao normal!
+172 {0} caiu no Tormento!
+173 {0} está se concentrando!
+174 {0} caiu na provocação!
+175 {0} vai ajudar {1}!
+176 {0} trocou de item com o alvo!
+177 {0} ganhou {1}.
+178 {0} ganhou {1}. {2} ganhou {3}.
+179 {0} copiou {2} de {1}!
+180 {0} fez um pedido!
+181 O pedido de {0} se realizou!
+182 {0} fincou raízes!
+183 {0} sugou nutrientes pelas raízes!
+184 {0} está firme nas raízes!
+185 {0} deixou {1} com sono!
+186 {0} derrubou {2} de {1}!
+187 {0} trocou de habilidade com o alvo!
+188 {0} trocou de habilidade com o rival!
+189 {0} selou os golpes do rival!
+190 {0} quer deixar um rancor no rival!
+191 {1} de {0} perdeu todo o PP por causa do rancor!
+192 {0} se cobriu com a Capa Mágica!
+193 A Capa Mágica devolveu {1} de {0}!
+194 {0} espera alguém fazer um golpe!
+195 {0} surrupiou o golpe de {1}!
+196 A força da eletricidade caiu!
+197 A força do fogo caiu!
+198 {0} achou {1}!
+199 Um cheirinho bom se espalhou pelo ar!
+200 Não dá para usar itens aqui.
+201 {1} achou {0} {2}!
+202 {0} usou {1} para se animar!
+203 {0} perdeu a concentração e não se mexeu!
+204 {0} foi arrastado para fora!
+205 A barreira se despedaçou!
+206 Mas não teve efeito!
+207 {0} não tem mais golpes!
+208 {1} de {0} está bloqueado!
+209 {0} não pode repetir o golpe por causa do Tormento!
+210 {0} não pode usar {1} depois da provocação!
+211 {0} não pode usar {1}, que foi selado!
+212 {1} de {0} fez chover!
+213 {1} de {0} aumentou {2}!
+214 {0} foi protegido por {1}!
+215 {1} de {0} não deixa {2} usar {3}!
+216 {0} recuperou PS com {1}!
+217 {1} de {0} anulou {2}!
+218 {1} de {0} mudou o tipo para {2}!
+219 {1} de {0} impede a paralisia!
+220 {1} de {0} impede a paixão!
+221 {1} de {0} impede o veneno!
+222 {1} de {0} impede a confusão!
+223 {1} de {0} deixou os golpes de Fogo mais fortes!
+224 {0} se segura com {1}!
+225 {1} de {0} reduziu {3} de {2}!
+226 {1} de {0} impede a queda de atributos!
+227 {1} de {0} feriu {2}!
+228 {0} imitou {2} de {1}!
+229 {1} de {0} impede queimaduras!
+230 {1} de {0} bloqueia {2}!
+231 {0} recuperou um pouco de PS com {1}!
+232 {1} de {0} levantou uma tempestade de areia!
+233 {1} de {0} deixou o sol de rachar!
+234 {1} de {0} trouxe uma chuva de granizo!
+235 {1} de {0} impede a queda de {2}!
+236 {1} de {0} encantou {2}!
+237 {1} de {0} deixou {2} sem efeito!
+238 {1} de {0} curou o problema: {2}!
+239 Sugou o lodo nojento!
+240 {0} se transformou!
+241 {1} de {0} recebeu o ataque!
+242 {1} de {0} anulou {3} de {2}!
+243 {1} de {0} deixou sem efeito!
+244 {0} não recua graças a {1}!
+245 {0} curou o problema {2} com {1}!
+246 {1} de {0} não teve efeito em {2}!
+247 {1} de {0} subiu!
+248 {1} de {0} subiu muito!
+249 {1} aumentou {2} de {0}!
+250 {1} aumentou muito {2} de {0}!
+251 {1} de {0} caiu!
+252 {1} de {0} caiu muito!
+253 Os atributos de {0} não sobem mais!
+254 Os atributos de {0} não descem mais!
+255 Acerto crítico!
+256 Nocaute num golpe só!
+257 1, 2, e... ... ... Puf!
+258 E...
+259 Não foi muito eficaz...
+260 Foi supereficaz!
+261 Escapou são e salvo!
+262 {0} fugiu usando {1}!
+263 {0} fugiu com {1}!
+264 {0} fugiu!
+265 Você venceu {0}!
+266 Você venceu {0} e {1}!
+267 Você perdeu para {0}!
+268 Você perdeu para {0} e {1}!
+269 Você empatou com {0}!
+270 Você empatou com {0} e {1}!
+271 {0} e {1} fugiram!
+272 Não! Ninguém foge de uma batalha contra Treinador!
+273 Mas nada aconteceu!
+274 Mas falhou!
+275 De tão confuso, feriu a si mesmo!
+276 O Movimento Espelho falhou!
+277 Começou a chover!
+278 Caiu um toró!
+279 A chuva continua.
+280 O toró continua.
+281 A chuva parou.
+282 Uma tempestade de areia se formou!
+283 A tempestade de areia castiga.
+284 A tempestade de areia passou.
+285 O sol ficou de rachar!
+286 O sol está de rachar.
+287 O sol deu uma trégua.
+288 Começou a cair granizo!
+289 O granizo continua.
+290 O granizo parou.
+291 A neblina está fechada...
+292 Mas não tinha nada para cuspir!
+293 Mas não tinha nada para engolir!
+294 O vento virou uma onda de calor!
+295 Todas as mudanças de atributo sumiram!
+296 Choveu moeda para todo lado!
+297 Fraco demais para fazer um substituto!
+298 Os dois dividiram a dor!
+299 Um sino tocou!
+300 Quem ouviu a canção vai desmaiar em três turnos!
+301 Este golpe não tem mais PP!
+302 Mas o golpe não tinha mais PP!
+303 {0} ignorou a ordem, dormindo!
+304 {0} ignorou a ordem!
+305 {0} tirou um cochilo!
+306 {0} está de preguiça!
+307 {0} não quer obedecer!
+308 {0} virou a cara!
+309 {0} fingiu que não era com ele!
+310 {0} {1} vai mandar {2}. Quer trocar de Pokémon?
+311 Você venceu {0} {1}!
+312 {0} chegou mais perto de {1}!
+313 {0} não pode chegar mais perto!
+314 {0} observa com atenção!
+315 {0} jogou um Poffin para {1}!
+316 Locutor: Acabaram as Bolas do Safári! Fim de jogo!
+317 {0} jogou uma Bola do Safári!
+318 {0} jogou uma Isca para {1}!
+319 {0} está comendo!
+320 {0} só quer saber de comer!
+321 {0} jogou lama em {1}!
+322 {0} está com raiva!
+323 {0} está uma fera!
+324 {0} usou {1}!
+325 {0} {1} usou {2}!
+326 O Treinador rebateu a Bola!
+327 Não seja ladrão!
+328 Desviou da Bola! Este Pokémon não pode ser capturado!
+329 Você errou o Pokémon!
+330 Ah, não! O Pokémon escapou!
+331 Eita! Parecia que ia dar!
+332 Caramba! Foi quase!
+333 Puxa vida! Faltou um tiquinho!
+334 É nosso! {0} foi capturado!
+335 Quer dar um apelido a {0}?
+336 {0} foi enviado para o PC de alguém.
+337 {0} foi enviado para o PC da Janete!
+338 Os dados de {0} entraram na Pokédex.
+339 Está chovendo.
+340 Uma tempestade de areia castiga.
+341 {1} de {0} curou a paralisia!
+342 {1} de {0} curou o veneno!
+343 {1} de {0} curou a queimadura!
+344 {1} de {0} descongelou o dono!
+345 {1} de {0} acordou o dono!
+346 {1} de {0} acabou com a confusão!
+347 {0} curou o problema {2} com {1}!
+348 {0} voltou ao normal com {1}!
+349 {0} recuperou a saúde com {1}!
+350 {0} recuperou PP de {2} com {1}!
+351 {0} recuperou os atributos com {1}!
+352 {0} recuperou um pouco de PS com {1}!
+353 {0} só deixa usar {1}!
+354 {0} aguentou firme com {1}!
+355 Ué? {0} está evoluindo!
+356 Ué?
+357 {0} está evoluindo!
+358 Parabéns! {0} evoluiu para {1}!
+359 Hã? {0} parou de evoluir!
+360 ... ...?
+361 O que {0} vai fazer?
+362 O que {0} vai jogar?
+363 Conectando. Aguarde...
+364 LUTAR
+365 MOCHILA
+366 POKéMON
+367 FUGIR
+368 VOLTAR
+369 BOLA
+370 ISCA
+371 LAMA
+372 {0}/{1}
+373 PP
+374 Qual golpe deve ser esquecido?
+375 Sim
+376 Não
+377 Sair da batalha?
+378 {0}{COLOR 1}♂{COLOR 0} Nv. {1}
+379 {0}{COLOR 2}♀{COLOR 0} Nv. {1}
+380 {0} Nv. {1}
+383 BOLAS DO SAFÁRI
+384 Restam: {0}
+385 Você venceu {0} {1} e {2} {3}!
+386 Quer desistir da partida e sair agora?
+387 {0} desistiu da partida!
+388 {0} {1} fugiu!
+389 Você perdeu para {0} {1}!
+390 Você empatou com {0} {1}!
+393 Apareceu {0} selvagem!
+394 Apareceram {0} e {1} selvagens!
+395 O mel na árvore atraiu {0} selvagem!
+396 {0} {1} desafia você!
+397 {0} desafia você!
+398 {0} e {1} desafiam você!
+399 {0} {1} mandou {2}!
+400 {0} {1} mandou {2} e {3}!
+401 {0} mandou {1}!
+402 {0} mandou {1} e {2}!
+403 {0} mandou {1}! {2} mandou {3}!
+404 {0} mandou {1}! Vai, {2}!
+405 Vão, {0} e {1}!
+406 Vai, {0}!
+407 É com você, {0}!
+408 Manda ver, {0}!
+409 O rival está fraco! Pega ele, {0}!
+410 Falta pouco! Aguenta firme, {0}!
+411 {0}, troca! Volta aqui!
+412 {0}, volta!
+413 {0}, valeu! Volta!
+414 {0}, chega! Volta aqui!
+415 {0}, mandou bem! Volta!
+416 {0} {1} recolheu {2}!
+417 {0} recolheu {1}!
+418 {0} {1} mandou {2}! {3} {4} mandou {5}!
+419 {0} {1} e {2} {3} desafiam você!
+420 {0} {1} mandou {2}! Vai, {3}!
+421 O estoque de {0} acabou!
+422 A gravidade aumentou!
+423 {0} caiu por causa da gravidade!
+424 {0} não pode usar {1} por causa da gravidade!
+425 A gravidade voltou ao normal!
+426 O pedido de cura se realizou!
+427 Um luar místico cobriu o campo!
+428 O vento virou a favor!
+429 O vento a favor parou!
+430 {0} trocou o próprio Ataque pela Defesa!
+431 A habilidade de {0} foi anulada!
+432 {0} trocou as mudanças de Ataque e Ataque Esp. com o alvo!
+433 {0} trocou as mudanças de Defesa e Defesa Esp. com o alvo!
+434 {0} ganhou {1}!
+435 {0} trocou as mudanças de atributo com o alvo!
+436 {0} se cobriu com um véu de água!
+437 {1} recuperou os PS de {0}!
+438 {0} levitou com eletromagnetismo!
+439 {0} escapa de golpes de Terra com {1}!
+440 O eletromagnetismo de {0} acabou!
+441 O eletromagnetismo de {0} acabou!
+442 {0} soprou a neblina para longe com {1}!
+443 {0} caiu na finta!
+444 {0} não pode se curar!
+445 {0} não pode se curar por causa de {1}!
+446 {0} não pode usar {2} por causa de {1}!
+447 {1} de {0} acabou!
+448 Espinhos venenosos se espalharam pelos pés do seu time!
+449 Espinhos venenosos se espalharam pelos pés do time inimigo!
+450 Os espinhos venenosos sumiram do lado do seu time!
+451 Os espinhos venenosos sumiram do lado inimigo!
+452 {0} voltou para {1}!
+453 {0} torceu as dimensões!
+454 {0} desfez as dimensões torcidas!
+455 As dimensões voltaram ao normal!
+456 Pedras pontudas flutuam em volta do seu time!
+457 Pedras pontudas flutuam em volta do time inimigo!
+458 Pedras pontudas acertaram {0}!
+459 {0} sumiu num instante!
+460 O Canto da Sorte do seu time acabou!
+461 O Canto da Sorte do inimigo acabou!
+462 {0} tem {1}!
+463 {0} sofre com {1}!
+464 {0} subiu {2} ao máximo com {1}!
+465 {0} perdeu um pouco de PS por causa de {1}!
+466 {2} se feriu com {1} de {0}!
+467 {0} de {1} deu um arrepio!
+468 {1} de {0} alertou sobre {2}!
+469 {0} teve um pressentimento sobre {2}!
+470 {0} não engrena por causa de {1}!
+471 {0} finalmente engrenou!
+472 {0} revistou o rival e achou {1}!
+473 {1} de {0} atormenta {2}!
+474 {0} subiu {2} ao máximo com {1}!
+475 {0} enfraqueceu {1}!
+476 {0} não pode mais usar itens!
+477 {0} já pode usar itens de novo!
+478 {0} roubou e comeu {1} do rival!
+479 {0} arremessou {1}!
+480 {1} de {0} deixou {2} sem efeito!
+481 {1} de {0} encantou {2}!
+482 {0} vai mirar melhor no próximo golpe com {1}!
+483 {0} se feriu com {2} de {1}!
+484 Eita! {0} selvagem partiu para cima!
+485 {1} envenenou gravemente {0}!
+486 {1} queimou {0}!
+487 {0} foi enviado para {1} no PC de alguém!
+488 {0} foi enviado para {1} no PC da Janete!
+489 {1} no PC de alguém está cheia. {0} foi para {2}!
+490 {1} no PC da Janete está cheia. {0} foi para {2}!
+491 {0} quer aprender {1}.
+492 Esquecer outro golpe?
+493 Esquecer um golpe!
+494 Manter os golpes!
+495 Bom, então...
+496 Este Pokémon vai desistir de aprender o golpe novo?
+497 Desistir de {0}!
+498 Não desistir de {0}!
+499 1, {PAUSE 20}2, e{PAUSE 20}... {PAUSE 20}... {PAUSE 20}Puf!
+500 {0} esqueceu como se usa {1}.
+501 Mas {0} já sabe quatro golpes.
+502 Apagar um golpe?
+503 Parar de ensinar {0}?
+504 {0} não aprendeu {1}.
+505 Uma névoa branca cobriu o seu time!
+506 Usou {0}!
+507 {0} se curou do veneno.
+508 {0} se curou da paralisia.
+509 A queimadura de {0} sarou.
+510 {0} acordou.
+511 {0} descongelou.
+512 {0} voltou a si.
+513 {0} se desapaixonou.
+514 {0} recuperou {1} PS.
+515 Trocar Pokémon
+516 Continuar lutando
+517 Próximo Pokémon
+518 Fugir
+519 Uau! {1} de {0} está chegando perto!
+520 BOLAS DO PARQUE
+521 Isso! Baixei os PS! Hora de jogar uma Poké Bola!
+522 Beleza! Os PS estão baixos! Já dá para jogar uma Poké Bola!
+523 {0} usou uma Poké Bola!
+524 {0} superou o problema!
+525 O vento sopra a favor do seu time!
+526 O vento sopra a favor do inimigo!
+527 O vento a favor do seu time parou!
+528 O vento a favor do inimigo parou!
+529 Mas não havia alvo...
+530 Não afetou {0}!
+531 {0} está fazendo {1}!
+532 O Canto da Sorte protegeu seu time de acertos críticos!
+533 O Canto da Sorte protegeu o inimigo de acertos críticos!
+534 Atravessou a proteção de {0}!
+535 {0} ficou preso num redemoinho de magma!
+536 {0} ficou saudável.
+537 {0} se carregou com {1}!
+538 {1} deixou {0} agir primeiro!
+539 PARAR
+540 Vídeo pausado.
+541 Aguarde.
+542 Os dados estão corrompidos.
+543 Vídeo cancelado.
+544 A batalha é longa demais.
+545 As dimensões ficaram distorcidas!
+546 Apareceu {0} do Mundo Distorcido!

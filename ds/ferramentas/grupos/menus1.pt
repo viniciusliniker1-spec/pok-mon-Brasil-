@@ -1,0 +1,416 @@
+0 POKéDEX
+1 POKéMON
+2 MOCHILA
+3 SALVAR
+4 OPÇÕES
+5 SAIR
+6 PAPO
+7 DESISTIR
+8 BOLAS SAFÁRI
+9 BOLAS PARQUE
+10 Restam: {0}
+11 POKéMON DIAMOND
+12 POKéMON PEARL
+13 TEXTO
+14 ANIMAÇÕES
+15 ESTILO
+16 SOM
+17 BOTÕES
+18 MOLDURA
+19 CONFIRMAR
+20 LENTO
+21 MÉDIO
+22 RÁPIDO
+23 SIM
+24 NÃO
+25 TROCA
+26 FIXO
+27 ESTÉREO
+28 MONO
+29 NORMAL
+30 START = X
+51 FECHAR
+52 Escolha uma das três velocidades do texto.
+53 Ver ou não as animações das batalhas Pokémon.
+54 Regra para trocar de Pokémon quando o rival cai.
+55 Escolha o modo de som do jogo.
+56 Escolha um dos três ajustes de botões.
+57 Escolha o visual da janela de texto.
+58 Usar os ajustes escolhidos?
+59 SIM
+60 NÃO
+61 Voltar ao jogo.
+62 USAR
+63 LIXO
+64 REGISTRAR
+65 DAR
+66 VER ETIQUETA
+67 ANDAR
+68 VOLTAR
+69 VER
+70 SOLTAR
+71 FECHAR
+72 {0} foi escolhido.
+73 Mover {0} para onde?
+74 Ninguém pode segurar {0}.
+75 Jogar fora quantos de {0}?
+76 Jogou fora {1} {0}.
+77 Tudo bem jogar fora {1} {0}?
+78 Aqui não dá para descer da Bicicleta.
+79 Suas Fichas: {0}
+80 Ligou uma MT.{WAIT 3}{WAIT 4}
+81 Ligou uma MO.{WAIT 3}{WAIT 4}
+82 Dentro havia {0}.¶Ensinar {0} a um Pokémon?
+83 {0} usou {1}.
+84 Ainda há Repelente no ar, então não dá para usar isso agora.
+85 {0} usou {1}.¶Os Pokémon selvagens vão se aproximar.
+86 {0} usou {1}.¶Os Pokémon selvagens vão se afastar.
+87 A Caixa está cheia.
+88 Nº{0}{1}
+89 {0}? Não posso comprar isso.
+90 {0}? Quantos você quer vender?
+91 Posso pagar ${0}. Fechado?
+92 Entregou {0} e recebeu ${1}.
+93 GRANA
+94 Sim
+95 Não
+96 PP
+97 FORÇA
+98 PRECISÃO
+99 CLASSE
+100 Selos: {0}
+101 Acessórios: {0} Cenários: {1}
+102 Fechar
+103 PLANTAR
+104 ABRIR
+105 Pontos de Batalha|{0} PB
+106 TIPO
+107 Um Item-Chave pode ser posto neste botão para uso rápido.
+108 A bateria acabou! Para recarregar, é preciso andar mais {0} passos.
+109 O mato continuou quieto...
+110 Nº de Poffins:
+111 Escolha na Mochila a Fruta que você quer cozinhar.
+112 Não dá para usar isso quando tem alguém junto com você.
+113 Não há nada para capturar aqui...
+114 CONTINUAR
+115 NOVO JOGO
+116 PRESENTE MISTERIOSO
+117 CONECTAR AO POKéMON RANGER
+118 TRAZER DE RUBY
+119 TRAZER DE SAPPHIRE
+120 TRAZER DE LEAFGREEN
+121 TRAZER DE FIRERED
+122 TRAZER DE EMERALD
+123 CONTADOR DE PASSOS
+124 CONECTAR AO Wii
+125 AJUSTES DA NINTENDO WFC
+126 NOME
+127 TEMPO
+128 INSÍGNIAS
+129 AJUSTES DE MENSAGEM DO Wii
+130 PS/PP
+131 RECUPERAR
+132 CONDIÇÃO
+133 CURA
+134 ITENS DE LUTA
+135 POKé BOLAS
+136 Último item usado
+137 Não vai adiantar nada usar isso!
+138 {0} está se animando!
+139 O Ataque de {0} subiu!
+140 O Ataque Especial de {0} subiu!
+141 A Velocidade de {0} subiu!
+142 A Defesa Especial de {0} subiu!
+143 A Defesa de {0} subiu!
+144 A precisão de {0} subiu!
+145 Usou {0}!
+146 Não dá! É impossível mirar com dois Pokémon na frente!
+147 Não há mais espaço no PC!
+148 {1} impede o uso do item em {0}!
+149 Não dá! É impossível mirar num Pokémon que não está à vista!
+150 Escolha um Pokémon.
+151 Usar em qual Pokémon?
+152 RESUMO
+153 VER GOLPES
+154 Nenhum item
+155 Nv.
+156 PRÓX. NV.
+157 PS
+158 ATAQUE
+159 DEFESA
+160 ATQ. ESP.
+161 DEF. ESP.
+162 VELOC.
+163 FÍSICO
+164 ESPECIAL
+165 PTS. APELO
+166 ESQUECER
+167 Não dá para esquecer|golpes de MO agora.
+168 {0} já está na batalha!
+169 {0} não tem mais energia para lutar!
+170 {0} não pode ser trocado!
+171 Um Ovo não pode lutar!
+172 Este Pokémon é de {0}!
+173 Não vai ter nenhum efeito.
+174 {0} recuperou {1} PS.
+175 {0} se curou do veneno.
+176 {0} se curou da paralisia.
+177 A queimadura de {0} sarou.
+178 {0} descongelou.
+179 O PP foi recuperado.
+180 {0} se levantou de novo!
+181 {0} ficou saudável.
+182 {0} voltou a si.
+183 {0} se desapaixonou.
+184 {0} acordou.
+185 {0} já foi escolhido.
+186 Recuperar qual golpe?
+187 Chegou uma Mensagem de Recrutamento de um Pokémon Ranger. Você pode receber um {COLOR 1}Ovo de Manaphy{COLOR 0} do Pokémon Ranger! Na próxima tela, escolha {COLOR 1}CONECTAR AO POKéMON RANGER{COLOR 0}. Aperte o Botão A para seguir.
+188 Um sinal de Presente Misterioso foi encontrado! Você pode receber um Presente Misterioso! Na próxima tela, escolha {COLOR 1}Presente Misterioso{COLOR 0}. Aperte o Botão A para seguir.
+189 Chegou uma Mensagem de Recrutamento de um Pokémon Ranger. Mas, para falar com o Pokémon Ranger, você precisa avançar na aventura e ganhar uma Pokédex primeiro. Aperte o Botão A para seguir.
+190 Um sinal de Presente Misterioso foi encontrado. Mas, para receber o presente, você precisa avançar na aventura e ganhar uma Pokédex primeiro. Aperte o Botão A para seguir.
+191 {COLOR 1}ATENÇÃO! {COLOR 0}Já existe outro jogo salvo. Se você começar uma aventura agora, não vai poder salvar. Aperte Cima + SELECT + Botão B na tela de título se quiser apagar o jogo salvo.|Botão A: Começar a aventura|Botão B: Voltar ao menu
+192 ITENS
+193 REMÉDIOS
+194 MTs E MOs
+195 FRUTAS
+196 CARTAS
+197 ITENS-CHAVE
+198 Ataque
+199 Defesa
+200 Velocidade
+201 Atq. Esp.
+202 Def. Esp.
+203 Precisão
+204 Evasão
+205 PS Máx.
+206 sono
+207 veneno
+208 queimadura
+209 paralisia
+210 gelo
+211 confusão
+212 paixão
+213 Mover para onde?
+214 Dar para qual Pokémon?
+215 Ensinar a qual Pokémon?
+216 Escolha os Pokémon e confirme.
+217 E agora,|{0}?
+218 Fazer o que|com o item?
+219 Fazer o que|com a Carta?
+220 Aumentar o PP|de qual golpe?
+221 Usar esta Bola|enfeitada?
+222 Mandar a Carta retirada para o seu PC?
+223 A Carta foi para o seu PC.
+224 Se a Carta for retirada, a mensagem escrita se perde. Tudo bem?
+225 Sua Caixa Postal está cheia.
+226 A Carta foi retirada do Pokémon.
+227 {0} quer aprender {1}.¶Mas {0} já sabe quatro golpes.¶Apagar um golpe e pôr {1} no lugar?
+228 Parar de ensinar {1}?
+229 {0} não aprendeu {1}.
+230 Qual golpe deve ser esquecido?
+231 1, {PAUSE 20}2, e{PAUSE 20}... {PAUSE 20}... {PAUSE 20}... Puf!{WAIT 3}{WAIT 5}¶{0} esqueceu como se usa {1}.¶E...
+232 {0}|aprendeu {1}!{WAIT 4}{WAIT 2}
+233 {0} e {1} não combinam.¶{1} não pode ser aprendido.
+234 {0} já sabe {1}.
+235 {0}|recuperou a saúde.
+236 PP de {0}|aumentou.
+237 {1} de {0} aumentou!
+238 Isto só pode ser usado com uma nova Insígnia.
+239 Retire a Carta antes de dar um item para o Pokémon segurar.
+240 {0} já está segurando {1}.¶Quer trocar um item pelo outro?
+241 {0} não está segurando nada.
+242 Pegou {1} de {0}.
+243 A Mochila está cheia.
+244 Tirou {1} e colocou {2} no lugar.
+245 Não podem entrar mais de dois Pokémon.
+246 Você já está na água.
+247 Não dá para usar isso aqui.
+248 São necessários dois Pokémon.
+249 {0} ficou mais seu amigo.¶Mas {1} caiu!
+250 {0} adora você!¶{1} caiu!
+251 {0} ficou mais seu amigo.¶{1} não pode cair mais.
+252 {0} recebeu {1} para segurar.
+253 São necessários três Pokémon.
+254 São necessários quatro Pokémon.
+255 São necessários cinco Pokémon.
+256 São necessários seis Pokémon.
+257 Não pode entrar mais de um Pokémon.
+258 Não podem entrar mais de três Pokémon.
+259 Não podem entrar mais de quatro Pokémon.
+260 Não podem entrar mais de cinco Pokémon.
+261 A Carta foi trazida da Caixa Postal.
+262 Este Pokémon já segura um item. Não pode segurar a Carta.
+263 A Cápsula foi colocada.
+264 Não dá para pôr duas cápsulas.
+265 Isto não pode ser usado nesse Pokémon.
+266 Faltam PS...
+267 TROCAR
+268 ITEM
+269 LER
+270 TIRAR
+271 GUARDAR
+272 ENTRAR
+273 NÃO ENTRA
+274 FORA
+275 PROIBIDO
+276 PRIMEIRO
+277 SEGUNDO
+278 TERCEIRO
+279 QUARTO
+280 QUINTO
+281 SEXTO
+282 PODE!
+283 NÃO PODE
+284 JÁ SABE
+285 Não vale repetir Pokémon.
+286 Alguns Pokémon estão com itens iguais.
+287 A soma dos níveis do time passou de {0}.
+288 PS MÁX.
+289 {0} subiu para o Nv. {1}.{WAIT 4}{WAIT 2}
+290 A Cápsula vai ser retirada. Tudo bem?
+291 Escolha um Ovo.
+292 O que fazer|com o Ovo?
+293 É preciso usar o mesmo tipo de Pokémon.
+294 {0} mudou de Forma!
+295 {0} não pode segurar {1}!
+296 {0} não pode ser dado aqui.
+297 Item
+298 Nenhum
+299 DADOS DO POKéMON
+300 Nº Pokédex
+301 Nome
+302 Tipo
+303 TO
+304 Nº ID
+305 Pontos Exp.
+306 Próximo Nv.
+307 DIÁRIO
+333 {2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Encontrado no Nv. {3}.
+334 {2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Parece que veio no Nv. {3}.
+335 {2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Chegou no Nv. {3}.
+336 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|Ovo obtido.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|O Ovo chocou.
+337 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|Ovo obtido.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Parece que chocou.
+338 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|Ovo recebido.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|O Ovo chocou.
+339 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|Ovo recebido.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Parece que chocou.
+340 {2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Encontro do destino no Nv. {3}.
+341 {2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Parece coisa do destino. Nv. {3}.
+342 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|Ovo obtido.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|O Ovo chocou. Coisa do destino.
+343 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|Ovo obtido.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Parece que chocou. Destino.
+344 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|O Ovo chegou.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|O Ovo chocou. Coisa do destino.
+345 {7} {6} 20{5}|{COLOR 2}{8}{COLOR 0}|O Ovo chegou.|{2} {1} 20{0}|{COLOR 2}{4}{COLOR 0}|Parece que chocou. Destino.
+346 Gosta de comida {COLOR 2}picante{COLOR 0}.
+347 Gosta de comida {COLOR 2}seca{COLOR 0}.
+348 Gosta de comida {COLOR 2}doce{COLOR 0}.
+349 Gosta de comida {COLOR 2}amarga{COLOR 0}.
+350 Gosta de comida {COLOR 2}azeda{COLOR 0}.
+351 Come de tudo, feliz.
+352 Adora comer.
+353 Vive cochilando.
+354 Vive espalhando coisas.
+355 Espalha tudo que vê.
+356 Gosta de sossego.
+357 Tem orgulho da força.
+358 Gosta de se debater.
+359 Meio esquentado.
+360 Gosta de brigar.
+361 Pavio curto.
+362 Corpo resistente.
+363 Aguenta pancada.
+364 Muito insistente.
+365 Tem bom fôlego.
+366 Não desiste fácil.
+367 Gosta de correr.
+368 Atento aos sons.
+369 Afobado e bobo.
+370 Meio palhaço.
+371 Foge rapidinho.
+372 Muito curioso.
+373 Arteiro que só.
+374 Esperto até demais.
+375 Vive no mundo da lua.
+376 Cheio de frescura.
+377 Decidido.
+378 Meio vaidoso.
+379 Não leva desaforo.
+380 Odeia perder.
+381 Meio teimoso.
+382 {7} {6} 20{5}|Um misterioso Ovo de Pokémon recebido de|{COLOR 2}{8}{COLOR 0}.
+383 {7} {6} 20{5}|Um misterioso Ovo de Pokémon obtido em|{COLOR 2}{8}{COLOR 0}.
+384 {7} {6} 20{5}|Um Ovo de Pokémon muito misterioso obtido em|{COLOR 1}{8}{COLOR 0}.
+385 {7} {6} 20{5}|Um Ovo de Pokémon muito misterioso que veio de|{COLOR 2}{8}{COLOR 0}.
+386 “De Olho no Ovo”|Dá para ouvir barulhos lá dentro! Vai chocar logo!
+387 “De Olho no Ovo”|Ele se mexe de vez em quando. Deve estar perto de chocar.
+388 “De Olho no Ovo”|O que será que vai sair daqui? Ainda falta um bocado.
+389 “De Olho no Ovo”|Parece que este Ovo vai demorar muito para chocar.
+390 ATRIBUTOS
+391 Habil.
+392 CONDIÇÃO
+393 BRILHO
+394 GOLPES
+395 INFO
+396 OK
+397 CONCURSO
+398 PTS. DE APELO
+399 Fechar a janela.
+400 COMIDA FAVORITA
+401 Gosta de {COLOR 2}picante{COLOR 0}.
+402 Gosta de {COLOR 2}seco{COLOR 0}.
+403 Gosta de {COLOR 2}doce{COLOR 0}.
+404 Gosta de {COLOR 2}amargo{COLOR 0}.
+405 Gosta de {COLOR 2}azedo{COLOR 0}.
+406 Come de tudo.
+407 Ficou mais estiloso!
+408 Ficou mais durão!
+409 Ficou mais bonito!
+410 Ficou mais fofo!
+411 Ficou mais esperto!
+412 Nada mudou!
+413 Não quer comer mais...
+414 FITAS
+415 Nº de Fitas:
+31 TIPO 1
+32 TIPO 2
+33 TIPO 3
+34 TIPO 4
+35 TIPO 5
+36 TIPO 6
+37 TIPO 7
+38 TIPO 8
+39 TIPO 9
+40 TIPO 10
+41 TIPO 11
+42 TIPO 12
+43 TIPO 13
+44 TIPO 14
+45 TIPO 15
+46 TIPO 16
+47 TIPO 17
+48 TIPO 18
+49 TIPO 19
+50 TIPO 20
+308 Natureza {COLOR 2}Esforçada{COLOR 0}.
+309 Natureza {COLOR 2}Solitária{COLOR 0}.
+310 Natureza {COLOR 2}Corajosa{COLOR 0}.
+311 Natureza {COLOR 2}Firme{COLOR 0}.
+312 Natureza {COLOR 2}Levada{COLOR 0}.
+313 Natureza {COLOR 2}Audaz{COLOR 0}.
+314 Natureza {COLOR 2}Dócil{COLOR 0}.
+315 Natureza {COLOR 2}Relaxada{COLOR 0}.
+316 Natureza {COLOR 2}Travessa{COLOR 0}.
+317 Natureza {COLOR 2}Frouxa{COLOR 0}.
+318 Natureza {COLOR 2}Tímida{COLOR 0}.
+319 Natureza {COLOR 2}Apressada{COLOR 0}.
+320 Natureza {COLOR 2}Séria{COLOR 0}.
+321 Natureza {COLOR 2}Alegre{COLOR 0}.
+322 Natureza {COLOR 2}Ingênua{COLOR 0}.
+323 Natureza {COLOR 2}Modesta{COLOR 0}.
+324 Natureza {COLOR 2}Mansa{COLOR 0}.
+325 Natureza {COLOR 2}Quieta{COLOR 0}.
+326 Natureza {COLOR 2}Acanhada{COLOR 0}.
+327 Natureza {COLOR 2}Afoita{COLOR 0}.
+328 Natureza {COLOR 2}Calma{COLOR 0}.
+329 Natureza {COLOR 2}Gentil{COLOR 0}.
+330 Natureza {COLOR 2}Atrevida{COLOR 0}.
+331 Natureza {COLOR 2}Cautelosa{COLOR 0}.
+332 Natureza {COLOR 2}Excêntrica{COLOR 0}.
