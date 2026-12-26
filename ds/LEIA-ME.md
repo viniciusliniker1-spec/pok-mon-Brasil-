@@ -19,6 +19,7 @@ Versão para Nintendo DS, feita sobre o código aberto de Pokémon Platinum (`pr
 - `nomes.py` + `itens_ds.txt`: golpes, itens, habilidades e naturezas
 - `icones_tipo.py`, `dex_botoes.py`: rótulos desenhados
 - `caixa.py`, `transporte.py`: ícones das ferramentas, asa-delta e jangada
+- `pintura.py`, `tex0.py`, `pares.py`: cores e desenhos do cenário 3D
 - `nomes_personagens.txt`: quem é quem
 
 ## Situação
@@ -30,7 +31,7 @@ Versão para Nintendo DS, feita sobre o código aberto de Pokémon Platinum (`pr
 - [x] Os 100 Pokémon brasileiros, golpes próprios, megas, Cristais Z e tipo Fada
 - [x] Desafios antes dos Ginásios, Provas do Mar e tramas dos lendários
 - [x] Músicas brasileiras, Pokémon visíveis no mato, companheiro e correr com B
-- [ ] Cenário 3D das cidades: ainda é o de Sinnoh, com os nomes de Pindorama
+- [x] Cenário pintado por região: chão, árvores, calçadas e casario (`pintura.py`). O traçado das cidades continua o de Sinnoh
 
 ## Save de Cinzal
 
