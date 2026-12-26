@@ -1,0 +1,12 @@
+## country_region_names_brazil
+Country_Region_Text_Brazil_Rondonia = Rondônia
+Country_Region_Text_Brazil_Amapa = Amapá
+Country_Region_Text_Brazil_Ceara = Ceará
+Country_Region_Text_Brazil_Espirito_Santo = Espírito Santo
+Country_Region_Text_Brazil_Goias = Goiás
+Country_Region_Text_Brazil_Maranhao = Maranhão
+Country_Region_Text_Brazil_Para = Pará
+Country_Region_Text_Brazil_Paraiba = Paraíba
+Country_Region_Text_Brazil_Parana = Paraná
+Country_Region_Text_Brazil_Piaui = Piauí
+Country_Region_Text_Brazil_Sao_Paulo = São Paulo

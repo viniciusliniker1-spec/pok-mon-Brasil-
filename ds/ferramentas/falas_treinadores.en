@@ -1,0 +1,2421 @@
+## battleground
+# buck_battleground [TRAINER_BUCK]
+0 Now this! This is a smoking-hot situation!
+1 Heeheehee! So hot, you!
+# cheryl_battleground [TRAINER_CHERYL]
+2 I can’t keep up with healing...
+3 Striking the right balance of offense and defense... It’s not easy to do.
+# leader_byron [LEADER_BYRON]
+4 We’re not done yet! There’s no giving up!
+5 Hmm! My sturdy Pokémon--defeated!
+# leader_candice [LEADER_CANDICE]
+6 Not yet! You can’t break our will!
+7 You’re mighty! You’re worthy of lots of respect.
+# leader_fantina [LEADER_FANTINA]
+8 It is too difficult, but... Never give up, never surrender!
+9 You are so fantastically strong. I know why I have lost.
+# leader_gardenia [LEADER_GARDENIA]
+10 Are you saying something? You think you have me cornered?
+11 Amazing! You’re very good, aren’t you?
+# leader_maylene [LEADER_MAYLENE]
+12 This is like back at the Gym, isn’t it? I’m in a bit of a bind, aren’t I?
+13 I’m forced to admit defeat again... You are much too strong.
+# leader_roark [LEADER_ROARK]
+14 No way! Not yet! Not giving up!
+15 W-what? That can’t be! My buffed-up Pokémon!
+# leader_volkner [LEADER_VOLKNER]
+16 You methodically corner me! Just like before!
+17 I even felt thrilled during our match.¶That was a very good battle.
+# leader_wake [LEADER_WAKE]
+18 If we turn it around here, the spectators will be stoked!
+19 That puts a grin on my face! Guhahaha! That was a blast!
+# marley_battleground [TRAINER_MARLEY]
+20 ...My time with you is drawing to a close...
+21 ...Awww.
+# mira_battleground [TRAINER_MIRA]
+22 Oh, no! You’re too much for me!
+23 Mira wonders if she can get very far in the Battle Tower.
+# riley_battleground [TRAINER_RILEY]
+24 Your team! I sense your strong aura!
+25 At times we battle, and sometimes we team up...¶It’s great how Trainers can interact.
+## cafe
+# collector_edwin [COLLECTOR]
+26 I’m a Collector, and I love Honey!
+27 What’ve you done to my Pokémon?!¶It took me forever to catch it using Honey!
+28 I went through a lot of bother to catch my Pokémon.¶But since I’ve not raised it, it’s as weak as when I caught it.
+# collector_fernando [COLLECTOR]
+29 We were having a heated discussion over Pokémon the way Collectors do.
+30 Knowledge alone isn’t everything, you know...
+31 I’m more knowledgeable than anyone else!¶I have a rare Pokémon!¶But, I’m weak at battling... That’s a Pokémon Collector for you...
+# waitress_kati [WAITRESS]
+32 Welcome! This place is my pride and joy!
+33 I take losses with an unusually big smile! Do you find that odd at all?
+34 After a match, you should have some Moomoo Milk to quench your thirst!¶Just chug it right down! Glug glug!
+## canalave_city
+# rival_canalave_city_chimchar [RIVAL]
+35 We’ve gotten out of tighter spots than this plenty of times before!
+36 We’re not done yet! Neither me nor my Pokémon have given up!
+37 What just happened?! You’re telling me I lost?!
+# rival_canalave_city_piplup [RIVAL]
+38 We’ve gotten out of tighter spots than this plenty of times before!
+39 We’re not done yet! Neither me nor my Pokémon have given up!
+40 What just happened?! You’re telling me I lost?!
+# rival_canalave_city_turtwig [RIVAL]
+41 We’ve gotten out of tighter spots than this plenty of times before!
+42 We’re not done yet! Neither me nor my Pokémon have given up!
+43 What just happened?! You’re telling me I lost?!
+## canalave_city_gym
+# ace_trainer_breanna [ACE_TRAINER_FEMALE]
+44 By focusing on only one type, you can really see the strengths and weaknesses of that Pokémon.
+45 My focus was too narrow minded...
+46 Start by becoming friendly with your Pokémon. I mean really friendly.¶If you do that, you’ll learn naturally how you should battle with it.
+# ace_trainer_cesar [ACE_TRAINER_MALE]
+47 An ace has the knowledge and experience of battling at high levels.¶I’ll demonstrate what that means to a noob like you!
+48 Wow... I’m in the mood to sing a lullaby...
+49 Your earnest enthusiasm... I guess that kinda makes you an ace.¶Maybe you’re a Trainer who has the potential to surpass aces!
+# black_belt_david [BLACK_BELT]
+50 Aiyaah! We’re coming out swinging with super-heavy judo chops!
+51 That was... A complete trashing!
+52 I must rededicate myself to training. The road extends into infinity...
+# black_belt_ricky [BLACK_BELT]
+53 Steel represents an unbending spirit!¶If one refuses to accept defeat, the path to victory reveals itself!
+54 I never gave up, but still I failed to win...
+55 If you give up, well, that’s when everything ends for you!
+# leader_byron [LEADER_BYRON]
+56 Oh, what’s this? My last one! This is where we make our stand!
+57 Hmm! My sturdy Pokémon, defeated!
+# worker_gary [WORKER]
+58 A Pokémon Gym isn’t only about seeing how tough your Pokémon happen to be.¶It’s so much deeper than just that. It’s a test of you as a person.
+59 That move was devastating!
+60 I get to work all day with my Pokémon, and even battle sometimes.¶I get all the fun I need every day!
+# worker_gerardo [WORKER]
+61 Pokémon and people have worked together for many years.¶Let us show you an example of that history!
+62 A spectacular loss! But it’s still a loss!
+63 The way you helped each other... That is what made you prevail!
+# worker_jackson [WORKER]
+64 Up and down you go on the lifts. Me? I like to battle!
+65 You’ve got me feeling down!
+66 I can’t keep this up! I’ll go back to working on the lifts.
+## celestic_town
+# galactic_grunt_celestic_town [GALACTIC_GRUNT_MALE]
+67 I just got worked over! And by a kid no less...
+## celestic_town_cave
+# galactic_boss_cyrus_celestic_town_ruins [GALACTIC_BOSS]
+68 You’ve forced my hand this time!
+69 Impressive. Your prowess is notable.
+## distortion_world_b7f
+# galactic_boss_cyrus_distortion_world [GALACTIC_BOSS]
+70 I admit that you have pushed me to this extreme.
+71 This... This cannot be! It’s not possible that I lose!
+72 I won’t accept this! This can’t be!¶Not after all the sacrifices we’ve made to get this far!¶What of my new world?! Of my new galaxy?!¶Was this all a dream to be swept away by your reality?!
+## eterna_city_gym
+# aroma_lady_angela [AROMA_LADY]
+73 Even concealed, there is no hiding the aroma of flowers.
+74 Just like your inability to conceal your abundant skill.
+75 Your next opponent is under four flowers.
+# aroma_lady_jenna [AROMA_LADY]
+76 My Grass-type Pokémon can dole out special attacks...¶I won’t let you win easily!
+77 The more beautiful a flower, the faster it withers...
+78 Oh, that’s right... A hint about the next Trainer...¶In the middle of three trees. That’s my hint. Good luck.
+# beauty_lindsay [BEAUTY]
+79 Giggle! You found me! Of course, let’s battle!
+80 Aww, boo! Look, you’ve beaten me!
+81 Giggle! There’s only our Gym Leader left. Go on, don’t be afraid!
+# lass_caroline [LASS]
+82 A forest inside a Gym... Shocking, isn’t it?
+83 Giggle... The clock will turn now.
+84 OK, the next Trainer is at the end, past two boulders.
+# leader_gardenia [LEADER_GARDENIA]
+85 It’s not the end yet.
+## eterna_forest
+# bug_catcher_donald [BUG_CATCHER]
+86 My senses tingle... I’ve spotted a rare Pokémon!
+87 Awawawawah...
+88 I thought it was a rare Pokémon, but it turned out to be just a Trainer!
+# bug_catcher_jack [BUG_CATCHER]
+89 What’s cool, you might ask? No? I’ll tell you anyway: bug Pokémon!
+90 Don’t ignore bug Pokémon! That really bugs me!
+91 It would seem that coolness alone doesn’t add up to any wins...
+# bug_catcher_phillip [BUG_CATCHER]
+92 Here comes the swarm!
+93 Whoooh...
+94 There’s a Pokémon ability named Swarm.
+# lass_briana [LASS]
+95 We’re just out on a power walk!
+96 Oh, you!
+97 You can’t avoid bug Pokémon ever in the forest.¶I didn’t have any Antidotes with me, either. It was the worst!
+# psychic_elijah [PSYCHIC_MALE]
+98 When a Trainer and a Pokémon bond as one, a wondrous power is born...
+99 Urmmm... Urrrrmmmmm...
+100 There still remain many mysteries yet to be solved in this strange world...
+# psychic_kody [PSYCHIC_MALE]
+101 A strange presence has been felt... It is emanating from...you!
+102 Oh, no! My MEDITITE!
+103 The Old Chateau... I sense... a particularly strong presence there.
+# psychic_lindsey [PSYCHIC_FEMALE]
+104 I see it... I see it...¶I see you going down in defeat...
+105 It is I that has gone down in defeat.
+106 The Old Chateau... There should be none alive in it...¶And yet there is a pervasive sense of a presence...
+# psychic_rachael [PSYCHIC_FEMALE]
+107 This forest is strange, you know... It seems to fill me with energy...
+108 Your victory... There is nothing strange about it.
+109 Forests are mystifying... They seem to gather such unexplainable energy.
+## fight_area
+# leader_volkner_fight_area [LEADER_VOLKNER]
+110 Your toughness is something else. We were completely overwhelmed!
+## floaroma_meadow
+# galactic_grunt_floaroma_meadow [GALACTIC_GRUNT_MALE]
+111 ...This is why I’m gonna be stuck as a grunt forever...
+112 ...I want a promotion so I can get some tougher Pokémon...
+## fuego_ironworks_building
+# worker_conrad [WORKER]
+113 Are you maybe getting annoyed by where the floor panels take you?
+114 I’m going down in flames!
+115 The sweat of a working man is beautiful to behold...¶There is also beauty in the tears wept from defeat...
+# worker_dillan [WORKER]
+116 I work in the fiery foundry. You bet I’m hot and sweaty!
+117 I burned out...
+118 I toughened up my muscles from honest work.¶Pokémon have nothing on me!
+# worker_holden [WORKER]
+119 Well! It’s not often we get a visitor like you to the ironworks!¶Let’s mark the occasion with a battle!
+120 Fire! And once more, only because I feel like it, fiyaaaah!
+121 The floor panels move automatically. We’re pretty proud of them here!
+## galactic_hq_1f
+# galactic_grunt_galactic_hq_1f [GALACTIC_GRUNT_FEMALE]
+122 Who do you think you are? Desecrating the halls of our HQ?!
+123 A tough little Trainer is what you are...
+124 In our HQ, we get around by taking warp panels.¶I’d like to see you figure out how they connect.
+# scientist_fredrick [SCIENTIST]
+125 Hey, now! Our HQ is a state-of-the- art facility!¶A snot-nosed kid like you ought to keep your dirty hands to yourself!
+126 You and your Pokémon weren’t part of my calculations...
+127 Our boss is trying to create an entirely new world.¶A world only for us! For Team Galactic!
+## galactic_hq_2f
+# galactic_grunt_galactic_hq_2f [GALACTIC_GRUNT_MALE]
+128 I’m, like, this close to getting my promotion to Commander.¶I’ll impress our great boss by making you my newest trophy!
+129 ...I wish this never happened.
+130 Losing sets me back to square one...¶I’ll probably get busted down to the gruntiest of the grunts... Humph!
+131 Having fun scampering around our HQ, you sneaky intruder?¶Your trail blazing will go out in a blaze of glory right now!
+132 Your trailblazing streak lives on!
+133 So what, you have momentum... It’s too late. The experiment’s done!
+# galactic_grunt_galactic_hq_2f [GALACTIC_GRUNT_FEMALE]
+134 You should be tired out by now. It’s Team Galactic’s turn to shine!
+135 What? I don’t get it. What’s your rush?
+136 Pokémon are that important to you? Is that what this is all about?
+# scientist_darrius [SCIENTIST]
+137 I won’t let you disrupt our research! This is for Team Galactic!
+138 I got whipped... I look pathetic...
+139 Our boss is a scientific genius!¶He will make the power of mythical Pokémon his own!
+## galactic_hq_3f
+# galactic_grunt_galactic_hq_3f [GALACTIC_GRUNT_MALE]
+140 You’re too young to understand the changing times!¶Stand aside and let Team Galactic shape the future!
+141 I failed to read the flow of battle, and your power was unfathomable...
+142 Come on, I said something cool before the battle.¶You need to read the dramatic situation better here!
+143 Intruder alert! There’s something smelly about you!
+144 Oh, it was my own Pokémon’s smell...
+145 How could we arouse suspicion? We’re Team Galactic, and this is our HQ!
+146 Are you enjoying your unescorted, unauthorized, and unsettling tour of Team Galactic HQ?
+147 Let me do what I want!
+148 It doesn’t matter what happens to the Team Galactic HQ building.¶Soon, all will belong to Team Galactic, anyway!
+# galactic_grunt_galactic_hq_3f [GALACTIC_GRUNT_FEMALE]
+149 Hey there, little Trainer! You’re famous among Team Galactic.¶The order has been issued--we get a promotion if we put you down!
+150 I just blew my promotion...
+151 What’s so special about you anyway?¶You’re just like any other little kid Trainer you can find anywhere!
+## galactic_hq_4f
+# galactic_boss_cyrus_galactic_hq [GALACTIC_BOSS]
+152 My last Pokémon.
+153 I see... I may lose if this pace continues...
+154 Interesting. And quite curious.
+## galactic_hq_b2f
+# galactic_grunt_galactic_hq_b2f [GALACTIC_GRUNT_MALE]
+155 Well, what have we here? A Trainer who’s lost their way?
+156 You’re lost but you won! That burns me up to eleven!
+157 You barged right into our HQ? You must not know what fear is, kid!
+158 What with that creepy Charon and a kid like you around, the HQ’s not the same anymore.¶Like, you characters changed the, well, character of the place!
+159 Oh, sure. Why don’t you just get all cocky about it!
+160 Without our special card key, you’re not going to get very far.¶Well, non-Team Galactic member? What’s your next move?
+## galactic_hq_control_room
+# commander_saturn_galactic_hq [COMMANDER_SATURN]
+161 You’re tough, kid! But, I still pity the likes of you.
+## hearthome_city_dp_gym_leader_room
+# leader_fantina [LEADER_FANTINA]
+162 Oh, heavens. What is this? Is this my final Pokémon?
+163 Never give up, never surrender!
+164 You are so fantastically strong. I know now why I have lost.
+## hearthome_city_dp_gym_trainer_room_1
+# camper_drew [CAMPER]
+165 I’ve been to all sorts of places. That means I know tons of things!
+166 Yeah, whatever. You can battle, too...
+167 I’m gonna visit new places and find new Pokémon so I’ll be a know-it-all!
+## hearthome_city_dp_gym_trainer_room_2
+# picnicker_cheyenne [PICNICKER]
+168 I’m not afraid of picnicking anywhere, so I’ve learned all sorts of things.
+169 Your toughness... It’s something new to me.
+170 I’ve learned that Pokémon are fun ’cause everyone plays with ’em!
+## hearthome_city_dp_gym_trainer_room_5
+# ace_trainer_allen [ACE_TRAINER_MALE]
+171 What, were you just dawdling around hoping I’d notice you for a battle?¶You know you’re going to get whupped here, don’t you?
+172 I kinda deserved that, didn’t I? I gotta stop mouthing off like that...
+173 I’ll remember you and your shifty Pokémon, too. I’m watching you...
+## hearthome_city_gym_trainer_room_1
+# lass_molly [LASS]
+174 Boo! Did I scare you? This battle will!
+175 Uh, whoopsie! That didn’t end well!
+176 Since you’re here, you might as well take on every Trainer.
+# youngster_donny [YOUNGSTER]
+177 Hey, now! You’re not even close to the door yet.¶You have to beat me before you can go, you know?
+178 Argh! I should’ve dazzled you by shining my light in your eyes!
+179 Just walk around and look for the blue marks on the tiles.
+## hearthome_city_gym_trainer_room_2
+# ace_trainer_catherine [ACE_TRAINER_FEMALE]
+180 What does it feel like, taking one step after another into darkness?
+181 You’re the kind of person who can keep going forward even into the unknown.
+182 I think, sometimes, one has to make mistakes to learn what is right.
+# school_kid_chance [SCHOOL_KID_MALE]
+183 Are you lost? Are you enjoying yourself?
+184 Let me guess. You are enjoying yourself.
+185 Whatever happens in life, it’s better to try to enjoy it the best one can.¶Being in the dark here, I came to realize that.
+# school_kid_mackenzie [SCHOOL_KID_FEMALE]
+186 Eek! That’s so bright!¶Surprise attack!
+187 Your strength is dazzling! I have to shield my eyes!
+188 I’m going over the reasons why I lost. That way, I’ll win next time.
+## iron_island_b1f_left_room
+# camper_lawrence [CAMPER]
+189 Yeah, I like to camp! So what? Let’s battle!
+190 I should’ve just stuck to camping out here...
+191 When I’m with my Pokémon, I can camp just about anywhere I want!
+## iron_island_b1f_right_room
+# picnicker_summer [PICNICKER]
+192 May we have a battle, please?¶It will be something to lighten up this boring picnic with.
+193 We’re not going to win if we play around like that...
+194 I’m going home to play with my Pokémon!
+## iron_island_b2f_left_room
+# ace_trainer_brenda [ACE_TRAINER_FEMALE]
+195 Tough Pokémon... Tough Trainers...¶You tell me, where else can I find a place as good as this to train?
+196 That was good. You’ve bonded well with your Pokémon.
+197 Tough Pokémon... Tough Trainers...¶Their strength comes from their bond. And that’s something that can be made stronger anywhere.
+# ace_trainer_jonah [ACE_TRAINER_MALE]
+198 If we were to battle, your Pokémon would become tougher.¶Likewise, my Pokémon would also become tougher.¶It’s all good. This calls for a battle!
+199 You know, I would have really enjoyed a win there. Would’ve been real nice.
+200 This mine’s been abandoned, but now it’s home to many Pokémon.¶I guess everything finds a place to call home someday...
+# battle_girl_tyler [BATTLE_GIRL]
+201 Beating you would be my 100th straight win! Here’s to a fun battle!
+202 How could I lose now?! This is beyond aggravating!
+203 I wish I could beat Maylene in Veilstone City one day...
+# black_belt_kendal [BLACK_BELT]
+204 I’ll pound the fear of my fists into you all karate style, punk!
+205 I’m so sorry... I got a bit mouthy there, didn’t I?
+206 So, I’m gonna try and shatter steel!¶I wonder how many more years it would take for me to do that?
+# galactic_grunt_iron_island [GALACTIC_GRUNT_MALE]
+207 I want to cry... My heart is shattered...
+208 They’re too tough to handle! What a combination!
+# hiker_damon [HIKER]
+209 Every good Hiker gets a boost of energy when surrounded by boulders!¶Wrooooar! Coming at you! Let me blow off some steam!
+210 Whew... Crazy, delicious sugar! I think I’ve calmed down now...
+211 If it’s called a mountain, you can be sure I’ll be climbing it.¶Even if it’s a mountain of food, I’ll still be stickin’ my flag on top!
+# hiker_maurice [HIKER]
+212 When you’re up in the mountains, a battle’d do for a proper greeting!
+213 Yahoo!
+214 Actually, when you’re up in the mountains, a simple hi’d do if you walk past someone.¶Oh, and this isn’t the mountains.
+# worker_brendon [WORKER]
+215 Hey! This is no playground! If you’re gonna play, battle me!
+216 You played me like an amateur!
+217 They were going to close this place up so no one could get in.¶But, they left it open so people and Pokémon can get together here.
+# worker_quentin [WORKER]
+218 The Canalave Gym folks use this place as their training grounds.
+219 Maybe I should head to the Gym and work out there...
+220 Roark spent his childhood playing here, I think...
+## iron_island_b2f_right_room
+# worker_braden [WORKER]
+221 While I’m making sure the lifts are safe, I’ll focus on a battle with you!
+222 A-OK! Looks safe to me! Not a problem in sight!
+223 I routinely check the lifts here. You can be sure of their safety!
+# worker_noel [WORKER]
+224 The working-class hero says hi!
+225 The working-class hero waves bye...
+226 I used to work here a long time ago, before it shut down.¶I worked at the ironworks near Floaroma Town, too.¶You might say I’m drawn by iron as if by magnet!
+## jubilife_city
+# galactic_grunt_jubilife_city [GALACTIC_GRUNT_MALE]
+227 How is this madness possible? The two of us, losing to children?
+228 This won’t do... Time to retreat. This mission is a failure.
+## lake_valor_drained
+# galactic_grunt_lake_valor [GALACTIC_GRUNT_MALE]
+229 We set off the Galactic Bomb! Its blast force was phenomenal!
+230 Your Pokémon attack with phenomenal power...
+231 But so what? You aim to take us all on?¶Dream on! Team Galactic is huge in number.¶Even as we speak, other members should be near Twinleaf Town.¶That’s right, they’re on the way to Lake Verity!
+232 I’ll punish you in place of our boss for defying Team Galactic!
+233 Grr... I took the punishment...
+234 We’re Team Galactic! The no. 1 syndicate in the world!¶To defy us is to defy the universe!
+# galactic_grunt_lake_valor [GALACTIC_GRUNT_FEMALE]
+235 ...Would you like to join the MAGIKARP and flop around in the mud?
+236 ...Overwhelming!
+237 I played you for a child, and paid a stiff price for my arrogance...¶However, you’re much too late.¶Team Galactic has already found the sunken island under the lake.¶And the Pokémon that lay in it? Well, what do you think?
+## lake_verity
+# commander_mars_lake_verity [COMMANDER_MARS]
+238 ...! Again and again...
+# galactic_grunt_lake_verity [GALACTIC_GRUNT_MALE]
+239 It is our mission to stall you. Sorry, but we gotta do our job.
+240 Losing was a part of my job, too. ...I feel better by saying that.
+241 From three lakes, we must secure three Pokémon.¶You simply mustn’t interfere!
+242 I’ll knock your Pokémon into orbit!
+243 My mind is going orbital!
+244 The Pokémon here has already been taken to our HQ in Veilstone.¶So, you see? A child like you can’t touch us!
+# galactic_grunt_lake_verity [GALACTIC_GRUNT_FEMALE]
+245 In order for us to bring peace to the world, we must control it!
+246 You’re too young to understand.
+247 Our boss always had plans for the three lakes...¶While you were blissfully ignorant, our work went ahead...
+248 If this mission is successful, we will get a nice bonus.
+249 There goes our bonus... This is an epic tragedy...
+250 I want Team Galactic to become powerful. That is all I want.
+## mt_coronet_1f_tunnel_room
+# galactic_grunt_mt_coronet_tunnel_room [GALACTIC_GRUNT_MALE]
+251 I can’t believe you chased me here... OK, let’s see how tough you are.
+252 Where do you get that power?!
+253 Mt. Coronet...¶I might be just a grunt, but even I can tell it has a weird energy!
+254 This is our final operation. No one will interfere!
+255 You turned the tables on me... I call interference...
+256 The closer you are to the peak, the closer you are to space!¶Soon, Team Galactic will... Uh... Team Galactic will achieve greatness!
+# galactic_grunt_mt_coronet_tunnel_room [GALACTIC_GRUNT_FEMALE]
+257 Say, listen, do you realize you’re breaking hearts by being successful?¶It’s your fault that Team Galactic members are in so much pain...
+258 See? You’ve left me brokenhearted, too...
+259 Someone’s joy is another person’s sorrow...¶Everyone be happy and laughing? How ridiculous!¶Team Galactic should be doing all the laughing!
+## mt_coronet_3f
+# galactic_grunt_mt_coronet_3f [GALACTIC_GRUNT_MALE]
+260 Our time has come! It’s Team Galactic’s time now!
+261 When’s it gonna be my turn...
+262 It’s too late!¶No amount of desperation from a kid like you will make a difference!
+# galactic_grunt_mt_coronet_3f [GALACTIC_GRUNT_FEMALE]
+263 We Grunts have two jobs.¶One, ensure the success of our operation at the summit.¶Two, utterly destroy any intruders to stop their meddling!
+264 I don’t accept this! I will not accept this!
+265 Join Team Galactic and then abide by our rules.¶That would solve all our problems!
+## mt_coronet_4f_rooms_1_and_2
+# galactic_grunt_mt_coronet_4f [GALACTIC_GRUNT_MALE]
+266 Our time is coming! A time for us alone!¶We’ll send you back in time. A time before you started training!
+267 Gyah!
+268 You can struggle all you want, but you can’t stop Team Galactic alone!¶It doesn’t matter how many Pokémon you try to use as your tools!
+269 Team Galactic is all powerful!¶Only a fool would show defiance to the mighty might of Team Galactic!
+270 Not standing up to the mighty is foolish, you say...
+271 It doesn’t matter if you’re an adult or a kid if you have Pokémon...¶Pokémon are the equalizers. I should have realized sooner...
+## mt_coronet_5f
+# galactic_grunt_mt_coronet_5f [GALACTIC_GRUNT_MALE]
+272 Team Galactic will take control of everything!¶You can try all you want, but you can’t do anything alone!
+273 All you gave me was the taste of defeat...
+274 ...Is our boss about to ditch us and claim everything for himself?
+# galactic_grunt_mt_coronet_5f [GALACTIC_GRUNT_FEMALE]
+275 ...Our boss is going to do something huge at the summit.¶But here I am dealing with some pesky intruder.¶You’re spoiling the atmosphere. You can lose quickly, right?
+276 You’re not supposed to work me over like that.
+277 All my excitement’s gone now...¶This whole Mt. Coronet trip is too rough, long, and draining...
+## mt_coronet_6f
+# galactic_grunt_mt_coronet_6f [GALACTIC_GRUNT_FEMALE]
+278 You’ve worked so hard to get here. You should be proud of yourself!¶And now, I’ll send you packing home with only that happy thought!
+279 Wh-- How dare you! That’s how you respond to my generosity?
+280 We couldn’t stop you... We’ll be discarded as useless...¶Our boss is ruthless that way...
+## oreburgh_city_gym
+# youngster_darius [YOUNGSTER]
+281 Only those who want to win can challenge a Pokémon Gym!
+282 Gggh... This is humiliating!
+283 One day, I’m going to become a tough Trainer like you.
+# youngster_jonathon [YOUNGSTER]
+284 You avoided the long way around? Let’s see why you’d do that!
+285 Now I understand why you decided to battle with me.
+286 You should go whichever way you want, shortcut or the long way!
+## oreburgh_gate_1f
+# camper_curtis [CAMPER]
+287 We Trainers will accept challenges anywhere! It’s what we do.
+288 Hmm... Insufficiently raised?
+289 Pokémon can appear anywhere in a cave. It’s not like the tall grass by roads.
+# picnicker_diana [PICNICKER]
+290 To celebrate my getting through this cave, I’m going to battle you!
+291 Well, I guess losing is something to commemorate, too...
+292 Getting through that cave feels like an adventure.
+## oreburgh_gate_b1f
+# veteran_grant [VETERAN]
+293 I’m a Veteran, yes, but don’t you dare treat me like a senior citizen!
+294 Grrr... So young, and yet so talented!
+295 I’ll always remain young at heart. Never let them say you’re too old!
+## oreburgh_mine_b2f
+# worker_colin [WORKER]
+296 Fine, all righty then. Just a quick battle on my break!
+297 Wahaha! Mercy, I cry mercy!
+298 I’d better get on back to work...¶You know, I’d rather be traveling around with Pokémon the way you do.
+# worker_mason [WORKER]
+299 I’m gonna let you in on a secret... I snuck my Pokémon to work!
+300 Well, now aren’t you something!
+301 OK, OK, time for work! I’ll work up a thirst with my Pokémon!
+## outros
+# arcade_star_dahlia_dummy [ARCADE_STAR]
+302 You are good, you! My Pokémon, they have enjoyed it, too!
+# castle_valet_darach_dummy [CASTLE_VALET]
+303 My Pokémon can’t be faulted with anything.¶Your brilliance carried the day.
+# factory_head_thorton_dummy [FACTORY_HEAD]
+304 Wow! You’re out of this world!
+# hall_matron_argenta_dummy [HALL_MATRON]
+305 Oh, dear... The trouble with fun is that it is over so quickly.
+## pastoria_city
+# rival_pastoria_city_chimchar [RIVAL]
+306 Yeah, I can tell you raised your Pokémon to be tough!
+307 What just happened?! You’re telling me I lost?!
+# rival_pastoria_city_piplup [RIVAL]
+308 Yeah, I can tell you raised your Pokémon to be tough!
+309 What just happened?! You’re telling me I lost?!
+# rival_pastoria_city_turtwig [RIVAL]
+310 Yeah, I can tell you raised your Pokémon to be tough!
+311 What just happened?! You’re telling me I lost?!
+## pastoria_city_gym
+# fisherman_erick [FISHERMAN]
+312 I’ve landed the most fish Pokémon in the world. I’m next!
+313 Being number one in the world doesn’t mean a thing...
+314 I figure I got too wrapped up in fishing and neglected training.
+# fisherman_walter [FISHERMAN]
+315 I wield the stupendous power of water! Don’t think you can win!
+316 But the kid wins anyway! I’m just bowled over!
+317 The water rising and falling is tricky, but don’t let it annoy you.¶If you lose sight of yourself, that’s when you’re set to lose.
+# leader_wake [LEADER_WAKE]
+318 Hey! That there! That was a good move!
+319 This is where it gets exciting!
+320 Hunwah! It’s gone and ended!¶How will I say this... I want more! I wanted to battle a lot more!
+# sailor_damian [SAILOR]
+321 I’ve been around the world, going from place to place training Pokémon.¶It’s this Gym I’ve chosen to make my home!¶You can bet it’s tough!
+322 You! You’re truly top-class tough!
+323 If you were to go around the world, I’m sure you’d meet tougher Pokémon.
+# sailor_samson [SAILOR]
+324 Like the raging sea, I crash down and wash away everything before me!¶That’s just how I roll!
+325 That wave didn’t even wash my hands...
+326 I’m now becalmed like a waveless sea...
+# tuber_caitlyn [TUBER_FEMALE]
+327 I want to become a strong Trainer like Crasher Wake!
+328 Groan... You’re too much.
+329 Maybe I’ll do like Wake...¶I mean, Crasher Wake, and use the same kinds of Pokémon.
+# tuber_jacky [TUBER_MALE]
+330 My body isn’t the only thing I work on toughening up here.¶I also work on my Pokémon and my spirit!
+331 Wow, Trainer! You just might be tougher than our Gym Leader!
+332 Maybe I’ll do like Wake,¶I mean, Crasher Wake, and wear the same kind of mask.
+## pokemon_center_daily_trainers
+# cameraman_tevin [CAMERAMAN]
+333 My camera’s too heavy. I couldn’t battle effectively...
+# clown_lee [CLOWN]
+334 Oh, no, no, no! Mwahahah?
+# guitarist_arturo [GUITARIST]
+335 You beat me, but... I feel totally amped to jam harder!
+# idol_grace [IDOL]
+336 Ouch! Are you one of those loyal fans? You sure are rowdy!
+# interviewers_roxy_and_oli [INTERVIEWERS]
+337 The camera is our witness! It has recorded our defeat...
+338 You have a superstar quality! You sure could become a celebrity!
+# poke_kid_ariel [POKE_KID]
+339 Pi-Pikachu!
+# reporter_kinsey [REPORTER]
+340 The media is the victim!
+341 The press is the victim!
+## pokemon_league_aaron_room
+# elite_four_aaron [ELITE_FOUR_AARON]
+342 It’s not over yet! A League Elite Four cannot give up!
+343 I will now concede defeat.¶But I think you came to see how great Bug-type Pokémon can be.¶I hope you also realized what you’re up against in the Pokémon League.¶Battling is a deep and complex affair...
+344 It’s not over yet! A League Elite Four can’t give up!
+## pokemon_league_bertha_room
+# elite_four_bertha [ELITE_FOUR_BERTHA]
+345 Dear child, don’t assume for an instant that you’ve won.
+346 Well! Dear child, I must say, that was most impressive.¶Your Pokémon believed in you and did their best to earn you the win.¶Even though I’ve lost, I find myself with this silly grin!
+## pokemon_league_champion_room
+# champion_cynthia [CHAMPION_CYNTHIA]
+347 I can’t remember the last time I was put in a corner like this!
+348 I won’t let this end yet! This match is too fun to let it end this easily!
+349 ...Just a few minutes ago, you were the most powerful challenger.¶And just now, you became the most powerful of all the Trainers.¶You are now our newest Champion!
+## pokemon_league_flint_room
+# elite_four_flint [ELITE_FOUR_FLINT]
+350 I can feel your determination. Your will is overpowering me!
+351 This situation... This is heating up! I’m blazing now!
+352 ...!¶I don’t believe it! I lost! I didn’t take you for granted...¶But I didn’t expect you to win! I’d never even considered it!¶I’m blown away by this! You and your Pokémon are hot stuff!
+353 ...!¶I don’t believe it! I lost! I didn’t take you for granted...¶But I never expected you to win! I’d never even considered it!¶I’m blown away by this! You and your Pokémon are hot stuff!
+## pokemon_league_lucian_room
+# elite_four_lucian [ELITE_FOUR_LUCIAN]
+354 Hmm... Now what should I do...
+355 I see...¶You getting past the three before me was no fluke. Your power is real.
+356 I see...¶Your getting past the three before me was no fluke. Your power is real.
+## pokemon_league_north_pokecenter_1f
+# rival_pokemon_league_chimchar [RIVAL]
+357 I fully believe in this last one. I have no reason to freak out.
+358 We’re not finished yet! We’ll get out of this spot because we’re so tight!
+359 What just went down?! My team still needs raising?!
+# rival_pokemon_league_piplup [RIVAL]
+360 I fully believe in this last one. I have no reason to freak out.
+361 We’re not finished yet! We’ll get out of this spot because we’re so tight!
+362 What just went down?! My team still needs raising?!
+# rival_pokemon_league_turtwig [RIVAL]
+363 I fully believe in this last one. I have no reason to freak out.
+364 We’re not finished yet! We’ll get out of this spot because we’re so tight!
+365 What just went down?! My team still needs raising?!
+## pokemon_mansion
+# lady_celeste [LADY]
+366 Oh, dear me!
+# maid_belinda [MAID]
+367 You’re so strong!
+# maid_clare [MAID]
+368 You’re so strong!!!!!
+# maid_elena [MAID]
+369 You’re so strong!!!!
+# maid_emily [MAID]
+370 You’re so strong!!!
+# maid_sophie [MAID]
+371 You’re so strong!!
+# rich_boy_liam [RICH_BOY]
+372 Too much for me!
+## restaurant
+# aroma_lady_alison [AROMA_LADY]
+373 Waaah! You’re too much!
+# artist_ismael [ARTIST]
+374 Does this mean I’m only talented as an Artist?
+# beauty_gabriella [BEAUTY]
+375 You’re a lucky one...
+# beauty_harley [BEAUTY]
+376 I think I have what it takes to become a successful model!
+# breeder_kaylee [BREEDER_FEMALE]
+377 You know, I had confidence before heading into this.
+# cameraman_darryl [CAMERAMAN]
+378 That’s quite the demonstration.
+# collector_eugene [COLLECTOR]
+379 I don’t care if I lose. I’m still a happy guy.
+# gentleman_leonardo [GENTLEMAN]
+380 Ack! I lost... Check, please!
+# lady_kylie [LADY]
+381 Ohh... How could I lose at dear Papa’s restaurant?
+# lass_blythe [LASS]
+382 I was with my daddy, too...
+# pi_kendrick [PI]
+383 My luck’s run out...
+# pokefan_meredith [POKEFAN_FEMALE]
+384 No one’s hurt?
+# reporter_valerie [REPORTER]
+385 Hmm... I should have expected this.
+# rich_boy_roman [RICH_BOY]
+386 I never thought I’d lose at Papa’s restaurant...
+# school_kid_esteban [SCHOOL_KID_MALE]
+387 Wow... You’re out there.
+# scientist_emilio [SCIENTIST]
+388 Hmm... I failed to foresee this outcome...
+# socialite_rebecca [SOCIALITE]
+389 So young, and yet so strong! How very remarkable!
+# veteran_emanuel [VETERAN]
+390 Tough, aren’t you...?
+## route_201
+# rival_route_201_chimchar [RIVAL]
+391 What in the...?! That one hurt, you!
+392 No way! We can keep going! This is where we hit our stride!
+393 What are you saying?! We ended up losing?!
+# rival_route_201_piplup [RIVAL]
+394 What in the...?! That one hurt, you!
+395 No way! We can keep going! This is where we hit our stride!
+396 What are you saying?! We ended up losing?!
+# rival_route_201_turtwig [RIVAL]
+397 What in the...?! That one hurt, you!
+398 No way! We can keep going! This is where we hit our stride!
+399 What are you saying?! We ended up losing?!
+## route_202
+# lass_natalie [LASS]
+400 I spy, with my little eye... A Trainer!¶A battle, please!
+401 Oh, boo! I can’t win!
+402 My Pokémon are all tuckered out! I need to go to a Pokémon Center!
+403 Oh, hi! I remember you, Trainer!¶A battle, please!
+# youngster_logan [YOUNGSTER]
+404 Let’s have a Pokémon battle! Humph! But I’m gonna win!
+405 You beat me?! You’ve got talent!
+406 It was fun battling! Yup! I’m going to battle everyone!
+407 Let’s have another Pokémon battle! This time, I’m gonna win!
+# youngster_tristan [YOUNGSTER]
+408 You’re a Pokémon Trainer, and so am I! Our eyes met, so battle we must!
+409 Too strong! Too strong!
+410 Don’t be shy about talking to Trainers you’d like to battle.¶Pokémon grow stronger and stronger from battling.
+411 Did you get better since we met? I... Well, here, just look!
+## route_203
+# lass_kaitlin [LASS]
+412 I found a Trainer while looking for some Pokémon!
+413 Hunh? You’re finished so soon?
+414 I walk through tall grass until I find the Pokémon I want.
+415 I found a familiar-looking Trainer!
+# lass_madeline [LASS]
+416 I got a nifty-keen Gym Badge from the Gym Leader in Oreburgh City!
+417 Oh, I lost! Lalala!
+418 I’m collecting lots of Gym Badges. They’re so sparkly and pretty!
+419 I got a nifty-keen Gym Badge from the Gym Leader in Oreburgh City!¶...Did I show you already?
+# rival_route_203_chimchar [RIVAL]
+420 Don’t get cocky! This isn’t over yet!
+421 My Pokémon’s getting low on HP... Things could be tight here.
+422 What just happened? I lost?!
+# rival_route_203_piplup [RIVAL]
+423 Forget it! This isn’t over yet!
+424 My Pokémon’s getting low on HP... Things could be tight here.
+425 What’s going on here? What, I lost?!
+# rival_route_203_turtwig [RIVAL]
+426 Don’t get cocky! This isn’t over yet!
+427 My Pokémon’s getting low on HP... Things could be tight here.
+428 What just happened? I lost?!
+# youngster_dallas [YOUNGSTER]
+429 I’m never apart from my SHINX. Our bond is strong!
+430 So sad... And so crushed...
+431 I don’t bear grudges over losing. But I promise I’ll get tougher!
+432 I’m always with my Pokémon.¶Actually, you’re always with your Pokémon too, aren’t you?
+433 I’m totally bummed out again...
+434 I’m super bummed out now...
+435 I’m so beyond bummed out now...
+# youngster_michael [YOUNGSTER]
+436 I get my get-up-and-go from my Pokémon!¶Here we go! KRICKETOT! ZUBAT!
+437 Ack! My Pokémon...
+438 Keep out of the grass or dodge the eyes of Trainers...?¶I always have a tough time choosing.
+439 Hey, I remember your face, Trainer. You’ll battle me again, won’t you?
+# youngster_sebastian [YOUNGSTER]
+440 Before I challenge the Pokémon Gym Leader, I’ll test my strength on you!
+441 I guess it means I’m not ready for the Gym challenge yet...
+442 I guess if you don’t have a single Gym Badge, you’re a total nobody...
+443 I’m about ready to challenge the Pokémon Gym Leader.¶But before I do, let me test my strength on you again!
+## route_204_north
+# aroma_lady_taylor [AROMA_LADY]
+444 What kind of person are you, to be drawn here by the scent of flowers?
+445 It was a strong Trainer who was drawn here by the scent of flowers!
+446 By the way, have you collected new apps from the Pokétch Company?
+447 You came back to me because you couldn’t forget the smell of flowers!
+# bug_catcher_brandon [BUG_CATCHER]
+448 Hey, hey, let me show off my bug Pokémon!
+449 I’m not going to be able to explain the charms of bug Pokémon this way!
+450 Bug Pokémon grow quickly, and they do stuff like poison and paralyze, and they’re cute and yet cool.¶You gotta believe me. They’re good!
+451 So, listen. Tell me you’ve grown to like bug Pokémon since we last met?
+452 So, listen. Tell me you’ve grown to like bug Pokémon since we last met.
+# twins_liv_and_liz [TWINS]
+453 Liv: We can one-shot this Trainer, can’t we, Liz?
+454 Liv: Oh, oh, oh?
+455 Liv: This Trainer...will brag about beating us, Liz.
+456 Liv: You only have one Pokémon? That’s so boring!
+457 Liv: Oh! You’re that Trainer! Let’s get payback, Liz!
+458 Liz: We’re the strongest in our class!
+459 Liz: Oh, but, wait!
+460 Liz: This Trainer...is really happy about beating us, Liv.
+461 Liz: Um, will you battle with us? Me and Liv?
+462 Liz: We’re the best in our class. We can’t be losers all the time!
+## route_204_south
+# lass_samantha [LASS]
+463 May I please trouble you for a battle?
+464 Oh... You’re so strong...
+465 Maybe I could have won if my Pokémon was holding a Berry...
+466 Excuse me, may I please trouble you to have one more battle?
+467 Oh, thank you for that last battle.¶May I please trouble you for another one?
+468 Oh, thank you for the last battle.¶May I please trouble you for another one?
+469 Oh, thank you for the last time.¶May I please trouble you for another battle?
+# lass_sarah [LASS]
+470 Oh, a weak-looking Trainer... Do you want to have a go?
+471 Aww... I should have said no.
+472 Oh, you’re so mean! I just started training Pokémon!
+473 Hi, pretty-tough Trainer! Will you give me a rematch?
+# youngster_tyler [YOUNGSTER]
+474 I’ll beat you with the MAGIKARP my dad gave me!
+475 But they’re Pokémon I got from my dad...
+476 Who gave you your first Pokémon?¶Your first Pokémon is the one with the most fond memories, I think.
+477 This time, I’ll beat you with the Pokémon my dad gave me!
+## route_205_north
+# fisherman_andrew [FISHERMAN]
+478 Nothing’s biting... I could use a break, I suppose.
+479 Well, that didn’t do anything for me...
+480 !¶Yank your fishing rod when that appears. That’s how you fish.
+481 All right! I caught some tough Pokémon. I’m ready for battle!
+# fisherman_joseph [FISHERMAN]
+482 How about that! I’ve netted me a feisty Trainer!
+483 I let a big win slip away...
+484 Do you have a fishing rod? Catch some big ones!
+485 Hey, you feisty tyke! I caught a big one! Let’s battle again!
+486 Hey, you feisty tyke! I caught me a big one! Let’s battle again!
+# fisherman_zachary [FISHERMAN]
+487 I fished up some tough Pokémon! Let’s have ourselves a battle!
+488 Losing to a kid has me gasping like a MAGIKARP...
+489 My feet are tangled, too! Ouch! Ouch!
+490 I’m going to win this time! I said I’ll win, and I mean it!
+## route_205_south
+# aroma_lady_elizabeth [AROMA_LADY]
+491 I love Pokémon that smell sweet. Like this one--get a whiff of this!
+492 Did you understand what I meant? Didn’t my Pokémon smell nice?
+493 If you plant lots of Berries, you can be surrounded by sweet scents.
+494 Sniff... Oh? Your Pokémon smells nice!
+# battle_girl_kelsey [BATTLE_GIRL]
+495 Hiyah! There’s no holding anything back!
+496 I... I concede! I think you’re on a different level...
+497 Hiyah! You put me in my place! I appreciate it!
+498 Hiyah! This time, there really is no holding anything back!
+# camper_jacob [CAMPER]
+499 Hey, how about you and me battle before I go into Eterna Forest?
+500 That really dampened my spirits.
+501 I heard that really tough Pokémon appear in Eterna Forest.¶I need to be more prepared than this!
+502 You’ve been to Eterna Forest already, right? How was it?
+# camper_zackary [CAMPER]
+503 It’s a long way between Floaroma and Eterna City. So, let’s battle!
+504 Wawawaah! I’m out of Pokémon that can go!
+505 Camping with Pokémon! Do you have any idea how fun that is?
+506 While I was enjoying camping, my Pokémon got all buffed up!
+507 While I was enjoying camping, my Pokémon got all big and buffed up!
+508 Wawawaah! I’m out of Pokémon that can battle!
+# hiker_daniel [HIKER]
+509 There’s no mountain here, but I’m dressed to hike! Gahaha! Here goes!
+510 Oh, yeah! A refreshing battle that was!
+511 You can find the same kinds of Pokémon in all sorts of places.¶There’s no law saying a Hiker can’t go searching off in the mountains!
+512 If you meet someone in the mountains, they’re no longer strangers.¶Meet them twice, and they’re your friend!
+# hiker_nicholas [HIKER]
+513 I’ve lost my way... Here of all places...
+514 Having lost his way, the Trainer lost the battle too...
+515 From being lost in the mountains so long, I became a Hiker...
+516 I’ve lost my way again...¶Yes, it’s me again with no sense of direction...
+# picnicker_karina [PICNICKER]
+517 Oh, I don’t know. Should I play a little?
+518 Oh, boo! How insulting!
+519 Listen very closely... Can you hear the cries of Pokémon?
+520 Oh, I don’t know. Should I play a little again?
+# picnicker_siena [PICNICKER]
+521 What kinds of Pokémon live around here, I wonder?
+522 I’m shocked! How did I lose?
+523 I know all sorts of things about Pokémon!¶Let’s see... There are males and females, and some aren’t either!
+524 Oh, hi! We meet again! Have you seen any rare Pokémon?
+## route_206
+# cyclist_axel [CYCLIST_MALE]
+525 Yo! Cycling and Pokémon! Which do you prefer?
+526 Hey, not bad, you!
+527 This Cycling Road is one fine place-- great bikes, superb Pokémon, and awesome Trainers all around!
+528 I’m sure I’ve seen your face before. Did we maybe battle?
+# cyclist_james [CYCLIST_MALE]
+529 Ding-ding! Watch out, you! Or, did you want to battle?
+530 Despite all the effort, I’m just spinning my wheels...¶It’s always that way with me!
+531 I might try racing through Cycling Road in one long shot.
+532 There you are!¶I’ve been riding in this spot so I’d get a rematch with you!
+# cyclist_john [CYCLIST_MALE]
+533 That Bike you’ve got there...it’s the type that can change gears!¶You gotta love that! Sure, I’ll give you a battle!
+534 Crash! Tinkle...
+535 The 3-speed makes for easy turning, and the 4-speed’s for going fast.¶I love them both!
+536 Is your bicycle geared to 3-speed now? Or do you have it set to 4-speed?
+537 Is your bicycle geared to 3-speed now? Or the 4-speed gearing?
+# cyclist_kayla [CYCLIST_FEMALE]
+538 If you beat me, you can count on something rotten coming your way!
+539 Kerrrash!
+540 Aww! Why did you beat me?!¶I hope you get so lost in Wayward Cave you cry! Boo-hoo-hoo!
+541 I had to get my revenge on you.¶I trained my Pokémon while wandering lost in Wayward Cave!
+542 I had to get my revenge on you.¶I trained my Pokémon while lost and wandering in the Wayward Cave!
+# cyclist_megan [CYCLIST_FEMALE]
+543 Cycling feels great!¶It will feel even better when I beat you in a battle!
+544 Whew! You worked us over.
+545 I like spinning the pedals backward while sailing downhill.
+546 It feels great on my Bike!¶I’m already sweaty, so let’s have a rematch!
+# cyclist_nicole [CYCLIST_FEMALE]
+547 The both of us are on Bikes, and we both have Pokémon!¶I can’t let you get the better of me!
+548 Oh, geez... I seem to have fallen off my Bike.
+549 I should have challenged you to a race, not a battle!
+550 I hate knowing you’ve beaten me. This time, I’m going to win!
+# cyclist_rachel [CYCLIST_FEMALE]
+551 Some people compete over speed, and some compete over technique.¶Which kind are you?
+552 You’re a speedy technician!
+553 I enjoy the scenery.¶Don’t you think the area below Cycling Road looks nice?
+554 I polished up both my speed and techniques. Can you beat me now?
+# cyclist_ryan [CYCLIST_MALE]
+555 A bike will carry you a long way.¶The only thing that limits you is your own endurance!
+556 Gasp... Gasp... Gasp...
+557 My Pokémon and I are plumb worn out. We should be getting home to rest...
+558 We took a recuperative rest. We’re not losing this time!
+# hiker_theodore [HIKER]
+559 Whoa! You startled me! Well, we may as well battle!
+560 Your power startles me!
+561 We Hikers are bighearted guys! Losing doesn’t bother us!
+562 Whoa! You startled me! We may as well have a rematch!
+## route_207
+# battle_girl_helen [BATTLE_GIRL]
+563 OK, OK! Let’s be quick about this!
+564 Oh, yeah? Let’s do this again! ...Oops. I’m out of Pokémon!
+565 Yup! Good going! I like the way you battle!
+566 What took you so long?¶We’ve waited here a long time for a rematch with you!
+567 What took you so long? We’ve waited here a long time for a rematch with you!
+568 No way! Give us another battle! ...Oh, right. I’m out of Pokémon.
+# camper_anthony [CAMPER]
+569 Go for it, my Pokémon! I’ll do my best, too!
+570 Oh... We lost...
+571 Dig for Fossils in the Underground.¶The mining museum might be able to bring back the ancient Pokémon!
+572 Go for it, my Pokémon! I’ll do more than my best this time!
+# hiker_justin [HIKER]
+573 I just got through Mt. Coronet, but I’ve still got energy to burn!
+574 Whoops! Taken down easily!
+575 We need to rest up in Oreburgh City before heading to Mt. Coronet again.
+576 I just got through Mt. Coronet, and who do I see?¶A Trainer who we’ve battled before!
+# hiker_kevin [HIKER]
+577 Wahaha! Laughter brings good fortune!
+578 Wahahaha! There’s nothing that I can do but laugh!
+579 Wahahahaha! ...Go ahead, laugh at me--the loser!
+580 Wahaha!¶Laughter brings good fortune! Forgetting your gloves brings a cold!
+# picnicker_lauren [PICNICKER]
+581 Go do it, my Pokémon! I’ll work hard, too!
+582 Oh... We lost...
+583 I think we’ll visit the TV station in Jubilife City next.¶Or maybe we should go to the Global Terminal?
+584 Umm, aren’t you that Trainer who beat us before?¶We feel good today, so we’ll be happy to face you again!
+# youngster_austin [YOUNGSTER]
+585 I wear shorts the whole year! I’ve got energy to burn!
+586 I couldn’t win with just energy... Nothing’s really that easy!
+587 Pokémon don’t wear clothes. I worry about them getting cold.
+588 I wear shorts! I have lots of energy! I’m not losing to you!
+## route_208
+# aroma_lady_hannah [AROMA_LADY]
+589 Oh, you want to have a battle?¶I was meaning to enter a Contest, but beating you won’t take long...
+590 Oh, you have us beaten.
+591 You and your Pokémon have so much energy.¶I think you would do well in Contests, too.
+592 Oh, didn’t we meet before?¶I was meaning to enter a Contest, but let’s have a quick battle first.
+# artist_william [ARTIST]
+593 You and I!¶Let us create a scene! A fantastic tableau of battle!
+594 Magnificent! I am aglow with inspiration!
+595 That battle will surely become a stupendous masterpiece painting!¶I shall title it...¶“My Pokémon Is Fight”!
+596 The key to becoming a good painter is to be observant.¶That is the same for battling. One must be observant!
+# black_belt_kyle [BLACK_BELT]
+597 This karate man’s going to pulverize you!
+598 We got pulverized...
+599 It’s obvious I need to train myself and my Pokémon harder.¶Hey, if you’ve got a Vs. Seeker, you’d better put it to good use.¶Nothing beats some repeated battling for toughening up your Pokémon.
+600 This karate man hasn’t forgotten being pulverized by you!
+# fisherman_cody [FISHERMAN]
+601 Muhihi... I’ll haul you up and out!
+602 Restraint is my favorite word. Like...from crushing my opponents.
+603 You need a Good Rod if you want to catch good Pokémon.
+604 Muhihi... There won’t be any restraint this time, OK?
+# hiker_alexander [HIKER]
+605 They call me the Echo Man! Battle with me! Yahoo!
+606 Ohh... Yo... Yodelay...
+607 Here’s good advice from the Echo Man!¶If you’re at a loss as to where you should be going, check the Town Map!
+608 Oh, hi there! Remember us? I’m the Echo Man!¶Let’s have another battle! Yahoo!
+# hiker_jonathan [HIKER]
+609 If I beat you, will you share some food with me?
+610 We were starved for food, and now we’re starved for a win...
+611 Sigh... I feel even hungrier... Maybe I’ll chow down some Berries...¶But that’s kind of gross. What am I, a Pokémon?
+612 I, uh, chowed down my packed lunch before we started climbing.¶If I beat you this time, share some food with me!
+# hiker_robert [HIKER]
+613 Gahahaha! You’re just a little kid!¶How’re you supposed to beat a big man like me?
+614 Oh my, a big man like me got schooled by a little kid like you!
+615 Wow, you’re sure impressive!¶I guess it makes no difference if you’re young or old in battles.
+616 Hey, you, tough little kid! Throw us a rematch, will you?
+## route_209
+# breeder_albert [BREEDER_MALE]
+617 Let me see how much you’ve raised your Pokémon.
+618 Good stuff! Your Pokémon are in impeccable condition.
+619 It’s obvious you raise your Pokémon with a lot of love.
+620 I’ve raised my Pokémon since we met. How much have you raised yours?
+# breeder_jennifer [BREEDER_FEMALE]
+621 Please, let me battle the Pokémon you’ve raised!
+622 Giggle... They’re raised with a lot of care!
+623 Raise your Pokémon with lots of love, and they’ll bond closely with you.
+624 You’re that Trainer who treats Pokémon with a lot of love!¶Please, let me battle the Pokémon you’ve raised again!
+625 I don’t want to ever battle with people who don’t treat Pokémon nice!¶But I know you treat yours kindly. I’ll battle you anytime!
+# cowgirl_shelley [COWGIRL]
+626 Say, honey, where’d you come from? What kinds of Pokémon are you with?
+627 Fancy folks like you have fancy Pokémon too, it looks like.
+628 While working the ranch, I get to raise my Pokémon, too.¶I’d say it’s the best of both worlds!
+629 Oh, howdy! Come visiting again? What kinds of Pokémon’d you bring?
+# jogger_raul [JOGGER]
+630 Jogging is about rhythm. Battling is about rhythm, too!
+631 It’s a goal of sorts, I’d say!
+632 If I get out of rhythm, I can’t get my act together.
+633 When I was jogging the other day, a wild Pokémon came after me.¶I ran so fast, I was on top of the waves, I swear!
+634 Jogging is about rhythm. Battling is about rhythm, too. Our rematch is also about rhythm!
+# jogger_richard [JOGGER]
+635 I jog every morning to keep my Pokémon fit.
+636 Oops! You threw off my running rhythm.
+637 Nothing beats being fit and healthy!¶Come on, won’t you run with me? To a better tomorrow!
+638 Do you jog every morning, too?
+639 When I go on my jogs, I pass by lots of people.¶I have trouble remembering faces, but we did meet before, right?
+# poke_kid_danielle [POKE_KID]
+640 Hi, hi! I’m a Pokémon!
+641 So sad... So bitter...
+642 I don’t want to be a Trainer. I want to be a Pokémon!
+643 Hi, hi! I’m a Pokémon!¶...You knew that, didn’t you?
+644 I’m so angry...
+# twins_emma_and_lil [TWINS]
+645 Emma: We’re tough because we battle together!
+646 Emma: Waaah!
+647 Emma: That was awesome! Are you maybe a Pokémon genius? You’re well deserving of respect!
+648 We won’t talk to people who have only one Pokémon!
+649 Emma: When I battle with Lil, we shouldn’t lose!
+650 Lil: We’re gonna crunch and munch you all up!
+651 Lil: Hwaaah!
+652 Lil: We’re going to be super-strong Trainers like you!¶I just decided now! Please cheer for us!
+653 We don’t talk to people who have only one Pokémon!
+654 Lil: You munched us all up last time, but it’s our turn now!
+# young_couple_ty_and_sue [YOUNG_COUPLE]
+655 Ty: You’re not supposed to intrude on my time with Sue!
+656 Ty: I only have eyes for Sue. Maybe that’s why we lost?
+657 Ty: Sue, even in defeat, you’re so beautiful...!
+658 Ty: I don’t want to do anything without Sue...¶Bring two Pokémon at least, OK?
+659 Ty: Did you come back to intrude on my time with Sue?
+660 Sue: Huh? You want to battle with me?¶I will if I can team with Ty!
+661 Sue: I’m sorry, Ty!
+662 Sue: We lost... Ty, I need a hug to make it all better!
+663 Sue: I only want to battle next to my sweet Ty.¶Don’t you have two Pokémon?
+664 Sue: Oh, it’s you again! I’ll battle if I can team with Ty!
+## route_209_gate_to_hearthome_city
+# rival_route_209_chimchar [RIVAL]
+665 Oh, yeah? I’ll show you something wicked, too!
+666 What the?! We’re in trouble?! But there’s no giving up on me!
+667 What just happened?! You’re telling me I lost?!
+# rival_route_209_piplup [RIVAL]
+668 Oh, yeah? I’ll show you something wicked, too!
+669 What the?! We’re in trouble?! But there’s no giving up on me!
+670 What just happened?! You’re telling me I lost?!
+# rival_route_209_turtwig [RIVAL]
+671 Oh, yeah? I’ll show you something wicked, too!
+672 What the?! We’re in trouble?! But there’s no giving up on me!
+673 What just happened?! You’re telling me I lost?!
+## route_209_lost_tower_2f
+# youngster_oliver [YOUNGSTER]
+674 Waah! Ghost! Get away! Eek! Help me, team!
+675 Hey... You’re no ghost...
+676 I had to come to the Lost Tower on a dare...¶I have to go to the top and use Defog there...
+## route_209_lost_tower_3f
+# pokefan_leonard [POKEFAN_MALE]
+677 I can’t explain it... Being here compels me to battle!
+678 Hunh?! What was I just doing?!
+679 The desire to do battle lingers on...¶Do such spirits of Pokémon still roam within these walls?
+# roughneck_kirby [ROUGHNECK]
+680 My Pokémon were taken from me... Team Galactic did it...¶Ever since, I’ve never forgiven their faces...
+681 Gwaaaaaah!
+682 I’m not doing my Pokémon any favors by ruining its memory like this...¶I can’t be wallowing around forever. I gotta move on and turn the page.
+## route_209_lost_tower_4f
+# belle_and_pa_beth_and_bob [BELLE_AND_PA]
+683 It makes no difference where we are.¶If you have Pokémon with you, I reckon you ought to battle.
+684 You’ve got a lot of giddyap and go in you!
+685 Over a long life, you’ll be certain to have some sad farewells.¶But I reckon there are also some new beginnings.
+686 Hahaha! I’m afraid y’all are no match for us with jus’ one of them Pokémon!
+687 My Pokémon is a lively one. Lemme show you how much!
+688 Well! Aren’t you the lively one!
+689 Them graves here in Lost Tower... Right’n here, inside my heart...¶Those are the places where my Pokémon remain...
+690 You haven’t got yerself two Pokémon?
+# pokefan_rebekah [POKEFAN_FEMALE]
+691 I need to shake off my sorrow... Please, battle with me!
+692 My sorrow has deepened...
+693 I won’t ever forget the Pokémon that I’ve spent time with, however fleeting.
+# young_couple_mike_and_nat [YOUNG_COUPLE]
+694 Mike: I can’t embarrass myself again. Not in front of my girlfriend!
+695 Mike: Awww, jeez. Man, that’s a downer...
+696 Mike: Coming here again brings back all kinds of memories of me and Nat.
+697 Mike: You can’t battle with us. Not with one Pokémon, anyway.
+698 Nat: I don’t want to look bad again. Not when my boyfriend is watching!
+699 Nat: This makes me feel hollow inside... Oh, so hollow...
+700 Nat: The Pokémon that brought me and Mike together is buried here...
+701 Nat: You do have at least two Pokémon, don’t you?
+## route_210_north
+# ace_trainer_alyssa [ACE_TRAINER_FEMALE]
+702 As an Ace Trainer, I have to take battles in stride.¶I need to stay cool and calm whether I win or lose.
+703 Aiyeeeeh! We lost!
+704 How dare you beat us! Go away! Go!
+705 Last time, I got a little emotional over losing...¶I’ll stay cool and calm today!
+# ace_trainer_ernest [ACE_TRAINER_MALE]
+706 You seem to have a lot of confidence. Let’s see if it’s justified!
+707 Haha! A total loss for me!
+708 You seem to have an abundance of talent. It’s pretty amazing.
+709 When I lost to you last time, I was just unlucky.
+# bird_keeper_brianna [BIRD_KEEPER]
+710 I’ll teach you about the charms of bird Pokémon!
+711 Well, that was surprising!
+712 The sight of you battling... It was simply a wonder to watch!
+713 Are you finally noticing the great qualities of bird Pokémon?
+714 Are you finally getting the attractive qualities of bird Pokémon?
+715 Wow. I admit to being surprised.
+# black_belt_adam [BLACK_BELT]
+716 This buff physique isn’t just for show!
+717 B-but! My buff physique!
+718 Why? Is it because my training isn’t enough?!
+719 My buff physique! Feast your eyes on it again!
+# double_team_zac_and_jen [DOUBLE_TEAM]
+720 Zac: Jen, watch this! I’m going to use everything you’ve taught me!
+721 Zac: Wow. Someone that’s even better than Jen...
+722 Zac: I don’t care if I get to meet the greatest Trainer in the region... I’d still rather learn from Jen.
+723 Zac: Would you be interested in battling the two of us at the same time?¶What I mean is, do you have two or more Pokémon with you?
+724 Zac: This time, I’m not gonna let you down, Jen! I promise!
+725 Jen: Here comes a Trainer. Zac, you ready? Let’s do this!
+726 Jen: I just got embarrassed in front of my little buddy here...
+727 Jen: Zac, I’m so sorry. I’m a failure as your instructor.
+728 Jen: Would you like to have a two-on-two Pokémon battle with us?
+729 Jen: Here comes our Trainer! Are you ready this time?
+# dragon_tamer_patrick [DRAGON_TAMER]
+730 Try not to be shocked when you lay your eyes on my Pokémon!
+731 Oh, my... Good golly ’n’ gosh...
+732 A dragon Pokémon’s real power is nothing like mine!
+733 You again?¶You must really like that dragon Pokémon I use.
+734 Oh... My... Gosh...
+# ninja_boy_davido [NINJA_BOY]
+735 A ninja can use all kinds of skills. Like this and like that!
+736 Hmm... My ninja techniques failed to work...
+737 There’s a ninja Gym Leader somewhere far away.¶I should become a devotee of theirs.
+738 What’s with you? You’re not a ninja yet?
+# ninja_boy_joel [NINJA_BOY]
+739 I just startled you!¶While you’re still struggling to recover, I’ll already be the winner!
+740 Oh, what’s that? You’re supposed to be fumbling more.
+741 I wanted a better reaction from you. Now I feel silly for hiding!
+742 You just saw me, and I bet you thought, “Long time no see.”¶While you’re still thinking that, I’ll already be the winner!
+# ninja_boy_nathan [NINJA_BOY]
+743 We ninjas appear where you least expect us!
+744 I didn’t expect to lose...
+745 While hiding, I think about what Pokémon must be thinking inside their Poké Balls.
+746 Wah! Another chance encounter with a foe who defeated me before!
+# veteran_brian [VETERAN]
+747 Very well. I’ve decided.¶I’ll battle one last time, with you, then I’m retiring as a Trainer.
+748 I’ve lost, but... What is this rush I feel?!
+749 Yes! This is fun! Pokémon are fun! Retire? Perish that thought!¶I’ll become a lot tougher. Next time, victory is mine!
+750 Your young power against my veteran technique...¶Let us battle again to see who wins this time!
+751 The power of youth... It’s startling.
+## route_210_south
+# belle_and_pa_ava_and_matt [BELLE_AND_PA]
+752 Matt: Uhohoho! I’ll show y’all how tightly I’ve bonded with my daughter!
+753 Matt: Parent-and-child power couldn’t get the job done.
+754 Matt: I reckon the bonds between you and your Pokémon are like the bonds parents share with their kids.
+755 Matt: Oh, there’s no way you could beat us both with one Pokémon.
+756 Matt: Ayuh? You’re here to check the bond I have with my daughter again?
+757 Ava: I can get away with slacking off if I have my Pokémon out!
+758 Ava: Oh, sheesh!
+759 Ava: Papa, I’m so sorry! I’ll work harder from tomorrow on!¶...Yup, tomorrow’s when I’m going to start working.
+760 Ava: You’re battling me and my pa. One Pokémon won’t cut it, dear!
+761 Ava: Oh, hi! It’s good y’all came calling on us again!¶I can take a break from work if I’m battling Pokémon. Lucky for me!
+# breeder_amber [BREEDER_FEMALE]
+762 I’m a rookie breeder, but I’ll do my very best!
+763 It’s all right! I’m still a rookie!
+764 The best way to raise Pokémon?¶...Hmm, when it comes right down to it, isn’t it all about love?
+765 I can’t be a rookie forever. I’ve learned a lot since we last met.
+# breeder_kahlil [BREEDER_MALE]
+766 Hey, check this out! Look at the luster of my Pokémon’s fur!
+767 Hey, hey, did you take a good look?
+768 The Veilstone Department Store is pretty impressive!¶Did you know they even sell Poffins?
+769 I brushed my party a lot. So we’d be ready for a rematch!
+# jogger_wyatt [JOGGER]
+770 I’m warmed up and limber. I’m OK to battle!
+771 ...Oh, serious woe. I wasn’t prepared emotionally for this.
+772 I wish I could just run from all this... Just joking.
+773 I’m going to keep running. Just as long as there’s a road...
+774 I’ve been training so I can have a rematch with you.¶I’m OK to battle!
+# ninja_boy_brennan [NINJA_BOY]
+775 I am one of the Ninja Trio! Being discovered means I must battle!
+776 I concede defeat...
+777 While I hid in the tall grass, I sensed Pokémon all around me!¶Furtive sounds of movement... Stifled cries... I heard them!
+778 You don’t remember me? I am one of the Ninja Trio! Being discovered means I must battle!
+# ninja_boy_bruce [NINJA_BOY]
+779 I am one of the Ninja Trio! Being discovered means I must battle!¶But how did you discover me? Don’t tell me you’re a ninja, too!
+780 I concede defeat...
+781 A Pokémon Trainer’s good at finding stuff, I guess.
+782 You should join us so we can form the Ninja Quartet!¶Anyway, let’s battle!
+# ninja_boy_fabian [NINJA_BOY]
+783 I am one of the Ninja Trio! Being discovered means I must battle!
+784 I concede defeat...
+785 My cover is blown, so what should I do?¶Maybe I’ll go catch some Contests in Hearthome City. Maybe I’ll do that.
+786 Do you remember me? I am one of the Ninja Trio! Being discovered means I must battle!
+# rancher_marco [RANCHER]
+787 My Pokémon toughened up while working on the ranch.¶I’m right proud of them!
+788 Hahahah! Your Pokémon sure can be counted on!
+789 When I cuddle with my Pokémon, I can feel not just their bodies’ warmth, but their compassion.
+790 Whoa! You’re that real-tough Trainer from before!¶Here are my ranch-toughened Pokémon! I’m right proud of them!
+# twins_teri_and_tia [TWINS]
+791 Teri: Yay! We’re gonna battle with lots of Pokémon!
+792 Teri: We tried really hard together, but we lost anyway.
+793 Teri: Our mommy is a twin, too.
+794 Teri: We want to battle with lots of Pokémon.
+795 Teri: Yay! We’re gonna battle with lots of Pokémon again!
+796 Tia: Yay! We’re all going to battle!
+797 Tia: We tried really hard together, but we couldn’t win anyway.
+798 Tia: When Mommy and Aunty and me and Teri get together, it’s really confusing and fun!
+799 Tia: Um, no. We all want to battle together.
+800 Tia: Yay! We’re all going to battle again!
+801 Teri: Even with both of us we lost.
+802 Tia: Yay! We’re gonna have another battle with three Trainers!
+803 Tia: We two couldn’t win.
+## route_211_east
+# bird_keeper_katherine [BIRD_KEEPER]
+804 I go everywhere with my NOCTOWL. We’re gonna show you owl best! Ha!
+805 We did our best. That’s what matters. Right?
+806 Even on cold days, just being with my NOCTOWL keeps me warm!
+807 I curled up inside my NOCTOWL’s wings and waited for you to return!
+# black_belt_sean [BLACK_BELT]
+808 Hah! Hah! I’m psyched for this! Here goes!
+809 I don’t get why we can’t win.
+810 I don’t reminisce over yesterday. I don’t think about tomorrow. I only live today to the fullest. That’s my policy!
+811 Hiyah! Hiyah! Hiyah! Hiyah! This time, I’m properly psyched!
+# ninja_boy_nick [NINJA_BOY]
+812 Speed is a ninja’s best weapon! Can you keep up?
+813 I did a lot to conceal myself, too...
+814 I’ll wait here for a weaker-looking Trainer and then ambush them!
+815 I became even faster! How can you hope to keep up?
+# ruin_maniac_harry [RUIN_MANIAC]
+816 Whilst exploring the ruins, I spotted a Trainer! I must investigate!
+817 My investigation has revealed the Trainer to be tough! Ouch...
+818 Celestic Town is an old town. I’m sure to find something cool.
+819 Whilst exploring the ruins, I spotted you again! I will now investigate!
+820 Whilst exploring the ruins, I spotted you again! I will investigate!
+821 My investigation revealed the Trainer to be tough!
+822 Whilst exploring the ruins, I spotted you yet again! I will investigate!
+## route_211_west
+# bird_keeper_alexandra [BIRD_KEEPER]
+823 Look at these beautiful wings!
+824 Oh, you! I’m going to peck you for that!
+825 There’s a bird Pokémon that can learn human speech! Did you know that?
+826 My bird Pokémon has such gorgeous wings.¶It must have been some sort of a mistake that we lost last time!
+# hiker_louis [HIKER]
+827 See how Mt. Coronet towers above us. I want to be big like that one day!
+828 You loom before me as a giant presence!
+829 Mt. Coronet has long been known as an ancient and mysterious mountain.
+830 Hmm?! You loom before me again?!¶You’re like Mt. Coronet that way!
+# ninja_boy_zach [NINJA_BOY]
+831 ZUBAT! Doesn’t that sound like a ninja bursting from cover?
+832 Oh! My ZUBAT tristars...
+833 Sowing confusion among the foe is one way a ninja battles.¶A Pokémon can’t overcome its confusion unless it switches out.
+834 The shinobi live by speed! I’ll get in my attacks before you do!
+835 The shinobi live by speed! I’ll get in my attacks before you!
+836 What’s with you? You didn’t give me any openings!
+## route_212_north
+# gentleman_jeremy [GENTLEMAN]
+837 If it pleases you, may I challenge you to a battle?
+838 Bravo! Your technique is impeccable for someone so young.
+839 Hahaha! I was invited by the master of the Pokémon Mansion.¶He’s promised to show me through his prized garden of Pokémon.
+840 If it pleases you, would you care for a rematch with me?
+841 If it pleases, would you care for a rematch with me?
+842 Your handling of Pokémon is impeccable.
+# lady_melissa [LADY]
+843 I’d like to begin now. Are you quite prepared?
+844 Oh! How terrible of you...
+845 You... You must have one fantastic teacher to be so good.
+846 We meet again. Are you quite prepared?
+847 Oh, I’m delighted to see you again. Are you prepared?
+848 Oh, how very impressive of you.
+# policeman_alex [POLICEMAN]
+849 I’m keeping my eyes open for crime. Anyone arousing suspicion here?
+850 Now, just hold on. I didn’t say that you were shady looking!
+851 Don’t go hanging out with any shady-looking characters! You hear?
+852 Patrolling night and day sure is exhausting... Yawn...
+853 Any shady-looking characters around? I’m always on the lookout for punks.¶Expecting some shady dude to actually pop up... Does that make me weird?
+# policeman_bobby [POLICEMAN]
+854 Hold it right there, citizen! Walking around at night is unsafe!
+855 You’ve got tough partners with you. Carry on, citizen. Carry on.
+856 Out so late? Does your mother know you’re out so late?
+857 Well, hello there!¶That’s very civil minded of you to say hello to your local Policeman!
+858 Didn’t I already give you a warning? It’s unsafe to walk around at night!
+# policeman_caleb [POLICEMAN]
+859 Whether there are problems or not, or if crimes have been committed or not, I still go out on patrol.
+860 Big trouble! Officer in need of assistance!
+861 Your toughness is too much! I’m in serious trouble!
+862 I don’t know how to say this, but maybe we patrol too much.
+863 Let me ask you a question! Are you tough enough to take me?
+# policeman_dylan [POLICEMAN]
+864 Let’s enjoy a fierce battle in the chilly night winds! Brrrr! Refreshing!
+865 I need to explain, all right? It was too dark and hard to see.
+866 Oops, I’d better get back to my beat before the boss radios me...
+867 Yo! Hanging tough, Trainer? Word! I’m trying to make my lingo more hip!
+868 Still training this late?¶That makes you either a bad kid or a good Trainer. Which one is it?
+# rich_boy_jason [RICH_BOY]
+869 My Pokémon sleeps in a bed I got from overseas.¶I’m very well off, if you haven’t noticed!
+870 What? Over already? Well, that’s fine. Rich people like me don’t fight.
+871 Oh, no. My Pokémon is worn out.¶I’d better let it sleep it off in the bed I had sent from overseas.
+872 I do this only because I love my Pokémon. Winning isn’t that important.
+# socialite_reina [SOCIALITE]
+873 I’ve never battled a young Trainer like yourself. It’s quite nerve wracking.
+874 Oh, dear... That wasn’t anything like battling with my friends.
+875 Usually, I’ll have matches with members of my social club.
+876 Oh, it’s you again, dear?¶It makes me a little nervous to ask, but may I have a rematch?
+877 Oh, it’s you again, dear?¶It makes me a little nervous, but may I have a rematch?
+878 Oh, dear... This isn’t anything like battling with my friends.
+## route_212_south
+# collector_dean [COLLECTOR]
+879 I’m proud of my Pokémon! Here, I’ll show you why!
+880 Youch! You sure showed me how tough you were.
+881 Oh, what have we here? That’s a Pokédex!¶It records Pokémon data upon sight? I’ve never seen one before!¶I heard you can move the sun or moon icon to check the Pokémon habitat map by time of day!
+882 I take down details in my notebook about Pokémon I’ve battled.¶I’ll write more data down about your Pokémon!
+# fisherman_josh [FISHERMAN]
+883 I wish some fishing-loving lady’d come along. But no, it’s all just Trainers.
+884 Sure, so I lost. But I’ll keep on fishing.
+885 If you know of any ladies that like fishing, help me reel ’em in!
+886 Umm... Yeah. Weren’t you that person who preferred Pokémon over fishing?
+# fisherman_juan [FISHERMAN]
+887 Can’t you see I’m fishing? Don’t talk! You’ll spook the fish!
+888 How do you like that? Both my catch and the win got away!
+889 Fishing and battling are delicate things--as am I. Is that wrong?
+890 You can see I’m fishing, can’t you? Then don’t talk to me! Geez!
+# fisherman_travis [FISHERMAN]
+891 Water Pokémon sure get happy when it rains. So do I!
+892 Oof. Just got trampled right under your feet that time!
+893 Yup, a kid like you should be running around outside, rain or shine.
+894 I’ve been fishing here ever since I lost to you.
+# parasol_lady_alexa [PARASOL_LADY]
+895 There are Pokémon that grow stronger when it’s raining.
+896 Like rain, my tears flow from losing... They call me the Rain Woman...
+897 I want to show off my pretty parasol, but it will get dirty in the rain.¶Oh, such a big dilemma!
+898 On rainy days, I get more energetic!
+899 Like rain, my tears fall from losing... They call me Rain Woman...
+# parasol_lady_sabrina [PARASOL_LADY]
+900 When it rains, I get more tense!
+901 It’s not very easy trying to battle while holding an umbrella.
+902 If it rained every day, I could have my umbrella open all the time.
+903 It’s not because it’s raining. I just love umbrellas!
+# policeman_danny [POLICEMAN]
+904 Your whole atmosphere is shady. Cooperate in this investigation!
+905 Defeated by sneakiness...
+906 I mistook your toughness as shadiness! It’s an honest mistake!
+907 We’re constantly on patrol. That way, it’s safe even at night.
+908 Whoa! Hold it right there! I’ve spotted a sneaky Trainer!
+909 Beaten by sneakiness again...
+# ranger_allison [RANGER_FEMALE]
+910 Protect the natural environment. That’s what we Rangers do!
+911 We’ve got to get tougher than this...
+912 I love how natural it is here. I wish I could live out here.
+913 What do you think? The environment is unharmed in this area.
+914 We have to get tougher than this...
+# ranger_jeffrey [RANGER_MALE]
+915 Heya, Trainer! Are you being good to Mother Nature?
+916 Good. You seem to be a kindhearted Trainer.
+917 Listen, people and Pokémon, we’re all a part of Mother Nature.
+918 Heya, long time!¶Are you enjoying your nature-filled adventure with Pokémon?
+# ranger_taylor [RANGER_MALE]
+919 Hi, Trainer! Can you keep up with me?
+920 You’ve got energy to burn!
+921 Even if a battle gets heated, don’t break branches off trees or anything.
+922 You’re that energetic Trainer! I bet you can’t keep up this time!
+923 Hey! You’re that high-energy Trainer! I bet you can’t keep up with us now!
+# scientist_shaun [SCIENTIST]
+924 Oh? Here comes a nice-looking Trainer. This is worth evaluation.
+925 Our research has arrived at this one conclusion: you’re a tough one!
+926 A huge variety of Pokémon live in the Great Marsh.¶You see, countless years ago, this whole area was under the sea.
+927 Oh, how do you do? May I investigate how much tougher you’ve become since our last encounter?
+928 Our research arrived at this one conclusion: you’re tough!
+# scientist_stefano [SCIENTIST]
+929 I find it reassuring to be on this damp soil...
+930 Ufufufufu... You had to beat me...
+931 It feels good to mope here after a loss... Ufufufufu...
+932 Is Damp my favorite Pokémon ability? Fufufu... Anything will do...
+## route_213
+# beauty_cyndy [BEAUTY]
+933 Let me demonstrate my technique. It’s how this grown-up battles.
+934 Oh, my gosh! You attack that savagely?
+935 You’re so much more of a Trainer than you look!
+936 OK, this time I’ll really show you how a grown-up battles!
+937 Give this grown-up another chance to demonstrate her technique.
+938 That’s how you attack? So harshly?
+# fisherman_kenneth [FISHERMAN]
+939 Waah! Now! Just now! I was just about to reel it in!
+940 You need to have more respect for a grown-up...
+941 Go on. Don’t be shy about going up to people to hear what they have to say...¶Just don’t you talk to me.
+942 Waah! Now! Just now! I was just about to reel it in!¶...Right. You again!
+# sailor_paul [SAILOR]
+943 Traveling alone, are you? That’s impressive! How about we battle?
+944 You’re good, pip-squeak!
+945 Maybe I’ll go work out down at the restaurant again.¶That place gets different people in every day, and they all like battles.
+946 Hey, lonesome traveler! Let’s break the monotony with another battle!
+# swimmer_evan [SWIMMER_MALE]
+947 Brr... I’m starting to get chilly. I could use a win to get warmed up.
+948 The chill of the sea, and the coldness of defeat...¶It’s a double whammy.
+949 Look at my lips... They’re the color of prunes!
+950 Brr... I’m starting to feel chilly. How about a hot Pokémon battle?
+# swimmer_haley [SWIMMER_FEMALE]
+951 Hi, wave-riding Trainer! How about a battle on the sea?
+952 You sure schooled me there.
+953 Maybe I should switch to surfing, too...
+954 Hi, we meet again! Wave-riding Trainer!
+# swimmer_mary [SWIMMER_FEMALE]
+955 Hello, there! Aren’t you going to swim?
+956 What’s saltier? My tears or the sea...
+957 There aren’t many sea routes that you can swim in Sinnoh.¶It makes me want to take a vacation in the Hoenn region.
+958 When I see people surfing, I don’t feel jealous or anything.¶I just simply love to swim!
+# swimmer_sheltin [SWIMMER_MALE]
+959 I swim the whole year round. I’m not losing a battle at sea!
+960 I lost at sea! But I swim here the whole year round!
+961 When you’re out at sea, Water-type Pokémon look more lively.
+962 I love the sea. It was only by fluke that I lost last time.
+# tuber_chelsea [TUBER_FEMALE]
+963 Ehehe... I can battle, too!
+964 Losing made me all hungry now.
+965 That cloud looks like giant ice cream! I bet it tastes yummy!
+966 I’ve been dawdling here all this time!
+967 I’ve been lounging here all this time!
+968 I lost, and now I feel hungry.
+# tuber_jared [TUBER_MALE]
+969 Isn’t this nice? I love my inflatable tube!
+970 It’s not easy trying to move holding on to this inflatable tube.
+971 Mom blew up my inflatable tube for me. I ran out of breath just opening it!
+972 You can come back all you like, but you can’t have my inflatable tube!
+973 I couldn’t move very well because my inflatable tube got in the way!
+## route_214
+# beauty_devon [BEAUTY]
+974 Oh? A little kid like you is going to teach me about Pokémon?
+975 Wow, is that right?
+976 There are so many kinds of Pokémon. I can’t decide which one to pamper.
+977 Yoohoo, little kid! Can you teach me some more about Pokémon?
+# collector_brady [COLLECTOR]
+978 What’s that?!¶You say you have a Pokédex? An authentic one!
+979 Your Pokédex fills me with such envy, envy, envy...
+980 There’s all kinds of Trainers with all sorts of Pokémon with them.¶The more you battle, the more your Pokédex is filled!
+981 Ooh, thank you!¶You came back to show me your Pokédex because I don’t have one!
+# collector_douglas [COLLECTOR]
+982 For the sake of my collection, I take on people I know I can’t beat. That’s what a Collector does.
+983 That attack right then was remarkable! You ought to be proud of it!
+984 I take pride in having Pokémon that others don’t.¶Oh, I’m also proud about winning second prize in one of Jubilife TV’s drawings.
+985 For the sake of my collection, I keep battling people I can’t beat.¶That’s what a Collector does.
+# collector_jamal [COLLECTOR]
+986 To find my favorite Pokémon, I’ll go east, west, or any which way!
+987 But they’re rare Pokémon!
+988 If you’re trying to find the Pokémon you want, you need to go everywhere!¶Not just east and west, either. South and north are important, too!
+989 For my favorite Pokémon, I’ll go east, west, or any which way!¶...Saying that, I’ve been wandering around here all this time.
+# pi_carlos [PI]
+990 When I toss this coin, you call it. Heads, we battle.¶Tails, we battle!¶Now, how will this play out, my friend?
+991 The coin came up tails, and like it, my Pokémon is facedown...
+992 I flipped a coin when I was ten. I decided to live in Sinnoh then.
+993 Luck wasn’t with me last time, but I’m feeling good about this. My lucky coin tells me so!
+994 I wasn’t lucky the other day. Things will be different today.
+995 I guessed wrong too often.
+# psychic_abigail [PSYCHIC_FEMALE]
+996 There! Behind you!
+997 My plan to spook you didn’t go over well at all.
+998 You might be tough, but let down your guard at your own risk!
+999 Wah! That thing curled around your neck!¶...Nice scarf, kid!
+1000 My plan to spook you didn’t go over at all.
+# psychic_mitchell [PSYCHIC_MALE]
+1001 I’d sensed the presence of a Trainer for a while. It was you!
+1002 Defeating you will be no easy matter.
+1003 Is it possible to become more powerful by understanding Pokémon?
+1004 I was certain that you’d return. I sensed your presence, you see.
+# ruin_maniac_bryan [RUIN_MANIAC]
+1005 Ah-ha! I found me a Trainer!¶I challenge you to battle with the Pokémon I’ve found!
+1006 It’s a challenge trying to win with Pokémon one isn’t familiar with...
+1007 Discovery is the treasure I seek. Collecting a lot is my life!
+# ruin_maniac_ronald [RUIN_MANIAC]
+1008 I travel all over the world in search of mysteries.
+1009 Gasp... One more... Gasp... It’s like I went on a diet...
+1010 There are mysteries waiting for me to investigate around the world.¶This is no time to be feeling sorry for myself.
+1011 There’s an endless supply of mysteries around the world.¶Running into you here just happens to be one such mystery!
+## route_215
+# ace_trainer_dennis [ACE_TRAINER_MALE]
+1012 I’ll take on anyone! It can only make me stronger!
+1013 You won and I lost, but the both of us gained something from this.
+1014 In a Pokémon battle, it doesn’t matter how old or young you are.¶Your gender doesn’t matter, either. Nothing like that means anything!
+1015 I’ll battle against people who’ve beaten me again and again.¶By doing that, we both grow a little as Trainers.
+# ace_trainer_maya [ACE_TRAINER_FEMALE]
+1016 I’m taking the Veilstone Gym challenge. But first...
+1017 ...My confidence is crushed.
+1018 I think about Pokémon all day long. I was confident, you know.
+1019 Oh, it’s you again!¶I’ve regained my confidence. Let’s have another battle!
+1020 You made me lose my confidence...
+# black_belt_derek [BLACK_BELT]
+1021 Check the sharpness of my fighting Pokémon’s moves.
+1022 You’ve dulled its sharpness...
+1023 Back to training for us!
+1024 I sharpened my Pokémon’s moves more for when I saw you again!
+# black_belt_gregory [BLACK_BELT]
+1025 You come along with your heart pounding!¶You think you can win like that?! Hiyah!
+1026 Gurgle...
+1027 If I lose here, I wouldn’t stand a chance at the Battle Frontier.¶Not against those hard-core pros, I wouldn’t!
+1028 Am I lost, you ask? I merely feigned it! Hiyah!
+# black_belt_nathaniel [BLACK_BELT]
+1029 Every drop of sweat I shed makes me that much stronger!
+1030 I should be lighter by the amount of sweat I just shed!
+1031 It’s time for another workout. The more I sweat, the tougher I get!
+1032 We’re going to win this time!¶Don’t believe me? Then you test it out!
+# jogger_craig [JOGGER]
+1033 If I battle now, won’t it mess up my usual pace?
+1034 My pace is completely off...
+1035 Sticking to one’s own goal is more important than it seems.¶If you match your goal with someone else, you’ll lose your identity.
+1036 Well, yes, sometimes I do walk. I even stop on occasion.¶I am human, after all.
+1037 Up till now, I’d maintained my pace. But seeing you threw me off!
+# jogger_scott [JOGGER]
+1038 Hufff-huff, huff-huff. Want-huff a battle-huff?
+1039 Huff-huff, we-huff lose-huff.
+1040 Bye-huff now-huff. Huff-huff, huff-huff.
+1041 Running-huff is-huff good-huff. Over-huff doing-huff it isn’t-huff! Huff-huff, huff-huff.
+1042 Huff-huff, huff-huff. We-huff meet-huff again-huff?
+# ruin_maniac_calvin [RUIN_MANIAC]
+1043 I’m a treasure hunter.¶Today, the loot is a victory from you!
+1044 I can’t win. You’re too strong for me to win.
+1045 If one’s after treasures, maybe the Underground is the better choice.
+1046 I’m a treasure hunter.¶This time for sure, the loot is victory over you!
+## route_216
+# ace_trainer_blake [ACE_TRAINER_SNOW_MALE]
+1047 I’m an elite battler, but cold is my nemesis!
+1048 But, how...? Am I weak at battling, too?
+1049 I’d rather be asleep in the lodge’s bed...¶I can’t take this cold...
+1050 I’m an elite at battling, but cold is my nemesis!
+# ace_trainer_garrett [ACE_TRAINER_SNOW_MALE]
+1051 I always play for keeps! This isn’t practice!
+1052 Good job! That was an excellent battle.
+1053 If you don’t play for keeps, you’ll lose battles you should be dominating.
+1054 When I lost to you last time, I was battling for keeps.¶But this time, I really mean it. This is seriously for keeps!
+# ace_trainer_laura [ACE_TRAINER_SNOW_FEMALE]
+1055 I’m fully kitted up and equipped! Anytime will be fine!
+1056 Hunh?!
+1057 Perhaps I should maybe change into a more comfy outfit...
+1058 I’m fully equipped again today! Anytime you’re ready will be fine!
+# ace_trainer_maria [ACE_TRAINER_SNOW_FEMALE]
+1059 To be ready to answer any call! To be ready to accept any challenge!¶That is the way of a Trainer!
+1060 Oh, yeah? Eat snowball, punk!
+1061 You can make all the preparations in the world, but if it doesn’t work, it doesn’t work.
+1062 I got everything ready so we could have a rematch whenever you come.
+# black_belt_philip [BLACK_BELT]
+1063 I can withstand this cold. That means I can take any kind of attack!
+1064 Huh? It’s over, you say?
+1065 Oh, gosh, this is bad! I think I’m losing feeling all over my body!
+1066 Oh? I’ve seen your face before. What say we battle?
+# skier_andrea [SKIER_FEMALE]
+1067 How do you expect to battle in this heavy snow?
+1068 The winds of victory shifted...
+1069 It’s so cold here, but here you are, so full of energy.¶I guess you kids are made tougher than people my age.
+1070 Why would you wander around here? You must really like this area.
+1071 Why would you wander around here? You must really like it here.
+# skier_bradley [SKIER_MALE]
+1072 I’m skiing right now, but OK. As we Skiers say, “Spur thing!”
+1073 ...I’ve hit an ice patch!
+1074 I quite enjoyed that battle! Let us meet again. Slalom!
+1075 We might get snowbound, but why not? It’s on the “spur” of the moment!
+# skier_edward [SKIER_MALE]
+1076 Are you a novice? Or around midlevel?
+1077 I never expected you to be an expert...
+1078 You know how to play your Pokémon with an edge!
+1079 Knowing you to be an expert, I challenge you to a rematch!
+1080 I can see why you’re an expert...
+# skier_kaitlyn [SKIER_FEMALE]
+1081 The fun things about winter! One, skiing! Two, Pokémon!
+1082 Snivel...
+1083 If it was skiing, I wouldn’t lose. I should go ski with my Pokémon...
+1084 You’re a better Trainer than a skier. But I’ll challenge you again anyway!
+## route_217
+# ace_trainer_dalton [ACE_TRAINER_SNOW_MALE]
+1085 This cold is but nothing compared to the fire that burns in my heart!
+1086 Your heart burns as hot as mine!
+1087 The weather clears up sometimes. The view is breathtaking then.
+1088 We’ll come at you with our hearts ablaze!
+# ace_trainer_olivia [ACE_TRAINER_SNOW_FEMALE]
+1089 Wh-what is it? P-Pokémon battle?!
+1090 Whew... You are alive, aren’t you?
+1091 Around these parts, perhaps because of all the snow, there are many folktales of hauntings...
+1092 This isn’t like last time. See how much I’ve trained since then!
+1093 Whew... You’re overtrained for me.
+# black_belt_luke [BLACK_BELT]
+1094 I dress light wherever I go. Hiyah!
+1095 Achoo!
+1096 Maybe I’ll dress warm and come back. Hiyah!
+1097 Lightly dressed like always. Hiyah!
+# ninja_boy_ethan [NINJA_BOY]
+1098 There are several clans of ninjas. Are you from the Iga clan? Or Kouga?
+1099 I’m not much of a ninja either way...
+1100 I wonder why everyone stops being a ninja when they grow up?
+1101 I forged my willpower in the snow! Witness my snowy might!
+# ninja_boy_matthew [NINJA_BOY]
+1102 Poof!¶You’ve got a good eye spotting me!
+1103 You also saw through my weak spots...
+1104 I’ll play with my Pokémon--even in a blizzard!
+1105 Poof!¶You saw through my camouflage again!
+# skier_bjorn [SKIER_MALE]
+1106 We Skiers feel Mother Nature through the soles of our feet!
+1107 I got a good taste of your power!
+1108 Trainers get an appreciation of life through Pokémon. At least I think so.
+1109 I knew you were headed here. I felt it with the soles of my feet!
+1110 I knew you were headed back here. I felt it with the soles of my feet!
+# skier_lexie [SKIER_FEMALE]
+1111 I’ve been skiing with Pokémon since I was just five years old.
+1112 Hunh, what...? I repeat, hunh, what...?
+1113 The scenery doesn’t change very much around here. Don’t go getting lost!
+1114 Oh... Did you maybe get lost again? You should pay more attention!
+# skier_madison [SKIER_FEMALE]
+1115 Rainy days make me feel blue...¶But the instant it starts to snow, I’m as happy as can be!
+1116 The conditions weren’t very good.
+1117 Can any of your Pokémon use that hidden move to climb cliffs?
+1118 You really must like snow.¶After all, if you didn’t, I doubt that you’d come here so often!
+# skier_shawn [SKIER_MALE]
+1119 I’ll show you the techniques I had drummed into me at ski school!
+1120 I don’t believe it... My techniques were rebuffed...
+1121 Maybe I should’ve studied at the Trainers’ school instead...
+1122 Since I lost to you last time, I redid my training at ski school!
+## route_218
+# fisherman_luc [FISHERMAN]
+1123 Yeah, yeah... Nothing’s biting!
+1124 Can’t catch a fish! Can’t catch a break!
+1125 I was counting on strength in numbers, but...¶Packing it in and going home sounds good at a time like this...
+1126 Yeah, yeah... Nothing’s biting today either.
+# fisherman_miguel [FISHERMAN]
+1127 Outdoor fishing for the win!¶Shouting doesn’t help my fishing any, but shout I must!
+1128 Gwaaah! This is hurting!
+1129 Oh, right... My shouting is scaring away the Pokémon.
+1130 Super outdoor fishing! Shouting still doesn’t help!
+# guitarist_tony [GUITARIST]
+1131 Let it rock! It’s the rhythm of battle!
+1132 Can you hear it? That’s my guitar weeping...
+1133 I’m too torn up to sing anymore... I am so cool that way...
+1134 Rock ’n’ roll! We’ll beat it out again! Our rhythm of battle!
+# sailor_skyler [SAILOR]
+1135 A man of the sea is also a man of Pokémon!
+1136 Anchors away!
+1137 You’ve got what it takes to be a Trainer among Trainers!
+1138 Hard to starboard! That’s a sharp turn to the right!¶Hard to port! And that’s a sharp turn to the left!
+## route_219
+# tuber_mariel [TUBER_FEMALE]
+1139 I can’t swim without my inflatable tube. But my Pokémon might be strong!
+1140 They weren’t tough, my Pokémon...
+1141 My mommy said that Professor Rowan is really kindhearted.
+1142 Oh! You’re the Trainer who played with us before!¶Can you see if my Pokémon have grown stronger?
+# tuber_trenton [TUBER_MALE]
+1143 I love my inflatable tube. So I admire jellyfish Pokémon!
+1144 I’m drifting away...
+1145 I wish Professor Rowan would give me a Pokédex.¶But that old guy looks kind of scary.
+1146 I love my inflatable tube. So I admire jellyfish Pokémon.¶Won’t you hang out with us and just bob around on the waves?
+## route_220
+# swimmer_adrian [SWIMMER_MALE]
+1147 I only live to swim. Teach me what’s so fun about Pokémon!
+1148 Oh, yeah, that was fun! I learned something good!
+1149 It’s what I live for! Pokémon!
+1150 Hey, didn’t you teach me what’s so fun about Pokémon?¶Teach me more. I’m eager to learn!
+# swimmer_claire [SWIMMER_FEMALE]
+1151 I bought a new bikini! It’s this year’s newest model!
+1152 Psssssh!
+1153 I bought the wrong size of bikini. It’s a little too snug...
+1154 Did I show you already? My bikini, new for this year!
+# swimmer_erica [SWIMMER_FEMALE]
+1155 The human body floats more easily in the sea, so it’s easy to swim!
+1156 The sea is salty, but all I taste is bitterness...
+1157 I’ve got that sinking feeling...
+1158 Pokémon can stay afloat even while carrying someone. That’s so cool!
+# swimmer_erik [SWIMMER_MALE]
+1159 On your marks, get set, go!¶...When I say that, let’s start.
+1160 Yow-ow-ow-ow! My leg’s cramped up!
+1161 I forgot to do my stretching exercises...
+1162 Hi, I was waiting for you! Ready? On your marks, get set...
+# swimmer_jessica [SWIMMER_FEMALE]
+1163 Swimming is a workout for your entire body.¶Jump in and swim! Swim, you!
+1164 Sunk like a stone!
+1165 Well, Pokémon’s one thing, but you should take up swimming, too!
+1166 Hiya, Pokémon-riding Trainer! You should be swimming like me!
+# swimmer_katelyn [SWIMMER_FEMALE]
+1167 I may not look it now, but I’m a star. I’m always with my Pokémon.
+1168 I lost, but at least I had fun.
+1169 If it were an underwater Pokémon show, I would have shined.
+1170 Oh, hi! Are you back to see our Pokémon show again?
+# swimmer_vincent [SWIMMER_MALE]
+1171 OK! Get your breathing in order! OK! You’re ready to go!
+1172 I let my momentum falter...
+1173 Listen, I have something important to say to you.¶Don’t drown in your own talent.
+1174 OK! You’re ready to go! This time, I’m going for the win!
+## route_221
+# ace_trainer_jake [ACE_TRAINER_MALE]
+1175 They call me an Ace Trainer.¶Allow me to demonstrate the talent that makes me so!
+1176 I’m burning with jealousy over your raw talent!
+1177 I think keeping up the effort to better yourself is a talent in itself.
+1178 Last time, I stumbled before I could showcase my talent.¶This time, I’ll conclusively demonstrate the might of an Ace Trainer!
+1179 Last time, you beat me before I had a chance to show you my skill.¶This time, I’ll shows you why they consider me an ace!
+1180 I’m burning with jealousy over your talent!
+# ace_trainer_shannon [ACE_TRAINER_FEMALE]
+1181 Really? So you think you can beat me? I’m an Ace Trainer, you do realize?
+1182 I admit defeat...
+1183 Beaten in battle, but not in spirit. That’s the mark of a real Ace Trainer.
+1184 Ace Trainers always work to improve their natural-born talents.
+1185 I see... I have to concede defeat.
+# collector_ivan [COLLECTOR]
+1186 Are you going to the Pal Park, too?¶For you, I’m willing to show off my prized Pokémon!
+1187 So? Hot stuff, huh? That’s why I’m so proud of my Pokémon!
+1188 Pal Park, huh? I wonder what kinds of Pokémon you can see there?
+1189 Listen, did you go to the Pal Park? What was it like? What was it like?
+1190 You’re one enthusiastic Trainer.
+# fisherman_cory [FISHERMAN]
+1191 I like fishing, no question. But battling? That’s what I love!
+1192 Sploosh!
+1193 If you don’t know how to fish, you’re missing half of life’s enjoyment.¶If you don’t know Pokémon... You’re missing out on all of it!
+1194 Come on, battle me again! You know I love to fish and battle!
+# swimmer_dillon [SWIMMER_MALE]
+1195 Well? Does it look like I’m swimming gracefully?
+1196 I’m finally feeling fatigued...
+1197 I may look like I’m swimming gracefully, but beneath the surface I’m kicking furiously.
+1198 You were attracted by my graceful swimming again, weren’t you?
+# swimmer_vanessa [SWIMMER_FEMALE]
+1199 One thing about Water-type Pokémon: There’s a huge variety!¶I’ll show you the Water-type Pokémon I chose and why I’m so proud of them!
+1200 I can’t boast when I lose... I’m so disappointed...
+1201 Sure I lost, but watch me! I’ll get tougher with water Pokémon.
+1202 This time, my water Pokémon will show you why I’m so proud of them!
+## route_222
+# beauty_nicola [BEAUTY]
+1203 After enjoying a meal at the hotel restaurant, one has a battle.¶That’s the social etiquette.
+1204 Enchanting.
+1205 Personally, I would much rather pamper Pokémon than make them battle.
+1206 I only seem to run into you after I go to the restaurant.¶Etiquette calls for a battle after a meal. Shall we?
+# fisherman_alec [FISHERMAN]
+1207 Hi, traveler! How would you like to battle?
+1208 You’ve bested this fisherman traveler.
+1209 I like to fish. You’re a traveler.¶Farewell, until we meet again!
+1210 Hi, traveler!¶I’ve forgotten your name, but we’ve battled before, haven’t we?
+1211 You sure showed me up.
+# fisherman_brett [FISHERMAN]
+1212 Well, I am fishing, but...¶Very well! I accept your challenge!
+1213 A bittersweet smile is on my lips.
+1214 I’ve gone down in defeat. Whatever more is there to say?
+1215 Well, just as before, I’m fishing, but...¶Very well! I accept your challenge!
+# fisherman_cole [FISHERMAN]
+1216 If I stare at the water’s surface for too long, I begin to forget what I was doing in the first place.
+1217 I don’t know how, but I lost!
+1218 Oh, right... I was fishing, wasn’t I?
+1219 When I looked up from staring at the water’s surface, I saw your face.¶I’m not sure about what I was just doing, but do you want to battle?
+# fisherman_george [FISHERMAN]
+1220 I’m getting bored of fishing. Let’s have a quick battle!
+1221 I’ve been done in...
+1222 Thanks for that! It was a good change of pace for me.
+1223 Yo! I remember how our battle was a good change of pace before.¶Let’s have another quick battle!
+# policeman_thomas [POLICEMAN]
+1224 Who’s there?! What do you think you’re doing?!
+1225 I happen to be rather jumpy, so everyone looks suspicious to me.
+1226 I’m easy to scare, and yet here I am on patrol. Funny how things go.
+1227 At night, I get tense and nervous. I don’t know why.
+1228 I’ll repeat myself! Who’s there?! What do you think you’re doing?!
+# rich_boy_trey [RICH_BOY]
+1229 I need to escape these doldrums... You can keep me company.
+1230 That did liberate me from the doldrums, but at what price...
+1231 I’m going back to the hotel to rest! I find you exceedingly tiresome!
+1232 I’m afraid I’m in the doldrums again. You shall keep me company again!
+1233 Ah, it’s you. I’m bored yet again. Care to break the monotony?
+1234 The monotony was broken, but...
+# sailor_luther [SAILOR]
+1235 My dream’s a big one!¶I want to battle every kind of Pokémon from around the world!
+1236 I lost, but I am one step closer to realizing my dream!
+1237 Listen, you! Whatever happens, never lose sight of your dream!
+1238 All right, you!¶Help me realize my dream of battling every kind of Pokémon there is!
+# sailor_marc [SAILOR]
+1239 Oh, we’ll ride upon the sea, in a boat, just you and me!¶That’s the way of the Sailor! Way of the Sailor. Sing it!
+1240 Your Pokémon... They’re looking good!
+1241 You ought to think about becoming a Sailor yourself.¶It’s been great to be able to visit different places around the world.
+1242 Oh, we’ll ride upon the sea, in a boat, just you and me!¶That’s the way of the Sailor! Way of the Sailor. You sing, too!
+# tuber_conner [TUBER_MALE]
+1243 Look, look! Look at my Pokémon! It’s really cool!
+1244 Wowee! I had to hold on tight to my inflatable tube!
+1245 Pools are OK, but I like the sea because Pokémon live there.
+1246 Yay! You came to see my Pokémon again, right? Look, look!
+# tuber_holly [TUBER_FEMALE]
+1247 Listen, listen! Can you tell me what kind of Pokémon you have?
+1248 You’re so tough. I’m stunned...
+1249 I want to hang on to a BUIZEL and just bob around.
+1250 Listen, listen! Did you find any new kinds of Pokémon?
+## route_222_west_house
+# poke_kid_janet [POKE_KID]
+1251 Bika bikabika! Pigachu!
+1252 Pikachu...
+1253 Pika...¶I’ll need a lot more practice to become a real PIKACHU...
+## route_223
+# sailor_zachariah [SAILOR]
+1254 I came out here because I wanted to see the Pokémon League for myself.
+1255 I’m shocked... No, really, I am.
+1256 The way I battle now, well, I can only look at the Pokémon League!¶You, go on! You go to the Pokémon League for me, too!
+1257 I’ve been training here in hopes of going to the Pokémon League.
+1258 I’m shocked... No, really.
+# swimmer_aubree [SWIMMER_FEMALE]
+1259 Excuse me for wearing my bikini!
+1260 Was I multitasking too much, battling and swimming at the same time?
+1261 When I’m in my bikini, I’m at a loss about where to carry my Poké Balls!
+1262 Giggle... Excuse me for wearing my bikini!
+# swimmer_cassandra [SWIMMER_FEMALE]
+1263 Did you know, I was crowned the champion of a swimsuit contest!¶So now, I’m trying to win a title at a Pokémon Contest!
+1264 I’m speechless! I never lose when I’m in my swimsuit!
+1265 I shouldn’t be worried about what bikini to wear.¶The first thing to do is consider what Pokémon I should be using!
+1266 I’m so wonderful, I won a swimsuit contest.¶I’m going to take you on so that I can win a Pokémon Contest!
+# swimmer_colton [SWIMMER_MALE]
+1267 To swim every sea there is... That’s my dream!
+1268 Boo! I’m not done with my dream!
+1269 What is the sea like in places like the Kanto and Hoenn regions?
+1270 Challenging every Pokémon League... That’s another of my dreams!
+# swimmer_crystal [SWIMMER_FEMALE]
+1271 Your Pokémon doesn’t seem to be tiring at all from carrying you on its back.¶Let me see how strong it is!
+1272 I can’t take any more... I’m all tired out!
+1273 While floating here, I think about everything and nothing.¶Like how I should battle next, and what’s for dinner tomorrow, and...
+1274 How much stronger have your Pokémon become?¶Let me check ’em out, OK?
+1275 How much stronger did your Pokémon become?¶Let me check for you, OK?
+1276 I’ve had my fill...
+# swimmer_francisco [SWIMMER_MALE]
+1277 The sea around these parts is harsh. As am I!
+1278 The world is so harsh...
+1279 What? You’ve got that many Gym Badges? No wonder you’re so tough...
+1280 It’s me again! The harsh sea here should have toughened me up more!
+1281 It’s me again! The harsh sea here should have toughened me up!
+1282 The world remains as harsh as ever...
+# swimmer_gabrielle [SWIMMER_FEMALE]
+1283 My favorite kind of guy is someone that looks good out on the open sea!
+1284 The tide is going out...
+1285 Don’t get me wrong, it’s not as if I don’t like mountain men.¶But, you know, my most favorite kind of guy looks great with Pokémon!
+1286 Hello again! You’re that Trainer who looks keen with your Pokémon!
+# swimmer_miranda [SWIMMER_FEMALE]
+1287 I’m determined to go to the Pokémon League, no matter how hard it is.
+1288 Th-this is so hard...
+1289 Losing won’t make me quit. I mean, this is my dream!¶The Pokémon League isn’t going anywhere, either.
+1290 It doesn’t matter how long it takes, I’m going to the Pokémon League!
+# swimmer_oscar [SWIMMER_MALE]
+1291 I train at a Pokémon Gym, too.¶Don’t think you’re going to win easily!
+1292 Master Wake... I mean, Crasher Wake, sorry!
+1293 What to do... Train at the Gym again, or train by myself...
+1294 I trained at the Gym after you beat me. Let’s do it, gang!
+# swimmer_paige [SWIMMER_FEMALE]
+1295 Deep breathing before battle! Breathe in...and out!
+1296 Breathe in...and out. Breathe in...and out!
+1297 Deep breathing after battle, too! Breathe in...and out!
+1298 Deep breathing always! Breathe in...and out!
+# swimmer_ricardo [SWIMMER_MALE]
+1299 It might not look like it, but I’m traveling now.
+1300 You’ve got the upper hand on me.
+1301 But you can be sure that there will be bigger challenges in front of you.¶Go! Go as far as you can! You alone can broaden your horizons.
+1302 I’m still on my journey... Let’s have a battle!
+# swimmer_troy [SWIMMER_MALE]
+1303 Yes, I know I can surf, but I’d rather swim instead.¶It does seem weird, I agree.
+1304 Kaploosh!
+1305 If you don’t know how, I’m willing to show you how to swim.
+1306 If you rely on your Pokémon all the time, you’ll never learn how to swim!
+# swimmer_wesley [SWIMMER_MALE]
+1307 I’ve decided! I’m off to the Pokémon League if I win!
+1308 Blblblblugh...
+1309 It’s OK. Just let me float away like driftwood...
+1310 This is it! I’m going to beat you, then I’m off to the Pokémon League!
+1311 I’ve decided! If I finally beat you, I’m challenging the Pokémon League!
+## route_224
+# ace_trainer_jamie [ACE_TRAINER_FEMALE]
+1312 I constantly analyze Pokémon and various battles on my laptop.
+1313 ...Things don’t always work out according to my calculations...
+1314 I had a lot of fun battling with you, though.¶I wonder if I can analyze the battle data properly?¶I could use a rematch to get some additional data.
+1315 I analyzed our last battle on my laptop.
+# ace_trainer_ruben [ACE_TRAINER_MALE]
+1316 There’s something about you... You’re not just anybody.¶I challenge you!
+1317 You’re at a different level of expertise for sure!
+1318 You’ve won countless times... That has made you very powerful.
+1319 There’s something about you... You still remain extraordinary.¶I challenge you again!
+# black_belt_carl [BLACK_BELT]
+1320 All right, my Pokémon squad! Get out there and kick up a storm!
+1321 The squad failed to hit its stride...
+1322 Hmm...¶Gazing out over the sea doesn’t do a thing for toughening up my Pokémon!
+1323 Ah, it’s been a long time!¶I have been toughening my fists against the sea, just as before!
+# dragon_tamer_hayden [DRAGON_TAMER]
+1324 My dragon Pokémon chose to become powerful here. They sure like it!
+1325 Your battle style... So savage...
+1326 It’s been several years since I left the Dragon’s Den.¶I’ve got to say, your Pokémon are in the top class for toughness.
+1327 My dragon Pokémon chose to remain here to become powerful.
+1328 Your battle style...
+# psychic_brittney [PSYCHIC_FEMALE]
+1329 There is nothing here... And yet there is a power lurking...¶Were you drawn by it, as well?
+1330 The power that slumbers within you... It is rather marvelous indeed...
+1331 A place where nothing else exists...¶A place such as that is better suited to awaken the power within.
+1332 Do you see now? You’ve come back again.¶There must be something that draws you to this place...
+1333 See? You’ve come back again.¶There must be something that draws you here...
+1334 The power that slumbers within you... It is rather marvelous...
+# psychic_maxwell [PSYCHIC_MALE]
+1335 For some reason I was drawn here, and it is here that I met you...¶I want to know what all this means!
+1336 I see...¶So that’s what it means...
+1337 I feel... I feel some sort of a mystic presence emanating from here...
+1338 Why have you come back to this spot? I want to know what all this means!
+1339 I see...¶So that’s what it was...
+# ruin_maniac_larry [RUIN_MANIAC]
+1340 I don’t care who you are--no one interferes with my treasure hunting!
+1341 My Pokémon! My treasures!
+1342 I heard there’s an intriguing stone monument around, so I came running.
+1343 I’m still here...and still searching for treasures.¶However, a battle with you is a treasure I can’t pass up!
+# veteran_armando [VETERAN]
+1344 I’ve seen countless Trainers and even more Pokémon!¶So, what kind of a Trainer are you?
+1345 I see... Simply outstanding.
+1346 I’ve seen countless Trainers and even more Pokémon.¶You’re a strong Trainer. Moreover, your heart is strong.
+1347 I am indeed a Veteran, but I don’t use that as an excuse to slack off.¶I take pride in challenging those who have bested me before!
+## route_225
+# ace_trainer_deanna [ACE_TRAINER_FEMALE]
+1348 Worthy opponents... The search for them drives me to travel far.
+1349 I’ve certainly found a tough adversary in you...
+1350 How much you believe in your Pokémon...¶That’s a critical factor in how a battle will turn out.
+1351 We’ve faced many challengers since we met, but they were all weak...¶I relish the tough resistance that only you can provide!
+1352 I’ve found a tough adversary in you...
+# ace_trainer_quinn [ACE_TRAINER_MALE]
+1353 I’ve pumped up my gang till they can’t get pumped no more.¶They’re going to school your Pokémon!
+1354 My bunch got schooled, and how!
+1355 I fed my gang Protein, Carbos... You name it, I pumped ’em full of it.
+1356 Hey! You’re that Trainer who schooled me and my Pokémon!¶OK, this time we’ll return the favor! We’ll be doing the schooling!
+# ace_trainer_rodolfo [ACE_TRAINER_MALE]
+1357 There is something missing in the way I battle...¶I’ve come here to find it.
+1358 I see it now... I know what I lack.
+1359 Battling you was an eye-opener.¶I learned something very important in that short time.
+1360 Have you discovered what’s missing in your battles? I have.
+1361 What’s missing from my game... Have you discovered yours yet?
+1362 I see it now...
+# bird_keeper_audrey [BIRD_KEEPER]
+1363 I let my bird Pokémon carry me to wherever. And so, here I am!
+1364 Sheesh... I arrive in a new place, and it turns out to be the Battle Zone...
+1365 I was born in the Hoenn region. I’ve only just recently flown here.
+1366 I let my bird Pokémon do as they wish. And so, we train here daily!
+1367 Sheesh... I arrive in a new place and it turns out to be the Battle Zone...
+# dragon_tamer_geoffrey [DRAGON_TAMER]
+1368 See the potential of dragon Pokémon! The Championship is within my sights!
+1369 Potential doesn’t mean I can win...
+1370 A Dragon Tamer Champion...¶I’ll need to train so much more to even come close to coming close...
+1371 I’ve cranked up my dragon Pokémon’s potential!¶I’ve been looking forward to seeing you again!
+1372 I’ve cranked up my dragon Pokémon’s abilities!¶I’ve been looking forward to seeing you again!
+1373 Raising abilities alone doesn’t mean I can win either...
+# psychic_daisy [PSYCHIC_FEMALE]
+1374 Right after this, you will send out your Pokémon to do battle!
+1375 After this, I will reluctantly hand over the prize money to you...
+1376 What will you do after this?¶Why don’t you decide for yourself? It would be much more fun that way!
+1377 Right after this, you will hurl a Poké Ball in an astonishingly cool way!
+1378 Right after this, you will hurl a Poké Ball in an astonishingly cool manner!
+1379 Right after this, I have to pay out your prize money...
+# ranger_ashlee [RANGER_FEMALE]
+1380 In the embrace of Mother Nature, people and Pokémon grow strong!
+1381 Your Pokémon are so muscular. It makes me sigh seeing them...
+1382 It doesn’t matter where they grow.¶Pokémon can be made tougher anywhere if you set your mind to it.
+1383 By battling tough opponents, both Trainers and Pokémon grow tough!
+1384 By battling tough opponents, both people and Pokémon grow tough!
+1385 My, you are tough.
+# ranger_dwayne [RANGER_MALE]
+1386 We go on patrol to make sure there’s nothing strange going on.¶And occasionally, we battle!
+1387 Thanks much!
+1388 Using the Pokémon ability Pickup for gathering dropped items is a good thing.¶I think it’s ecological, even. I am cleaning up the environment!
+1389 Patrols day in and day out! And the occasional battle!
+## route_226
+# ace_trainer_graham [ACE_TRAINER_MALE]
+1390 I took great pains raising my partners. I’ll show you how strong I made them!
+1391 It needs to be leveled more?!
+1392 My Pokémon...¶They’re the first friends I ever caught. They mean everything to me!
+1393 ...When I close my eyes, I can picture how we lost to you in vivid detail.¶But, I’ve raised them since then! I’ll throw their strength in your face!
+# bird_keeper_geneva [BIRD_KEEPER]
+1394 My Pokémon grew up in the arms of Mother Nature. They’re tough!
+1395 How could you be tougher than Mother Nature?
+1396 Most of the time, my Pokémon return to their Poké Balls right away.¶But sometimes, they just fall asleep on top of my head. That gets messy.
+1397 The desire to win... That should be evident in every Trainer!
+# dragon_tamer_stanley [DRAGON_TAMER]
+1398 How do you do? I’m Stanley, and I’m a Dragon Tamer.¶What do you say we let our Pokémon have it out? Sound OK to you?
+1399 Victory! That is, victory for you...
+1400 It seems to me, there’s this certain image that goes with a Dragon Tamer.¶But me, I’d much sooner take it easy, take it slow, and take it my own way.¶I figure there’s more than my style that I need to work on first.
+1401 Hey, how do you do again?¶What do you say we let our Pokémon have at it again? Sound OK to you?
+# swimmer_lydia [SWIMMER_FEMALE]
+1402 I want to be with my water Pokémon! That’s why I swim!
+1403 Glub glub... I’m sinking...
+1404 I thought that everyone would be all dedicated to training out here.¶But most people are really laid back. It’s not like what I imagined.¶I guess being with Pokémon, people get all mellowed out.
+1405 I want to be with water Pokémon! That’s why I’m going to get tougher!
+# swimmer_wade [SWIMMER_MALE]
+1406 Me and my Pokémon are pumped up and ready to go all out!
+1407 Our muscles are deflating...
+1408 Overwhelm with our dazzling physiques! That was our game plan...
+1409 Me and my Pokémon are pumped up! See, our muscles are twitching!
+## route_227
+# ace_trainer_mikayla [ACE_TRAINER_FEMALE]
+1410 The world is huge, and there are so many different Pokémon!¶What kinds of Pokémon are with you? Please, I want to have a look!
+1411 Wow, there are Pokémon that wonderful!
+1412 There is always something to like about any Pokémon.¶It’s so hard to decide which ones I should raise.
+1413 If I’m having trouble deciding, I go with my favorites!
+# ace_trainer_saul [ACE_TRAINER_MALE]
+1414 I’ve got the urge to battle with you. Hope you’re willing to oblige!
+1415 I shouldn’t have paid attention to my urge...
+1416 So long as my partner’s alongside me, I’m willing to take on the world!
+1417 The urge to battle you again has struck me. Want to humor me?
+1418 The urge to battle you again has struck me. Humor me!
+# black_belt_griffin [BLACK_BELT]
+1419 I have meditated under a waterfall to temper my spirit.¶Allow me to demonstrate its strength!
+1420 Ha-choo! Sniffle...
+1421 All that time under the waterfall... Seems I’ve caught a cold.
+1422 Since the day I lost to you, I’ve meditated under a waterfall!
+# ranger_felicia [RANGER_FEMALE]
+1423 We’ve grown strong together in nature and in the concrete jungle.¶We make everywhere we go our playground!
+1424 You’re really tough, aren’t you?!
+1425 Look around you at this wildly contorted terrain.¶It’s no wonder that Pokémon would grow tough in a place like this.
+1426 We’re tough, but we know you’re just as tough!¶Let’s battle it out to see which one of us is tougher!
+## route_228
+# ace_trainer_jose [ACE_TRAINER_MALE]
+1427 Have you any knowledge of levels or the stats of Pokémon? Well, I do!
+1428 Hmm. I like how you attack.
+1429 Pokémon and numbers... Who cares about that stuff?¶Winning is what’s important. Numbers aren’t everything.
+1430 Pokémon battles aren’t decided by numbers.¶It’s the bond you share with your Pokémon that decides outcomes!
+# ace_trainer_meagan [ACE_TRAINER_FEMALE]
+1431 What sort of moves have you taught? That tells me how good you are!
+1432 Yowch!
+1433 I heard that somewhere there’s someone who teaches Pokémon moves.
+1434 Have you taught your team any new moves since last time?
+# ace_trainer_moira [ACE_TRAINER_FEMALE]
+1435 Please don’t hold anything back.
+1436 Hmm...
+1437 I feel invigorated from that battle, even though we lost.¶After all, we gave it everything we had.
+1438 Hello again! Please don’t hold anything back--just like before.
+1439 Hello again! Please don’t hold anything back, just like before.
+# black_belt_davon [BLACK_BELT]
+1440 My quest for power brought me here.¶It was beneath the desert sand that I toughened my body and soul.¶Accept my challenge! Uraah!
+1441 My spirit is broken...
+1442 I thought I couldn’t win before it became a fact...¶I’ve let down my Pokémon...¶They go to battle with faith in their Trainer...
+1443 This time! This time I will win! My spirit is renewed and strong!
+# dragon_tamer_keegan [DRAGON_TAMER]
+1444 Dragon Pokémon are sacred beings... That’s what my master taught me.¶And now I’ll prove it to you!
+1445 Not good enough! We’re still not strong enough!
+1446 It’s not good enough for a Pokémon to just be tough.¶It’s not good enough for a Trainer to just work hard.¶Both have to grow together!
+1447 This time we’ll get it right!¶Marvel at the exquisite combination of my Pokémon and myself!
+# psychic_corbin [PSYCHIC_MALE]
+1448 You’re going to win! That’s the future I saw!
+1449 What I saw in the future turned out to be true...
+1450 I lost, but my vision of the future came true...
+1451 You’re going to win again! That’s the future I saw!
+# ranger_krista [RANGER_FEMALE]
+1452 Are you getting worn out from all the running you’ve done?
+1453 You’re not tired at all?!
+1454 The world is full of Pokémon and all sorts of Trainers.
+1455 What do you think of the Battle Zone?¶You’ve met so many Pokémon... I’ve got to battle you again!
+# ranger_kyler [RANGER_MALE]
+1456 People! Nature! Pokémon! Harmony is essential!
+1457 You’re A-OK!
+1458 Protecting Pokémon and nature. Think of what that means.
+1459 Do you remember my slogan? People! Nature! Pokémon!¶That’s right, harmony is essential!
+1460 Do you remember my slogan? People! Nature! Pokémon!¶That’s right. Harmony is essential!
+## route_229
+# ace_trainer_dana [ACE_TRAINER_FEMALE]
+1461 You’re willing to battle? Let me see what you have?
+1462 Your love of Pokémon really shows!
+1463 I grew up together with Felix and my team, right from my childhood.¶All our memories, we’ve always shared them.
+1464 Oh, hi, we meet again.¶May I see what you’ve done with your Pokémon?
+# ace_trainer_felix [ACE_TRAINER_MALE]
+1465 Welcome to my Pokémon show!
+1466 Did you enjoy the show? Super fabulous, wasn’t it?
+1467 I’ll be happy to battle you again! Let’s battle again sometime, yeah?
+1468 Welcome to my new Pokémon show!
+# ace_trainer_sandra [ACE_TRAINER_FEMALE]
+1469 When eyes meet... That’s when a battle starts!
+1470 You won’t let me win?
+1471 I suddenly remembered what it was like when I had my first battle.¶I wonder why that would be?
+1472 When eyes meet... That’s when a battle starts! That’s what makes us Trainers!
+# ranger_deshawn [RANGER_MALE]
+1473 I work to protect beautiful, natural environments.¶My Pokémon are my constant companions while I work.
+1474 Oh, my gosh! My poor Pokémon!
+1475 Everyone can do their part to keep nature clean. It doesn’t take much.
+1476 I’m on patrol in pristine nature with my Pokémon like usual.¶Come to think of it, you’re always with Pokémon, too.
+## route_230
+# swimmer_glenn [SWIMMER_MALE]
+1477 A Trainer riding a Pokémon! I like that! Let’s battle it out!
+1478 Awesome! You’re a real wild child!
+1479 You ride atop the waves while riding on a Pokémon!¶And you rode right over me!
+1480 Yo, Pokémon-riding Trainer! How about a rematch?
+# swimmer_joanna [SWIMMER_FEMALE]
+1481 People keep coming to us for battles. I really don’t know why! Teehee!
+1482 OK, we lost.
+1483 I wanted to be alone, but swatting away immature boys on the prowl...¶Well, my Pokémon grew tough without me really even trying.
+1484 People still keep coming to us for battles! Why?! Leave me alone!
+1485 People still keep coming to us for battles! Why?!
+# swimmer_kurt [SWIMMER_MALE]
+1486 Check out my physique! The rough seas sculpted this awesome body!
+1487 I’ve got a muscular physique, but there’s no strength behind it...
+1488 Seeing a Pokémon use Surf to carry you out on the sea...¶It strikes an emotional chord with me somewhere deep down.
+1489 The rough seas almost drowned... ...I mean, sculpted this awesome body!¶Let my chiseled physique inspire you!
+# swimmer_mallory [SWIMMER_FEMALE]
+1490 I’m a mermaid drifting among the waves...¶And a high-spirited gal who battles with Pokémon!
+1491 Losing... Makes my tears well up.
+1492 A mermaid’s tears are so salty...
+1493 I’m still a mermaid drifting among the waves...¶And a high-spirited gal who battles with Pokémon!
+# swimmer_sam [SWIMMER_MALE]
+1494 Check out my dynamic form! Victory is assured!
+1495 Oh. That’s how it is.
+1496 Being a good swimmer doesn’t make me any better as a Trainer...
+1497 Hi! You’re that kid who’s great with Pokémon!¶I’ll battle with an even more dynamic form than before! Watch me now!
+# swimmer_sophia [SWIMMER_FEMALE]
+1498 Are your Pokémon growing properly?
+1499 Maybe too grown up!
+1500 I’ve grown with my Pokémon, too. My swimsuit’s getting a little tight...
+1501 Did your Pokémon grow any more?¶My Pokémon? Mine are doing awesome!
+## snowpoint_city_gym
+# ace_trainer_alicia [ACE_TRAINER_SNOW_FEMALE]
+1502 Are you feeling all run-down?¶But a good Trainer is one who wins no matter the situation!
+1503 That’s right. A good Trainer will win, no matter what the situation may be.
+1504 The Trainer’s feelings... The Pokémon’s feelings...¶If they are one and the same, you will never lose.
+# ace_trainer_anton [ACE_TRAINER_SNOW_MALE]
+1505 We spend all our time battling in the blizzards of Snowpoint City.¶We’ll show you how it’s toughened us up!
+1506 What’s with your toughness?!
+1507 You’ve battled all over, you say? That makes you tough, perhaps.
+# ace_trainer_brenna [ACE_TRAINER_SNOW_FEMALE]
+1508 I’ve only been involved with Pokémon for a short time.¶I managed to get this far because skilled friends toughened me up!
+1509 I can’t believe how tough you are!
+1510 If you have wonderful friends, there is no limit to how far you can go.
+# ace_trainer_isaiah [ACE_TRAINER_SNOW_MALE]
+1511 My willpower was shaped and tempered by howling blizzards.¶I’ll bring it to bear on you!
+1512 You weren’t even fazed...
+1513 I’ve battled countless Trainers and many more Pokémon still.¶My spirit has been hardened from all the battles I have fought.
+# ace_trainer_savannah [ACE_TRAINER_SNOW_FEMALE]
+1514 Is the Gym’s trick floor making you a little hot under the collar?¶If you can’t maintain your cool in battle, you’ll freeze up.
+1515 You were surprisingly cool... At least I have my warm boots.
+1516 Your Pokémon look so hot in battle. So hot, they’re cool! Hahah!
+# ace_trainer_sergio [ACE_TRAINER_SNOW_MALE]
+1517 ...It’s t-too cold. I can’t even feel my t-tongue.
+1518 This result... ...It’s cold. Bitter cold.
+1519 The higher up you slide from, the more speed you’ll have to smash those big snowballs.
+# leader_candice [LEADER_CANDICE]
+1520 I’m going to break the ice and bring out my last-resort Pokémon!
+1521 I can sense your will to win, but I promise you I’m not about to lose!
+1522 I must say, I’ve warmed up to you! I might even admire you a little.
+## solaceon_ruins_room_3
+# ruin_maniac_karl [RUIN_MANIAC]
+1523 Ancient ruins rife with the UNOWN... There has to be a meaning!¶But its significance eludes me, and that’s gotten me cranky!
+1524 The search must continue!
+1525 The significance of the ancient ruins...¶Only Pokémon that look like the letters of some strange language...¶Can they be trying to convey a message to us?
+## spear_pillar
+# commander_jupiter_spear_pillar [COMMANDER_JUPITER]
+1526 Humph! You’ve toughened up. But you’re no match for our boss.
+# commander_mars_spear_pillar [COMMANDER_MARS]
+1527 Sheesh... I should have done the fighting myself.
+# galactic_grunt_spear_pillar [GALACTIC_GRUNT_MALE]
+1528 The toughest of all the grunts! That was me...
+# galactic_grunt_spear_pillar [GALACTIC_GRUNT_FEMALE]
+1529 Arrgh! I let some little kid beat me!
+## stark_mountain_outside
+# dragon_tamer_darien [DRAGON_TAMER]
+1530 My Pokémon and I seek only victory!
+1531 Arrrgh! My Pokémon...
+1532 I failed my Pokémon! I wasn’t prepared enough to lead it!¶I don’t ever want my precious Pokémon to be humiliated again!
+1533 You’ve beaten us once before, but we won’t make the same mistake!
+## stark_mountain_room_1
+# commander_jupiter_stark_mountain [COMMANDER_JUPITER]
+1534 Humph! Quit flaunting your toughness! It’s not cute in the least!
+# commander_mars_stark_mountain [COMMANDER_MARS]
+1535 What’s with you?! Do you have a vendetta against me?!
+## stark_mountain_room_2
+# ace_trainer_abel [ACE_TRAINER_MALE]
+1536 The Trainers and Pokémon that gather here aren’t pushovers. They all have tricks up their sleeves!
+1537 You’re not a Trainer that can be taken lightly!
+1538 The Pokémon you’ll meet here won’t make it easy for you to move onward.
+# ace_trainer_jasmin [ACE_TRAINER_FEMALE]
+1539 Can you answer this for me? What is space?
+1540 And another... A new memory was born.
+1541 For me, space is where memories are made...
+# ace_trainer_kassandra [ACE_TRAINER_FEMALE]
+1542 You’ve come all this way for Pokémon? You must be dedicated.
+1543 Your dedication won out.
+1544 The Pokémon here must battle each other all the time.¶That must be why they are so strong in this area.
+# ace_trainer_keenan [ACE_TRAINER_MALE]
+1545 What it means to win battles... That is what I seek. Teach me if you will!
+1546 I grow less certain still...
+1547 Perhaps there is no meaning to victory, but still I will battle!¶That is what makes me a Trainer!
+# ace_trainer_monique [ACE_TRAINER_FEMALE]
+1548 We’re all good to go! We just have to battle now!
+1549 Aww... I’m out of useful items!
+1550 We came completely unprepared for this little adventure...
+# ace_trainer_natasha [ACE_TRAINER_FEMALE]
+1551 I came here after winning my way through the Battle Tower!
+1552 But... I had a win streak going...
+1553 Train more at the Battle Tower... That’s what I’ll do.
+# ace_trainer_skylar [ACE_TRAINER_MALE]
+1554 I was born in Floaroma Town. I’m sure thrilled to be here.¶It took a long time to get here. We’re not going to lose again!
+1555 We went down... We couldn’t stick it out...
+1556 You can level all you want, but that won’t guarantee you any wins.¶But we keep trying to get better. That’s what makes us Trainers.
+# ace_trainer_stefan [ACE_TRAINER_MALE]
+1557 Let me ask to see if you know. What is time?
+1558 Another memory... In a chain of memories.
+1559 For me, time is the fabric woven by memories, one after another...
+# bird_keeper_krystal [BIRD_KEEPER]
+1560 With one mighty flap, my birds blow away the embers of aggression!
+1561 We failed to get off the ground...
+1562 The HM Fly isn’t useful inside caves. It’s such a shame.
+# black_belt_jarrett [BLACK_BELT]
+1563 Hear the howl of my iron fists! Howdy! I’m crazy for karate!
+1564 Losing made it clear to me. You’re crazy about Pokémon!
+1565 I love seeing people who love Pokémon more than anything!
+# black_belt_ray [BLACK_BELT]
+1566 My Pokémon can destroy anything. And you think you can win?!
+1567 We weren’t up to the task!
+1568 Even though my team could break bricks and shatter boulders, they failed to dent your spirits!
+# dragon_tamer_drake [DRAGON_TAMER]
+1569 Dragons and a fiery mountain... It’s a totally classic setup!
+1570 Losing isn’t a happy occasion...
+1571 My Pokémon seem to like it here a lot.
+# dragon_tamer_kenny [DRAGON_TAMER]
+1572 Are you seeking the mythical Pokémon, too? Let’s battle, then!
+1573 There’s nothing left...
+1574 The mythical Pokémon that sleeps deep in a volcano...¶Could it be a dragon Pokémon?
+# psychic_chelsey [PSYCHIC_FEMALE]
+1575 I’ll use my mystifying psychic power to pulverize you!
+1576 That’s what I get for making idle claims...
+1577 Psychic power is a mystery that defies explanation.¶But if everything could be explained, it would be a boring world.
+# psychic_sterling [PSYCHIC_MALE]
+1578 I had a revelation this morning.¶I knew that I would have a wonderful encounter here today.
+1579 There’s nothing wonderful about this!
+1580 Is my sense of premonition nothing to write home about?
+# veteran_harlan [VETERAN]
+1581 What do you expect to achieve here? I’ll be the one to make that call!
+1582 You’ve earned the right to be here. Both you and your Pokémon.
+1583 You may find it odd, but the stink of sulfur from the volcanic gas is what draws me here.
+## sunyshore_city_gym_room_1
+# school_kid_tiera [SCHOOL_KID_FEMALE]
+1584 Can you make it to the Gym Leader? You sure now?
+1585 The gears spin round and round... I spin down and out...
+1586 Our Gym’s trick walkways are sure to make your head spin!
+## sunyshore_city_gym_room_3
+# ace_trainer_destiny [ACE_TRAINER_FEMALE]
+1587 I’m not just looking for tough Trainers to battle.¶I’ve been battling here because I want to feel the rush!
+1588 Your power is thrilling... I’m thrilled down to my toes!
+1589 I’m so glad that there are Pokémon!¶There isn’t much else that gives me the thrill that Pokémon do!
+# ace_trainer_zachery [ACE_TRAINER_MALE]
+1590 Wow! I’m surprised you’ve come this far, but you’ll have to turn back.¶There isn’t any chance that you could ever beat me!
+1591 What makes your Pokémon so special?
+1592 As a challenger, you’re one tough Trainer.
+# guitarist_jerry [GUITARIST]
+1593 I want to win! That desire I pour into my guitar!¶I want to win! That passion compels my Pokémon!
+1594 We couldn’t win... No encores for us...
+1595 The Trainer’s desire to win!¶If you don’t lose that, there’s no limit on what you can become!
+# guitarist_lonnie [GUITARIST]
+1596 Whether you’re a Trainer or a Guitarist, it takes dedication to improve your mad skills!
+1597 My skills seem to have let me down. I must have been out of tune!
+1598 The way you battle, I can feel the very heart of rock and roll.¶Tell me, are you maybe a fan of rocking out?
+# guitarist_preston [GUITARIST]
+1599 Spark!¶This is what our Gym Leader did to the Gym out of boredom!
+1600 Spark...
+1601 We were lacking energy...¶No, we lacked more than that. We didn’t want the win enough.
+# leader_roark [LEADER_ROARK]
+1602 Think you can take down the next Pokémon like you did earlier?
+# leader_volkner [LEADER_VOLKNER]
+1603 I get it! You guys are tough! But we can match your toughness!
+1604 This is it! My trump card!
+1605 Shocking... I didn’t see this coming!
+1606 You’ve got me beat...¶Your desire and the noble way your Pokémon battled for you...¶I even felt thrilled during our match.¶That was a very good battle.
+# poke_kid_meghan [POKE_KID]
+1607 Look at the way I’m dressed. Can’t you see that I’m hardcore?
+1608 I was being serious! Don’t laugh at me! I mean it!
+1609 I dress this way so I can get a feel for how electric Pokémon think.¶Would you like to try, too?
+# school_kid_forrest [SCHOOL_KID_MALE]
+1610 This is the toughest Gym in Sinnoh.¶That’s why I’m here--to learn the best battle techniques around!
+1611 ...You’re tough.
+1612 You just showed me that there’s still lots I need to learn.¶The world of Pokémon is deep!
+## survival_area
+# rival_survival_area_1_chimchar [RIVAL]
+1613 Oh, yeah? When the going gets tough, my Pokémon get tougher!
+1614 What just went down?! You’re telling me I lost again?!
+# rival_survival_area_1_piplup [RIVAL]
+1615 Oh, yeah? When the going gets tough, my Pokémon get tougher!
+1616 What just went down?! You’re telling me I lost again?!
+# rival_survival_area_1_turtwig [RIVAL]
+1617 Oh, yeah? When the going gets tough, my Pokémon get tougher!
+1618 What just went down?! You’re telling me I lost again?!
+# rival_survival_area_2_chimchar [RIVAL]
+1619 No way! I won’t give up! There’s never any giving up!
+1620 What was that about?!¶I’m going to get tougher, though! Tougher with these guys!
+# rival_survival_area_2_piplup [RIVAL]
+1621 No way! I won’t give up! There’s never any giving up!
+1622 What was that about?!¶I’m going to get tougher, though! Tougher with these guys!
+# rival_survival_area_2_turtwig [RIVAL]
+1623 No way! I won’t give up! There’s never any giving up!
+1624 What was that about?!¶I’m going to get tougher, though! Tougher with these guys!
+## team_galactic_eterna_building_1f
+# galactic_grunt_team_galactic_eterna_building_1f [GALACTIC_GRUNT_MALE]
+1625 We are acquiring Pokémon for a most astonishing undertaking!¶Your meddling won’t be tolerated!
+1626 I feel like I got meddled with...
+1627 Our astonishing undertaking is most certainly breathtaking.¶If you ever hope to see its glorious unveiling, then don’t meddle with us!
+# galactic_grunt_team_galactic_eterna_building_1f [GALACTIC_GRUNT_FEMALE]
+1628 So sorry, sweetie. Team Galactic has no room for kiddies!
+1629 B-but, deary, you’re just a kid!
+1630 You wanted to go up? Well, why didn’t you?
+## team_galactic_eterna_building_2f
+# galactic_grunt_team_galactic_eterna_building_2f [GALACTIC_GRUNT_MALE]
+1631 Our objectives are incredible! Too incredible for me to understand!¶I’ll fight blindly to defend them, and your intrusion won’t be forgiven!
+1632 What was I fighting for, again?
+1633 What do you have against taking Pokémon from others?¶Look in any field or forest! Those things aren’t exactly rare!
+# galactic_grunt_team_galactic_eterna_building_2f [GALACTIC_GRUNT_FEMALE]
+1634 Let’s see how good this Pokémon is! I stole it from some weak Trainer.
+1635 What is this?!
+1636 Wimpy little Pokémon...¶When I get promoted, I’ll demand better stolen Pokémon.
+## team_galactic_eterna_building_3f
+# galactic_grunt_team_galactic_eterna_building_3f [GALACTIC_GRUNT_FEMALE]
+1637 Why, thank you!¶We love it when people come to us to donate their Pokémon!
+1638 What do you think you’re doing?!
+1639 You can catch Pokémon anywhere. What’s so special about them?¶Trainers that lose theirs should quit whining and catch some more!
+# scientist_travon [SCIENTIST]
+1640 Our mission is to implement our operations without question.¶It is all for the new world order that our boss will lead!
+1641 This won’t go unpunished...
+1642 I’m willing to do anything to get ahead in Team Galactic.¶One day you’ll see what we are all about.¶It’s wonder, compassion, splendor, humor, power, awe, and tragedy!
+## team_galactic_eterna_building_4f
+# commander_jupiter_team_galactic_eterna_building [COMMANDER_JUPITER]
+1643 How insolent. Take a bite of this, child!
+1644 Losing to some child... Being careless cost me too much.
+## trainers_school
+# school_kid_christine [SCHOOL_KID_FEMALE]
+1645 I like to study a lot... I thought I could win...
+# school_kid_harrison [SCHOOL_KID_MALE]
+1646 Ugh... I didn’t use items effectively.
+## valley_windworks_building
+# commander_mars_valley_windworks [COMMANDER_MARS]
+1647 What do you think you’re doing to my Pokémon?!
+1648 This can’t be?! I lost?! You...you uppity brat!
+# galactic_grunt_valley_windworks [GALACTIC_GRUNT_MALE]
+1649 Oi! This is no fun and games! This is proper work, I tell you!
+1650 What...?! Some brat messed up my job...
+1651 Team Galactic needs electricity for doing something big!
+1652 Collecting electricity from the Valley Windworks... That’s our mission.
+1653 I really don’t like kids who also happen to be tough Trainers...
+1654 You don’t have an inkling of what Team Galactic is trying to achieve!¶Of course, they don’t tell a grunt like me anything, either... But still!
+## valley_windworks_outside
+# galactic_grunt_valley_windworks [GALACTIC_GRUNT_MALE]
+1655 Yeah, like I’m really supposed to win with a Pokémon like this...
+## valor_cavern
+# commander_saturn_valor_cavern [COMMANDER_SATURN]
+1656 ...You, my friend, are tough! I can see why you defy us so...
+## valor_lakefront
+# galactic_grunt_valor_lakefront [GALACTIC_GRUNT_MALE]
+1657 Fweh... If I didn’t run... I could’ve...battled harder...
+## veilstone_city
+# galactic_grunt_veilstone_city [GALACTIC_GRUNT_MALE]
+1658 Done in by two kids?! This isn’t right!
+1659 I should have kept my head down and just watched our warehouse...
+## veilstone_city_gym
+# black_belt_colby [BLACK_BELT]
+1660 We’re the Karate Quads!¶I will strike a blow for love with my fist! Hiyah, looooooooove!
+1661 Argh! Crunched!
+1662 Your Pokémon sure are tough!¶But our Gym Leader Maylene will break you like a stack of bricks!
+# black_belt_darren [BLACK_BELT]
+1663 We’re the Karate Quads!¶I will strike a blow for courage with my fist! Hiyah, couraaaaaaaaaaage!
+1664 I couldn’t force my way to victory...
+1665 To overwhelm by force... That is my ideal beat-down style.¶It doesn’t seem to work that way with Pokémon, however.
+# black_belt_jeffery [BLACK_BELT]
+1666 We’re the Karate Quads!¶I will strike a blow for tears with my fist! Hiyah, teeeeeeaaaaaaaaars!
+1667 I’m so hungry, kid... I don’t have any strength left...
+1668 I lost because I didn’t eat enough pizza.¶...No. Anything I say will sound like I’m making excuses.
+# black_belt_rafael [BLACK_BELT]
+1669 We’re the Karate Quads!¶I will strike a blow for hope with my fist! Hiyah, hoooooooooooooope!
+1670 We came up short, but not by much.
+1671 I’ll have to redo my training, though. Maylene’s gonna trample me again...
+# leader_maylene [LEADER_MAYLENE]
+1672 Oh! But this isn’t the end, my friend!
+1673 I’m in a bit of a bind, aren’t I?
+1674 I shall admit defeat... You are much too strong.
+## victory_road_1f
+# ace_trainer_mariah [ACE_TRAINER_FEMALE]
+1675 Show me how you’ve battled to get here! Let’s do this!
+1676 So, that’s how you battled...?
+1677 Once you emerge from Victory Road, the Pokémon League lies directly ahead...¶But many Trainers fail to ever find their way on Victory Road...
+# bird_keeper_hana [BIRD_KEEPER]
+1678 I keep battling so I can soar ever higher into the skies!
+1679 It seems I’ve been grounded...
+1680 The wings of freedom...¶I know I’ll find them if I can win my way through the Pokémon League...
+# black_belt_miles [BLACK_BELT]
+1681 My Pokémon knows karate! I’m warning you, it’s a tough one!
+1682 I’ve met my match in strength!
+1683 I’ve made it this far in life using the karate I learned on the Internet!
+# dragon_tamer_clinton [DRAGON_TAMER]
+1684 This is a place where tough Trainers naturally congregate.¶It’s ideal for training!
+1685 That’s why I like it here; I get to battle tough characters like you.
+1686 When two roads diverge, you must choose the path less traveled...
+# psychic_bryce [PSYCHIC_MALE]
+1687 I am a Psychic! I can see your future!
+1688 So be it! I will now divulge what I know of your future... Hmm!
+1689 I see it now!¶You will battle the Elite Four of the Pokémon League!
+# veteran_edgar [VETERAN]
+1690 I can sense that your Pokémon have a lot of trust in you.¶You and your Pokémon... You seem to be aglow.
+1691 Ah, I understand it now!
+1692 Neither Pokémon nor people live forever.¶But it is the very frailty of life that allows us to shine!
+## victory_road_1f_room_2
+# ace_trainer_arthur [ACE_TRAINER_MALE]
+1693 I want my Pokémon to get a taste of the sweetness that is victory.¶I can’t afford to lose this one!
+1694 This defeat has the tang of my bitter tears...
+1695 I’m sorry, my Pokémon team...¶I promise, I’ll get better at this so you can get a taste of victory!
+# ace_trainer_brandi [ACE_TRAINER_FEMALE]
+1696 I will win. I am sure of it. Therefore, you will lose!
+1697 But... This isn’t possible!
+1698 It’s not that you’ve won. It’s just that I lost!¶...It’s all the same. Go, me.
+# ace_trainer_clarice [ACE_TRAINER_FEMALE]
+1699 Let me see what you got there, kid. I could give you some advice.
+1700 You got way too much!
+1701 Well, I don’t have any advice for someone as tough as you!
+# ace_trainer_micah [ACE_TRAINER_MALE]
+1702 When Trainers lock eyes...¶That’s right! It’s time to let their Pokémon go wild!
+1703 Your Pokémon have a real peppy feel to them!
+1704 Whether you’re talking to people or Pokémon, it’s important to always look them square in the eyes.
+# bird_keeper_autumn [BIRD_KEEPER]
+1705 The sharp vision of my bird Pokémon will see through your weaknesses!
+1706 Don’t you have an Achilles’ heel?
+1707 I want to become stronger, but only with my favorite Pokémon.
+# black_belt_eddie [BLACK_BELT]
+1708 I trained all of my gnarly Pokémon at the Fighting Dojo in Kanto!
+1709 We’re gonna go ahead and leave... You know, go train elsewhere.
+# black_belt_willie [BLACK_BELT]
+1710 Judo chop! Pokémon battle!
+1711 Wrroar! Judo chop defeated!
+1712 I’ll forget that we lost!¶...Wait, if I did that, we’d never learn from our mistakes...
+# dragon_tamer_joe [DRAGON_TAMER]
+1713 Learning how to manage tough Pokémon is the shortcut to getting tough.
+1714 I lost? But how is that possible?!
+1715 Getting the best out of any Pokémon... That’s what makes a good Trainer...
+# psychic_deandre [PSYCHIC_MALE]
+1716 A battle is a clash of willpower!¶The one who wants the win the most will emerge the victor!
+1717 But... I thought I could win!
+1718 Psychic power...¶I know it isn’t easy to believe in something that you can’t see.¶But love, friendship... You can’t see those, either.
+# psychic_desiree [PSYCHIC_FEMALE]
+1719 Allow me to demonstrate how a true Psychic conducts a battle!
+1720 Did I get to show you anything...? Anything at all?
+1721 What can psychic power be used for?¶Well, one mustn’t use it for committing crimes.¶But, I don’t use it for doing good, either.¶Using psychic power leaves me too worn out!
+# psychic_kendra [PSYCHIC_FEMALE]
+1722 I see it! I see a victory for me!
+1723 The future...is different! Why?!
+1724 Your efforts have altered the very path of the future!
+# psychic_landon [PSYCHIC_MALE]
+1725 Now we shall battle, and from it will emerge one loser...
+1726 I can use psychic powers, but battling isn’t so simple...¶It takes much more to win!
+# veteran_brenden [VETERAN]
+1727 I’ll wheel out some wicked Pokémon and even wickeder moves!
+1728 All I can manage now is to wheeze out a few meek sighs...
+1729 I don’t see what my age has to do with playing with Pokémon, frankly.
+# veteran_terrell [VETERAN]
+1730 What it means to battle... Its joys, its sorrows... I’ve experienced it all!
+1731 My sorrow deepens...
+1732 You may be a child, but you’ve taught me a whole lot. I thank you humbly.
+## victory_road_2f
+# ace_trainer_omar [ACE_TRAINER_MALE]
+1733 You... One look at you tells me you’re a real contender!
+1734 You’re as tough as you look.
+1735 One day, people will run to the other side of the road when I walk by ’em.¶It’s a goal of mine I’m working on.
+# ace_trainer_sydney [ACE_TRAINER_FEMALE]
+1736 This total stranger’ll be a good way to see if I have what it takes to own the Pokémon League’s Elite Four!
+1737 That battle just now must make you tougher than everyone in the world.
+1738 It doesn’t appear as if anyone could even try to stand against your might.¶The Elite Four should just surrender.
+# double_team_al_and_kay [DOUBLE_TEAM]
+1739 Al: I intend to perfect my Double Battle technique.¶That will make me better all around.
+1740 Al: You! You’re an expert double battler, too!
+1741 Al: Your mastery over several Pokémon at once...¶You’re a remarkable Trainer!
+1742 Al: You have but one Pokémon?¶I would say that you are taking Victory Road too lightly, kid.
+1743 Kay: I want to improve my doubles technique as much as I can.¶That will improve me as a Trainer.
+1744 Kay: My goodness! You’re great at doubles, too!
+1745 Kay: Depending on the combinations, every kind of Pokémon can excel.¶At least, that’s what I think.
+1746 Kay: You’re really going through Victory Road with only one Pokémon?
+# veteran_clayton [VETERAN]
+1747 Let me see how well your Pokémon can battle!
+1748 Brilliant!
+1749 Rather than navigating Victory Road, I have a much better time putting young Trainers like you to the test.
+## victory_road_b1f
+# ace_trainer_henry [ACE_TRAINER_MALE]
+1750 Victory Road... Somehow, it feels as if my journey is now coming to an end.¶But, before the final chapter is written, I must pen your defeat!
+1751 That wasn’t how I planned the final chapter to go in my writing class...
+1752 If you don’t give up, you can reach your goal.¶That perseverance is what’s important to Trainers. That’s in my book, too.
+# double_team_jo_and_pat [DOUBLE_TEAM]
+1753 Pat: It’s a doubles team of aces! We’re gonna overwhelm you!
+1754 Pat: You and your Pokémon will gain power by helping each other out.
+1755 Pat: The combination of you and your awesome Pokémon...¶It’s the ultimate tag team!
+1756 Pat: If you don’t mind, we’re hoping for some two-on-two battle action.
+1757 Jo: We form a combination that’s in perfect sync!¶How do you expect to counter that?
+1758 Jo: You and your Pokémon make a beautiful combination!
+1759 Jo: Yup, the way you battle is fantastic!¶You should try to take the Elite Four right now--not later!
+1760 Jo: We want to have a battle without an advantage.¶Please come back when you have at least two Pokémon!
+# dragon_tamer_ondrej [DRAGON_TAMER]
+1761 I take Pokémon that are tough to begin with and toughen them up even more.¶You can help me!
+1762 There’s no way I could have won!
+1763 How should I teach the most powerful of the Dragon-type moves...?
+# psychic_valencia [PSYCHIC_FEMALE]
+1764 I am a Psychic! I can see your past!
+1765 Your past... You’ve been through a lot...
+1766 Let me guess. Have you met any legendary Pokémon?
+## wayward_cave_1f
+# camper_diego [CAMPER]
+1767 Humph! You’re lost, aren’t you? I’ll guide you if you can beat me.
+1768 You didn’t really have to win! I’m not going to guide you now!
+1769 I’m not lost, I tell you! I’m camping! That’s my story!
+# camper_parker [CAMPER]
+1770 Huh? Are you lost too? No? It doesn’t matter. Let’s have a quick Pokémon battle!
+1771 Lost? There’s nothing lost about this kid!
+1772 I got separated from my friends...¶I’ve got my Pokémon with me, so I’m OK, but...
+# collector_terry [COLLECTOR]
+1773 You look like you might just have the Pokémon I’ve been looking for!
+1774 You didn’t have a single Pokémon I wanted... You’re no Collector!
+1775 I’m very picky, so I want to collect every Pokémon without anyone’s help.¶...I do have friends, though. No, seriously! I do!
+# hiker_lorenzo [HIKER]
+1776 Wandering around, I got hungry, so I ate some wild mushrooms...¶They gave me gas, and now I can’t stop burping! Bluurrf!
+1777 Bleff! Hurk! I think...I’m getting better...
+1778 I hear there’s a Pokémon that has mushrooms growing on its back.¶Not around here, somewhere far away. I wonder if they taste any good?
+# hiker_reginald [HIKER]
+1779 Look! A Trainer lost in Wayward Cave!
+1780 I strayed from the battle plan!
+1781 Me? No, I’m not lost. I live here!
+# lass_cassidy [LASS]
+1782 Hush now, lost little Pokémon, don’t you cry.¶I’m here to take care of you!
+1783 Sniffle... W-who’s crying now?
+1784 Speaking of crying, I’m positive I heard crying from deeper in the cave.
+# picnicker_ana [PICNICKER]
+1785 What every good picnic needs is a cute setting, good food, and a fun battle!
+1786 That wasn’t any fun for me!
+1787 Why have a picnic here? I don’t know. There’s no deep meaning to it.
+# picnicker_tori [PICNICKER]
+1788 Where am I? Am I lost? Who are you? Are you a Pokémon Trainer?
+1789 OK, so we’re both Trainers. That’s a start, right?
+1790 I just wanted to have a picnic under the Cycling Road.¶I didn’t think I would get lost in a place like this...
+# ruin_maniac_gerald [RUIN_MANIAC]
+1791 In deep tunnels and caves, there’re a couple things you’re sure to see.¶ZUBAT and Ruin Maniacs!
+1792 Your awesome power... It’s mystifying.
+1793 I’ve scoured every inch of this place... Most of it while I was lost.¶Anyway, if there’s one thing I can say, this place can’t be called ruins!
+# youngster_wayne [YOUNGSTER]
+1794 Did you come to play, too? Wanna play battle with me?
+1795 You were just toying with me!
+1796 I’m playing hide-and-seek here. I like some underground tag, too.

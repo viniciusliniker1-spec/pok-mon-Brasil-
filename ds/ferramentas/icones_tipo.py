@@ -35,3 +35,14 @@ if __name__=='__main__':
     for i,t in enumerate('NORMAL FOGO PLANTA ÁGUA ELÉTRICO PEDRA LUTA FANTASMA TERRA AÇO VENENO INSETO SOMBRIO GELO VOADOR PSÍQUICO DRAGÃO'.split()):
         y=17*i; b=p[1,y]&0xF0; escreve(p,t,4,43,y+4,b|14,b|15,(y+3,y+14),2); 
     salva(im,a)
+    # tipo Fada (lugar do ???): placa rosa de FOFO na batalha; célula nova no fim da folha da Pokédex
+    im=abre('res/graphics/battle/type_icons/cute.png'); p=im.load(); escreve(p,'FADA',1,30,4,15,14,(4,12),0 if p[0,7] not in (14,15) else 31); salva(im,'res/graphics/battle/type_icons/mystery.png')
+    im=abre(a); w,h=im.size; jf=D+'res/graphics/pokedex/type_icons_cell.json'; af=D+'res/graphics/pokedex/type_icons_anim.json'
+    import json,copy
+    j=json.loads(subprocess.run(['git','-C',D,'show','fe02bc64:res/graphics/pokedex/type_icons_cell.json'],capture_output=True).stdout); an=json.loads(subprocess.run(['git','-C',D,'show','fe02bc64:res/graphics/pokedex/type_icons_anim.json'],capture_output=True).stdout)
+    im=Image.open(D+a); n=Image.new('P',(w,h+17),0); n.putpalette(im.getpalette()); n.paste(im,(0,0)); n.paste(im.crop((0,17*15,w,17*16)),(0,h)); p=n.load(); b=p[1,h]&0xF0
+    escreve(p,'FADA',4,43,h+4,b|14,b|15,(h+3,h+14),2); salva(n,a)
+    c=copy.deepcopy(j['cells'][15]); c['OAM'][0]['Attr2']['CharName']=71; c['OAM'][1]['Attr2']['CharName']=73; j['cells'].append(c); j['cellCount']=19; j['labels'].append('CellAnime22'); j['labelCount']=19; json.dump(j,open(jf,'w'),indent=2)
+    s=copy.deepcopy(an['sequences'][16]); s['frameData'][0]['resultId']=18; an['sequences'].append(s); an['animationResults'].append({'resultType':0,'index':18}); an['labels'].append('CellAnime22')
+    for k in 'sequenceCount','frameCount','resultCount','labelCount': an[k]+=1
+    json.dump(an,open(af,'w'),indent=2)
