@@ -25,7 +25,13 @@ Versão para Nintendo DS, feita sobre o código aberto de Pokémon Platinum (`pr
 
 - [x] Três linhas iniciais, texto do começo até o Arraial do Meio, batalha, menus e Pokédex
 - [x] Ferramentas no lugar das HMs e Postinho (1 a 5 cargas)
-- [ ] Visual brasileiro dos personagens
-- [ ] Textos das demais cidades, com o sotaque de cada região
-- [ ] Os 100 Pokémon brasileiros, golpes próprios, megas e tipo Fada
-- [ ] Músicas, mapas, Pokémon visíveis no mato e companheiro
+- [x] Visual brasileiro dos personagens (mapa, batalha, costas, VS, abertura, asa-delta, teclado de nomes)
+- [x] Textos de todas as cidades, com o sotaque de cada região
+- [x] Os 100 Pokémon brasileiros, golpes próprios, megas, Cristais Z e tipo Fada
+- [x] Desafios antes dos Ginásios, Provas do Mar e tramas dos lendários
+- [x] Músicas brasileiras, Pokémon visíveis no mato, companheiro e correr com B
+- [ ] Cenário 3D das cidades: ainda é o de Sinnoh, com os nomes de Pindorama
+
+## Save de Cinzal
+
+Com `DEPURA` ligado em `include/depura.h`, "Novo jogo" já começa na chegada a Cinzal. Salve, desligue `DEPURA` e gere a ROM final: o save serve nela.
