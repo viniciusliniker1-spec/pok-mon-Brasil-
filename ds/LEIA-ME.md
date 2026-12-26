@@ -18,12 +18,13 @@ Versão para Nintendo DS, feita sobre o código aberto de Pokémon Platinum (`pr
 - `luta.py` + `luta.txt`: mensagens de batalha
 - `nomes.py` + `itens_ds.txt`: golpes, itens, habilidades e naturezas
 - `icones_tipo.py`, `dex_botoes.py`: rótulos desenhados
+- `caixa.py`, `transporte.py`: ícones das ferramentas, asa-delta e jangada
 - `nomes_personagens.txt`: quem é quem
 
 ## Situação
 
 - [x] Três linhas iniciais, texto do começo até o Arraial do Meio, batalha, menus e Pokédex
-- [ ] Ferramentas no lugar das HMs e Postinho (1 a 5 cargas)
+- [x] Ferramentas no lugar das HMs e Postinho (1 a 5 cargas)
 - [ ] Visual brasileiro dos personagens
 - [ ] Textos das demais cidades, com o sotaque de cada região
 - [ ] Os 100 Pokémon brasileiros, golpes próprios, megas e tipo Fada
