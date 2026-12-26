@@ -56,8 +56,10 @@ def ev(m):
     return EV[m]
 def poe(m,gfx,sc,rot,flag='0',mv='MOVEMENT_TYPE_LOOK_AROUND',fr=(.5,.5),dx=None,chao=None,dire='DIR_SOUTH',livre=1):
     J=ev(m); x,z=dx or colisao.lugar(m,J,*fr,chao=chao,livre=livre); y=min(J['object_events'],key=lambda o:abs(o['x']-x)+abs(o['z']-z))['y'] if J['object_events'] else 0
-    i='LOCALID_BR_'+sc.upper(); IDX[i]=len(J['object_events'])
+    y=ALT.get(sc.upper(),y); i='LOCALID_BR_'+sc.upper(); IDX[i]=len(J['object_events'])
     J['object_events'].append(dict(id=i,graphics_id=gfx,movement_type=mv,trainer_type='TRAINER_TYPE_NONE',hidden_flag=flag,script=rot,initial_dir=dire,data=[],movement_range_x=0 if mv!='MOVEMENT_TYPE_LOOK_AROUND' else 1,movement_range_z=0 if mv!='MOVEMENT_TYPE_LOOK_AROUND' else 1,x=x,z=z,y=y)); print(m,sc,x,z,y); return x,z
+# altura do chao de cada um, medida no emulador (metade do que MapObject_GetY devolve)
+ALT={"FEIRA": 1, "PROVA2": 1, "NHA": 5, "CONA": 1, "BUIUNA": 7, "IARA": 1, "ERVA": 2, "PROVA6": 5, "MARLENE": 2, "CONB": 1, "GALDINO": 7, "PROVA3": 1, "AGUA": 2, "MAE": 1, "RAIMUNDO": 7, "PROVA4": 2, "CONC": 1, "LOBI": 5, "CURUPIRA": 2, "TEMPO": 2, "CIRO": 2, "SOCORRO": 7, "ZICA": 2, "COND": 1, "SETINHO": 5, "NESTOR": 1, "BRIGADA": 2, "PROVA5": 1, "PENA1": 7, "TROVAO": 13, "GARIMPO": 1, "BOITA": 2, "SOL": 1, "LUA": 8, "PENA2": 7, "DORIVAL": 1, "CURICA": 7, "PENA3": 7, "TIAO": 1, "LENHA": 7, "CAPANGA": 2, "MULA": 1, "JOSUE": 7, "ZECA": 1, "CHICO": 1, "CUCA": 1, "SINHA": 1, "SACI": 1, "PROVA1": 1, "RIO": 8, "CIDA": 0, "MECANICO": 0, "MOLECA": 0, "DONA": 0}
 GFX=dict(EXPERT_F='EXPERT_F',HIKER='HIKER',WOMAN_4='MIDDLE_AGED_WOMAN',MAN_4='WORKER',MAGMA_MEMBER_M='ROUGHNECK',WOMAN_5='MIDDLE_AGED_WOMAN',OLD_MAN='EXPERT_M',LITTLE_BOY='NINJA_BOY',GIRL_1='LASS',AQUA_MEMBER_M='GRUNT_M',WOMAN_2='BEAUTY',FISHERMAN='FISHERMAN',MANIAC='COLLECTOR',BLACK_BELT='BLACK_BELT',GENTLEMAN='GENTLEMAN',SAILOR='SAILOR',NINJA_BOY='NINJA_BOY',MAN_5='GUITARIST',POKEFAN_M='POKEFAN_M',EXPERT_F_='EXPERT_F')
 MV={'MOVEMENT_TYPE_WALK_IN_PLACE_DOWN':'MOVEMENT_TYPE_LOOK_SOUTH','MOVEMENT_TYPE_LOOK_AROUND':'MOVEMENT_TYPE_LOOK_AROUND','MOVEMENT_TYPE_FACE_DOWN':'MOVEMENT_TYPE_LOOK_SOUTH','MOVEMENT_TYPE_FACE_LEFT':'MOVEMENT_TYPE_LOOK_WEST'}
 ESP=set(); MOBJ={}; pos=collections.defaultdict(list); ULT={}
@@ -147,7 +149,7 @@ for (n,g,x,y,*_),gf in zip(d.FREG,('CYCLIST_M','LASS','MIDDLE_AGED_WOMAN')): poe
 for (n,g,x,y,t),gf,fr in zip(d.PIST,('EXPERT_F','SNOWPOINT_NPC_M','NINJA_BOY'),((.3,.35),(.7,.6),(.45,.7))): poe('snowpoint_city','OBJ_EVENT_GFX_'+gf,n,f'LavaridgeTown_EventScript_BR_{n}',fr=fr)
 for k,fr in enumerate(((.2,.75),(.8,.3),(.8,.8))): poe('eterna_city','OBJ_EVENT_GFX_POKEBALL',f'Pena{k+1}',f'FortreeCity_EventScript_BR_Pena{k+1}',flag=d.PE[k],mv='MOVEMENT_TYPE_NONE',fr=fr)
 for i,q in enumerate(d.PV,1):
-    d.prova(i,*q); m=MAPA[q[0]]; w,h=LAY[q[0]]; fr={'hearthome_city':(.75,.75),'route_213':(.3,.6),'celestic_town':(.3,.6)}.get(m,(q[1]/w,q[2]/h)); poe(m,'OBJ_EVENT_GFX_'+GFX[q[4]],'PROVA'+str(i),f'{q[0]}_EventScript_BR_Prova{q[5]}',fr=fr)
+    d.prova(i,*q); m=MAPA[q[0]]; w,h=LAY[q[0]]; fr={'hearthome_city':(.75,.75),'route_213':(.3,.6),'celestic_town':(.3,.6)}.get(m,(q[1]/w,q[2]/h)); dx=(692,600) if m=='veilstone_city' else None; poe(m,'OBJ_EVENT_GFX_'+GFX[q[4]],'PROVA'+str(i),f'{q[0]}_EventScript_BR_Prova{q[5]}',fr=fr,dx=dx)
 # --------------------------------------------------- traduz os comandos
 SOM=dict(SE_SUCCESS='SEQ_SE_DP_PIRORIRO_sseq',SE_FAILURE='SEQ_SE_DP_BOX03_sseq',SE_M_DOUBLE_TEAM='SEQ_SE_DP_HYUN_sseq',SE_M_COMET_PUNCH='SEQ_SE_DP_KOUKA_M_sseq',SE_BALL_TRADE='SEQ_SE_DP_KON_sseq',SE_PIN='SEQ_SE_DP_PINPON_sseq')
 ITEM={'ITEM_BLACK_GLASSES':'ITEM_BLACKGLASSES','ITEM_Z_POWER_RING':'ITEM_ANEL_Z','ITEM_ABILITY_PATCH':'ITEM_ADESIVO_DO_DOM'}
@@ -222,7 +224,7 @@ while i<len(S):
     elif c=='faceplayer': o('FacePlayer')
     elif c in('release','releaseall'):
         if not desaf: o('ReleaseAll')
-    elif c=='end': o('ReturnCommonScript' if desaf else 'End')
+    elif c=='end': o('ReturnCommonScript\n    End' if desaf else 'End')
     elif c=='return': o('Return')
     elif c=='goto': o(f'GoTo {A_[0]}')
     elif c=='playmoncry': o(f'PlayCry {sp(A_[0])}')
@@ -282,7 +284,7 @@ BR_Perdeu:
 
 BR_Desafio_Perdeu:
     BlackOutFromBattle
-    ReturnCommonScript
+    ReturnCommonScript\n    End
 '''
 rot=['BR_Companheiro','BR_VendedorDePedras']+[f'BR_Desafio{i}{s}' for i in range(1,9) for s in('','_Lider')]
 usados={ob['script'] for m in EV.values() for ob in m['object_events'] if ob.get('id','').startswith('LOCALID_BR_')}

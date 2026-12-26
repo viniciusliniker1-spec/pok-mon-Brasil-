@@ -8,7 +8,7 @@ def R(p): return open(p,encoding='utf8').read()
 def W(p,t):
     if not os.path.exists(p) or R(p)!=t: open(p,'w',encoding='utf8').write(t)
 # ---------------------------------------------------------------- amostras
-ond=[]; ARQS=('WAVE_ARC_BRASIL','WAVE_ARC_LUTA'); BAT=False
+ond=[]; ARQS=['WAVE_ARC_BRASIL']; BAT=False
 def abre(a,bat):
     global Dw,BAT; BAT=bat; ond.clear(); CAC.clear(); Dw=D+f'res/sound/WAVARC/{a}/'; os.makedirs(Dw,exist_ok=True)
     for f in glob.glob(Dw+'*.wav'): os.remove(f)
@@ -51,27 +51,42 @@ def voz(l,pan=64):
     m=re.search(r'DirectSoundWaveData_(\w+), (\d+), (\d+), (\d+), (\d+)',l); fixa='no_resample' in l
     e=env(*map(int,m.groups()[1:])); return amostra(m[1],fixa),1,e
 SPLIT={'trumpet':[65,83,127],'strings':[68,80,127],'tuba':[41,127],'french_horn':[65,127]}
-def banco(nome,vg,drum):
-    V=[l.strip() for l in R(G+f'sound/voicegroups/{vg}.inc').split('\n')[1:] if l.strip()]; B=[l.strip() for l in R(G+f'sound/voicegroups/drumsets/{drum}.inc').split('\n')[1:] if l.strip()]; o=[]; dr=[]
-    for i,l in enumerate(V[:24 if nome.endswith('LUTA') else 16]):
+def usadas(mid):
+    """{instrumento: notas} de uma partitura"""
+    u={}
+    for ev in le(mid)[1]:
+        pr=None
+        for e in ev:
+            if e[1]==12: pr=e[3][0]
+            if e[1]==9 and e[3][1]: u.setdefault(pr,set()).add(e[3][0])
+    return u
+def banco(nome,vg,drum,usa=None):
+    V=[l.strip() for l in R(G+f'sound/voicegroups/{vg}.inc').split('\n')[1:] if l.strip()]; B=[l.strip() for l in R(G+f'sound/voicegroups/drumsets/{drum}.inc').split('\n')[1:] if l.strip()]; o=[]; dr=[]; nulos=[]
+    for i,l in enumerate(V[:24 if usa else 16]):
+        if usa is not None and i not in usa:
+            if i<max(usa): nulos.append(f'{i}, NULL')
+            continue
         if 'keysplit_all' in l:
             linhas=[]
             for k in range(36,82):
                 b=B[k-36] if k-36<len(B) else ''
                 m=re.match(r'voice_directsound_no_resample (\d+), (\d+)',b)
-                if m: w,arc,e=voz(b); linhas.append(f'\t1, {w}, {arc}, {k}, {e[0]}, {e[1]}, {e[2]}, {e[3]}, {m[2]}')
+                if m and (usa is None or k in usa[i]): w,arc,e=voz(b); linhas.append(f'\t1, {w}, {arc}, {k}, {e[0]}, {e[1]}, {e[2]}, {e[3]}, {m[2]}')
                 else: linhas.append(f'\t1, {RU}, 1, {k}, 127, 127, 127, 120, 64')
             dr=[f'{i}, Drums, 36, 81']+linhas; o+=dr
         elif 'keysplit ' in l:
             k=re.search(r'keysplit_(\w+)',l)[1]; L=[x.strip() for x in R(G+f'sound/voicegroups/keysplits/{k}.inc').split('\n') if 'directsound' in x]; s=SPLIT[k]; o.append(f'{i}, Keysplit, '+', '.join(map(str,s+[0]*(8-len(s)))))
+            if usa is not None:   # so as faixas tocadas; as outras repetem a vizinha
+                q=[next(a for a,z in enumerate(s) if n<=z) for n in usa[i]]; L=[L[min(q,key=lambda b:abs(a-b))] for a in range(len(L))]
             for x in L: w,arc,e=voz(x); o.append(f'\t1, {w}, {arc}, 60, {e[0]}, {e[1]}, {e[2]}, {e[3]}, 64')
         elif 'directsound' in l: w,arc,e=voz(l); o.append(f'{i}, Single, {w}, {arc}, 60, {e[0]}, {e[1]}, {e[2]}, {e[3]}, 64')
         else: o.append(f'{i}, PSG1, {3 if i==5 else 1}, 0, 60, 127, 92, 66, 120, 64')
-    W(D+f'res/sound/BANK/{nome}.txt','\n'.join(o)+'\n')
-for AQ,ba,vg in zip(ARQS,('BRASIL','LUTA'),('brasil','luta')):
-    abre(AQ,ba=='LUTA'); RU=ruido(); banco('BANK_BGM_'+ba,vg,vg+'_bateria')
+    b='\r\n'.join(nulos+o)+'\r\n'; q=D+f'res/sound/BANK/{nome}.txt'   # o nitrosfx exige CRLF
+    if not os.path.exists(q) or open(q,'rb').read()!=b.encode(): open(q,'wb').write(b.encode())
+def fecha(AQ):
     W(Dw+'meson.build',f"{AQ} = custom_target('{AQ}.swar',\n    input: [ files([\n"+''.join(f"        '{i:03}.wav',\n" for i in range(len(ond)))+f"    ]),],\n    output: '{AQ}.swar',\n    command: [\n        nitrosfx_exe,\n        '@CURRENT_SOURCE_DIR@', '@OUTPUT0@',\n    ],\n)\n")
     print(AQ,len(ond),'amostras',sum(ond)//1024,'KB')
+abre('WAVE_ARC_BRASIL',False); RU=ruido(); banco('BANK_BGM_BRASIL','brasil','brasil_bateria'); fecha('WAVE_ARC_BRASIL')
 # ---------------------------------------------------------------- partituras
 def var(n):
     b=[n&127]; n>>=7
@@ -108,20 +123,24 @@ def seq(arq,nome):
 h=R(G+'include/constants/songs.h'); num=lambda pre:[a for a,_ in sorted(re.findall(r'#define '+pre+r'(\w+)\s+(\d+) //',h),key=lambda x:int(x[1]))]
 BR=num('MUS_BR_'); LU=num('MUS_LUTA_'); print(len(BR),'temas',len(LU),'lutas')
 for n in BR: seq(G+f'sound/songs/midi/mus_br_{n.lower()}.mid','SEQ_BR_'+n)
-for n in LU: seq(G+f'sound/songs/midi/mus_luta_{n.lower()}.mid','SEQ_LUTA_'+n)
+for n in LU:   # cada luta tem o seu banco: a memoria de som da batalha e curta
+    seq(G+f'sound/songs/midi/mus_luta_{n.lower()}.mid','SEQ_LUTA_'+n); a='WAVE_ARC_LUTA_'+n; ARQS.append(a)
+    abre(a,True); RU=ruido(); banco('BANK_BGM_LUTA_'+n,'luta','luta_bateria',usadas(D+f'res/sound/SEQ/SEQ_LUTA_{n}.mid')); fecha(a)
 # ---------------------------------------------------------------- registro
 P=D+'res/sound/pl_sound_data.json'; J=json.loads(R(P))
-for i,(n,v,b,pl) in enumerate([('SEQ_BR_'+n,92,'BANK_BGM_BRASIL','PLAYER_FIELD') for n in BR]+[('SEQ_LUTA_'+n,88,'BANK_BGM_LUTA','PLAYER_BGM') for n in LU]):
+for i,(n,v,b,pl) in enumerate([('SEQ_BR_'+n,92,'BANK_BGM_BRASIL','PLAYER_FIELD') for n in BR]+[('SEQ_LUTA_'+n,88,'BANK_BGM_LUTA_'+n,'PLAYER_BGM') for n in LU]):
     assert J['seqInfo'][1227+i]['name'] in('',) or J['seqInfo'][1227+i]['name'].startswith(('SEQ_BR_','SEQ_LUTA_'))
     J['seqInfo'][1227+i]=dict(name=n,fileName=n+'.sseq',bank=b,volume=v,channelPriority=30,playerPriority=64,player=pl)
-for i,(n,AQ) in enumerate(zip(('BANK_BGM_BRASIL','BANK_BGM_LUTA'),ARQS)): J['wavarcInfo'][745+i]=dict(name=AQ,fileName=AQ+'.swar'); J['bankInfo'][745+i]=dict(name=n,fileName=n+'.sbnk',waves=['WAVE_ARC_BASIC',AQ,'',''])
+LIVRE=[i for i in range(700,746) if J['bankInfo'][i]['name'] in('','BANK_BGM_BRASIL') or 'LUTA' in J['bankInfo'][i]['name']][::-1]; assert len(LIVRE)>=len(ARQS)
+for i in LIVRE+[746]: J['wavarcInfo'][i]=dict(name=''); J['bankInfo'][i]=dict(name='')
+for i,AQ in zip(LIVRE,ARQS): n=AQ.replace('WAVE_ARC_','BANK_BGM_'); J['wavarcInfo'][i]=dict(name=AQ,fileName=AQ+'.swar'); J['bankInfo'][i]=dict(name=n,fileName=n+'.sbnk',waves=['WAVE_ARC_BASIC',AQ,'',''])
 W(P,json.dumps(J,ensure_ascii=False,indent='\t')+'\n')
 def poe(p,anc,linhas):
     t=R(D+p)
     novo=[l for l in linhas if l not in t]
     if novo: assert anc in t; W(D+p,t.replace(anc,''.join(novo)+anc,1))
 poe('res/sound/SEQ/meson.build',"    'SEQ_BADGE.mid',\n",[f"    'SEQ_BR_{n}.mid',\n" for n in BR]+[f"    'SEQ_LUTA_{n}.mid',\n" for n in LU])
-poe('res/sound/BANK/meson.build',"    'BANK_BGM_DEMO01.txt',\n",["    'BANK_BGM_BRASIL.txt',\n","    'BANK_BGM_LUTA.txt',\n"])
+poe('res/sound/BANK/meson.build',"    'BANK_BGM_DEMO01.txt',\n",["    'BANK_BGM_BRASIL.txt',\n",*[f"    'BANK_BGM_LUTA_{n}.txt',\n" for n in LU]])
 poe('res/sound/WAVARC/meson.build',"subdir('WAVE_ARC_BGM_OPEND')\n",[f"subdir('{a}')\n" for a in ARQS])
 poe('res/sound/meson.build',"        copy_gen.process(WAVE_ARC_BGM_OPEND),\n",[f"        copy_gen.process({a}),\n" for a in ARQS])
 # ---------------------------------------------------------------- que lugar toca o quê
