@@ -47,7 +47,7 @@ def main():
         for l in open(f,encoding='utf8'):
             l=l.rstrip('\n')
             if l.startswith('## '):
-                fecha(); arq=l[3:].strip(); J=json.load(open(D+f'res/text/{arq}.json')); X={m['id'].split('_Text_')[-1]:m for m in J['messages']}; X.update({m['id'].split('_')[-1]:m for m in J['messages'] if m['id'].startswith('pl_msg')}); continue
+                fecha(); arq=l[3:].strip(); J=json.load(open(D+f'res/text/{arq}.json')); X={m['id'].split('_Text_')[-1]:m for m in J['messages']}; X.update({m['id']:m for m in J['messages']}); X.update({m['id'].split('_')[-1]:m for m in J['messages'] if m['id'].startswith('pl_msg')}); continue
             if ' = ' not in l: continue
             k,v=l.split(' = ',1); m=X[k]; b='en_US' if 'en_US' in m else next(iter(set(m)-{'id'}))
             livre=v.startswith('!'); m[b]=monta(v[1:] if livre else v,m[b],livre); tot+=1

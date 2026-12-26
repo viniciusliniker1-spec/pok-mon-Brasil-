@@ -23,7 +23,7 @@ lv='\n'.join(open(f).read() for f in glob.glob(G+'src/data/pokemon/level_up_lear
 HABS=set(open(D+'generated/abilities.txt').read().split())
 sys.path.insert(0,D+'ferramentas'); sys.argv=['x']; import textos as T
 def dex(n,b):
-    x=re.sub(r'\s+',' ',''.join(re.findall(r'"(.*?)"',re.search(r'description = COMPOUND_STRING\((.*?)"\),',b+'',re.S)[0])).replace('\\n',' ')); L=[l for c in T.quebra(x,228) for l in c]
+    x=re.sub(r'\s+',' ',''.join(re.findall(r'"(.*?)"',re.search(r'description = COMPOUND_STRING\((.*?)"\),',b+'',re.S)[0])).replace('\\n',' ')); L=[l for c in T.quebra(x,198) for l in c]
     if len(L)>3: LONGO.append((n,x))
     return '\n'.join(L[:3])
 LONGO=[]
