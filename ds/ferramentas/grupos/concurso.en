@@ -1,0 +1,708 @@
+# contest_accessory_names contest_accessory_names_with_articles contest_acting_competition contest_backdrop_names contest_common contest_dance_competition contest_effects contest_hall_lobby contest_hall_stage_no_contest contest_judge_names contest_opponent_names contest_results contest_text contest_visual_competition
+White Fluff
+Yellow Fluff
+Pink Fluff
+Brown Fluff
+Black Fluff
+Orange Fluff
+Round Pebble
+Glitter Boulder
+Snaggy Pebble
+Jagged Boulder
+Black Pebble
+Mini Pebble
+Pink Scale
+Blue Scale
+Green Scale
+Purple Scale
+Big Scale
+Narrow Scale
+Blue Feather
+Red Feather
+Yellow Feather
+White Feather
+Black Moustache
+White Moustache
+Black Beard
+White Beard
+Small Leaf
+Big Leaf
+Narrow Leaf
+Shed Claw
+Shed Horn
+Thin Mushroom
+Thick Mushroom
+Stump
+Pretty Dewdrop
+Snow Crystal
+Sparks
+Shimmering Fire
+Mystic Fire
+Determination
+Peculiar Spoon
+Puffy Smoke
+Poison Extract
+Wealthy Coin
+Eerie Thing
+Spring
+Seashell
+Humming Note
+Shiny Powder
+Glitter Powder
+Red Flower
+Pink Flower
+White Flower
+Blue Flower
+Orange Flower
+Yellow Flower
+Googly Specs
+Black Specs
+Gorgeous Specs
+Sweet Candy
+Confetti
+Colored Parasol
+Old Umbrella
+Spotlight
+Cape
+Standing Mike
+Surfboard
+Carpet
+Retro Pipe
+Fluffy Bed
+Mirror Ball
+Photo Board
+Pink Barrette
+Red Barrette
+Blue Barrette
+Yellow Barrette
+Green Barrette
+Pink Balloon
+Red Balloons
+Blue Balloons
+Yellow Balloon
+Green Balloons
+Lace Headdress
+Top Hat
+Silk Veil
+Heroic Headband
+Professor Hat
+Flower Stage
+Gold Pedestal
+Glass Stage
+Award Podium
+Cube Stage
+TURTWIG Mask
+CHIMCHAR Mask
+PIPLUP Mask
+Big Tree
+Flag
+Crown
+Tiara
+Comet
+a {COLOR 255}White Fluff{COLOR 0}
+a {COLOR 255}Yellow Fluff{COLOR 0}
+a {COLOR 255}Pink Fluff{COLOR 0}
+a {COLOR 255}Brown Fluff{COLOR 0}
+a {COLOR 255}Black Fluff{COLOR 0}
+an {COLOR 255}Orange Fluff{COLOR 0}
+a {COLOR 255}Round Pebble{COLOR 0}
+a {COLOR 255}Glitter Boulder{COLOR 0}
+a {COLOR 255}Snaggy Pebble{COLOR 0}
+a {COLOR 255}Jagged Boulder{COLOR 0}
+a {COLOR 255}Black Pebble{COLOR 0}
+a {COLOR 255}Mini Pebble{COLOR 0}
+a {COLOR 255}Pink Scale{COLOR 0}
+a {COLOR 255}Blue Scale{COLOR 0}
+a {COLOR 255}Green Scale{COLOR 0}
+a {COLOR 255}Purple Scale{COLOR 0}
+a {COLOR 255}Big Scale{COLOR 0}
+a {COLOR 255}Narrow Scale{COLOR 0}
+a {COLOR 255}Blue Feather{COLOR 0}
+a {COLOR 255}Red Feather{COLOR 0}
+a {COLOR 255}Yellow Feather{COLOR 0}
+a {COLOR 255}White Feather{COLOR 0}
+a {COLOR 255}Black Moustache{COLOR 0}
+a {COLOR 255}White Moustache{COLOR 0}
+a {COLOR 255}Black Beard{COLOR 0}
+a {COLOR 255}White Beard{COLOR 0}
+a {COLOR 255}Small Leaf{COLOR 0}
+a {COLOR 255}Big Leaf{COLOR 0}
+a {COLOR 255}Narrow Leaf{COLOR 0}
+a {COLOR 255}Shed Claw{COLOR 0}
+a {COLOR 255}Shed Horn{COLOR 0}
+a {COLOR 255}Thin Mushroom{COLOR 0}
+a {COLOR 255}Thick Mushroom{COLOR 0}
+a {COLOR 255}Stump{COLOR 0}
+a {COLOR 255}Pretty Dewdrop{COLOR 0}
+a {COLOR 255}Snow Crystal{COLOR 0}
+{COLOR 255}Sparks{COLOR 0}
+a {COLOR 255}Shimmering Fire{COLOR 0}
+a {COLOR 255}Mystic Fire{COLOR 0}
+a {COLOR 255}Determination{COLOR 0}
+a {COLOR 255}Peculiar Spoon{COLOR 0}
+a {COLOR 255}Puffy Smoke{COLOR 0}
+a {COLOR 255}Poison Extract{COLOR 0}
+a {COLOR 255}Wealthy Coin{COLOR 0}
+an {COLOR 255}Eerie Thing{COLOR 0}
+a {COLOR 255}Spring{COLOR 0}
+a {COLOR 255}Seashell{COLOR 0}
+a {COLOR 255}Humming Note{COLOR 0}
+a {COLOR 255}Shiny Powder{COLOR 0}
+a {COLOR 255}Glitter Powder{COLOR 0}
+a {COLOR 255}Red Flower{COLOR 0}
+a {COLOR 255}Pink Flower{COLOR 0}
+a {COLOR 255}White Flower{COLOR 0}
+a {COLOR 255}Blue Flower{COLOR 0}
+an {COLOR 255}Orange Flower{COLOR 0}
+a {COLOR 255}Yellow Flower{COLOR 0}
+the {COLOR 255}Googly Specs{COLOR 0}
+the {COLOR 255}Black Specs{COLOR 0}
+the {COLOR 255}Gorgeous Specs{COLOR 0}
+a {COLOR 255}Sweet Candy{COLOR 0}
+{COLOR 255}Confetti{COLOR 0}
+a {COLOR 255}Colored Parasol{COLOR 0}
+an {COLOR 255}Old Umbrella{COLOR 0}
+a {COLOR 255}Spotlight{COLOR 0}
+a {COLOR 255}Cape{COLOR 0}
+a {COLOR 255}Standing Mike{COLOR 0}
+a {COLOR 255}Surfboard{COLOR 0}
+a {COLOR 255}Carpet{COLOR 0}
+a {COLOR 255}Retro Pipe{COLOR 0}
+a {COLOR 255}Fluffy Bed{COLOR 0}
+a {COLOR 255}Mirror Ball{COLOR 0}
+a {COLOR 255}Photo Board{COLOR 0}
+a {COLOR 255}Pink Barrette{COLOR 0}
+a {COLOR 255}Red Barrette{COLOR 0}
+a {COLOR 255}Blue Barrette{COLOR 0}
+a {COLOR 255}Yellow Barrette{COLOR 0}
+a {COLOR 255}Green Barrette{COLOR 0}
+a {COLOR 255}Pink Balloon{COLOR 0}
+the {COLOR 255}Red Balloons{COLOR 0}
+the {COLOR 255}Blue Balloons{COLOR 0}
+a {COLOR 255}Yellow Balloon{COLOR 0}
+the {COLOR 255}Green Balloons{COLOR 0}
+a {COLOR 255}Lace Headdress{COLOR 0}
+a {COLOR 255}Top Hat{COLOR 0}
+a {COLOR 255}Silk Veil{COLOR 0}
+a {COLOR 255}Heroic Headband{COLOR 0}
+a {COLOR 255}Professor Hat{COLOR 0}
+a {COLOR 255}Flower Stage{COLOR 0}
+a {COLOR 255}Gold Pedestal{COLOR 0}
+a {COLOR 255}Glass Stage{COLOR 0}
+an {COLOR 255}Award Podium{COLOR 0}
+a {COLOR 255}Cube Stage{COLOR 0}
+a {COLOR 255}TURTWIG Mask{COLOR 0}
+a {COLOR 255}CHIMCHAR Mask{COLOR 0}
+a {COLOR 255}PIPLUP Mask{COLOR 0}
+a {COLOR 255}Big Tree{COLOR 0}
+a {COLOR 255}Flag{COLOR 0}
+a {COLOR 255}Crown{COLOR 0}
+a {COLOR 255}Tiara{COLOR 0}
+a {COLOR 255}Comet{COLOR 0}
+{0} will perform first the next turn.
+{0} will perform before {1}.
+{0} will perform last in the next turn.
+{0} will perform after {1}.
+{0} didn’t choose the same Judge as anyone else! {COLOR 1}+0{COLOR 0}!
+{0} chose the same Judge as another Pokémon! {COLOR 1}+2{COLOR 0}!
+{0} chose the same Judge as two other Pokémon! {COLOR 1}+4{COLOR 0}!
+{0} chose the same Judge as everyone else! {COLOR 1}+6{COLOR 0}!
+{0} performed {1}!¶It excited the audience! {COLOR 1}+2{COLOR 0}!
+{0} didn’t pick the same Judge as anyone else!¶The performance stood out! {COLOR 1}+3{COLOR 0}!
+{0} chose the same Judge as another Pokémon!¶The performance didn’t stand out! {COLOR 1}+0{COLOR 0}!
+If {0}’s move stands out and doesn’t¶share the same Judge with another Pokémon: {COLOR 1}+3{COLOR 0}!
+{0} can perform the same move twice!
+The Voltage score is added on! {COLOR 1}+{0}{COLOR 0}!
+{0} chose the same Judge as everyone! {COLOR 1}+15{COLOR 0}!
+{0} didn’t choose the same Judge as all the others! {COLOR 1}+0{COLOR 0}!
+If {0} chooses the same Judge as everyone else: {COLOR 1}+15{COLOR 0}!
+The Voltage of all the Judges went down!
+From the previous turn, {0} gets {COLOR 1}+{1}{COLOR 0}!
+{0} got the same rating as {1}, who went before!
+The Voltage is prevented from rising!
+The next turn’s order has been scrambled!
+{0} performed last! {COLOR 1}+{1}{COLOR 0}!
+Higher score earned for low Voltage! {COLOR 1}+{0}{COLOR 0}!
+First performance! {COLOR 1}+2{COLOR 0}!
+Last performance! {COLOR 1}+2{COLOR 0}!
+The Voltage is prevented from falling!
+The Voltage went up consecutively! {COLOR 1}+3{COLOR 0}!
+{0}’s performance is first! {COLOR 1}+1{COLOR 0}!
+{0}’s performance is second! {COLOR 1}+2{COLOR 0}!
+{0}’s performance is third! {COLOR 1}+3{COLOR 0}!
+{0}’s performance is last! {COLOR 1}+4{COLOR 0}!
+The performance came after the Voltage peaked! {COLOR 1}+3{COLOR 0}!
+{0} has the lowest score! {COLOR 1}+3{COLOR 0}!
+Dress Up
+Ranch
+City at Night
+Snowy Town
+Fiery
+Outer Space
+Cumulus Cloud
+Desert
+Flower Patch
+Future Room
+Open Sea
+Total Darkness
+Tatami Room
+Gingerbread Room
+Seafloor
+Underground
+Sky
+Theater
+Welcome to the Contest Hall.¶I can help you with registering for a Super Contest.
+Would you like to enter a Pokémon in a Contest?
+What would you like to know about?
+Welcome to the Contest Hall!¶This is the reception counter for linked Super Contests.¶You may join a group of friends to enter your Pokémon in the same Super Contest over a link.
+ENTER
+INFO
+EXIT
+We look forward to your participation another time!
+Would you like to enter a link Contest?
+Two to four players may compete using wireless communications.¶First, choose the Contest you wish to enter.¶Next, make sure the other people in your group choose the same Contest.¶Then, the players each choose a Pokémon to enter the Contest, and that’s it for registration!¶After that, the Contest starts in the usual way.¶We hope you’ll try it out.
+A Pokémon Super Contest involves four Trainers.¶Each one enters a Pokémon to compete against the others.¶Judging is conducted in three categories: Visual, Dance, and Acting.¶The Pokémon scoring the highest in the three categories is the winner.¶If this is your first time, it is recommended you try some practice sessions before entering a Contest.¶The registration counter for practice sessions is at the far right.
+In the Visual Competition, Pokémon are rated on their appearance.¶Scoring is based on votes cast by the audience.¶For details, please inquire at the practice counter on the right.
+In the Dance Competition, the Pokémon will get to show off their footwork.¶Try to put on coordinated dance performances with everyone!¶For details, please inquire at the practice counter on the right.
+In the Acting Competition, the Pokémon will perform their moves in front of Judges.¶Try to get your Pokémon to put on performances that stand out from the rest of the pack!¶For details, please inquire at the practice counter on the right.
+There are five Contests in all: Cool, Beauty, Cute, Smart, and Tough.¶Be sure to choose the Contest that best suits the Pokémon you want to enter with.
+There are four different ranks to the Pokémon Super Contests.¶The four ranks are Normal, Great, Ultra, and Master.¶The Normal Rank is open for entry by any Pokémon.¶A Pokémon winning a Normal Rank Contest may move up to the Great Rank in the same category.¶Likewise, win a Great Contest and become eligible for the Ultra Rank.¶An Ultra Rank winner may move up to the Master Rank in the same way.¶A Master Rank winner may enter Master Rank Contests as often as the Trainer wishes.
+Which Pokémon would you like to enter?
+Please choose a Pokémon.
+OK! Your Pokémon has been accepted for entry!¶Your entry number is {0}!
+Which rank would you like to challenge?
+Which Contest would you like to challenge?
+Would you like to cancel your entry?
+YES
+NO
+CONTEST BASICS
+TYPES OF CONTESTS
+CONTEST RANKS
+CANCEL
+WHAT’S A CONTEST?
+VISUAL COMPETITION
+DANCE COMPETITION
+ACTING COMPETITION
+NORMAL RANK
+GREAT RANK
+ULTRA RANK
+MASTER RANK
+COOL CONTEST
+BEAUTY CONTEST
+CUTE CONTEST
+SMART CONTEST
+TOUGH CONTEST
+The Contest will start right away. This way, please!
+{0} changed into the tuxedo.
+{0} changed into the dress.
+Right this way, please! Good luck!
+MC: We are about to get under way with this {0} Pokémon {1}!¶I’m Dexter, and I’ll be serving as the MC and as one of the Judges!¶The results will be announced at the end, so please bear with me!
+Let me introduce our contestants!¶Entry number 1! Here’s {0}!
+Next, it’s entry number 2! {0}!
+Entry number 3! {0}!
+And last but not least, entry number 4! {0}!
+Let’s begin by having everyone get in proper attire for evaluations.¶Contestants, dress up your Pokémon for the Visual Competition!
+Dexter: Congratulations!
+Let’s recognize our winner! {0}’s {1}!¶Our winner is awarded the {2}!
+We look forward to your next Contest challenge!
+We expect great things from the winning team of {0} and {1}!
+Congratulations! Here is your prize!
+Thank you for participating. We look forward to your next visit!
+Hi! This is the registration counter for practice sessions.¶You may practice in the categories of Visual, Dance, and Acting.
+Would you like to join a practice session?
+PRACTICE
+We look forward to your next visit!
+VISUAL
+DANCE
+ACTING
+A Contest involves judging in three categories: Visual, Dance, and Acting.¶Here you may practice each of these categories before you actually enter a real Contest.¶There’s just one thing. Your Pokémon must know at least two moves.¶Otherwise, it will not qualify for our Super Contests.
+OVERALL FLOW
+CONDITION POINTS
+DRESS-UP POINTS
+Judging here is based on the visual appeal of Pokémon.¶Scoring is based on voting by the audience.¶The more popular the Pokémon, the higher its score!¶The Pokémon are scored in two categories: Condition Points and Dress-Up Points.
+Condition Points are scored on the Pokémon’s condition in one of five categories.¶The five conditions are: Cool, Beauty, Cute, Smart, and Tough.¶These conditions can be enhanced by feeding Poffins to your Pokémon.¶If the audience likes what they see, {COLOR 1}♡{COLOR 0} marks will appear.¶Obviously, the more {COLOR 1}♡{COLOR 0} marks there are, the more popular the Pokémon.
+Dress-Up Points are awarded for fashionably dressing up your Pokémon with Accessories.¶Before you begin, you will be given a fashion theme.¶Your dressed-up Pokémon will be scored on how well it matches the assigned theme.¶The audience’s approval will appear as pink {COLOR 1}♡{COLOR 0} marks.¶Be sure to position the Accessories properly and attach them firmly. They won’t stay on otherwise.¶There is a time limit of 60 seconds.¶Get your Pokémon dressed up within that time.
+BACKUP DANCER
+MAIN DANCER
+PANEL
+In a Dance Competition, the four contestants take on different parts.¶One becomes the main dancer, and the remaining three are backup dancers.¶The main dancer scores points by performing inspired dance steps that the others can’t copy.¶The backup dancers earn high scores by duplicating the dance steps laid down by the main dancer.
+Your Pokémon will first appear as a backup dancer.¶Make it dance using the same timing as the main dancer.¶Use the castanets to show your Pokémon which direction the main dancer turned.
+The main dancer rotates with a backup dancer so everyone gets a turn.¶When your Pokémon is the main dancer, show it how to dance!
+The melody will be shown playing on the red and blue panels.¶The panel colors show who should be dancing.¶The main dancer can dance while the melody is in the blue panels.¶Backup dancers must dance only during the red panels.¶The dancers must perform the required number of dance steps during their time slots.
+CONTEST MOVES
+JUDGES
+VOLTAGE
+In the Acting Competition, four Pokémon will perform their moves for our panel of Judges.¶The more a Pokémon stands out, the higher it scores.¶Each Pokémon will get the chance to perform four times.
+Every move has one or more {COLOR 1}♡{COLOR 0} marks that indicate the acting score.¶The more {COLOR 1}♡{COLOR 0} marks obtained, the higher the Pokémon scores.¶However, Pokémon are not permitted to perform the same move two turns in a row.
+There are three Judges in all.¶You get to choose which one you want to judge your Pokémon.¶Try not to have your Pokémon scored by the same Judge as other Pokémon so it can stand out more.¶If your Pokémon leaves a strong impression, it will be rated highly, earning it more {COLOR 1}♡{COLOR 0} marks.
+Voltage shows the excitement level of the Judges.¶In a Cool Contest, if a Pokémon uses a Cool move, Voltage goes up.¶However, if a Cute or Smart move is performed, the Voltage goes down.¶If the Voltage reaches 5 points, the Pokémon earns bonus points.¶If the Special Judge in the center was chosen, 8 bonus points are awarded when the Voltage peaks.¶For the other Judges, 5 bonus points are awarded.
+VISUAL PRACTICE
+DANCE PRACTICE
+ACTING PRACTICE
+COOL
+BEAUTY
+CUTE
+SMART
+TOUGH
+OK, your Pokémon has been registered for a practice session.¶Its entry number is {0}. The practice will start right away.
+Right this way, please. Good luck!
+Your Pokémon will be evaluated by the audience.¶You can enhance its condition by feeding it Poffins.¶You will also need to dress up your Pokémon using Accessories.¶Would you like to enter a practice session?
+OK, let me show you in. Right this way, please.
+Thanks for participating! Your Pokémon was quite popular! It’s ready for a real Contest!¶Or, would you like to practice again?
+Thank you for participating! It’s too bad how things turned out...¶May I suggest feeding Poffins to your Pokémon to improve its condition?¶You should also use Accessories matched to the dress-up themes to boost your Pokémon’s appeal.¶Would you like to practice again?
+Thanks for participating! Your Pokémon danced quite well! It’s ready for a real Contest!¶Or, would you like to practice dancing again?
+Thank you for participating! It’s too bad how things turned out...¶The key is to remember which ways the main dancer turned, then make the same moves at the same time.¶Would you like to practice dancing again?
+Thanks for participating!¶Your Pokémon attracted a good deal of attention!¶Remember, there are five kinds of Contests: Cool, Beauty, Cute, Smart, and Tough.¶You can enter your Pokémon in Contests that best suit them.¶Try getting your Pokémon to stand out in these Contests!¶Would you like to practice again?
+Thank you for participating! It’s too bad how things turned out...¶A key point is choosing which Judge you want to check your Pokémon’s performance.¶If your Pokémon performs for a Judge who hasn’t been chosen by another Pokémon, it will score higher.¶Pick a Judge who will look only at your Pokémon... Aim for that!¶Would you like to practice again?
+Communicating. Please stand by...
+DS Wireless Communications will be launched.
+One person in the group needs to choose “BECOME LEADER.”¶Everyone else must choose “JOIN GROUP.”
+JUMP
+UP
+FRONT
+LEFT
+RIGHT
+Excellent!
+Good!
+Miss!
+The Dance Competition is ready to get under way!¶Can the backup dancers flawlessly follow the main dancer’s steps?!¶OK! Everybody, let’s dance! Start the music!
+{COLOR 2}Perform {0} steps as the main dancer!{COLOR 0}
+{COLOR 1}Copy the Pokémon before you!{COLOR 0}
+That’s it for the Dance Competition!¶Leading in points right now is {0}!¶Can anyone turn things around in the Acting Competition?
+Welcome! Thanks for joining our practice Contest!¶Feel free to practice all you want and train for the big show!¶I’ll be taking part to practice up on being an MC!
+Looks like everyone’s here, so let’s get on with our dance practice!¶{0}, you need to dance just like the main dancer.¶After dancing twice, the main dancer switches with a backup dancer.¶You get to be the main dancer last. Do a dance that no one can imitate!¶OK! Start it up!
+Perform first
+next turn.
+Perform last
+Each doubled
+Judge: +2
+If the Voltage
+goes up: +2
+A basic act.
+If Judges are
+not doubled: +3
+Performable two
+turns in a row.
+Voltage pts.
+are added.
+If all choose
+same Judge: +15
+Lowers Voltage
+of Judges by 1.
+Double score in
+Get Voltage
+from one ahead.
+No Voltage up
+this turn.
+Random order
+Double score
+for final act.
+High score for
+low Voltage.
+If first
+performance: +2
+If final
+No Voltage down
+If Voltage goes
+up in a row: +3
+a later turn.
+After Voltage
+hits max: +3
+If rated the
+worst: +3
+Enables the user to perform first in the next turn.
+Enables the user to perform last in the next turn.
+Earn +2 for each time the same Judge is chosen.
+Earn +2 if the Judge’s Voltage goes up.
+A basic performance using a move known by the Pokémon.
+Earn +3 if no other Pokémon has chosen the same Judge.
+Allows performance of the same move twice in a row.
+Increased Voltage is added to the performance score.
+Earn +15 if all the Pokémon choose the same Judge.
+Lowers the Voltage of all Judges by one each.
+Earn double the score in the next turn.
+Steals the Voltage of the Pokémon that just went.
+Prevents the Voltage from going up in the same turn.
+Makes the order of contestants random in the next turn.
+Earns double the score on the final performance.
+Raises the score if the Voltage is low.
+Earn +2 if the Pokémon performs first in the turn.
+Earn +2 if the Pokémon performs last in the turn.
+Prevents the Voltage from going down in the same turn.
+Earn +3 if two Pokémon raise the Voltage in a row.
+Earn a higher score the later the Pokémon performs.
+Earn +3 if the Pokémon that just went hit max Voltage.
+Earn +3 if the Pokémon gets the lowest score.
+Keira: Oh! My hero!
+Mom: Oh, hi, {0}.
+Keira: Wait! No! Really?! Johanna is your mom? So you might be a Contest star?!
+Mom: Oh, I don’t know about that.¶I’ve never spoken to {0} about Contests.¶I’m surprised you two know each other, though.
+Keira: Oh, yes, that’s right!¶I need to thank you for earlier. Please take this Accessory.
+Keira: Put that Accessory on your Pokémon before a Contest.¶It will lend a nice touch of sophistication and glamour.¶I’m a Contest Judge, so come join us for a different kind of fun.¶If you’re unsure of yourself, we also offer practice sessions.
+OK, Johanna, I’ll see you!
+Mom: Were you surprised to see me, {0}?¶I got bored, so I came out to Hearthome for a little vacation.¶I’m just as surprised to see you here, my dear!¶But are you serious about entering Contests? Not dressed that way!¶When your Pokémon is all dressed up, you can’t be dressed your usual way.¶Put this on for a little glamour.
+{0} obtained a Tuxedo!
+{0} obtained a Dress!
+Mom: I’m sure it will look good on you. After all, I chose it.¶Go enjoy the Contests, honey!¶Contests will give you a different look at the many charms of Pokémon.¶It should be an eye-opening experience for you. Bye now!
+Yes? I beg your pardon?¶Ah, oui, Contests you are here for? I hope very much you enjoy them.¶Incidentally, Fantina, the Gym Leader of Hearthome, is also a Contestant.¶She is, how do you say, très fantastique!¶Fantina being myself, of course!¶Mmm, let me see... You also seem to be très strong.¶Enfin, so it shall be. I wait for you at the Gym!
+You’re going to enter Contests? But I don’t see a Poffin Case.¶It could be tough for you to win Contests without it.¶But if you’re determined to enter, don’t let me stop you.¶It wouldn’t hurt to get in some practice at the counter on the right.
+You’re going to enter Contests? And, yup, you have a Poffin Case.¶Let me gift you with this fabulously wonderful Poffin!
+{0} received a Mild Poffin!
+The Mild Poffin was put away in the Poffin Case.
+Feed that Poffin to a Pokémon you’re going to enter in Contests.¶Oh, and a word of advice. Go take a run at the Contests!¶The best way to get ready is to get some practice first.¶You can take practice sessions at the counter on the right.
+Feed that Poffin to a Pokémon you’re going to enter in Contests.¶Oh, and a word of advice for you. Go take a run at the Contests!¶However, the best way to get ready is to get some practice first.¶You can take practice sessions at the counter on the right.
+Like everything else, the basics are important.¶It takes practice to win Contests!
+Oh, no. Your Poffin Case’s full.
+Oh, no. Your Poffin Case is full. I’ll give it to you another time.¶Oh, and a word of advice. Go take a run at the Contests!¶...That isn’t much of a strategy. You might want some practice first.¶You can take practice sessions at the counter on the right.
+A Pokémon fed Poffins does better in Visual Evaluations.¶I’d better learn how to cook delicious Poffins at the Poffin House!
+A Contest has three parts: Visual! Dance! And Acting!¶The Contestants get graded in those categories, dohoho!
+They put up photos of the winners!
+It’s a photo frame for a Pokémon portrait.
+For the Visual judging, you want to dress up your Pokémon nicely with Accessories matched to the theme.¶That means you’ll be at an advantage if you have lots of Accessories.
+For the Dance competition, your Pokémon needs to perfectly mimic the dance steps of the lead dancer.
+For the performance aspect of Contests, Pokémon need the right kinds of moves.¶But what’s even more important is your choice of the Judge.¶If everyone performs for the same Judge, your Pokémon leaves less of an impression on that Judge.
+At the Cool Contest you gotta pull off a cool move! Gets the Judges all excited!¶If the Judge’s excitement peaks, you score massive bonus points! So hot!
+Dexter
+Jordan
+Keira
+Sparky
+Luis
+Whiskers
+Lacey
+Flappy
+Connor
+Dots
+Dakota
+Precious
+Gabriel
+Flick
+Tiffany
+Dizzy
+Westley
+Sprout
+Anna
+Hootie
+Corey
+Batty
+Sara
+Wiggy
+Ian
+Pit
+Heather
+Merry
+Marcus
+Weasy
+Erin
+Wheelie
+Shane
+Choppy
+Marissa
+Rocky
+Victor
+Goldy
+Brooke
+Buffy
+Tanner
+Bucky
+Renee
+Chewy
+Isaac
+Hoots
+Alexus
+Pebbles
+Jorge
+Blaze
+Cora
+Ohm
+Chase
+Slappy
+Katie
+Beardy
+Dominic
+Gnawby
+Sierra
+Stripe
+Keith
+Sluggo
+Julia
+Auric
+Brendan
+Stinky
+Amy
+Saucy
+Chad
+Mimi
+Caitlin
+Cheri
+Martin
+Flex
+Kathryn
+Missy
+Randal
+Happy
+Sidney
+Chimer
+Xavier
+Glimmer
+Monica
+Piki
+Frank
+Blingy
+Leah
+Kata
+Julian
+Flash
+Bianca
+Spooky
+Mario
+Gem
+Lara
+Brainy
+Alan
+Ebony
+Bria
+Malice
+Collin
+Ponder
+Alexis
+Buddy
+Andre
+Tweety
+Bridget
+Jangle
+Damien
+Bronzy
+Kara
+Chokkan
+Angus
+Midnight
+Kiana
+Sweetie
+Jonesy
+Floppy
+Hayley
+Honey
+Alfredo
+Baby
+Bailey
+Ziggy
+Josiah
+Bumbles
+Carly
+Chopper
+Bryant
+Boo
+Nancy
+Speedy
+Zackery
+Chimpy
+Tanya
+Penny
+Elias
+Rampy
+Marisa
+Zippy
+Kelvin
+Bebop
+Chloe
+Twigs
+Rodney
+Moppet
+Hailey
+Strix
+Kaleb
+Murky
+Ashlyn
+Noodle
+Alberto
+Loony
+Fantina
+Jumpy
+Johanna
+Jolt
+Kristin
+Pinky
+Casey
+Rusty
+Jasmine
+Chuchu
+Gage
+Tootie
+Raven
+Iggy
+Marquis
+Punchy
+Jocelyn
+Quackers
+Carson
+Juicy
+Jade
+Stubby
+Zane
+Kiddo
+Kiara
+Smiley
+Allan
+Fluffy
+Evelyn
+Chirpy
+Celeste
+Zoomer
+Jakob
+Zapachu
+Reid
+Blinky
+Anne
+Chip
+Tylor
+Jabber
+Gina
+Dexter: That’s it, folks! All judging has been completed!¶Which Pokémon will be crowned the winner?¶Let’s announce the results!
+First, the results of the Visual Competition!
+Next, let’s have the results of the Dance Competition!
+And finally, here are the results of the Acting Competition!
+Dexter: The winner is... Entry number {0}!¶{1} and {2}! Congratulations!
+And now, it’s time to announce the results of the individual categories!
+Choose the Judge you want to rate the move.
+Performance {COLOR 1}no. {0}{COLOR 0}! Which move is your choice?
+It’s the {COLOR 1}last {COLOR 0}performance! Choose your move!
+To {1}, {0} performed {2}!
+Oh, no! Someone already performed for that Judge!
+{0} was strongly impressed by the acting of¶{1} and {2}! {COLOR 1}+2{COLOR 0}!
+{0} was impressed by the performances of¶{1}, {2}, and {3}! {COLOR 1}+1{COLOR 0}!
+Everyone performed for {0}...¶And watered down the Judge’s impressions.
+{0} was very impressed by {1}’s performance! {COLOR 1}+3{COLOR 0}!
+Upon seeing the Cool move performed, {0}’s Voltage went up!
+Upon seeing the Beauty move performed, {0}’s Voltage went up!
+Upon seeing the Cute move performed, {0}’s Voltage went up!
+Upon seeing the Smart move performed, {0}’s Voltage went up!
+Upon seeing the Tough move performed, {0}’s Voltage went up!
+Upon seeing the Cool move performed, {0}’s Voltage went down.
+Upon seeing the Beauty move performed, {0}’s Voltage went down.
+Upon seeing the Cute move performed, {0}’s Voltage went down.
+Upon seeing the Smart move performed, {0}’s Voltage went down.
+Upon seeing the Tough move performed, {0}’s Voltage went down.
+The audience is getting pretty excited!
+The audience is going wild with excitement! {COLOR 1}+{0}{COLOR 0}!
+{0} didn’t stand out very much...
+{0} attracted a little attention.
+{0} attracted decent attention.
+{0} attracted a lot of attention!
+{0} commanded total attention!
+OK! It’s time for the Acting Competition!¶Show off the moves that exemplify cuteness!¶Four performances each! Let’s see some enthusiasm!
+OK! It’s time for the Acting Competition!¶Show off the moves that exemplify smartness!¶Four performances each! Let’s see some enthusiasm!
+OK! It’s time for the Acting Competition!¶Show off the moves that exemplify toughness!¶Four performances each! Let’s see some enthusiasm!
+OK! It’s time for the Acting Competition!¶Show off the moves that exemplify beauty!¶Four performances each! Let’s see some enthusiasm!
+OK! It’s time for the Acting Competition!¶Show off the moves that exemplify coolness!¶Four performances each! Let’s see some enthusiasm!
+LINK
+CONTEST
+In the next turn, the lowest-scoring contestants will perform first.
+That’s it! Performance judging is now over!
+Looks like everyone’s here!¶Let’s begin our practice Acting Competition!¶First, choose the move your Pokémon will perform.¶Next, choose the Judge who you would like to rate the performance.¶Each contestant gets to perform four times.¶Get your Pokémon to leave a stronger impression on¶the Judge, and score more hearts than the others!¶Well, here’s to great performances by all!
+All right, thanks for your patience! Let’s begin the Visual Competition!
+Dexter: Entry number 1! {0}!¶{0} has entered the Contest with {1}!
+Dexter: Entry number 2! {0}!¶{0} enters our Contest with {1}!
+Dexter: Entry number 3! {0}!¶{0} is in the Contest with {1}!
+Dexter: Entry number 4! {0}!¶{0}’s Contest hopes ride with {1}!
+The Dance Competition is next! Is everyone up and ready for this?!
+OK, let’s watch the reactions of the audience toward the Pokémon involved in this practice session!¶I’ll pass over the MC duties to Dexter and call this a rehearsal! Dexter: Sure thing! I’ve got it!

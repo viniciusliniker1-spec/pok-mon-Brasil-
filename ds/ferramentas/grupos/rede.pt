@@ -1,0 +1,1372 @@
+0 Vá para a sua posição e comece a batalha.
+1 Um momento... Aperte o Botão B para cancelar.
+2 Vamos ver o Cartão de Treinador de {0}...¶...É um Cartão Comum!
+3 Vamos ver o Cartão de Treinador de {0}...¶...É um Cartão de Bronze!
+4 Vamos ver o Cartão de Treinador de {0}...¶...É um Cartão de Cobre!
+5 Vamos ver o Cartão de Treinador de {0}...¶...É um Cartão de Prata!
+6 Vamos ver o Cartão de Treinador de {0}...¶...É um Cartão de Ouro!
+7 Vamos ver o Cartão de Treinador de {0}...¶...É um Cartão Preto!
+8 A comunicação vai ser encerrada. Tudo bem?
+11 Encerrando a comunicação. Um momento.
+12 Escolha os Pokémon que vão participar.
+13 Esperando {0} escolher.
+14 A batalha foi cancelada.
+16 Escolha um dos Pokémon do adversário.
+17 Vai ser {1}?
+18 Escolha os três Pokémon que vão participar.
+19 Na Batalha Mista, primeiro cada um escolhe um Pokémon do outro.¶Depois, os dois trocam os Pokémon escolhidos e batalham.
+24 Afeganistão
+25 Albânia
+26 Argélia
+27 Samoa Americana
+28 Andorra
+29 Angola
+30 Anguila
+31 Antígua e Barbuda
+32 Argentina
+33 Armênia
+34 Aruba
+35 Austrália
+36 Áustria
+37 Azerbaijão
+38 Bahamas
+39 Barein
+40 Bangladesh
+41 Barbados
+42 Bielorrússia
+43 Bélgica
+44 Belize
+45 Benin
+46 Bermudas
+47 Butão
+48 Bolívia
+49 Bósnia e Herzegovina
+50 Botsuana
+51 Brasil
+52 Ilhas Virgens Britânicas
+53 Brunei
+54 Bulgária
+55 Burquina Faso
+56 Burundi
+57 Camboja
+58 Camarões
+59 Canadá
+60 Cabo Verde
+61 Ilhas Cayman
+62 República Centro-Africana
+64 Ilhas do Canal
+65 Chile
+66 China
+67 Ilha Christmas
+68 Colômbia
+69 Comores
+70 República Dem. do Congo
+71 Congo
+72 Ilhas Cook
+73 Costa Rica
+74 Costa do Marfim
+75 Croácia
+76 Cuba
+77 Chipre
+78 República Tcheca
+79 Dinamarca
+80 Djibuti
+81 Dominica
+82 República Dominicana
+83 Equador
+84 Egito
+85 El Salvador
+86 Guiné Equatorial
+87 Eritreia
+88 Estônia
+89 Etiópia
+90 Ilhas Faroé
+91 Ilhas Malvinas
+92 Fiji
+93 Finlândia
+94 França
+95 Guiana Francesa
+96 Polinésia Francesa
+97 Gabão
+98 Gâmbia
+99 Geórgia
+100 Alemanha
+101 Gana
+102 Gibraltar
+103 Grécia
+104 Groenlândia
+105 Granada
+106 Guadalupe
+107 Guam
+108 Guatemala
+109 Guiné
+110 Guiné-Bissau
+111 Guiana
+112 Haiti
+113 Honduras
+114 Hong Kong
+115 Hungria
+116 Islândia
+117 Índia
+118 Indonésia
+119 Irã
+120 Iraque
+121 Irlanda
+122 Ilha de Man
+123 Israel
+124 Itália
+125 Jamaica
+126 Japão
+128 Caxemira
+129 Cazaquistão
+130 Quênia
+131 Quiribati
+132 Coreia do Norte
+133 Coreia do Sul
+134 Kuwait
+135 Quirguistão
+136 Laos
+137 Letônia
+138 Líbano
+139 Lesoto
+140 Libéria
+141 Líbia
+142 Liechtenstein
+143 Lituânia
+144 Luxemburgo
+145 Macau
+146 Macedônia do Norte
+147 Madagascar
+148 Malaui
+149 Malásia
+150 Maldivas
+151 Mali
+152 Malta
+153 Ilhas Marshall
+154 Martinica
+155 Mauritânia
+156 Maurício
+157 Mayotte
+158 México
+159 Micronésia
+160 Moldávia
+161 Mônaco
+162 Mongólia
+163 Marrocos
+164 Moçambique
+165 Mianmar
+166 Namíbia
+167 Nauru
+168 Nepal
+169 Países Baixos
+170 Antilhas Holandesas
+171 Nova Caledônia
+172 Nova Zelândia
+173 Nicarágua
+174 Níger
+175 Nigéria
+176 Niue
+177 Ilha Norfolk
+178 Ilhas Marianas do Norte
+179 Noruega
+180 Omã
+181 Paquistão
+182 Palau
+183 Panamá
+184 Papua-Nova Guiné
+185 Paraguai
+186 Peru
+187 Filipinas
+188 Ilhas Pitcairn
+189 Polônia
+190 Portugal
+191 Porto Rico
+192 Catar
+193 Reunião
+194 Romênia
+195 Rússia
+196 Ruanda
+197 Santa Helena
+198 São Cristóvão e Névis
+199 Santa Lúcia
+200 Saint-Pierre e Miquelon
+201 São Vicente e Granadinas
+202 Samoa
+203 San Marino
+204 São Tomé e Príncipe
+205 Arábia Saudita
+206 Senegal
+207 Sérvia e Montenegro
+208 Seicheles
+209 Serra Leoa
+210 Singapura
+211 Eslováquia
+212 Eslovênia
+213 Ilhas Salomão
+214 Somália
+215 África do Sul
+216 Espanha
+217 Sri Lanka
+218 Sudão
+219 Suriname
+220 Ilha Jan Mayen
+221 Essuatíni
+222 Suécia
+223 Suíça
+224 Síria
+225 Taiwan
+226 Tadjiquistão
+227 Tanzânia
+228 Tailândia
+229 Timor-Leste
+230 Togo
+231 Tokelau
+232 Tonga
+233 Trinidad e Tobago
+234 Tunísia
+235 Turquia
+236 Turcomenistão
+237 Ilhas Turcas e Caicos
+238 Tuvalu
+239 Uganda
+240 Ucrânia
+241 Emirados Árabes Unidos
+242 Reino Unido
+243 Estados Unidos
+244 Ilhas Virgens Americanas
+245 Uruguai
+246 Uzbequistão
+247 Vanuatu
+248 Cidade do Vaticano
+249 Venezuela
+250 Vietnã
+251 Wallis e Futuna
+252 Palestina
+253 Saara Ocidental
+254 Iêmen
+255 Zâmbia
+256 Zimbábue
+257 Escolha uma palavra ou frase.
+258 O que você sente no começo da batalha?
+259 O que você diz quando vence?
+260 O que você diz quando perde?
+261 O que está na moda?
+262 Como você cumprimenta na Sala União?
+263 É esta a sua resposta?
+265 Sair sem fazer nada?
+268 POR GRUPO
+269 POR LETRA
+271 POKéMON 2
+273 GOLPE 2
+275 TREINADOR
+276 PESSOAS
+277 SAUDAÇÃO
+278 DIA A DIA
+279 EMOÇÕES
+280 DIFÍCEIS
+281 UNIÃO
+282 Oi! Tudo bom?¶Você está no grupo {1}, liderado por {0}, né?¶Quer sair dele e entrar em outro grupo?
+283 Oi! Tudo bom?¶Você está no grupo {1}, liderado por {0}, né?¶Quer sair dele e criar outro grupo?
+284 Oi, eu sei que é meio de repente, mas quer entrar num grupo?¶Num grupo, você pode competir ou cooperar com os colegas.¶É muito divertido. Quer entrar?
+285 Em qual grupo você quer entrar?
+286 Ah. Que pena.
+287 Ah, quer criar um grupo novo? Claro!¶Só que o grupo que você criou antes vai se desfazer. Tudo bem?
+288 Oba, legal! Que nome você quer dar ao grupo?
+289 Grupo {0}, é? Que nome ótimo!¶Quem lidera é {1}. Tomara que entre bastante gente.
+290 O grupo {0}? Quem lidera é {1}. Quer entrar nele?
+291 Pronto! {0} agora faz parte do grupo {1}.
+292 Quando criar um grupo ou entrar em um, vá a uma Sala União.¶Misture os seus recordes com os colegas, e todos ficam ligados.¶No mesmo grupo, os acontecimentos vêm ao mesmo tempo para todos.¶Jogar em grupo é muito mais divertido!¶Qualquer um pode criar um grupo, e qualquer um pode entrar.¶Chame muitos amigos, para todo mundo se divertir!
+293 CRIAR GRUPO
+297 Grupo {0}
+298 Grupo {1}
+299 Grupo {2}
+300 Grupo {3}
+301 Grupo {4}
+302 Esse grupo? {0} já não criou?
+303 Já não tem outro grupo com esse nome?
+304 {0} não foi trocado.
+305 Parece que {0} fugiu...
+306 Você quer procurar ou oferecer um Pokémon?
+307 O que fazer com este {0}?
+308 Vai ficar com este {0}?
+309 Quer desconectar da Conexão Wi-Fi Nintendo?
+310 Que tipo de Pokémon você procura?
+311 Escolha o Pokémon que você quer.
+312 Escolha o sexo.
+313 Escolha o nível.
+314 Escolha o Pokémon que você quer!
+315 Procurando o Pokémon que você quer...
+316 Não achou nenhum!
+317 Parar de procurar?
+318 Trocar por este Pokémon?
+319 Escolha o Pokémon que você vai dar.
+320 Escolha o Pokémon que você quer oferecer.
+321 Oferecer {0}?
+322 Pode ser assim?
+323 Vendo como está a GTS...
+324 A Cápsula vai ser retirada. Tudo bem?
+325 Esse Pokémon não pode ser oferecido!
+326 Não dá para oferecer um Ovo!
+327 A equipe está cheia. Não dá para receber um Pokémon!
+328 As Caixas estão cheias. Não dá para receber um Pokémon!
+329 Achamos alguém para trocar com você!
+330 Conexão Wi-Fi Nintendo
+331 Toque para escolher com quem trocar.
+332 Mude as condições.
+333 Espere um pouco.
+334 A equipe está cheia.¶Não dá para receber um Pokémon que segura uma Carta.
+335 Não há lugar na equipe.
+336 Ele tem uma Fita especial. Não pode ser oferecido em troca.
+337 A GTS não respondeu.
+338 ESTAÇÃO GLOBAL DE TROCAS
+339 PROCURAR POKéMON
+340 Nv. {2}
+342 QUEM OFERECE
+343 PROCURA-SE
+344 Nv. {6} ou mais
+345 Qualquer nível
+346 PEGAR DE VOLTA
+347 DEIXAR COMO ESTÁ
+348 PROCURAR POKéMON
+349 SEXO
+351 PROCURAR
+353 QUERO
+354 LOCAL DO TO
+356 NA EQUIPE
+358 OFERECER
+359 OFERECER POKéMON
+360 Nv. {3}
+370 TANTO FAZ
+371 TODOS
+372 Até o Nv. 9
+373 Nv. 10 ou mais
+374 Nv. 20 ou mais
+375 Nv. 30 ou mais
+376 Nv. 40 ou mais
+377 Nv. 50 ou mais
+378 Nv. 60 ou mais
+379 Nv. 70 ou mais
+380 Nv. 80 ou mais
+381 Nv. 90 ou mais
+382 Nv. 100
+383 Que pena, ele foi trocado com outra pessoa.
+384 Salvando... Não desligue o aparelho.
+385 A GTS está em manutenção.¶Tente de novo mais tarde.
+386 A GTS está muito cheia. Tente de novo mais tarde.
+387 A busca falhou...
+388 Erro de comunicação...
+389 Não deu para conectar à GTS. Voltando ao balcão.
+390 Você foi desconectado da GTS. Voltando ao balcão.
+391 Você foi desconectado da GTS.
+392 Voltando ao balcão.
+393 Nv. 1 a 10
+394 Nv. 11 a 20
+395 Nv. 21 a 30
+396 Nv. 31 a 40
+397 Nv. 41 a 50
+398 Nv. 51 a 60
+399 Nv. 61 a 70
+400 Nv. 71 a 80
+401 Nv. 81 a 90
+402 Nv. 91 a 100
+403 LOCAL
+404 Escolha o local do Pokémon.
+405 Este Pokémon não pode ser trocado nesta Forma!
+406 Este Pokémon não pode ser trocado segurando esse item!
+407 Houve um erro ao enviar a mensagem de confirmação ao Wii.
+408 Houve um erro de comunicação.
+409 Os dados estão danificados. Não deu para enviar.
+410 O servidor está em manutenção. Conecte-se de novo mais tarde.
+411 Houve um erro na confirmação da mensagem do Wii.
+412 Desconectando da Conexão Wi-Fi Nintendo...
+413 Você saiu da Conexão Wi-Fi Nintendo.
+424 Recorde de Concursos
+425 Estilo
+427 Fofura
+428 Esperteza
+429 Dureza
+430 1º
+431 2º
+432 3º
+433 4º
+434 Migrar Pokémon do cartucho Ruby de {1}?
+435 Migrar Pokémon do cartucho Sapphire de {1}?
+436 Migrar Pokémon do cartucho Emerald de {1}?
+437 Migrar Pokémon do cartucho FireRed de {1}?
+438 Migrar Pokémon do cartucho LeafGreen de {1}?
+439 Não há seis Pokémon nas Caixas do PC.
+440 Escolha os seis Pokémon que vão migrar.
+441 Este cartucho já recebeu seis Pokémon.¶Participe da Gincana de Captura no Parque Amizade.
+442 Ovo não pode migrar!
+443 Este Pokémon sabe um golpe especial de HM. Ele não pode migrar.
+444 Os seis Pokémon escolhidos vão migrar.
+445 Os Pokémon NÃO PODEM voltar ao cartucho de Game Boy Advance. Tudo bem?
+446 Salvando os dados em Pokémon Ruby e Pokémon Platinum...
+447 Salvando os dados em Pokémon Ruby e Pokémon Pearl...
+448 Salvando os dados em Pokémon Sapphire e Pokémon Platinum...
+449 Salvando os dados em Pokémon Sapphire e Pokémon Pearl...
+450 Salvando os dados em Pokémon Emerald e Pokémon Platinum...
+451 Salvando os dados em Pokémon Emerald e Pokémon Pearl...
+452 Salvando os dados em Pokémon FireRed e Pokémon Platinum...
+453 Salvando os dados em Pokémon FireRed e Pokémon Pearl...
+454 Salvando os dados em Pokémon LeafGreen e Pokémon Platinum...
+455 Salvando os dados em Pokémon LeafGreen e Pokémon Pearl...
+456 Os seis Pokémon chegaram bem ao cartucho Pokémon Platinum.
+457 Os seis Pokémon chegaram bem ao cartucho Pokémon Pearl.
+458 Só dá para migrar Pokémon de um cartucho de Game Boy Advance uma vez por dia.¶Ainda não passou um dia desde a última vez com este cartucho.
+459 Você está usando outro Nintendo DS, ou o relógio dele foi alterado.¶Se mudar o horário do jogo, você não vai poder migrar Pokémon por 24 horas.¶Quer acertar o horário do jogo com o do Nintendo DS?
+460 O relógio do jogo foi acertado.¶Não dá para migrar Pokémon por 24 horas.
+461 Os Pokémon NÃO PODEM voltar ao cartucho de Game Boy Advance.¶Migrar os Pokémon para o cartucho Pokémon Platinum?
+462 Os Pokémon NÃO PODEM voltar ao cartucho de Game Boy Advance.¶Migrar os Pokémon para o cartucho Pokémon Pearl?
+463 Não deu para salvar...
+464 Erro ao ler o arquivo salvo do cartucho de Game Boy Advance.¶Talvez não haja nada salvo, ou o arquivo esteja danificado.
+465 Este Pokémon não pode migrar.
+466 Fazendo ajustes... Não desligue o aparelho.
+469 Bom dia. Você deve ser {0}.¶Chegou um presente para você. Aqui está!
+470 Boa tarde. Você deve ser {0}.¶Chegou um presente para você. Aqui está!
+471 Boa noite. Você deve ser {0}.¶Chegou um presente para você. Aqui está!
+472 Não chegou mais nenhum presente para você.¶Esperamos a sua próxima visita.
+473 Sinto muito, a sua equipe está cheia. Ainda não posso entregar.
+474 Mais um? {0}? Você já tem tantos que não cabe mais.
+475 Para receber isto, você precisa de espaço para enfeites.
+476 {0} recebeu {COLOR 101}{1}{COLOR 0}!
+477 {0} recebeu um {COLOR 1}Ovo de Pokémon{COLOR 0}!
+478 {0} recebeu o presente {COLOR 1}{1}{COLOR 0}!
+479 {0} recebeu as {COLOR 1}Regras {1}{COLOR 0}.
+480 {0} recebeu o presente {COLOR 1}{1}{COLOR 0}.
+481 {0} recebeu o {COLOR 1}Ovo de MANAPHY{COLOR 0}!
+482 {0} recebeu um {COLOR 1}Cartão de Sócio{COLOR 0}.
+483 {0} recebeu a {COLOR 1}Carta do Carvalho{COLOR 0}!
+484 {0} recebeu a {COLOR 1}Flauta Celeste{COLOR 0}!
+485 {0} recebeu uma {COLOR 1}Chave Secreta{COLOR 0}!
+487 {0} recebeu o app {COLOR 1}{1}{COLOR 0} para o Pokétch!
+488 ...Ih. {0}, você ainda não tem um Pokétch.¶Sem Pokétch, não posso entregar este app.
+489 {0} ganhou: {COLOR 1}{1}{COLOR 0}!¶{1} foi para {2}.
+490 Lugar bonito
+491 Pokémon Ranger
+492 Lugar distante
+493 Filme Pokémon
+494 Filme Pokémon 06
+495 Filme Pokémon 07
+496 Filme Pokémon 08
+497 Filme Pokémon 09
+498 Filme Pokémon 10
+499 Filme Pokémon 11
+500 Filme Pokémon 12
+501 Filme Pokémon 13
+502 Filme Pokémon 14
+503 Filme Pokémon 15
+504 Filme Pokémon 16
+505 Desenho Pokémon
+506 Space World
+507 Space World 06
+508 Space World 07
+509 Space World 08
+510 Space World 09
+511 Space World 10
+512 Space World 11
+513 Space World 12
+514 Space World 13
+515 Space World 14
+516 Space World 15
+517 Space World 16
+518 Pokémon Festa
+519 Pokémon Festa 06
+520 Pokémon Festa 07
+521 Pokémon Festa 08
+522 Pokémon Festa 09
+523 Pokémon Festa 10
+524 Pokémon Festa 11
+525 Pokémon Festa 12
+526 Pokémon Festa 13
+527 Pokémon Festa 14
+528 Pokémon Festa 15
+529 Pokémon Festa 16
+530 POKéPARK
+531 POKéPARK 06
+532 POKéPARK 07
+533 POKéPARK 08
+534 POKéPARK 09
+535 POKéPARK 10
+536 POKéPARK 11
+537 POKéPARK 12
+538 POKéPARK 13
+539 POKéPARK 14
+540 POKéPARK 15
+541 POKéPARK 16
+542 Centro Pokémon
+543 CP Tóquio
+544 CP Osaka
+545 CP Fukuoka
+546 CP Nagoya
+547 CP Sapporo
+548 CP Yokohama
+549 Nintendo World
+550 Evento Pokémon
+551 Evento Pokémon 06
+552 Evento Pokémon 07
+553 Evento Pokémon 08
+554 Evento Pokémon 09
+555 Evento Pokémon 10
+556 Evento Pokémon 11
+557 Evento Pokémon 12
+558 Evento Pokémon 13
+559 Evento Pokémon 14
+560 Evento Pokémon 15
+561 Evento Pokémon 16
+562 Evento Wi-Fi
+563 Presente Wi-Fi
+564 Fã-Clube Pokémon
+565 Local do evento
+566 Concerto
+567 Boas-vindas ao Presente Misterioso!
+568 Escolha como você quer receber o presente.
+570 Procurando um presente. Um momento...
+571 Receber este presente?
+572 Procurar outro presente?
+573 O seu pedido foi enviado. Um momento...
+574 Recebendo o presente. Não desligue o aparelho.
+575 O presente chegou!¶Pegue com o entregador em qualquer PokéMart.
+576 Este presente está sendo repassado por outra pessoa.¶Você pode aceitar, mas não vai poder repassar aos seus amigos.¶Quer aceitar este presente?
+577 Pokémon Ranger: Ovo de MANAPHY
+578 RECEBER PRESENTE
+579 VER CARTÃO
+580 DE UM AMIGO
+581 PELO WI-FI NINTENDO
+582 PELA CONEXÃO SEM FIO
+583 O entregador está lotado de presentes para você!¶Fale com ele em qualquer PokéMart e pegue alguns.
+584 Você já recebeu este presente. Não dá para receber outro.
+585 Nenhum presente foi encontrado.
+586 O seu pedido foi recusado.
+587 Não cabem mais Cartões Maravilha.¶Não dá para aceitar outro presente.
+588 Houve um problema ao receber o presente.¶Aperte o Botão A para voltar ao título.
+589 Há um presente, mas ele não pode ser recebido nesta versão.¶Aperte o Botão A para voltar ao menu.
+590 Quem repassava o presente se desconectou...
+591 Aperte o Botão A.
+592 Toque na tela do Pokémon Ranger.
+593 Cartão Maravilha
+594 Pegue o presente com o entregador em qualquer PokéMart.
+595 Você já recebeu este presente antes.
+596 Este cartão não tem presente.
+597 Recebido em
+598 Dá para repassar este presente {0} vez(es).
+599 REPASSAR
+601 Quer repassar este presente?
+602 Você pode repassar este presente a quantos amigos quiser.
+603 Cadastro de Amigos
+604 IDNo.{0}
+605 Inscritos
+606 ENVIAR
+607 Repassando o presente... Não desligue o aparelho.
+608 O presente foi repassado.
+609 Jogar fora este cartão?
+610 Você ainda não pegou o presente. Quer jogar fora este cartão?
+611 Jogando fora... Não desligue o aparelho.
+612 {COLOR 3}{0}{COLOR 2} {COLOR 0}IDNo.{1}
+613 Inscrição nº:
+614 Recebendo a mensagem de um Pokémon Ranger.
+615 Esperando o envio do Pokémon Ranger.
+616 Recebendo o Ovo de MANAPHY... Não desligue o aparelho.
+617 O envio terminou. Botão A: tela de título.
+618 A conexão com o Pokémon Ranger caiu... Aperte o Botão A.
+619 Conectar à Conexão Wi-Fi Nintendo?
+620 CONEXÃO WI-FI PARA TODOS
+621 Houve um erro de comunicação. Se você estava na Sala União, vai voltar para lá. Nos outros casos, vai voltar aonde salvou por último. Aperte o Botão A.
+622 Houve um erro na comunicação. ({0}) Desligue o aparelho, ligue de novo e tente outra vez. Se esta mensagem continuar aparecendo, procure o atendimento da Nintendo.
+623 Houve um erro de comunicação. Você vai voltar à tela de título. Aperte o Botão A.
+624 A GTS está muito cheia ou fora do ar. Espere um pouco e tente de novo. Você foi desconectado da Conexão Wi-Fi Nintendo. Aperte o Botão A.
+625 Houve um erro na comunicação. Desligue o aparelho, ligue de novo e tente outra vez. Se esta mensagem continuar aparecendo, procure o atendimento da Nintendo.
+626 Houve um erro de comunicação. Você foi desconectado da Conexão Wi-Fi Nintendo e vai voltar aonde salvou por último. Aperte o Botão A.
+627 Houve um erro de comunicação. Você foi desconectado da Conexão Wi-Fi Nintendo e vai voltar à tela de título. Aperte o Botão A.
+628 CADERNETA
+629 VER AMIGOS
+630 ANOTAR CÓDIGO DE AMIGO
+631 CÓDIGO DE {0}
+632 LISTA DE AMIGOS
+633 DETALHES
+634 MUDAR NOME
+635 APAGAR
+636 O que fazer com os dados de {0}?
+637 HISTÓRICO COM {0}
+638 GRUPO
+639 BATALHAS
+640 VENCEU:
+641 PERDEU:
+642 TROCAS DE POKéMON
+643 SESSÕES DE POFFIN
+644 JOGOU PELA ÚLTIMA VEZ
+645 TORRE DE BATALHA
+646 FÁBRICA DE BATALHA
+647 CASTELO DE BATALHA
+648 SALÃO DE BATALHA
+649 FLIPER DE BATALHA
+655 ALUGUEL/TROCA
+656 PONTOS DO CASTELO
+657 RECORDE DE {0}
+658 VITÓRIAS SEGUIDAS: {0}
+660 JOGOS VENCIDOS: {0}
+661 JOGOS DA PRAÇA
+662 CÓDIGO DE {0}
+663 Trocando Códigos de Amigo com outras pessoas, vocês podem trocar e batalhar pela Conexão Wi-Fi Nintendo.
+664 Para ter o seu Código de Amigo, entre na Conexão Wi-Fi Nintendo.
+665 Vai ser anotado: {1} {2} {3} {0}.
+666 Código errado. {1} {2} {3}
+667 {0} vai ser apagado. Tem certeza?
+668 A Lista de Amigos está cheia!
+669 Esse Código de Amigo já foi anotado.
+670 Código de {0}: {1} {2} {3}
+671 VER CÓDIGO DE AMIGO
+672 Anotar {0} na Caderneta?
+673 A Lista de Amigos está cheia. Quer apagar alguém?
+674 Desistir de anotar {0}?
+675 Apagar os dados de {0} da Lista de Amigos?
+676 HALL DA FAMA Nº {0} {2} {3}, {1}
+677 Nv.{0}
+678 TO/
+679 Show de Luzes
+680 Fogos de Artifício
+681 Desfile Pokémon
+682 Sino 01
+683 Sino 02
+684 Sino 03
+685 Tambor 01
+686 Tambor 02
+687 Tambor 03
+688 Prato 01
+689 Prato 02
+690 Prato 03
+691 Onda 01
+692 Onda 02
+693 Onda 03
+694 Sinal 01
+695 Sinal 02
+696 Sinal 03
+697 Redemoinho 01
+698 Redemoinho 02
+699 Redemoinho 03
+700 Estalo 01
+701 Estalo 02
+702 Estalo 03
+703 Brilho 01
+704 Brilho 02
+705 Brilho 03
+706 Balão 01
+707 Balão 02
+708 Balão 03
+709 Glup do SWALOT
+710 Equilíbrio MIME JR.
+711 Balão WOBBUFFET
+712 Carimbo Branco
+713 Carimbo Preto
+714 Perfis
+715 Notícias da Praça
+716 Papo
+717 Brinquedos
+718 Troca de Brinquedos
+719 BATALHA SIMPLES
+720 BATALHA EM DUPLA
+721 LUTA A QUATRO
+722 LUTA A QUATRO COM AMIGO
+723 SALA DE BATALHA WI-FI
+724 MÉDIA DE VITÓRIAS
+725 POKéMON VENCIDOS
+726 POKéMON PEGOS
+727 OVOS DE POKéMON
+728 ACHADOS NA PESCA
+729 CONCURSOS VENCIDOS
+730 % DE CONCURSOS
+732 {0} vitórias
+734 Vitórias seguidas na Torre de Batalha: Simples.
+735 Vitórias seguidas na Torre de Batalha: em Dupla.
+736 Vitórias seguidas na Torre de Batalha: a Quatro.
+737 Vitórias seguidas na Torre de Batalha: a Quatro com amigo.
+738 Vitórias seguidas na Torre de Batalha: Wi-Fi.
+739 Média de vitórias seguidas na Torre de Batalha.
+740 Quantos Pokémon você venceu.
+741 Quantos Pokémon você pegou com Poké Bolas.
+742 Quantos Pokémon você chocou.
+743 Quantos Pokémon você pescou.
+744 Quantos Concursos você venceu.
+745 A porcentagem de Concursos vencidos.
+746 Quantas Fitas você ganhou em Concursos.
+747 APAGAR RECORDE
+748 Escolha o recorde que quer apagar e aperte o Botão A.
+749 Apagar este recorde?
+750 Não dá para apagar o seu próprio recorde.
+751 Um momento...
+752 {1} recebeu o Ovo de {2}!
+753 Caiu na Área Bônus! Ganhou: {0}!
+754 Ah, não. A Mochila está cheia... A Fruta foi recusada.
+755 Esperando comunicação. Um momento.
+757 Há um Ovo que não pode ser trocado. A Troca Giratória vai ser cancelada.
+761 Trocar {0} por {1}?
+762 A troca foi cancelada.
+763 Cancelar a troca?
+764 Esperando o seu amigo terminar...
+765 Parece que o seu amigo quer trocar um Pokémon com você.
+766 {0} vai para {1}.
+767 Vai com Deus, {0}!
+768 {1} mandou {0}!
+769 Cuide bem de {0}!
+770 Se trocar esse Pokémon, você não vai conseguir seguir viagem!
+771 A Cápsula vai ser retirada. Tudo bem?
+772 Há na sua equipe um Pokémon que não pode ser trocado.
+773 Há na equipe do outro um Pokémon que não pode ser trocado.
+774 Sair
+775 {2}{PAUSE 15}¶{0} chamou você.
+776 A conversa caiu.
+777 Esperando a resposta de {0}...
+778 A conversa acabou.
+779 {0} quer mostrar o Cartão de Treinador.¶Quer mostrar o seu também?
+780 Este é o Cartão de Treinador de {0}, que mora em¶{4}, {3}.
+781 Este é o Cartão de Treinador de {0}, que mora em {3}.
+782 Este é o Cartão de Treinador de {0}, que mora em {4}.
+783 Este é o Cartão de Treinador de {0}.
+784 Esperando a outra pessoa terminar.
+785 Você recusou.
+786 {0} chamou você para desenhar.¶Quer desenhar junto?
+787 Vamos desenhar!
+788 Você recusou o convite.
+789 {0} desafia você para uma batalha.¶Quer aceitar?
+790 A batalha vai começar.
+791 Você não quis participar.
+792 Para batalhar, você precisa de dois Pokémon até o Nv. 30.
+793 {0} propôs uma troca.¶Quer aceitar?
+794 A troca vai começar.
+795 Para trocar, você precisa ter pelo menos dois Pokémon.
+796 {0} chamou você para misturar recordes.¶Quer misturar?
+797 Os recordes vão ser misturados.
+798 {0} chamou você para uma Troca Giratória.¶Quer participar?
+799 Vai começar a Troca Giratória!
+800 Você não tem Ovo. O convite foi recusado.
+801 {2}{PAUSE 15}¶Aqui é {0}! Quer fazer alguma coisa?
+802 Ih! Desculpa, preciso fazer outra coisa. Outra hora, tá?
+803 Quer fazer mais alguma coisa?
+804 ... ... Parece que está ocupado...
+805 Claro! Para me apresentar, este é o meu Cartão de Treinador.
+806 Ué? O meu Cartão de Treinador... Onde foi parar?¶Desculpa! Mostro outra hora!
+807 Só estou mostrando o meu Cartão de Treinador para me apresentar.
+808 Espero conhecer você melhor!
+809 Ah, quer desenhar comigo? Claro, só um segundinho.
+810 Obrigado por esperar! Vamos desenhar!
+811 Ih, desculpa! Agora não dá. A gente desenha outra hora.
+812 {0}: Estamos desenhando agora.¶Ah, já sei! {1}, quer desenhar com a gente?
+813 Ah, tudo bem. Apareça quando quiser, tá?
+814 Beleza! Vamos desenhar juntos!
+815 A última letra do seu desenho tem que ser a primeira do meu?
+816 Para de desenhar careta! Já estou com dor de tanto rir!
+817 Nossa, você é bom! Vou tentar imitar!
+818 ...Arrã... Que é isso? Era para ser eu?
+819 Batalha? Claro, mas preciso me preparar.
+820 Obrigado por esperar! Vamos à batalha!
+821 Desculpa! Os meus Pokémon não estão muito bem. A gente batalha outra hora.
+822 Para batalhar, você precisa de dois Pokémon até o Nv. 30.
+823 Uau! Dá para ver que você é forte!
+824 Usou esse golpe? Boa estratégia!
+825 Mandou bem! Essa me abriu os olhos!
+826 Ei! Como você usa esse Pokémon numa hora dessas?
+827 Quer trocar, é? Claro, só um segundinho.
+829 Desculpa! Agora não tenho nenhum Pokémon para trocar.¶A gente troca outra hora.
+830 Oba! Eu queria muito este Pokémon!
+831 Até que enfim peguei o Pokémon que eu queria há tanto tempo.
+832 Não dá para trocar se você só tem um Pokémon.
+833 Se quiser fazer alguma coisa comigo, é só gritar!
+834 Quer misturar recordes comigo? Tá, só preciso de um tempinho.
+835 Obrigado por esperar! Vamos misturar os recordes.
+836 Ah, desculpa. Tenho muita coisa agora. Outra hora, tá?
+837 {0}: Vamos misturar os recordes agora.¶Já sei! {1}, quer misturar os seus com a gente?
+838 Beleza! Vamos misturar os recordes!
+839 Ah, desculpa! Agora não dá mesmo. Outra hora, tá?
+840 É divertido misturar recordes!
+841 Vou misturar recordes com todo mundo!
+842 Mistura! Não para de misturar!
+843 Você também devia misturar recordes!
+844 Troca Giratória? Claro! Só um segundinho!
+845 Pronto! Vamos à Troca Giratória!
+846 Ih! Desculpa! Agora não dá. Me chama outra hora!
+847 Para entrar na Troca Giratória, você precisa de um Ovo.
+848 {0}: Vamos fazer uma Troca Giratória agora.¶Ei, {1}! Quer participar também?
+849 Ah, tá. Apareça quando quiser!
+850 Beleza! Vamos fazer uma Troca Giratória juntos!
+851 Há na sua equipe um Ovo que não pode ser trocado.
+852 Troca Giratória é bom demais!
+853 Aí! Para aí!
+854 O meu Ovo é demais!
+855 Isso! Peguei o Ovo que eu queria!
+856 {2}{PAUSE 15}¶Olá, aqui é {0}! Quer fazer alguma coisa?
+857 Quer fazer outra coisa?
+858 Para me apresentar, vou mostrar o meu Cartão de Treinador.
+859 Ué? Onde foi que eu pus o meu Cartão de Treinador...?¶Desculpa! Mostro depois!
+860 Estamos mostrando os Cartões de Treinador para nos conhecer.
+861 Muito prazer. Apareça sempre!
+862 Quer desenhar comigo? Claro! Só um segundinho...
+863 Desculpa a demora! Vamos começar!
+864 Ah, desculpa! A gente desenha outra hora!
+865 {0}: A gente estava desenhando agora.¶Ah, já sei! {1}, quer desenhar também?
+866 Ah... Volte quando quiser.
+867 Beleza! Obrigado por esperar! Vamos desenhar!
+868 Desculpa! Agora não dá mesmo! A gente desenha outra hora.
+869 Uau! Você é muito bom nisso!
+870 Hahaha! Que é isso?!
+871 Eu amo desenhar! Desenho o dia inteiro!
+872 Ops! Não consigo ficar dentro da linha!
+873 Desculpa mesmo, mas os meus Pokémon não estão bem...¶A gente batalha outra hora.
+874 Esse Pokémon... Foi muito bem treinado!
+875 É isso! Este é o golpe certo!
+876 Que demais! Dá para batalhar assim?
+877 Você troca de Pokémon na hora exata!
+878 Troca? Claro, mas preciso me preparar.
+879 Desculpa, mas agora não tenho nenhum Pokémon para trocar...¶A gente troca outra hora!
+880 Estou trocando Pokémon agora.
+881 Enfim peguei numa troca o Pokémon que eu queria!
+882 Se quiser fazer alguma coisa comigo, não tenha vergonha. É só pedir!
+883 Quer misturar recordes? Claro! Mas preciso de um tempinho!
+884 Ah, desculpa! Fica para outra hora!
+885 {0}: A gente estava misturando os recordes.¶Já sei! {1}, quer misturar os seus também?
+886 Obrigado por esperar! Vamos misturar os recordes!
+887 É tão bom misturar recordes!
+888 Vou continuar misturando!
+889 Vamos misturar!
+890 O que será que vai acontecer?
+891 Troca Giratória? Claro! Pode esperar um pouquinho?
+892 Pronto! Vamos começar a Troca Giratória!
+893 Ih! Desculpa! Fica para outra hora!
+894 Para entrar na Troca Giratória, você também precisa trazer um Ovo.
+895 {0}: A gente estava fazendo Trocas Giratórias.¶{1}, quer participar também?
+896 Estamos na Troca Giratória!
+897 Aah! Mexeu de novo!
+898 Lá se vai o Ovo que eu queria...
+899 Se parasse ali, eu ganhava uma Fruta.
+900 Boas-vindas à Sala União.¶Se precisar de ajuda, é só me chamar!
+901 Em que posso ajudar?
+902 Sobre o que você quer saber?
+903 Na Sala União, você pode batalhar com dois Pokémon seus até o Nv. 30.¶Quando vier, recomendamos trazer Pokémon assim.
+904 Você pode trocar Pokémon com outras pessoas.¶Conhecer gente nova pode ser um atalho para conhecer Pokémon raros!
+905 Você pode se conectar com os outros e misturar os recordes.¶O que acontece quando se misturam recordes?¶Recomendamos experimentar para ver!¶Até cinco pessoas podem participar. Chame os amigos!
+906 Na Troca Giratória, cada um traz um Ovo para trocar com os outros.¶Com que Ovo você vai ficar? Que Pokémon será que tem nele? É emocionante e divertido!¶Até cinco pessoas podem participar. Chame os amigos!
+907 Você pode se juntar com os outros para desenhar.¶Todo mundo desenha na mesma folha, ao mesmo tempo.¶Um desenho feito entre amigos com certeza vai ser uma obra-prima inesquecível!¶Até cinco pessoas podem participar. Chame os amigos!
+908 Dá para conversar com os outros escolhendo “PAPO” no menu.¶Vá conhecer gente na Sala União!¶Conte como você é e o que gosta de fazer.¶Converse, misture-se e aumente a sua roda de amigos!
+909 Oh! Vem vindo alguém!¶Em vez de falar comigo, que tal puxar papo com quem chegou?
+910 É meio chato quando ninguém aparece...¶O que será que a gente pode fazer para se distrair...?
+911 Já confundiram você com um {0} de verdade?¶É essa a impressão que você me passa.
+912 Olá!¶Isso mesmo! É importante cumprimentar!¶Se chegar alguém, vamos ser simpáticos!
+913 Muito prazer!¶{0}? Que maravilha! Eu também adoro!¶Quando a gente conhece alguém, o certo é se apresentar.¶Assim, você também fica conhecendo a outra pessoa!
+914 Você treina {0}? É isso? Mas que beleza!¶Só que eu, infelizmente, não tenho nenhum Pokémon...¶Prefiro assistir a batalhar, sabe?
+915 Oh! {0}! Como eu queria! Troca comigo!¶...¶Na verdade, é brincadeira.¶Não tenho Pokémon, então não posso trocar com ninguém...
+916 {0}? Entendo que você queira...¶Mas não espere que os outros troquem só para agradar você.¶Pense também em qual Pokémon a outra pessoa quer.
+917 Boas-vindas à Sala União!¶Agora só estou eu aqui, mas traga os seus amigos para se divertir!¶Se estiver com tempo sobrando, também estou aqui para conversar.¶Sabe, tempo é o que não me falta...
+918 Eu desenho muito bem!¶Se for {0}, deixe comigo! Ninguém faz melhor do que eu!
+919 Ah, já vai embora...¶...¶Vou ficar com saudade...¶Volte sempre!
+920 O que foi? Está triste com alguma coisa?¶Quando bate a tristeza, é bem melhor se divertir com os amigos do que ficar só.
+921 {0}? Quero sim!¶...Bem que eu queria, mas estou de serviço e não posso...¶Ai, ai... {0}... Quem me dera...
+922 {0}? Eu também quero!¶Mas preciso ficar aqui para atender os visitantes...¶Divirta-se com os seus amigos!
+923 {0}? Está me convidando?¶Ah, mas preciso ficar aqui para atender os visitantes.¶Desculpe. Adoraria aceitar, mas não posso mesmo.
+924 Isso mesmo!¶Às vezes, o melhor é ir lá e convidar os outros.¶Mas não seja egoísta nem insistente só porque quer {0}.
+925 Sim! Tudo bem!¶Nada é impossível.¶Pense positivo e levante a cabeça!
+926 Todo mundo tem pelo menos uma coisa em que não é bom.¶Nunca tente obrigar alguém a fazer o que não quer.¶Aliás, {0} é uma coisa que eu gostaria de fazer.
+927 Boa sorte! Espero que você goste de batalhas de verdade.¶Dessas não tem na Sala União!
+928 Quer conversar?¶Olha, não perca tempo conversando comigo.¶Você precisa ser mais ativo e falar com os outros.¶Afinal, sem conversar, não dá para fazer amigos.
+929 Onde você está? Hã... Bem na minha frente.¶Oh! Será que você é impostor?¶A pessoa de verdade está em outro lugar?¶...Que bobagem! Pare com isso! Ora essa!
+930 Trocar {0}? Que divertido! Eu também adoraria.¶Mas não adianta me dizer. Não posso trocar com ninguém.
+931 Se quer uma Batalha {0}, precisa ter atitude e falar com os outros.¶Sem atitude, talvez você nunca tenha uma Batalha {0}!
+936 Falando com {0}...
+937 Esperando a outra pessoa escolher.
+938 Amigo de {0}
+939 Amigo de {1}
+940 Amigo de {2}
+942 Bonjour!
+943 Ciao!
+944 Hallo!
+945 ¡Hola!
+946 Desculpe, não dá para fazer Troca Giratória com Pokémon Diamond ou Pearl.
+951 NÍVEL 100
+952 COLISEU
+953 DESENHO
+954 PEGUEI
+955 CÓDIGO DE AMIGO
+956 CONEXÃO
+957 PAPO POR VOZ
+958 WI-FI
+959 SUBTERRÂNEO
+960 POFFIN
+962 GTS
+963 BASE SECRETA
+964 Parece que houve um problema...
+965 Esperando a resposta de {1}...
+966 Pedindo a {1} para entrar. Um momento.
+967 Quer sair do grupo?
+968 {1} respondeu “OK”.
+969 {1} recusou...
+970 Você saiu do grupo.
+971 Batalha Simples! Esperando o contato do amigo.
+972 Batalha em Dupla! Esperando o contato do amigo.
+973 Luta a Quatro! Esperando o contato dos amigos.
+974 Batalha Mista! Esperando o contato do amigo.
+976 Canto dos Recordes! Esperando o contato dos amigos.
+977 Torre de Batalha! Esperando o contato do amigo.
+978 Fábrica de Batalha, Nível 50! Esperando o contato do amigo.
+979 Fábrica de Batalha, Nível Livre! Esperando o contato do amigo.
+980 Salão de Batalha! Esperando o contato do amigo.
+981 Castelo de Batalha! Esperando o contato do amigo.
+982 Fliper de Batalha! Esperando o contato do amigo.
+983 {1} chamou você. Quer trocar?
+984 {1} chamou você. Começar uma Batalha Simples?
+985 {1} chamou. Batalhar em Dupla?
+986 {1} chamou você. Começar uma Batalha Mista?
+987 {1} chamou você. Deixar {1} entrar no grupo?
+988 {1} chamou você. Encarar a Torre de Batalha?
+989 {1} chamou você. Encarar a Fábrica de Batalha?
+990 {1} chamou você. Encarar o Salão de Batalha?
+991 {1} chamou você. Encarar o Castelo de Batalha?
+992 {1} chamou você. Encarar o Fliper de Batalha?
+993 Luta a Quatro! Este grupo?
+994 O grupo pode ser este?
+995 Canto dos Recordes! Este grupo?
+996 Concurso! O grupo pode ser este?
+997 Cancelar a Luta a Quatro com este grupo?
+998 Cancelar a sessão de cozinha?
+999 Cancelar a mistura de recordes com este grupo?
+1000 Cancelar o Concurso com este grupo?
+1001 Escolha o amigo com quem você quer trocar Pokémon.
+1002 Escolha a Batalha Simples em que você quer entrar.
+1003 Escolha a Batalha em Dupla em que você quer entrar.
+1004 Escolha a Luta a Quatro em que você quer entrar.
+1005 Escolha a Batalha Mista em que você quer entrar.
+1006 Escolha com quem você quer cozinhar.
+1007 Escolha com quem você quer misturar recordes.
+1008 Escolha com quem você quer fazer um Concurso.
+1009 Escolha o amigo que vai com você à Torre de Batalha.
+1010 Escolha o amigo que vai jogar com você na Fábrica de Batalha, Nível 50.
+1011 Escolha o amigo que vai jogar com você na Fábrica de Batalha, Nível Livre.
+1012 Escolha o amigo que vai jogar com você no Salão de Batalha.
+1013 Escolha o amigo que vai jogar com você no Castelo de Batalha.
+1014 Escolha o amigo que vai jogar com você no Fliper de Batalha.
+1015 Alguém saiu.¶Refaça a inscrição desde o começo.
+1016 A mistura de recordes com este grupo vai ser cancelada.
+1017 O Concurso com este grupo vai ser cancelado.
+1018 Respondeu “OK” a {1}.
+1019 Luta a Quatro! Esperando o resto do grupo.
+1020 Esperando o resto do grupo.
+1021 Canto dos Recordes! Esperando o resto do grupo.
+1022 Concurso! Esperando o resto do grupo.
+1023 {0} ID{1}
+1024 ID{2}
+1025 Faltam {0}.
+1026 {0} Pessoas
+1027 PADRÃO
+1028 CHIQUE
+1029 MIÚDA
+1030 LEVE
+1031 Nº de Pokémon:
+1032 Nível dos Pokémon:
+1033 Soma dos níveis:
+1034 Altura:
+1035 Peso:
+1036 Evoluídos:
+1037 Especiais:
+1038 Pokémon iguais:
+1039 Itens iguais:
+1040 Máx. {0}
+1041 Máx. {0}’ {1}”
+1042 Mín. {0}’ {1}”
+1043 Máx. {0} lb.
+1044 Mín. {0} lb.
+1045 Pode
+1046 Não pode
+1049 Vocês escolheram regras diferentes. As regras precisam ser iguais.
+1050 Concurso de Estilo! Esperando outra pessoa.
+1051 Concurso de Beleza! Esperando outra pessoa.
+1052 Concurso de Fofura! Esperando outra pessoa.
+1053 Concurso de Esperteza! Esperando outra pessoa.
+1054 Concurso de Dureza! Esperando outra pessoa.
+1055 Concurso de Estilo! Escolha o líder.
+1056 Concurso de Beleza! Escolha o líder.
+1057 Concurso de Fofura! Escolha o líder.
+1058 Concurso de Esperteza! Escolha o líder.
+1059 Concurso de Dureza! Escolha o líder.
+1060 Concurso de Estilo! Esperando contato. Botão A: quando todos estiverem prontos.
+1061 Concurso de Beleza! Esperando contato. Botão A: quando todos estiverem prontos.
+1062 Concurso de Fofura! Esperando contato. Botão A: quando todos estiverem prontos.
+1063 Concurso de Esperteza! Esperando contato. Botão A: quando todos estiverem prontos.
+1064 Concurso de Dureza! Esperando contato. Botão A: quando todos estiverem prontos.
+1065 Concurso de Estilo! Esperando os outros!
+1066 Concurso de Beleza! Esperando os outros!
+1067 Concurso de Fofura! Esperando os outros!
+1068 Concurso de Esperteza! Esperando os outros!
+1069 Concurso de Dureza! Esperando os outros!
+1070 O Concurso de Estilo com este grupo vai ser cancelado.
+1071 O Concurso de Beleza com este grupo vai ser cancelado.
+1072 O Concurso de Fofura com este grupo vai ser cancelado.
+1073 O Concurso de Esperteza com este grupo vai ser cancelado.
+1074 O Concurso de Dureza com este grupo vai ser cancelado.
+1075 Ver o Número do Wii
+1076 Cadastrar o Número do Wii
+1077 Recebimento de Mensagens
+1078 Apagar os Ajustes do Wii
+1079 Sair
+1080 Digitar o Código de Cadastro
+1081 Digitar a Senha do Wii
+1082 Você está num lugar onde dá para usar a Conexão Wi-Fi Nintendo?
+1083 Faça o cadastro quando puder usar a Conexão Wi-Fi Nintendo.
+1084 O número do seu Wii e os Dados de Usuário deste Nintendo DS vão ser salvos.¶Conectar à Conexão Wi-Fi Nintendo?
+1085 Não deu para conectar à Conexão Wi-Fi Nintendo.¶Confira os ajustes da conexão.
+1086 O Código de Cadastro foi enviado ao seu Wii.¶Digite o Código de Cadastro.
+1087 Desconectar da Conexão Wi-Fi Nintendo e cancelar o cadastro do Wii?
+1088 Desconectando da Conexão Wi-Fi Nintendo. Um momento...
+1089 Você saiu da Conexão Wi-Fi Nintendo.
+1090 Digite os quatro últimos números do Código de Cadastro que está na mensagem do Wii.
+1091 Conferindo o Código de Cadastro. Um momento...
+1092 Código de Cadastro errado.
+1093 O número do seu Wii foi cadastrado.
+1094 É preciso uma senha para confirmar o número do Wii.¶Digite quatro números e anote: essa vai ser a senha.
+1095 A senha do Wii foi definida.
+1096 Você pode receber uma mensagem no Wii quando uma troca der certo na GTS.¶Quer receber os avisos no Wii?
+1097 Você escolheu receber mensagens no Wii.¶Na próxima vez que usar a GTS, vai receber os avisos de troca.
+1098 Você escolheu não receber mensagens no Wii.¶Na próxima vez que usar a GTS, não vai receber os avisos de troca.
+1099 Os ajustes do Wii e a senha vão ser apagados. Tudo bem?
+1100 Todos os ajustes do Wii foram apagados.
+1103 Digite o número do seu Wii.
+1104 Digite a senha de quatro números.
+1105 Para confirmar, digite de novo o número do Wii.
+1106 O número do Wii não confere. Digite de novo.
+1107 A senha está errada. Digite de novo.
+1108 O número do seu Wii é: {0} {1} {2} {3}
+1109 Não cadastrar
+1110 Cadastrar
+1111 {COLOR 1}Cadastro do Número do Wii{COLOR 0} Com o número do Wii cadastrado, você recebe uma mensagem no Wii quando uma troca der certo na GTS. Para saber mais, veja o Manual de Instruções. Quer cadastrar o número do seu Wii?
+1112 A Conexão Wi-Fi Nintendo está em manutenção.¶Tente de novo mais tarde.
+1113 A Conexão Wi-Fi Nintendo está muito cheia ou fora do ar.¶Tente de novo mais tarde.
+1114 Não deu para conectar à Conexão Wi-Fi Nintendo.
+1115 Erro de comunicação. Você foi desconectado do Wi-Fi Nintendo.
+1117 Olá! Boas-vindas à GTS!¶Quer trocar Pokémon com o mundo inteiro pela Conexão Wi-Fi Nintendo?
+1127 Dá para trocar Pokémon facilmente com fãs do mundo inteiro.¶Não é demais?
+1128 Você pode marcar onde mora neste globo gigante.¶Depois disso, o lugar aparece para quem se conectar com você.
+1130 Estas pessoas foram aceitas.
+1131 Aqui estão os resultados!
+1132 O Brinquedo de {0} virou {STRVAR_6 2, 1, 0}!
+1133 Quer jogar mais {STRVAR_6 0, 0, 0}?
+1134 Alguém precisou sair. O Jogo da Praça vai ser cancelado.
+1135 Balões que vocês estouraram juntos: {0}!
+1136 Parabéns! O Brinquedo de todo mundo melhorou!
+1137 Que pena... O seu Brinquedo não melhorou.
+1138 {0} Pontos
+1139 Esperando comunicação...
+1140 Parabéns! {0} venceu!
+1141 {0} não venceu...
+1142 O seu Brinquedo já está no máximo.
+1143 O Brinquedo de {COLOR 2}{0}{COLOR 0} virou {STRVAR_6 2, 1, 0}!
+1144 Parabéns! {COLOR 2}{0}{COLOR 0} venceu!
+1145 {COLOR 2}{0}{COLOR 0} não venceu...
+1146 Este Selo solta uma nuvem de coraçõezinhos rosa.
+1147 Este Selo solta uma nuvem de corações grandes rosa.
+1148 Este Selo solta uma nuvem de coraçõezinhos pretos.
+1149 Este Selo solta uma nuvem de corações grandes pretos.
+1150 Este Selo solta corações rosa que sobem um pouquinho.
+1151 Este Selo solta corações rosa que sobem flutuando.
+1152 Este Selo solta umas estrelas amarelas que estouram.
+1153 Este Selo solta muitas estrelas amarelas que estouram.
+1154 Este Selo solta umas estrelas azuis que estouram.
+1155 Este Selo solta muitas estrelas azuis que estouram.
+1156 Este Selo solta umas estrelas que mudam de cor e estouram.
+1157 Este Selo solta muitas estrelas que mudam de cor e estouram.
+1158 Este Selo solta linhas brancas que se espalham.
+1159 Este Selo solta linhas amarelas que se espalham.
+1160 Este Selo solta linhas pretas que se espalham.
+1161 Este Selo solta linhas azuis que se espalham.
+1162 Este Selo solta uma coluna de fumaça branca.
+1163 Este Selo solta uma coluna de fumaça preta.
+1164 Este Selo solta uma nuvem de fumaça branca.
+1165 Este Selo solta uma nuvem de fumaça preta.
+1166 Este Selo solta raios amarelos para cima.
+1167 Este Selo solta raios verdes para cima.
+1168 Este Selo solta raios amarelos para baixo.
+1169 Este Selo solta raios verdes para baixo.
+1170 Este Selo solta umas bolhas azuis.
+1171 Este Selo solta muitas bolhas azuis.
+1172 Este Selo solta umas bolhas rosa.
+1173 Este Selo solta muitas bolhas rosa.
+1174 Este Selo solta um pouco de fogo laranja.
+1175 Este Selo solta muito fogo laranja.
+1176 Este Selo solta um pouco de fogo azul.
+1177 Este Selo solta muito fogo azul.
+1178 Este Selo solta uma nuvem de confete vermelho.
+1179 Este Selo solta uma nuvem de confete azul.
+1180 Este Selo solta uma nuvem de confete amarelo.
+1181 Este Selo solta uma nuvem de confete branco.
+1182 Este Selo solta uma chuva de pétalas rosa.
+1183 Este Selo solta pétalas rosa.
+1184 Este Selo solta uma chuva de pétalas roxas.
+1185 Este Selo solta pétalas roxas.
+1186 Este Selo solta uma chuva de pétalas amarelas.
+1187 Este Selo solta pétalas amarelas.
+1188 Selo verde com o desenho de uma clave de sol.
+1189 Selo vermelho com o desenho de uma nota musical.
+1190 Selo laranja com o desenho de uma nota musical.
+1191 Selo amarelo com o desenho de uma nota musical.
+1192 Selo azul com o desenho de uma nota musical.
+1193 Selo verde-limão com o desenho de uma nota musical.
+1194 Selo azul-marinho com o desenho de uma nota musical.
+1195 Selo especial que espirra água para todo lado.
+1196 Selo especial que explode de um jeito espetacular.
+1197 Selo especial que solta um brilho bonito.
+1198 Boas-vindas! Em que posso ajudar?
+1200 Posso ajudar em mais alguma coisa?
+1202 {0}? Certo. Quantas unidades?
+1203 {0}, são {1}. Dá ${2}. Tudo bem?
+1204 Aqui está! Obrigado!¶Você guardou no bolso {1}: {0}.
+1205 Não cabe mais desse item.
+1206 E de brinde você leva uma Bola Premier.
+1207 Obrigado! Vamos mandar para o seu PC: {0}.
+1208 O seu PC está cheio. Não cabem mais enfeites.
+1209 Você guardou no Álbum de Selos: {0}.
+1210 O Álbum de Selos está cheio. Não cabem mais Selos.
+1211 COMPRAR
+1212 VENDER
+1214 Dinheiro
+1215 Na Mochila: {0}
+1216 Boas-vindas! Procurando Máquinas Técnicas?
+1217 {0} {3}: ${2} por {1}. Tudo bem?
+1218 Boas-vindas! Este é o Balcão de Trocas.¶Quer trocar os seus PB por prêmios?
+1219 Junte uns PB e volte aqui.
+1221 {0}? Certo. Quantas unidades?
+1222 {0}: {2} PB por {1}. Tudo bem?
+1223 {0} {3}: {2} PB por {1}. Tudo bem?
+1224 Desculpe. Você não tem PB suficientes.
+1225 {COLOR 1}NOTÍCIAS DA PRAÇA{COLOR 0}
+1227 QUEM ESTÁ NA PRAÇA
+1228 ÚLTIMAS NOTÍCIAS
+1229 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0} procura gente... Ainda cabem {COLOR 1}{2}{COLOR 0}...
+1230 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0}, {COLOR 3}{2}{COLOR 0}, {COLOR 4}{3}{COLOR 0} e {COLOR 5}{4}{COLOR 0} estão jogando...
+1231 {COLOR 2}{0}{COLOR 0} e {COLOR 3}{1}{COLOR 0} estão conversando...
+1232 {COLOR 2}{0}{COLOR 0} deu {COLOR 1}{STRVAR_6 2, 2, 0}{COLOR 0} para {COLOR 3}{1}{COLOR 0}...
+1233 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0} entrou... Ainda cabem {COLOR 1}{2}{COLOR 0}...
+1234 {COLOR 2}{0}{COLOR 0}, {COLOR 3}{1}{COLOR 0}, {COLOR 4}{2}{COLOR 0} e {COLOR 5}{3}{COLOR 0} estão vendo: {COLOR 1}{STRVAR_6 0, 4, 0}{COLOR 0}...
+1235 {COLOR 2}{0}{COLOR 0}, {COLOR 3}{1}{COLOR 0} e {COLOR 4}{2}{COLOR 0} estão vendo: {COLOR 1}{STRVAR_6 0, 3, 0}{COLOR 0}...
+1236 {COLOR 2}{0}{COLOR 0} e {COLOR 3}{1}{COLOR 0} estão vendo: {COLOR 1}{STRVAR_6 0, 2, 0}{COLOR 0}...
+1237 {COLOR 2}{0}{COLOR 0} está vendo: {COLOR 1}{STRVAR_6 0, 1, 0}{COLOR 0}...
+1238 Está quase na hora: {COLOR 1}{STRVAR_6 1, 0, 0}{COLOR 0} na Praça Wi-Fi...
+1239 A Praça Wi-Fi já vai fechar. Esperamos a sua próxima visita.
+1240 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0}, {COLOR 3}{2}{COLOR 0} e {COLOR 4}{3}{COLOR 0} estão jogando...
+1241 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0} e {COLOR 3}{2}{COLOR 0} estão jogando...
+1242 Parece que apareceu {COLOR 1}uma visita muito especial{COLOR 0}...
+1243 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0} venceu...
+1244 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0}, {COLOR 3}{2}{COLOR 0}, {COLOR 4}{3}{COLOR 0} e {COLOR 5}{4}{COLOR 0} estouraram dez balões ou mais...
+1245 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0} e {COLOR 3}{2}{COLOR 0} venceram...
+1246 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0}, {COLOR 3}{2}{COLOR 0} e {COLOR 4}{3}{COLOR 0} venceram...
+1247 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0}, {COLOR 3}{2}{COLOR 0}, {COLOR 4}{3}{COLOR 0} e {COLOR 5}{4}{COLOR 0} venceram...
+1248 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0} e {COLOR 3}{2}{COLOR 0} estouraram dez balões ou mais...
+1249 {COLOR 1}{STRVAR_6 0, 0, 0}{COLOR 0}: {COLOR 2}{1}{COLOR 0}, {COLOR 3}{2}{COLOR 0} e {COLOR 4}{3}{COLOR 0} estouraram dez balões ou mais...
+1250 Que tipo de aventura você gosta?
+1251 Que tipo de treinador você quer ser?
+1252 Com que tipo de Pokémon você começou a aventura?
+1253 O que você faz quando joga com um amigo?
+1254 Você já trocou Pokémon pela Conexão Wi-Fi Nintendo?
+1255 Aonde você vai com mais frequência?
+1256 O que é mais importante para você nos seus Pokémon?
+1257 Onde você costuma jogar Pokémon?
+1258 O que você já fez enquanto jogava?
+1259 Que problema você não quer que o seu Pokémon tenha?
+1260 Que problema você causa num Pokémon antes de capturar?
+1261 O que você mais usa na aventura?
+1262 Onde você mais pega Pokémon?
+1263 Quando você joga Pokémon?
+1264 Quem são os seus rivais em Pokémon?
+1265 Que item você gostaria de usar em você?
+1266 De qual Pokémon é o Jogo da Praça que você prefere?
+1267 O que você repara nos golpes?
+1268 Você deixa o seu Pokémon preferido evoluir?
+1269 Qual bebida parece mais gostosa?
+1270 Que item você mais gostaria de vestir?
+1271 Que tipo de presente mais agrada você?
+1272 Que tipo de Pokémon você mais gosta de pegar?
+1273 Que tipo de Líder de Ginásio você prefere?
+1274 O que o seu Pokémon preferido é para você?
+1275 O que você faria se fosse um Pokémon?
+1276 O que mais deixa você com raiva?
+1277 Que tipo de música de Pokémon você prefere?
+1278 O que você faz com as Máquinas Técnicas?
+1279 Como são as suas Caixas do PC?
+1280 Quais são os níveis dos seis Pokémon da sua equipe?
+1281 O que você deixa o seu Pokémon segurar?
+1282 As pessoas sabem que você gosta de Pokémon?
+1283 Como você gosta de andar por aí?
+1284 O que você gosta de fazer numa batalha?
+1285 Do que você mais gosta nos seus Pokémon?
+1286 O que mais assusta você em Pokémon?
+1287 Você economiza dinheiro?
+1288 O que você gostaria de ser, destas opções?
+1289 O que você acha mais importante em Pokémon?
+1290 Já apareceu alguém com o mesmo nome que você?
+1291 Que tipo de apelido você dá aos seus Pokémon?
+1292 Que golpe você mais gostaria de usar?
+1293 O que você faz se um Pokémon é envenenado?
+1294 Você conhece alguém parecido com um Líder de Ginásio?
+1295 Você já desenhou algum Pokémon?
+1296 O que chama a sua atenção em quem vem à Praça?
+1297 Em que você presta atenção nas batalhas?
+1298 De que tipo de Pokémon você mais gosta?
+1299 Digite o número da Sala de Batalha. ...Botão B: Cancelar
+1300 Recebendo os dados: Categoria {1}, Sala {0}...
+1301 Você só pode desafiar essa Sala depois da próxima atualização.
+1302 Os dados chegaram.
+1303 Cancelar o desafio?
+1304 Digite a Categoria da Sala de Batalha para ver os seus recordes.
+1305 Digite o número da Sala de Batalha.
+1306 Enviando os seus recordes...
+1307 Os dados foram enviados.
+1308 Quer cancelar a transferência de dados?
+1309 A Torre de Batalha Wi-Fi está em manutenção.¶Tente de novo mais tarde.
+1310 A Torre de Batalha Wi-Fi está muito cheia.¶Tente de novo mais tarde.
+1311 Não deu para conectar à Torre de Batalha Wi-Fi.¶Voltando ao balcão.
+1312 Você foi desconectado da Torre de Batalha Wi-Fi.¶Voltando ao balcão.
+1313 Esse número não existe na Torre de Batalha Wi-Fi.
+1314 Quer jogar {STRVAR_6 0, 0, 0}?
+1315 ENTRAR
+1317 Não deu para entrar no grupo de {STRVAR_6 0, 0, 0}.
+1318 Já estão jogando. Você só pode entrar quando acabar.
+1319 As inscrições para {STRVAR_6 0, 0, 0} acabaram.
+1320 Preparando as inscrições. Um momento.
+1321 Alguém precisou sair.¶O jogo {STRVAR_6 0, 0, 0} foi cancelado.
+1322 Esperando os outros... Botão B: Cancelar
+1323 O jogo já vai começar! Um momento.
+1324 Faltam {0} segundos
+1325 Já tem gente suficiente. Que comece o jogo!
+1326 Alguém precisou sair. Refaça a inscrição desde o começo.
+1327 Acabou a espera. Que comece o jogo!
+1328 Ninguém se inscreveu a tempo.¶Refaça a inscrição desde o começo.
+1329 Desculpe, está cheio demais. Agora não dá para participar.
+1330 Acabou o tempo. {STRVAR_6 0, 0, 0} vai fechar.
+1331 {STRVAR_6 0, 0, 0} fechou.
+1332 Você foi o primeiro a entrar.¶Se sair, o grupo se desfaz. Tudo bem?
+1333 Você saiu.
+1334 O Desfile vem mais tarde. É só esperar!
+1335 Esperando o Desfile passar... Botão B: Cancelar
+1336 Não cabe mais ninguém nos carros...
+1337 O Desfile acabou.
+1338 {STRVAR_6 0, 0, 0}¶Jogue Frutas na boca do SWALOT que fica girando.¶Acertar uma atrás da outra dá pontos extras.¶E na Hora da Febre, vale mais ainda.¶Mire com calma ou jogue de qualquer jeito: você escolhe!
+1339 {STRVAR_6 0, 0, 0}¶Role a bola com o MIME JR. equilibrado em cima.¶Enquanto ele não cai, as luzes piscam e vêm os aplausos.¶Se todo mundo conseguir, as cortinas se abrem.¶Não deixe o seu MIME JR. cair da bola!
+1340 {STRVAR_6 0, 0, 0}¶Aperte a bomba bem de cima para encher o balão até ele estourar.¶Estoure balões até acabar o tempo.¶Apertando com força, a bomba fica vermelha e enche mais.¶Os WYNAUT que passam em volta também ajudam.¶Ponha um WYNAUT na linha da bomba para encher mais, mas cuidado:¶um WYNAUT magrinho faz encher menos.
+1341 Entrando na Conexão Wi-Fi Nintendo. Um momento...
+1342 {0} procura alguém para batalhar.
+1343 {0} procura alguém para trocar.
+1344 {0} procura alguém para cozinhar.
+1345 {0} procura gente para o Parque de Batalha.
+1346 {0} procura gente para {STRVAR_6 0, 1, 0}.
+1347 {0} está esperando.
+1348 O que você procura?
+1349 Procurando gente...
+1350 Suspender o convite?
+1351 {0} chamou você!
+1352 Quer sair da Conexão Wi-Fi Nintendo?
+1353 {0} chamou você para um papo por voz!
+1354 Parece que {0} está ocupado...
+1355 Não dá para conectar com {0}.
+1356 Conectando com {0}...
+1357 {0} não respondeu...
+1358 {0} encerrou o papo por voz.
+1359 Quer encerrar este papo por voz?
+1360 EM BATALHA
+1361 TROCANDO...
+1362 COZINHAR
+1363 COZINHANDO...
+1365 EM DESAFIO...
+1366 JOGOS DA PRAÇA
+1367 JOGANDO...
+1368 PEDIR
+1370 {0} quer jogar com você!
+1371 Quer outra batalha com {0}?
+1372 Quer trocar de novo com {0}?
+1373 Esperando...
+1374 {0} está em batalha.
+1375 {0} está trocando.
+1376 {0} está cozinhando.
+1377 {0} está no Parque de Batalha.
+1378 {0} está num Jogo da Praça.
+1379 {0} está num papo por voz.
+1380 Conectar de novo ao Wi-Fi Nintendo?
+1381 Para trocar, você precisa de pelo menos dois Pokémon!
+1382 Papo por voz LIGADO.
+1383 Papo por voz DESLIGADO.
+1386 SIMPLES LIVRE
+1387 SIMPLES NV. 50
+1388 SIMPLES NV. 100
+1389 DUPLA LIVRE
+1390 DUPLA NV. 50
+1391 DUPLA NV. 100
+1392 O seu amigo encerrou a batalha.
+1393 Com um Pokémon só, não dá para uma Batalha em Dupla...
+1394 Você não tem Frutas...
+1395 O seu Pote de Poffin está cheio.
+1396 Sem Pote de Poffin, não dá para cozinhar Frutas.
+1397 Alguém quer entrar. Aceitar no grupo?
+1399 Esperando a resposta de {0}...
+1400 {0} aceitou o seu pedido.
+1401 {0} recusou o seu pedido...
+1402 Não tem gente suficiente.
+1403 Parar de procurar gente?
+1404 Se o líder sair, o grupo se desfaz. Tudo bem?
+1405 Os convites vão ser cancelados.
+1406 Esperando os outros.
+1407 Ligar o Papo por Voz?
+1408 Desligar o Papo por Voz?
+1409 Procurando cozinheiros de Poffin!
+1410 Procurando gente para {STRVAR_6 0, 0, 0}!
+1411 Papo por Voz: Botão X
+1412 ID {0}
+1413 {0} ID {1}
+1414 Parece que o líder está ocupado. Peça de novo.
+1415 O papo por voz fica LIGADO enquanto jogam juntos.¶Quer aceitar o convite?
+1416 O papo por voz fica DESLIGADO enquanto jogam juntos.¶Quer aceitar o convite?
+1417 Esperando a outra pessoa decidir. Um momento...
+1418 WALKABOUT
+1419 2BITADPCM
+1420 3BITADPCM
+1421 4BITADPCM
+1422 Não deu para conectar à Conexão Wi-Fi Nintendo. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1423 A Conexão Wi-Fi Nintendo está muito cheia ou fora do ar. Tente de novo mais tarde. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1424 Este ID da Conexão Wi-Fi Nintendo foi removido por ficar muito tempo sem uso. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1425 A Conexão Wi-Fi Nintendo deste jogo foi encerrada. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1426 O ponto de acesso está ocupado. Não deu para conectar. Tente de novo mais tarde. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1427 Nenhum ponto de acesso por perto. Chegue mais perto de um e tente de novo. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1428 Nenhum ponto de acesso compatível por perto. Confira os ajustes da conexão e tente de novo. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1429 Não deu para conectar ao Conector USB Wi-Fi Nintendo. Confira os ajustes da conexão. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1430 Não deu para conectar à Conexão Wi-Fi Nintendo. Confira os ajustes da conexão e do ponto de acesso. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1431 Sem resposta. Ou a pessoa não está conectada à Conexão Wi-Fi Nintendo, ou você saiu da lista de amigos dela. Código do erro: {0}
+1432 Erro de comunicação. Você foi desconectado da Conexão Wi-Fi Nintendo. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1433 Erro de comunicação. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1434 A transferência falhou. Para ajuda, visite support.nintendo.com. Código do erro: {0}
+1435 Erro de comunicação. Você foi desconectado da Conexão Wi-Fi Nintendo. Tente de novo. Para ajuda, visite support.nintendo.com.
+1436 Os Dados de Usuário da Conexão Wi-Fi Nintendo podem ter sido apagados. Confira os ajustes da conexão. Para ajuda, visite support.nintendo.com.
+1437 A Conexão Wi-Fi Nintendo trata o cartucho e o Nintendo DS como um conjunto. Salvar neste cartucho os Dados de Usuário deste Nintendo DS e conectar?
+1438 Os Dados de Usuário deste Nintendo DS foram salvos no cartucho. De agora em diante, use este Nintendo DS para entrar na Conexão Wi-Fi Nintendo.
+1439 Não deu para conectar à Conexão Wi-Fi Nintendo, porque os Dados de Usuário do Nintendo DS e do cartucho não são iguais.
+1440 Atualizar os Dados de Usuário salvos no cartucho? Com isso, você perde todos os dados usados até agora na Conexão Wi-Fi Nintendo.
+1441 Quer atualizar mesmo assim? Atenção: todos os amigos da sua Caderneta vão ser apagados.
+1442 Conectando à Conexão Wi-Fi Nintendo... Um momento...
+1443 Não dá para usar a Conexão Wi-Fi Nintendo com esse nome de usuário. Mude o nome e tente de novo.
+1444 Quer desconectar da Conexão Wi-Fi Nintendo?
+1445 Você foi desconectado da Conexão Wi-Fi Nintendo.
+1446 Houve um erro de comunicação na Praça Wi-Fi. Código do erro: {0}
+1447 Qual lugar você quer desafiar?
+1448 {0} saiu.
+1449 Escolha os Pokémon que vão participar.
+1450 Você e o seu amigo escolheram lugares ou níveis diferentes. Escolham de novo.
+1452 O seu recorde de vitórias não é igual ao do seu amigo.¶O desafio vai começar do zero.
+1453 Você e o seu amigo escolheram {0}.¶Combinem e escolham Pokémon diferentes.
+1454 Você e o seu amigo escolheram {0} e {1}.¶Combinem e escolham Pokémon diferentes.
+1455 Você e o seu amigo precisam escolher a mesma espécie de Pokémon.
+1456 Qual você quer encarar: Nível 50 ou Nível Livre?
+1457 Já existe uma sequência de vitórias com {0}.¶Quer apagar esse recorde e começar outro desafio com {1}?
+1458 Escolha de novo.
+1459 Boa sorte!
+1460 Quer jogar com {0} de novo?
+1461 Esperando o seu amigo escolher. Um momento.
+1462 Boas-vindas ao Geonet, o globo de alta tecnologia!
+1463 O que você quer fazer?
+1464 Aqui você pode marcar o lugar onde mora.¶Essa informação pode ser mostrada a amigos e desconhecidos¶pela Conexão Sem Fio do DS ou pela Conexão Wi-Fi Nintendo.¶Quer marcar o lugar onde você mora?
+1465 Escolha o lugar onde você mora.
+1466 Escolha a área onde você mora.
+1467 Depois de marcar, não dá para mudar.¶É aqui que você mora?
+1468 VER LISTA
+1470 O seu lugar: {0} {1}
+1471 Para ver os lugares marcados, ponha o cursor em cima e aperte o Botão X.

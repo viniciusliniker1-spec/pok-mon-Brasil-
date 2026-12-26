@@ -1,0 +1,198 @@
+0 {0}: Hein?¶Ah, é você, {1}! Chegou, enfim? Lerdeza, como sempre!¶Mas ó, a Líder do Ginásio é fera! Tipo, fera mesmo!¶Se ela já é forte assim, imagina o meu pai...¶Hein? Viajei aqui.¶Enfim, a Líder foi lá pra mina de carvão.¶Se quiser desafiar a Líder, vai atrás dela na mina!
+1 {0}: Já falei: a Líder desceu pra Mina Pedra Grande.¶Se quiser o desafio do Ginásio, tem que descer na mina.
+2 {SIZE 200}Tum!!{SIZE 100}
+3 {0}: Opa! {1}! Pegou a insígnia, hein?¶A próxima cidade com Ginásio que dá insígnia é o Seringal, né?
+4 Então, eu fui na Rota 207, mas sem Bicicleta não dá pra passar.¶Botei a minha equipe pra batalhar e ela ficou mais forte, então valeu a viagem.
+5 Vou voltar pra Ouro Velho. Próxima parada: a insígnia do Seringal!¶Dez segundos e eu saio voado!¶Nove...¶Ah! Quem é que tem tempo de contar?!
+6 Opa, visse? Tu treina Pokémon!¶Oxente! Tu não tem insígnia nenhuma?¶Isso não pode ficar assim, não! Bora que eu te levo no Ginásio.
+7 Oxe? Tem alguém ali.
+8 Aquele menino na frente do Ginásio é teu amigo?¶Eita, bicho avexado! Não para quieto.
+9 Opa, voltasse! A Líder tá te esperando.
+10 Deixa eu ver o teu porta-insígnias?¶Tá aí a insígnia que tu acabou de ganhar, né?
+11 A Líder foi trabalhar lá na mina, visse?
+12 A Líder é novinha, mas é ela que cuida da segurança da mina.¶A mulher é arretada em mais de uma coisa!
+13 O povo daqui tem o maior orgulho da mina.¶Tão cavando carvão debaixo do mar agora mesmo, visse...¶É de cair o queixo!
+14 Lá na frente tem uma serra enorme, mais alta que tudo.¶Ela racha Pindorama no meio, em duas bandas.
+15 Visse os respiros? É por ali que sai o vapor lá de baixo.
+16 Esses respiros trocam o ar quente de baixo pelo ar fresco daqui de fora.¶Eu olho pra dentro e me dá uma vontade danada de gritar! Ôôôôi!
+17 Num tem conversa: esse trabalho é pesado, visse?¶Mas, com os Pokémon do lado, a gente ganha uma força que só vendo.¶Toma, leva isto aqui.
+18 Com saúde e disposição, eu fico rindo à toa. E aí a vida é boa demais.
+19 Esse monte de terra suja é o rejeito.¶É o que sobra quando a gente separa o carvão.
+20 Quebra, quebra, MACHOP! Quebra a pedra sem parar! ~♫
+21 A MT só serve uma vez, mas a MO dá pra usar quantas vezes quiser.¶Difícil é escolher que Pokémon aprende o quê.
+22 Quando eu saio correndo com o meu tênis novo, todo mundo olha pra mim!¶...Pelo menos eu acho. Sempre tem alguém olhando.
+23 Uma cápsula do tempo que a natureza enterrou faz muito, muito tempo...¶Fóssil é isso, visse?
+24 MACHOP: Matchô! Tchopo!
+25 MACHOP: Piguiúúú!
+26 MACHOP: Guôôô! Gogogôôô!
+27 Pedra Grande|Cidade da Energia
+28 Pedra Grande: Ginásio Pokémon|Líder: Aurora|“Firme que nem rocha!”
+29 Museu da Mina de Pedra Grande|“O carvão e você!”
+30 Mina Pedra Grande|Cuidado: Pokémon trabalhando!
+31 Se achegue! Esse aqui é o Ginásio de Pedra Grande!¶Eu sou Aurora, a Líder!¶Sou só uma sertaneja que anda de cabeça erguida com os Pokémon de Pedra!¶Como Líder, tenho que ver do que tu é capaz.¶E se os Pokémon que lutam do teu lado são duros na queda também!
+32 Eita, que vergonha...¶Fui perder logo pra quem não tinha nem uma insígnia...¶Mas é a vida. Tu foi forte, eu fui fraca, e pronto.¶Pela regra da Liga Pokémon, quem vence a Líder leva a insígnia do Ginásio.¶Tá aqui: a Insígnia do Carvão, oficial da Liga Pokémon.
+33 {0} recebeu a Insígnia do Carvão da Aurora!
+34 Com a Insígnia do Carvão, tu já pode descer a Marreta nas pedras rachadas do caminho, visse?¶E leva isto aqui também.
+35 Essa {0} tem o golpe Pedras Furtivas.¶Ele machuca os adversários que entram na batalha.¶Aliás, a MT ensina o golpe ao Pokémon na hora.¶Mas ela quebra depois de usar. Então pensa bem em quem vai aprender.
+36 Aqui em Pindorama tem mais sete Líderes de Ginásio.¶E vou logo avisando: são bem mais fortes que eu, visse?
+37 Opa! Como é que tá, futuro talento da Liga?¶Falei a mesma coisa pra um menino avexado mais cedo.¶A Líder usa Pokémon de Pedra.¶Presta atenção: Pokémon de Pedra tem horror a água, visse?¶E também sofre com golpe de Planta.¶Vixe, como tem ponto fraco!¶Mas não vai achando que é moleza.¶Ninguém vira Líder sem saber cobrir o ponto fraco.¶E ir pra cima de Pedra com Pokémon de Fogo é dar murro em ponta de faca.¶É esse o conselho que eu tenho. Brigado por escutar!
+38 Eita! {0}! Tu deu conta da Líder!¶E aí, o meu conselho serviu ou não serviu?¶Se serviu, podia virar meu fã, né?
+39 Pedra Grande: Ginásio Pokémon|Líder: Aurora¶Quem já venceu: {1}
+40 Pedra Grande: Ginásio Pokémon|Líder: Aurora¶Quem já venceu: {0} {1}
+41 Todo mundo que trabalha na mina anda com os seus Pokémon.¶Pode ser que te chamem pra batalha! Hahaha!
+42 Achei umas pedras e, oxente, elas começaram a andar!¶Era Pokémon com cara de pedra!
+43 Olá! Como vai? Eu estudo filosofia.¶Explicando de um jeito bem simples: estudo como surgiu a gente.¶Por isso vim parar em Pindorama.¶Aqui existe um mito sobre como o mundo começou.¶Quem sabe esse mito me ajude a entender de onde viemos.¶Logo que cheguei, achei uma coisa muito interessante.¶Pode ficar com ela, se quiser.
+44 Ih, a sua Mochila está transbordando! Eu espero aqui com isto.
+45 Ora, olá!¶Sobre aquela coisa interessante que eu achei...¶Pode ficar com ela, se quiser.
+46 Dizem que essa Placa foi feita na mesma época que Pindorama.¶E ela tem isto escrito:¶“Quem é digno da Placa tira forças da Placa que carrega.”¶Quem é digno, eu acho, deve ser quem deu forma a este mundo.¶Ah, e só me interessam as palavras e as ideias que ficaram.¶Depois de ler, o objeto em si já não me serve.¶Tomara que a gente se encontre de novo por aí.
+47 Pronto, se afasta e repara só.¶A pedra tá fechando o caminho? Então é só descer a Marreta...
+48 Pedra que cai tem que ser quebrada, senão ninguém passa.¶Se tu tivesse a insígnia do Ginásio da cidade, também podia fazer isso.¶Claro que tem que vencer a Líder primeiro. No caso, eu!
+49 MACHOP: Maaatchô!
+50 MACHOP: Tchop, tchop!
+51 MACHOP: Tchopmatchô!
+52 Achei esses MACHOP na Rota 207.¶Hoje são os meus parceiros de maior confiança!
+53 Tá vendo aqueles calombos no chão?¶Passar ali correndo de Bicicleta é bom demais!
+54 Se achegue! Esse é o Museu da Mina de Pedra Grande!
+55 Olá, olá! Tudo bem?¶Eu estudo Fóssil de Pokémon! Eu! Aqui e agora!
+56 Você tem Fóssil pra mim, né? Quer que eu faça virar Pokémon?
+57 Qual Fóssil vai virar Pokémon de novo? Escolha! Agora!
+58 Certo, é pra já! Vou fazer esse Fóssil virar Pokémon de novo, ah, se vou!
+59 Não quer tirar nenhum Pokémon de Fóssil. Pois está bem!
+60 Estou no meio do serviço, tirando o Pokémon do Fóssil.¶Vá lá pra fora, por favor. Agora! Preciso de sossego. AGORA!!!
+61 Demorou demais! Deixou a gente esperando! Isso não se faz!¶Aqui está o seu Pokémon: {0}! Cuide bem dele, viu!
+62 {0} recebeu {1}!
+63 Quer dar um apelido para {1}?
+64 Mas não, assim não dá! Você já está com Pokémon demais!¶Eu guardo ele aqui. Volte depois pra buscar, por favor.
+65 Se achar algum Fóssil, pode trazer pra mim.
+66 Estou quase conseguindo, quase, tirar Pokémon de Fóssil.¶Eu vou conseguir, mas ainda não, ainda não.
+67 Vixe! Então isso é que é carvão? Não esperava um desse tamanho!¶E que cor! É preto que nem dizem mesmo!
+68 Eita! O Pokémon que carregou isso deve ser forte que só a gota!
+69 Olha só, rapaz!¶A Mina Pedra Grande vai até debaixo do mar!
+70 É meio longe daqui, mas tem uma cidade chamada Seringal.¶Dizem que lá mora uma figura, o tal Homem do Subterrâneo.¶Com um nome desse, deve entender tudo do Subterrâneo.
+71 Pra trabalhar em mina tem que ter cabeça boa, não é só muque.¶Imagina: no escuro, cavando pedra sem parar.
+72 A história da Mina Pedra Grande...¶é uma história de suor e amizade entre gente e Pokémon.
+73 Como nasce o carvão - 1¶“Muito antes da história, a chuva e os rios arrastaram restos de plantas, que acabaram debaixo da terra.”
+74 Como nasce o carvão - 2¶“Com os tremores e as rachaduras do chão, os restos de plantas foram descendo cada vez mais fundo.”
+75 Como nasce o carvão - 3¶“Lá no fundo, com muito peso em cima e o calor do magma, as plantas foram virando carvão.”
+76 Aqui há amostras de carvão de várias regiões.
+77 A caixa tem amostras de carvão, todas separadas.
+78 Há vários tipos de lamparina em exposição.¶Parece que se usavam na cabeça, debaixo da terra.
+79 Há ferramentas de madeira muito gastas em exposição.¶Parece que tiravam carvão com elas antigamente.
+80 Aqui estão as coisas do dia a dia dos antigos trabalhadores da mina.
+81 Iara: Oi, {0}! Como vai a sua Pokédex?¶A minha? Tá entre maravilhosa e, hum, um desastre...¶Mas deixa isso pra lá! Tenho um trem bão pra você.¶{0}, escolhe uma mão.
+82 Iara: Ah, sim... Você quer o Chama-Rival.¶Gostei de ver, {0}. Você sabe o que importa.
+83 Iara: Com o Chama-Rival, você acha quem quer uma revanche.¶Ah, {0}, você também tem um Pokétch?¶Tem, sim. Então fica com isto também.¶Você merece, {0}. Tem trabaiado demais!
+84 Iara: O {1} é bão pra ficar tocando toda hora.¶Ele avisa se tem item escondido no chão.¶Acho que tem um por aqui mesmo. Testa aí!¶Então vamo continuar com a Pokédex.¶O Professor Jacarandá conta com a gente!
+85 Caíque: Opa, {0}! Como vai a sua Pokédex?¶A minha? Tá sempre uma beleza! ...Quem me dera...¶Mas deixa pra lá.¶Eu ando testando umas ferramentas bem jeitosas.¶{0}, vou dividir com você. Escolhe uma mão!
+86 Caíque: Aí, ó. Você quer o Chama-Rival.¶É, {0}, você sabe o que importa.
+87 Caíque: Com o Chama-Rival, você acha quem quer batalhar de novo.¶{0}, e o Pokétch? Você tem um?¶Tem, sim. Então fica com isto também.¶Você merece, {0}. Tem se esforçado demais!
+88 Caíque: O {1} é... Uai, é só ir tocando nele.¶Ele avisa se tem item escondido no chão.¶Testa agora. Acho que tem um por aqui.¶Então tá, toca essa Pokédex pra frente! O Professor Jacarandá conta com a gente!
+89 Essa ladeira escorrega demais. Só sobe de Bicicleta.¶Não tem? No Seringal tem uma Bicicletaria, visse?
+90 Bota na quarta marcha e pega embalo. Tu sobe a ladeira que nem foguete!
+91 Rota 207|Pico da Neblina
+92 Rota 207|Pedra Grande
+93 Dica de Treinador¶Pokémon dormindo ou paralisado pode ficar sem se mexer.¶Se for com o seu, pode ser um desastre.¶Mas, se o do adversário não consegue se mexer, a hora é essa!
+94 Oba! Peguei uma Caderneta no Clube Wi-Fi Pokémon, lá embaixo!
+95 Liga o PC em qualquer Centro Pokémon.¶Entra em “PC de alguém” e acessa as Caixas.¶É só isso pra guardar ou tirar os teus Pokémon.
+96 Hmmm...!¶De que tipo de Treinador tu gosta mais? Me conta?
+97 Que tipo de Treinador tu queria ser?
+98 Então é esse que tu queria ser: {0}?
+99 Ah, tá! Então é desse que tu gosta: {0}.¶Pois então, os outros podem passar a te ver desse jeito também.
+100 Tá certo, depois a gente conversa!
+101 Opa! Já te confundiram com {0}, né?¶Mas eu acho que tu tem cara de outra coisa também.¶Então me conta: de que tipo de Treinador tu gosta?
+102 Hmmm! Que diabo é esse tal El Progresso?!¶De um lado, prometem uma energia dos sonhos...¶Mas o povo diz que roubam Pokémon na marra.¶É um mistério! Ninguém investiga esse povo, não?
+103 Hmmm! Que diabo é esse tal El Progresso?!¶Agora dizem que pararam de roubar Pokémon.¶Continuam com a tal energia dos sonhos, mas na linha, visse?
+104 Sabe que dá pra batalhar com os amigos sem fio?¶Pois agora tu pode gravar tudo num Vídeo de Batalha com o Gravador VS!
+105 Que massa! Tu tem um Gravador VS!¶E aí, já fosse no Terminal Global, em Ouro Velho? Já? Já?
+106 Oi, gente! Sou a estrela do brega! Acabei de fazer show na Mina Pedra Grande!¶E aí, bora batalhar?
+107 Se me vencer, eu te deixo entrar no meu fã-clube!
+108 Recusou o meu desafio?! Mas eu sou uma estrela...
+109 Essa sou eu com os meus Pokémon! Espero contar com o seu carinho!¶Ah, e a música nova se chama “Balança, Pokémon”!
+110 Eu queria fazer amizade com alguém bem experiente, que eu admire.¶Não vejo a hora de a gente se anotar na Caderneta.¶Aí dá pra brincar junto no Clube Wi-Fi!
+111 As insígnias mostram o valor de quem treina.¶Quanto mais insígnias, mais coisa tu pode comprar no PokéMart.
+112 No PokéMart atendem uma moça e um rapaz.¶Cada um vende coisa diferente, sabia?
+113 Escuta, escuta. Tu tem um Pokémon chamado MACHOP?¶Quer trocar o teu MACHOP pelo meu ABRA?
+114 Cuida bem do meu ABRA!¶E eu cuido do teu MACHOP, visse?
+115 Oxe, eu pedi foi um MACHOP...
+116 Ah, tá... Bom, não vou te obrigar.¶Mas, se mudar de ideia, eu tô aqui esperando!
+117 Por causa dos Pokémon, eu fiz amizade contigo!
+118 Pokémon que veio de troca cresce ligeiro.¶Mas, se crescer demais, pode não obedecer.¶Claro que, com bastante insígnia, isso não acontece.
+119 Quando tu troca um Pokémon, o item que ele segura vai junto.¶Massa, né?¶Dá pra mandar um presente junto com o Pokémon!
+120 Todo Pokémon tem um poder especial, a tal da habilidade.
+121 A habilidade que eu mais gosto é a Catador, do meu PACHIRISU.¶O bichinho vive catando item do chão e eu nem percebo!
+122 A vista do segundo andar é boa, mas dá uma preguiça de sair...¶Se não for incômodo, me mostra um Pokémon chamado GEODUDE?
+123 A vista do segundo andar é boa, mas dá uma preguiça de sair...¶Se não for incômodo, me mostra um Pokémon chamado GEODUDE?¶Eita! Esse Pokémon! É um GEODUDE!¶Vixe, que massa... Que fofura...¶Pronto! Vou sair pra pegar Pokémon também!¶Valeu demais! Toma um agrado de agradecimento!
+124 É, tem tanto Pokémon diferente nesse mundo.¶Agora eu quero ver tudinho!
+125 Opa! Os teus Pokémon tão precisando criar casca.¶Que tal treinar na Mina Pedra Grande?
+126 Eu sofro pra escolher que golpe os meus Pokémon vão aprender.
+127 Tu me lembra de quando eu peguei o meu primeiro Pokémon.
+128 A Mina Pedra Grande trabalha com todo o cuidado.¶A gente não mexe no lugar onde os Pokémon vivem.
+129 Eita... Os olhinhos dos teus Pokémon tão brilhando!¶Ver isso me deixa feliz! Toma, fica com isto!
+130 Sabe que os Pokémon ficam dentro das Poké Bolas, né?¶Eu fico pensando qual Bola é a melhor pra cada um.
+131 O carvão sai da Mina Pedra Grande tudo no automático.¶A máquina faz o serviço todo. É moleza.
+132 Tá passeando pela nossa mina?¶Que coisa boa! Tá de parabéns.¶Aprender coisa nova é sempre bom, abre a cabeça!
+133 Aurora usa Pokémon de Pedra.¶Não acha os Pokémon de Pedra uma graça? Eu gosto porque são tudo caroçudo!
+134 Aurora é a Líder do nosso Ginásio.¶É novinha, mas bota ordem na mina que é uma beleza.
+135 Já visse ou ouvisse falar de Pokémon de cor diferente?¶Por exemplo: PIKACHU é amarelo, né?¶Pois o de cor diferente é meio alaranjado.
+136 Sabe que cada Pokémon tem a sua natureza, igual gente?¶Então nem me espanta ter Pokémon de outra cor.
+137 PIKACHU: Picááá!
+138 Pindorama tem oito Líderes de Ginásio.¶Quem treina quer é ganhar a insígnia de todos.¶Pra isso tem que vencer um por um, cada qual no seu Ginásio!
+139 Líder de Ginásio não é um Treinador qualquer.¶É muito mais forte. Mas muito mesmo, visse?¶Se eu fosse tu, levava o máximo de Pokémon que pudesse.
+140 Aurora deixa a gente treinar os Pokémon na mina.
+141 O bom mesmo é botar apelido nos Pokémon.¶Aí parece que eles são teus de verdade.
+142 Mas ele botou no nosso PSYDUCK o nome “Amarelo”, só por causa da cor...¶Vai entender a cabeça desse homem.
+143 Tá pegando Pokémon? Toma, leva isto se quiser.
+144 A Bola Breu é uma Poké Bola feita pra usar no escuro.¶Funciona melhor de noite ou dentro de caverna.
+145 Amarelo: Paaaato?
+146 Opa, opa!¶Eu sou o presidente da Pokétch S.A.!
+147 Tô criando um programa novo pro Pokétch, mas ainda não ficou pronto.¶Pelas minhas contas, fica quando você tiver uma insígnia.
+148 Opa, opa! Quem espera sempre alcança!¶Terminei um programa novo pro Pokétch!
+149 É o Bloco de Notas! Ele serve pra... Uai, pra anotar!
+150 Tô criando um programa novo pro Pokétch, mas ainda não ficou pronto.¶Pelas minhas contas, fica quando você tiver três insígnias.
+151 Opa, opa! Quem espera sempre alcança!¶Terminei mais um programa novo pro Pokétch!
+152 Ter o mapa sempre na tela é uma mão na roda, né?¶E ainda dá pra marcar os lugares, sô!
+153 Tô criando um programa novo pro Pokétch, mas ainda não ficou pronto.¶Pelas minhas contas, fica quando você tiver cinco insígnias.
+154 Opa, opa! Quem espera sempre alcança!¶Terminei outro programa novo pro Pokétch!
+155 Acho que é bão saber quanta gente tá conectada, tipo lá na Sala União.
+156 Tô criando um programa novo pro Pokétch, mas ainda não ficou pronto.¶Pelas minhas contas, fica quando você tiver sete insígnias.
+157 Opa, opa! Quem espera sempre alcança!¶Terminei mais um outro programa novo pro Pokétch!
+158 Vê que tipo ganha de qual e faz todo golpe ser supereficaz!¶Você vai ficar mais forte do que nunca!
+159 É, muita gente vai te dar programa pro Pokétch.¶Aí todo mundo fica feliz da vida!
+160 Então, uai, e agora?¶Será que eu peço ideia nova pro povo?
+161 Ah, pode ter certeza que eu vou continuar criando programa.¶Igual Pokémon, o meu Pokétch também evolui!
+162 Boas-vindas à Pokétch S.A.¶Na verdade, é uma empresinha de família, coisa simples.
+163 Cê vê TV? O “Detetive Pokétch” é bão demais.¶Depois que eu vejo, dá uma vontade de usar o Pokétch!
+164 A gente tenta pensar como Treinador pra bolar programa bão pro Pokétch.
+165 Relógio Pokémon! Pokétch, pros íntimos.¶Falando inteiro, fica... Uai, o que é que Pokémon quer dizer mesmo?¶Enfim, eu sou o pai do presidente da Pokétch S.A.!
+166 CLEFAIRY: Clefi?
+167 PACHIRISU: Patií?
+168 Cê tem Pokétch?¶Tem o modelo de menina e o de menino, cada um de uma cor.
+169 O meu marido é o presidente.¶Começou numa oficininha, fazendo o que ele gostava.¶Hoje a gente faz um trem que deixa o mundo feliz. Quem diria!
+170 Tem gente em todo canto fazendo programa pro Pokétch.¶Cê vai ganhar programa novo de onde menos espera.¶Nos PCs daqui tem a explicação de cada um.
+171 Aqui há explicações sobre os programas do Pokétch.
+172 Sobre qual programa quer ler?
+173 O Relógio Digital mostra a hora certa.¶Não se atrase para encontrar os amigos!
+174 O Relógio de Ponteiro mostra a hora certa.¶O ponteiro curto marca as horas, e o longo, os minutos!
+175 O Despertador pode tocar todo dia na mesma hora.¶Acerte a hora com o botão de baixo. O de cima liga e desliga.
+176 O Cronômetro mede o tempo com precisão.¶Em quanto tempo você atravessa a Ciclovia?
+177 O Timer de Cozinha conta até 99 minutos, mais ou menos.¶Ajuste o tempo no botão do meio e comece a contagem.
+178 No Calendário, dá para marcar as datas importantes do mês.¶Toque num dia para mudar a cor. Toque de novo para voltar.
+179 A Calculadora trabalha com até dez dígitos.¶Perfeita para aquelas contas que aparecem do nada.
+180 A Lista Pokémon mostra como estão os Pokémon da sua equipe.¶Toque para ouvir o grito deles. Também mostra a barra de PS.
+181 O Medidor de Amizade mostra o quanto os seus Pokémon gostam de você.¶Toque na tela. Os que gostam chegam mais perto.
+182 O Olho na Creche mostra os Pokémon que você deixou na Creche.¶Veja como eles estão com o casal da Creche.
+183 O Teste de Combinação mede a química entre os Pokémon.¶Quanto mais corações, maior a chance de vir um Ovo.
+184 O Histórico Pokémon guarda os Pokémon que você conseguiu.¶Mostra os doze últimos.
+185 O Busca-Fruta é um mapa que mostra onde há Frutas.¶Só vale para os lugares onde você já passou.
+186 O Bloco de Notas serve para anotar ou só rabiscar.¶Tem até borracha, para o caso de errar.
+187 A Arte em Pontos deixa você desenhar em mosaico.¶Tocando no mesmo ponto, a cor fica mais escura.
+188 O Troca-Cor muda a cor da tela do Pokétch.¶Deslize o botão para escolher uma das oito cores.
+189 O Mapa de Marcas serve para marcar lugares interessantes.¶Arraste as marcas até os pontos que quiser lembrar.
+190 A Roleta é uma roda em que dá para escrever.¶Desenhe números, itens, o que quiser, e gire!
+191 O Cara ou Coroa joga uma moeda.¶Se tiver dúvida entre duas coisas, deixe a sorte decidir.
+192 O Contador de Passos conta quanto você andou.¶Ele conta sozinho. Toque no botão para zerar.
+193 O Detector de Itens procura itens escondidos.¶Toque no radar. Se houver um item por perto, ele avisa.
+194 O Contador conta as coisas uma a uma.¶Toque no botão e conte o que quiser.
+195 O Placar do Treinador acompanha o Poké Radar.¶Mostra quantas vezes seguidas você achou o mesmo tipo de Pokémon.
+196 O Busca-Sinal procura quem está usando a conexão sem fio.¶Toque na tela para ver a lista.
+197 O Teste de Golpes mostra o efeito de um tipo contra o outro.¶Troque os tipos de quem ataca e de quem defende.

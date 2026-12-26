@@ -1,0 +1,968 @@
+# underground underground_answers underground_base_decoration underground_capture_flag underground_common underground_goods underground_goods_with_articles underground_item_names_with_articles underground_items underground_npcs underground_pc underground_questions underground_records underground_trap_names_with_articles underground_traps
+Red
+Blue
+Yellow
+Green
+Baseball
+Soccer
+Swimming
+Marathon
+The sea
+Mountains
+Fields
+Towns
+Language
+Math
+Science
+Social Studies
+Pokémon collecting
+Pokémon battles
+Contests
+Going underground
+Kind people
+Strong people
+Funny people
+Smart people
+Clothes
+Books
+Food
+Games
+Get happy
+Get rich
+Get famous
+Become no. 1
+Sweet food
+Spicy food
+Salty food
+Sour food
+Cute Pokémon
+Strong Pokémon
+Cool Pokémon
+Weak Pokémon
+Play outside
+Go shopping
+Study
+Sleep
+Don’t know
+DECOR
+DECORATE
+PUT AWAY
+MOVE GOODS
+CANCEL
+Pick decoration goods stored on the PC and display them.
+Take goods displayed in your Secret Base and put them away in your PC.
+Move displayed decoration goods inside your Secret Base.
+Cancel decorating.
+Goods Set
+The {0} was placed.
+It can’t be placed here.
+The {0} was returned to the PC.
+The Big Boulder was removed.
+You can’t remove a Big Boulder.
+You can’t move a Big Boulder.
+You are able to remove {0} more Big Boulder.
+No more Big Boulders can be removed.
+There are no decoration goods stored on your PC.
+No more decoration goods can be displayed.
+That decoration good is already out on display.
+The PC cannot be put away.
+The PC cannot be moved.
+Quit decorating.
+You are able to remove {0} more Big Boulders.
+You’re holding a Flag! You can’t deal with this now!¶Or, would you like to throw away the Flag you’re holding?
+Discarded the Flag.
+Something is buried in front of you. But you’re holding a Flag!
+You don’t have the time to stop and chat!
+The obtained Flag was registered on the PC!
+You’ve obtained the Flag from {0}’s Base!
+You already have a Flag!
+{0} took away your Flag!
+{0} took back the Flag!
+Took a Flag from {0}!
+Took back the Flag!
+...¶One Flag has been registered, so your Flag became a Bronze Flag!¶You may now display up to a dozen decoration goods.¶You may also put away one Big Boulder.
+...¶Three Flags have been registered, so your Flag became a Silver Flag!¶You may now display up to 15 decoration goods.¶You may also put away five Big Boulders.
+...¶Ten Flags have been registered, so your Flag became a Gold Flag!¶You may now put away ten Big Boulders.¶You may now also use the Radar from your PC.
+...¶Fifty Flags have been registered, so your Flag became a Platinum Flag!¶You may now put away any number of Big Boulders.
+Hey, there! What’s up?
+... This person seems to be occupied.
+GREET
+QUESTION
+GIVE GOODS
+EXIT
+You’re going to show me your Trainer Case?¶I’ll show you my Trainer Case as well!
+Huh? I can’t seem to find my Trainer Case.¶Sorry about that! Maybe next time.
+Thank you! Please don’t be a stranger!
+Would you like to do something else?
+Oh, that’s OK. Next time will be fine.
+Huh? You want to give me your {2}?
+Thanks, but no. I can’t take that from you.¶Maybe another time!
+Thank you!¶Your {2} was given to {0}.
+OK, see you!
+Sorry! Something’s come up!
+{2} was obtained.
+{3} was found in the ground!¶{1} disengaged the {3}!
+The wall is bulging slightly. Try digging into it?
+Too bad! Your Bag is full!
+Hello!
+I’ll let you see my Trainer Case.¶May I see your Trainer Case?
+Oh, you’re busy? Sorry to bug you! Maybe next time!
+Glad to have met you, {0}!
+So...
+Oh, right! You can have this {2}!¶I’d really like you to have it.
+Oh? Do you have one already?
+Oh? You don’t have room for it in your Bag.¶OK, next time, then!
+OK, here you go! Take care of it!¶You received {0}’s {2}!
+OK, see you around!
+The {3} was used!
+Discovered a small cavern!
+Would you like to make your Secret Base here?
+Would you like to move here?
+Leave the entrance open? Or close it so you can decorate?
+Leave door open
+Close and decorate
+It’s your own Secret Base. Would you like to go in?
+You entered your own Secret Base.
+Discovered a small cavern! Would you like to go in?
+Open the door and exit the Secret Base?
+DS Wireless Communications will be launched.
+Exit the Secret Base?
+It’s an earthquake!¶Escaped into the corridor to avoid danger!
+Would you like to return to the surface from where you entered?
+That can’t be used here!
+That can’t be placed there.
+Closed up the hole.
+Someone is inside your Secret Base. You may not move your base now.
+The {0} {1} was buried right in front of you.
+Something was already buried in the ground.
+You can’t bury anything in a wall.
+Something pinged in the wall! {0} confirmed!
+The wall collapsed!
+Everything was dug up!
+You can’t return to the surface from a Secret Base.
+This appears to be {0}’s Secret Base.¶Take the Trainer’s Flag?
+Blocked the entrance to decorate the Secret Base.
+You obtained {2}, size {1}!
+Oops! {0}!
+Helped out {0}!
+I’m digging for Treasure right now. Want to dig with me?¶There just might be another dig spot close by...
+You can’t put down a Trap inside a Secret Base.
+You can’t drill holes inside a Secret Base!
+Its size grew bigger by {0} since it was buried!
+Blow the Trap away!
+Remove the Trap by touch!
+A Trap was found, but your Bag is full. The Trap was left as is.
+The {0} was placed in the Bag’s {COLOR 2}♈{COLOR 0}ITEMS Pocket.
+Your Bag is full. The {0} couldn’t be put away.
+The {0} was placed in the Bag’s {COLOR 2}♌{COLOR 0}MEDICINE Pocket.
+A Sphere was found, but your Bag is full. The Sphere was left as is.
+You can’t bury a Sphere inside a Secret Base.
+...¶Oh? There is a note tucked inside the Explorer Kit.¶“Digging for Treasure and Spheres!”¶I’ve put a sledgehammer and pickax in your Explorer Kit!¶Use them, and you’ll be able to touch walls to dig out all sorts of stuff!¶I’m sure you can dig them out before the wall comes tumbling down!¶You can do it! Good luck, youngster!
+I can’t accept anything that important!
+Thanks for the offer, but I’ll pass. See you again tomorrow.
+...¶The wall started to crumble. It’s too dangerous to go in.
+{0} disengaged the Trap!
+{1} has entered.
+{2} was obtained!
+{0} escaped from the Trap.
+{0} triggered a Trap!
+{0} triggered {1}’s Trap!
+{0} entered {1}’s Secret Base.
+{0} is digging for Treasure!
+{0} obtained {1}’s Flag!
+{0} took {1}’s Flag!
+{0} talked with {1}.
+{0} talked with someone.
+{0} has left the underground tunnels.
+{0} helped {1}!
+It’s an alert from {0}! “Hello! Nice to meet you!”
+It’s an alert from {0}! “Good-bye! I’m going back up!”
+It’s an alert from {0}! “Let’s go to the Union Room!”
+It’s an alert from {0}! “Please come here!”
+TRAPS
+SPHERES
+GOODS
+TREASURES
+GO UP
+CLOSE
+What would you like to do with this {2}?
+Threw away the {2}.
+The {3} was set in the ground.
+TRASH
+BURY
+PUT IN BAG
+What’s that? You wanted to ask me something?
+{5}? Let me see...
+Yeah, I guess I have an answer.¶What would your answer be?
+Hmm... I can’t really decide.
+Oh, really? {5}?¶Well, for me... {6}!
+Oh, really? {5}?¶Well, for me... {6}!¶...Oh! It’s the same answer!
+I see...
+Hi, may I ask you a question?¶Let’s see...
+How’s this? {5}! What’s your choice?
+Oh, don’t worry! You don’t have to answer if you don’t want to.
+You’ve decided?¶Well, let me see... If it were me...
+{5} would be my answer, I guess.¶What did you choose?¶... {6}! OK!
+{5} would be my answer, I guess.¶What did you choose?¶... {6}! OK!¶Oh, right. It’s the same as me!
+Thanks for answering!¶I hope to see you around!
+Pardon me? You wanted to ask me something?
+{5}? Well, let me think...
+Yes, I’ve decided!¶If it were you, what would you choose?
+I don’t know... I can’t really decide.
+Is that right? {5}?¶My answer would be... {6}!
+Is that right? {5}?¶My answer would be... {6}!¶...Oh! It’s the same answer!
+How’s this? {5}! What’s your choice out of these?
+Not to worry! You don’t have to answer if you don’t want to.
+You’ve decided?¶Well, let me think... If it were me...
+{5}, maybe?¶What did you choose?¶... {6}! OK!
+{5}, maybe?¶What did you choose?¶... {6}! OK!¶Oh, right. It’s the same as me!
+PC
+Big Boulder
+Yellow Cushion
+Blue Cushion
+Wooden Chair
+Big Table
+Plain Table
+Small Table
+Long Table
+Wide Table
+Poké Table
+Big Bookshelf
+Small Bookshelf
+Research Shelf
+Bike Rack
+Shop Shelf
+Display Shelf
+Cupboard
+Wood Dresser
+Pink Dresser
+TV
+Refrigerator
+Pretty Sink
+Feathery Bed
+Trash Can
+Cardboard Box
+Crate
+Container
+Oil Drum
+Big Oil Drum
+Iron Beam
+Potted Plant
+Poké Flower
+Healing Machine
+Lab Machine
+Test Machine
+Game System
+Vending Machine
+Red Bike
+Green Bike
+Binoculars
+Globe
+Gym Statue
+Red Tent
+Blue Tent
+Clear Tent
+Maze Block 1
+Maze Block 2
+Maze Block 3
+Maze Block 4
+Maze Block 5
+Hole Tool
+Pit Tool
+Smoke Tool
+Big Smoke Tool
+Rock Tool
+Rockfall Tool
+Foam Tool
+Bubble Tool
+Alert Tool 1
+Alert Tool 2
+Alert Tool 3
+Alert Tool 4
+Leaf Tool
+Flower Tool
+Ember Tool
+Fire Tool
+Cute Cup
+Cool Cup
+Beauty Cup
+Tough Cup
+Clever Cup
+Blue Crystal
+Pink Crystal
+Red Crystal
+Yellow Crystal
+Pretty Gem
+Shiny Gem
+Mystic Gem
+Glitter Gem
+Bronze Trophy
+Silver Trophy
+Gold Trophy
+Great Trophy
+Ball Ornament
+Round Ornament
+Clear Ornament
+CHARMANDER Doll
+BULBASAUR Doll
+SQUIRTLE Doll
+CYNDAQUIL Doll
+CHIKORITA Doll
+TOTODILE Doll
+TORCHIC Doll
+TREECKO Doll
+MUDKIP Doll
+CHIMCHAR Doll
+TURTWIG Doll
+PIPLUP Doll
+PIKACHU Doll
+PLUSLE Doll
+MINUN Doll
+CLEFAIRY Doll
+JIGGLYPUFF Doll
+WOBBUFFET Doll
+MEOWTH Doll
+SKITTY Doll
+GLAMEOW Doll
+BUNEARY Doll
+WEAVILE Doll
+MUNCHLAX Doll
+BONSLY Doll
+MIME JR. Doll
+LUCARIO Doll
+MANTYKE Doll
+BUIZEL Doll
+CHATOT Doll
+MANAPHY Doll
+SNORLAX Doll
+WAILORD Doll
+MAGNEZONE Doll
+DRIFLOON Doll
+HAPPINY Doll
+PACHIRISU Doll
+Wide Sofa
+Bonsai
+Dainty Flowers
+Lovely Flowers
+Pretty Flowers
+Lavish Flowers
+Close the Bag.
+dummy
+A yellow cushion that can be placed inside your Secret Base.
+A blue cushion that can be placed inside your Secret Base.
+A small wooden chair that can be placed inside your Secret Base.
+A very big table that can be placed inside your Secret Base.
+An ordinary table that can be placed inside your Secret Base.
+A very small table that can be placed inside your Secret Base.
+A vertically long table that can be placed inside your Secret Base.
+A horizontally wide table that can be placed inside your Secret Base.
+A glass-topped table that can be seen in Pokémon Centers.
+A big bookshelf that can be placed inside your Secret Base.
+A small bookshelf that can be placed inside your Secret Base.
+A rack that is perfect for storing all kinds of research documents.
+A rack of tools like those seen in the Cycle Shop.
+A shelf stocked full of merchandise like at any Poké Mart.
+A shelf stocked with a variety of merchandise like at any Poké Mart.
+A fancy cupboard for storing all sorts of kitchenware.
+A wooden dresser with a distinguished air.
+A fashionable dresser in a pretty pink color.
+A big toy TV. It is very well made.
+A big, white toy refrigerator. It is very well made.
+A toy sink. It is very well made.
+A very fluffy bed where one can enjoy pleasant dreams.
+A round, green-colored trash can.
+A small cardboard box. It is convenient for storing things.
+A large wooden crate that is filled with all sorts of things.
+A large container that is filled with a variety of things.
+A red oil drum like those seen in factories.
+A cluster of oil drums like those seen in factories.
+A red iron beam like those seen at building construction sites.
+A potted plant that adds a touch of wild nature.
+A small flower like those seen at any Pokémon Center.
+A machine used to heal Pokémon like those at any Pokémon Center.
+A brightly illuminated machine used for Pokémon research.
+A flickering, illuminated machine used for conducting experiments.
+A brand-new game system like the one at home.
+A toy replica of a vending machine. It doesn’t actually work.
+A red Bicycle replica. It is like those displayed at the Cycle Shop.
+A green Bicycle replica. It is like those displayed at the Cycle Shop.
+A pair of high-powered replica binoculars.
+It attests to the fact that you have friends from all over.
+A stone statue of a Pokémon like those at Pokémon Gyms.
+A large red tent. You can hide inside it.
+A large blue tent. You can hide inside it.
+A large transparent tent. You can go inside it.
+A block for constructing a maze. It is blocked at the top.
+A block for constructing a maze. It is blocked at the right.
+A block for constructing a maze. It is blocked at the bottom.
+A block for constructing a maze. It is blocked at the left.
+A block for constructing a maze. It is not blocked anywhere.
+A Tool that makes a big pitfall to immobilize the victim.
+A Tool that makes a huge pitfall to immobilize the victim.
+A Tool that releases obscuring smoke. The smoke can be rubbed away.
+A Tool that releases billowing smoke. The smoke can be rubbed away.
+A Tool that makes blocking boulders. Break the boulders to get free.
+A Tool that makes Big Boulders. Break the boulders to get free.
+A Tool that releases bubbles. Pop the bubbles to get free.
+A Tool that releases a mass of bubbles. Pop them to get free.
+Stepping on this Tool sends greetings to everyone near you.
+Stepping on this Tool sends farewells to everyone near you.
+Stepping on this Tool tells all nearby that you are going to the Union Room.
+Stepping on this Tool alerts everyone to gather around you.
+This Tool releases immobilizing leaves. Blow the leaves away to get free.
+This Tool releases many flowers. Blow the flowers away to get free.
+This Tool releases immobilizing embers. Blow the embers away to get free.
+This Tool releases billowing flames. Blow the flames away to get free.
+A winner’s cup that is awarded only to a truly cute Pokémon.
+A winner’s cup that is awarded only to a truly cool Pokémon.
+A winner’s cup that is awarded only to a truly beautiful Pokémon.
+A winner’s cup that is awarded only to a truly tough Pokémon.
+A winner’s cup that is awarded only to a truly smart Pokémon.
+A rare blue crystal awarded to helpful people.
+A rare pink crystal awarded to kindhearted people.
+A rare red crystal that is awarded to hardworking people.
+A rare yellow crystal awarded to steady, determined people.
+A pretty gem that has been cut beautifully.
+A gleaming gem that has been polished like a mirror.
+A gem that casts a mystic light. It is difficult to obtain.
+An extremely valuable gem that glitters dazzlingly.
+A trophy made of bronze that is awarded only to tough Pokémon.
+A silver-colored trophy that is awarded only to very tough Pokémon.
+A gold-colored trophy that is awarded only to fantastically tough Pokémon.
+An impressive trophy awarded only to seemingly indefatigable Pokémon.
+A commemorative object modeled after a Poké Ball.
+A very valuable round object that glows in seven colors.
+A very valuable object that is crystal clear.
+A cute CHARMANDER Doll.
+A cute BULBASAUR Doll.
+A cute SQUIRTLE Doll.
+A cute CYNDAQUIL Doll.
+A cute CHIKORITA Doll.
+A cute TOTODILE Doll.
+A cute TORCHIC Doll.
+A cute TREECKO Doll.
+A cute MUDKIP Doll.
+A cute CHIMCHAR Doll.
+A cute TURTWIG Doll.
+A cute PIPLUP Doll.
+A cute PIKACHU Doll.
+A cute PLUSLE Doll.
+A cute MINUN Doll.
+A cute CLEFAIRY Doll.
+A cute JIGGLYPUFF Doll.
+A cute WOBBUFFET Doll.
+A cute MEOWTH Doll.
+A cute SKITTY Doll.
+A cute GLAMEOW Doll.
+A cute BUNEARY Doll.
+A cute WEAVILE Doll.
+A cute MUNCHLAX Doll.
+A cute BONSLY Doll.
+A cute MIME JR. Doll.
+A rare LUCARIO Doll.
+A cute MANTYKE Doll.
+A cute BUIZEL Doll.
+A cute CHATOT Doll.
+A rare MANAPHY Doll.
+A big SNORLAX Doll.
+A big WAILORD Doll.
+A big MAGNEZONE Doll.
+A cute DRIFLOON Doll.
+A cute HAPPINY Doll.
+A cute PACHIRISU Doll.
+A wide, blue sofa. It has room for two.
+A restrained and evocative miniature tree shaped by a master.
+A pot of very pretty flowers.
+A pot of very beautiful flowers.
+A pot of very cute flowers.
+A planter that is bursting with a gorgeous selection of flowers.
+Exit from decorating.
+a {COLOR 255}PC{COLOR 0}
+a {COLOR 255}Big Boulder{COLOR 0}
+a {COLOR 255}Yellow Cushion{COLOR 0}
+a {COLOR 255}Blue Cushion{COLOR 0}
+a {COLOR 255}Wooden Chair{COLOR 0}
+a {COLOR 255}Big Table{COLOR 0}
+a {COLOR 255}Plain Table{COLOR 0}
+a {COLOR 255}Small Table{COLOR 0}
+a {COLOR 255}Long Table{COLOR 0}
+a {COLOR 255}Wide Table{COLOR 0}
+a {COLOR 255}Poké Table{COLOR 0}
+a {COLOR 255}Big Bookshelf{COLOR 0}
+a {COLOR 255}Small Bookshelf{COLOR 0}
+a {COLOR 255}Research Rack{COLOR 0}
+a {COLOR 255}Bike Rack{COLOR 0}
+a {COLOR 255}Shop Shelf{COLOR 0}
+a {COLOR 255}Display Shelf{COLOR 0}
+a {COLOR 255}Cupboard{COLOR 0}
+a {COLOR 255}Wood Dresser{COLOR 0}
+a {COLOR 255}Pink Dresser{COLOR 0}
+a {COLOR 255}TV{COLOR 0}
+a {COLOR 255}Refrigerator{COLOR 0}
+a {COLOR 255}Pretty Sink{COLOR 0}
+a {COLOR 255}Feathery Bed{COLOR 0}
+a {COLOR 255}Trash Can{COLOR 0}
+a {COLOR 255}Cardboard Box{COLOR 0}
+a {COLOR 255}Crate{COLOR 0}
+a {COLOR 255}Container{COLOR 0}
+an {COLOR 255}Oil Drum{COLOR 0}
+a {COLOR 255}Big Oil Drum{COLOR 0}
+an {COLOR 255}Iron Beam{COLOR 0}
+a {COLOR 255}Potted Plant{COLOR 0}
+a {COLOR 255}Poké Flower{COLOR 0}
+a {COLOR 255}Healing Machine{COLOR 0}
+a {COLOR 255}Lab Machine{COLOR 0}
+a {COLOR 255}Test Machine{COLOR 0}
+a {COLOR 255}Game System{COLOR 0}
+a {COLOR 255}Vending Machine{COLOR 0}
+a {COLOR 255}Red Bike{COLOR 0}
+a {COLOR 255}Green Bike{COLOR 0}
+a {COLOR 255}Globe{COLOR 0}
+a {COLOR 255}Gym Statue{COLOR 0}
+a {COLOR 255}Red Tent{COLOR 0}
+a {COLOR 255}Blue Tent{COLOR 0}
+a {COLOR 255}Clear Tent{COLOR 0}
+a {COLOR 255}Maze Block 1{COLOR 0}
+a {COLOR 255}Maze Block 2{COLOR 0}
+a {COLOR 255}Maze Block 3{COLOR 0}
+a {COLOR 255}Maze Block 4{COLOR 0}
+a {COLOR 255}Maze Block 5{COLOR 0}
+a {COLOR 255}Hole Tool{COLOR 0}
+a {COLOR 255}Pit Tool{COLOR 0}
+a {COLOR 255}Smoke Tool{COLOR 0}
+a {COLOR 255}Big Smoke Tool{COLOR 0}
+a {COLOR 255}Rock Tool{COLOR 0}
+a {COLOR 255}Rockfall Tool{COLOR 0}
+a {COLOR 255}Foam Tool{COLOR 0}
+a {COLOR 255}Bubble Tool{COLOR 0}
+an {COLOR 255}Alert Tool 1{COLOR 0}
+an {COLOR 255}Alert Tool 2{COLOR 0}
+an {COLOR 255}Alert Tool 3{COLOR 0}
+an {COLOR 255}Alert Tool 4{COLOR 0}
+a {COLOR 255}Leaf Tool{COLOR 0}
+a {COLOR 255}Flower Tool{COLOR 0}
+an {COLOR 255}Ember Tool{COLOR 0}
+a {COLOR 255}Fire Tool{COLOR 0}
+a {COLOR 255}Cute Cup{COLOR 0}
+a {COLOR 255}Cool Cup{COLOR 0}
+a {COLOR 255}Beauty Cup{COLOR 0}
+a {COLOR 255}Tough Cup{COLOR 0}
+a {COLOR 255}Clever Cup{COLOR 0}
+a {COLOR 255}Blue Crystal{COLOR 0}
+a {COLOR 255}Pink Crystal{COLOR 0}
+a {COLOR 255}Red Crystal{COLOR 0}
+a {COLOR 255}Yellow Crystal{COLOR 0}
+a {COLOR 255}Pretty Gem{COLOR 0}
+a {COLOR 255}Shiny Gem{COLOR 0}
+a {COLOR 255}Mystic Gem{COLOR 0}
+a {COLOR 255}Glitter Gem{COLOR 0}
+a {COLOR 255}Bronze Trophy{COLOR 0}
+a {COLOR 255}Silver Trophy{COLOR 0}
+a {COLOR 255}Gold Trophy{COLOR 0}
+a {COLOR 255}Great Trophy{COLOR 0}
+a {COLOR 255}Ball Ornament{COLOR 0}
+a {COLOR 255}Round Ornament{COLOR 0}
+a {COLOR 255}Clear Ornament{COLOR 0}
+a {COLOR 255}CHARMANDER Doll{COLOR 0}
+a {COLOR 255}BULBASAUR Doll{COLOR 0}
+a {COLOR 255}SQUIRTLE Doll{COLOR 0}
+a {COLOR 255}CYNDAQUIL Doll{COLOR 0}
+a {COLOR 255}CHIKORITA Doll{COLOR 0}
+a {COLOR 255}TOTODILE Doll{COLOR 0}
+a {COLOR 255}TORCHIC Doll{COLOR 0}
+a {COLOR 255}TREECKO Doll{COLOR 0}
+a {COLOR 255}MUDKIP Doll{COLOR 0}
+a {COLOR 255}CHIMCHAR Doll{COLOR 0}
+a {COLOR 255}TURTWIG Doll{COLOR 0}
+a {COLOR 255}PIPLUP Doll{COLOR 0}
+a {COLOR 255}PIKACHU Doll{COLOR 0}
+a {COLOR 255}PLUSLE Doll{COLOR 0}
+a {COLOR 255}MINUN Doll{COLOR 0}
+a {COLOR 255}CLEFAIRY Doll{COLOR 0}
+a {COLOR 255}JIGGLYPUFF Doll{COLOR 0}
+a {COLOR 255}WOBBUFFET Doll{COLOR 0}
+a {COLOR 255}MEOWTH Doll{COLOR 0}
+a {COLOR 255}SKITTY Doll{COLOR 0}
+a {COLOR 255}GLAMEOW Doll{COLOR 0}
+a {COLOR 255}BUNEARY Doll{COLOR 0}
+a {COLOR 255}WEAVILE Doll{COLOR 0}
+a {COLOR 255}MUNCHLAX Doll{COLOR 0}
+a {COLOR 255}BONSLY Doll{COLOR 0}
+a {COLOR 255}MIME JR. Doll{COLOR 0}
+a {COLOR 255}LUCARIO Doll{COLOR 0}
+a {COLOR 255}MANTYKE Doll{COLOR 0}
+a {COLOR 255}BUIZEL Doll{COLOR 0}
+a {COLOR 255}CHATOT Doll{COLOR 0}
+a {COLOR 255}MANAPHY Doll{COLOR 0}
+a {COLOR 255}SNORLAX Doll{COLOR 0}
+a {COLOR 255}WAILORD Doll{COLOR 0}
+a {COLOR 255}MAGNEZONE Doll{COLOR 0}
+a {COLOR 255}DRIFLOON Doll{COLOR 0}
+a {COLOR 255}HAPPINY Doll{COLOR 0}
+a {COLOR 255}PACHIRISU Doll{COLOR 0}
+a {COLOR 255}Wide Sofa{COLOR 0}
+a {COLOR 255}Bonsai{COLOR 0}
+a {COLOR 255}Prism Sphere{COLOR 0}
+a {COLOR 4}Pale Sphere{COLOR 0}
+a {COLOR 1}Red Sphere{COLOR 0}
+a {COLOR 2}Blue Sphere{COLOR 0}
+a {COLOR 3}Green Sphere{COLOR 0}
+a {COLOR 255}Oval Stone{COLOR 0}
+an {COLOR 255}Odd Keystone{COLOR 0}
+a {COLOR 255}Sun Stone{COLOR 0}
+a {COLOR 255}Star Piece{COLOR 0}
+a {COLOR 255}Moon Stone{COLOR 0}
+a {COLOR 255}Hard Stone{COLOR 0}
+a {COLOR 255}Thunderstone{COLOR 0}
+an {COLOR 255}Everstone{COLOR 0}
+a {COLOR 255}Fire Stone{COLOR 0}
+a {COLOR 255}Water Stone{COLOR 0}
+a {COLOR 255}Leaf Stone{COLOR 0}
+a {COLOR 255}Nugget{COLOR 0}
+a {COLOR 255}Helix Fossil{COLOR 0}
+a {COLOR 255}Dome Fossil{COLOR 0}
+a {COLOR 255}Claw Fossil{COLOR 0}
+a {COLOR 255}Root Fossil{COLOR 0}
+an {COLOR 255}Old Amber{COLOR 0}
+a {COLOR 255}Rare Bone{COLOR 0}
+a {COLOR 255}Revive{COLOR 0}
+a {COLOR 255}Max Revive{COLOR 0}
+a {COLOR 255}Red Shard{COLOR 0}
+a {COLOR 255}Blue Shard{COLOR 0}
+a {COLOR 255}Yellow Shard{COLOR 0}
+a {COLOR 255}Green Shard{COLOR 0}
+a {COLOR 255}Heart Scale{COLOR 0}
+an {COLOR 255}Armor Fossil{COLOR 0}
+a {COLOR 255}Skull Fossil{COLOR 0}
+a {COLOR 255}Light Clay{COLOR 0}
+an {COLOR 255}Iron Ball{COLOR 0}
+an {COLOR 255}Icy Rock{COLOR 0}
+a {COLOR 255}Smooth Rock{COLOR 0}
+a {COLOR 255}Heat Rock{COLOR 0}
+a {COLOR 255}Damp Rock{COLOR 0}
+a {COLOR 255}Flame Plate{COLOR 0}
+a {COLOR 255}Splash Plate{COLOR 0}
+a {COLOR 255}Zap Plate{COLOR 0}
+a {COLOR 255}Meadow Plate{COLOR 0}
+an {COLOR 255}Icicle Plate{COLOR 0}
+a {COLOR 255}Fist Plate{COLOR 0}
+a {COLOR 255}Toxic Plate{COLOR 0}
+an {COLOR 255}Earth Plate{COLOR 0}
+a {COLOR 255}Sky Plate{COLOR 0}
+a {COLOR 255}Mind Plate{COLOR 0}
+an {COLOR 255}Insect Plate{COLOR 0}
+a {COLOR 255}Stone Plate{COLOR 0}
+a {COLOR 255}Spooky Plate{COLOR 0}
+a {COLOR 255}Draco Plate{COLOR 0}
+a {COLOR 255}Dread Plate{COLOR 0}
+an {COLOR 255}Iron Plate{COLOR 0}
+Prism Sphere
+{COLOR 4}Pale Sphere{COLOR 0}
+{COLOR 1}Red Sphere{COLOR 0}
+{COLOR 2}Blue Sphere{COLOR 0}
+{COLOR 3}Green Sphere{COLOR 0}
+Oval Stone
+Odd Keystone
+Sun Stone
+Star Piece
+Moon Stone
+Hard Stone
+Thunderstone
+Everstone
+Fire Stone
+Water Stone
+Leaf Stone
+Nugget
+Helix Fossil
+Dome Fossil
+Claw Fossil
+Root Fossil
+Old Amber
+Rare Bone
+Revive
+Max Revive
+Red Shard
+Blue Shard
+Yellow Shard
+Green Shard
+Heart Scale
+Armor Fossil
+Skull Fossil
+Light Clay
+Iron Ball
+Icy Rock
+Smooth Rock
+Heat Rock
+Damp Rock
+Flame Plate
+Splash Plate
+Zap Plate
+Meadow Plate
+Icicle Plate
+Fist Plate
+Toxic Plate
+Earth Plate
+Sky Plate
+Mind Plate
+Insect Plate
+Stone Plate
+Spooky Plate
+Draco Plate
+Dread Plate
+Iron Plate
+A crystal clear, hard sphere. It slowly grows when buried.
+A white sphere that glows in seven colors. It slowly grows when buried.
+A red sphere that glows like fire. It slowly grows when buried.
+A blue sphere that glistens like ice. It slowly grows when buried.
+A green sphere glowing like sunlight in leaves. It slowly grows when buried.
+A pretty white stone that is shaped like an egg.
+A vital item that is needed to keep a stone tower from collapsing.
+An odd stone needed for evolution. It is as red as the sun.
+A shard of a pretty, glowing gem. It can be sold at a high price.
+An odd stone needed for evolution. It is as black as the night sky.
+A hold item that raises the power of Rock-type moves.
+An odd stone needed for evolution. It has a thunderbolt pattern.
+A hold item that prevents the holding Pokémon from evolving.
+An odd stone needed for evolution. It is colored orange.
+An odd stone needed for evolution. It is a clear light blue.
+An odd stone needed for evolution. It has a leaf pattern.
+A nugget of pure, gleaming gold. It can be sold for a high price.
+A fossil of an ancient, seafloor- dwelling Pokémon’s seashell.
+A fossil of an ancient, seafloor- dwelling Pokémon’s shell.
+A fossil of an ancient, seafloor- dwelling Pokémon’s claw.
+A fossil of an ancient, seafloor- dwelling Pokémon’s root.
+A piece of amber that contains the genes of an ancient Pokémon.
+An archaeologically important bone. It can be sold for a high price.
+A medicine that revives a fainted Pokémon, restoring half its max HP.
+A medicine that revives a fainted Pokémon, restoring HP fully.
+It appears to be from some sort of a tool made long ago.
+A pretty, heart-shaped scale that is extremely rare.
+A fossil from a prehistoric Pokémon. It appears to be part of a collar.
+A fossil from a prehistoric Pokémon. It appears to be part of a skull.
+A hold item that extends the duration of Light Screen and Reflect.
+A heavy hold item that cuts Speed. It prevents flying and levitation.
+A hold item that extends the duration of the holder’s Hail move.
+A hold item that extends the duration of the holder’s Sandstorm move.
+A hold item that extends the duration of the holder’s Sunny Day move.
+A hold item that extends the duration of the holder’s Rain Dance move.
+A hold item that raises the power of Fire-type moves.
+A hold item that raises the power of Water-type moves.
+A hold item that raises the power of Electric-type moves.
+A hold item that raises the power of Grass-type moves.
+A hold item that raises the power of Ice-type moves.
+A hold item that raises the power of Fighting-type moves.
+A hold item that raises the power of Poison-type moves.
+A hold item that raises the power of Ground-type moves.
+A hold item that raises the power of Flying-type moves.
+A hold item that raises the power of Psychic-type moves.
+A hold item that raises the power of Bug-type moves.
+A hold item that raises the power of Ghost-type moves.
+A hold item that raises the power of Dragon-type moves.
+A hold item that raises the power of Dark-type moves.
+A hold item that raises the power of Steel-type moves.
+You’ve got a Sphere or two? If you do, I’ll trade you something.
+Which Sphere will you trade me for my {2}?
+All right! Let’s do this trade!
+Oh, now wait a second! You don’t have any room for this!
+That’s not the right kind of Sphere!
+Hmm... No, this Sphere’s not big enough.
+The {2} was obtained!
+You obtained a {2}, size {6}.
+Do you need anything else?
+I’ll be seeing you, then!
+You’ll trade your {2} for my {4}?
+All right! Let’s trade!
+Oh, now wait a second! You don’t have room for another Sphere!
+GET TRAP
+GIVE TRAP
+GET GOODS
+Spheres on hand
+Traps on hand
+Goods on hand
+Required Sphere
+Offered Sphere
+NOT FOR SALE
+You have any treasures? I’ll trade you some Spheres for them.
+GIVE TREASURES
+Treasures on hand
+Roark: Hey! {0}! Is this maybe your first time here?¶Welcome to Sinnoh’s Underground!¶Huh? Where is this, you ask? Doesn’t the Radar make it obvious?¶This is a giant underground network of passages underneath Sinnoh.¶Huh? What am I doing down in this expanse of a place?¶That’s kind of hard to answer.¶I mean, you can do pretty much anything you want down here.¶For instance, you can dig up Treasure, Spheres, and make a Secret Base.¶You can play with your friends down here, too.¶You should talk to the Underground Man in Eterna City.¶I have to get going now. I’ll see you around!
+STORE GOODS
+RECEIVE GOODS
+CHECK FLAGS
+USE RADAR
+Decoration goods stored on the PC can be brought out and displayed.
+Store decoration goods on the PC.
+Take out stored decoration goods from the PC.
+Check your collection of Flags.
+Search for hidden things in the underground passages.
+Switch off the PC.
+{1}’s Base
+Flags obtained:
+Most recent Flag:
+{0}’s Flag
+ID: {5}
+Goods in PC
+Treasures in PC
+Traps in PC
+Spheres in PC
+The {2} was withdrawn from the PC.
+The {2} was stored on the PC.
+Your PC is full.
+You can’t carry any more goods with you.
+TREASURE SEARCH
+SPHERE SEARCH
+TRAP SEARCH
+Scan for Treasure hidden in the underground passages.
+Scan for Spheres you buried yourself.
+Scan for Traps hidden in the underground passages.
+Turns off the Radar.
+The Treasure Search System was booted up.¶The Radar is now scanning for Treasure and Spheres.
+The Sphere Search System was booted up.¶The Radar is now scanning for Spheres you buried yourself.
+The Trap Search System was booted up.¶The Radar is now scanning for Traps.
+ID:-------
+Displayed decoration goods can’t be withdrawn.
+It’s unsafe if you get a visitor while you are decorating.¶Please keep the entrance closed.
+The Treasure Search System was booted up.¶...¶Nothing showed up on the Radar because the entrance is closed.
+The Sphere Search System was booted up.¶...¶Nothing showed up on the Radar because the entrance is closed.
+The Trap Search System was booted up.¶...¶Nothing showed up on the Radar because the entrance is closed.
+Please store goods in the PC before decorating.
+Favorite color
+Favorite sport
+Favorite place
+Favorite class
+Least favorite class
+Favorite thing
+Favorite personality
+Most wanted thing
+Own dream
+Food I want now
+Favorite Pokémon
+Holiday activity
+NAME
+BASE FLAG
+ID
+SCORE
+No. of people met:
+No. of gifts given:
+No. of Flags obtained:
+No. of Spheres dug:
+No. of Fossils dug:
+No. of Trap hits:
+Normal Flag
+Bronze Flag
+Silver Flag
+Gold Flag
+Platinum Flag
+There’s something written here...¶The total score so far: {6}
+There’s something written here...¶Number of people met underground so far: {6}
+There’s something written here...¶Number of goods given away as gifts so far: {6}
+There’s something written here...¶Number of Secret Base Flags obtained so far: {6}
+There’s something written here...¶Number of Spheres dug so far: {6}
+There’s something written here...¶Number of Fossils dug so far: {6}
+There’s something written here...¶Number of times other people triggered my Traps: {6}
+There’s something written here...¶Number of times I triggered Traps: {6}
+There’s something written here...¶Number of times others were helped while underground: {6}
+There’s something written here...¶Number of gifts received while underground: {6}
+There’s something written here...¶Number of times my own Flag was taken from the Secret Base: {6}
+There’s something written here...¶Number of recovered Flags: {6}
+There’s something written here...¶Number of times the Secret Base was moved: {6}
+There’s something written here...¶Number of captured Flags registered on the PC: {6}
+a {COLOR 255}Move Trap ↑{COLOR 0}
+a {COLOR 255}Move Trap →{COLOR 0}
+a {COLOR 255}Move Trap ↓{COLOR 0}
+a {COLOR 255}Move Trap ←{COLOR 0}
+a {COLOR 255}Hurl Trap ↑{COLOR 0}
+a {COLOR 255}Hurl Trap →{COLOR 0}
+a {COLOR 255}Hurl Trap ↓{COLOR 0}
+a {COLOR 255}Hurl Trap ←{COLOR 0}
+a {COLOR 255}Warp Trap{COLOR 0}
+a {COLOR 255}Hi-Warp Trap{COLOR 0}
+a {COLOR 255}Hole Trap{COLOR 0}
+a {COLOR 255}Pit Trap{COLOR 0}
+a {COLOR 255}Reverse Trap{COLOR 0}
+a {COLOR 255}Confuse Trap{COLOR 0}
+a {COLOR 255}Run Trap{COLOR 0}
+a {COLOR 255}Fade Trap{COLOR 0}
+a {COLOR 255}Slow Trap{COLOR 0}
+a {COLOR 255}Smoke Trap{COLOR 0}
+a {COLOR 255}Big Smoke Trap{COLOR 0}
+a {COLOR 255}Rock Trap{COLOR 0}
+a {COLOR 255}Rockfall Trap{COLOR 0}
+a {COLOR 255}Foam Trap{COLOR 0}
+a {COLOR 255}Bubble Trap{COLOR 0}
+an {COLOR 255}Alert Trap 1{COLOR 0}
+an {COLOR 255}Alert Trap 2{COLOR 0}
+an {COLOR 255}Alert Trap 3{COLOR 0}
+an {COLOR 255}Alert Trap 4{COLOR 0}
+a {COLOR 255}Leaf Trap{COLOR 0}
+a {COLOR 255}Flower Trap{COLOR 0}
+an {COLOR 255}Ember Trap{COLOR 0}
+a {COLOR 255}Fire Trap{COLOR 0}
+a {COLOR 255}Radar Trap{COLOR 0}
+a {COLOR 255}Digger Drill{COLOR 0}
+Move Trap ↑
+Move Trap →
+Move Trap ↓
+Move Trap ←
+Hurl Trap ↑
+Hurl Trap →
+Hurl Trap ↓
+Hurl Trap ←
+Warp Trap
+Hi-Warp Trap
+Hole Trap
+Pit Trap
+Reverse Trap
+Confuse Trap
+Run Trap
+Fade Trap
+Slow Trap
+Smoke Trap
+Big Smoke Trap
+Rock Trap
+Rockfall Trap
+Foam Trap
+Bubble Trap
+Alert Trap 1
+Alert Trap 2
+Alert Trap 3
+Alert Trap 4
+Leaf Trap
+Flower Trap
+Ember Trap
+Fire Trap
+Radar Trap
+Digger Drill
+Stepping on this Trap sends the victim flying upward.
+Stepping on this Trap sends the victim flying to the right.
+Stepping on this Trap sends the victim flying downward.
+Stepping on this Trap sends the victim flying to the left.
+Stepping on this Trap sends the victim flying far upward.
+Stepping on this Trap sends the victim flying far to the right.
+Stepping on this Trap sends the victim flying far downward.
+Stepping on this Trap sends the victim flying far to the left.
+Stepping on this Trap warps the victim far away.
+Stepping on this Trap warps the victim far, far away.
+A pit opens up underneath the Trap to immobilize the victim.
+A huge pit opens up underneath the Trap to immobilize the victim.
+Stepping on this Trap reverses the victim’s movements.
+Stepping on this Trap scrambles the victim’s movements.
+Stepping on this Trap makes the victim run.
+Stepping on this Trap makes the victim invisible.
+Stepping on this Trap slows the victim’s foot speed.
+A Trap that releases obscuring smoke. The smoke can be rubbed away.
+A Trap that releases billowing smoke. The smoke can be rubbed away.
+A Trap that makes blocking boulders. Break the boulders to get free.
+A Trap that makes Big Boulders. Break the boulders to get free.
+A Trap that releases bubbles. Pop the bubbles to get free.
+A Trap that releases a mass of bubbles. Pop them to get free.
+Stepping on this Trap sends greetings to everyone near you.
+Stepping on this Trap sends farewells to everyone near you.
+Stepping on this Trap tells all nearby that you are going to the Union Room.
+Stepping on this Trap alerts everyone to gather around you.
+This Trap releases immobilizing leaves. Blow the leaves away to get free.
+This Trap releases many flowers. Blow the flowers away to get free.
+This Trap releases immobilizing embers. Blow the embers away to get free.
+This Trap releases billowing flames. Blow the flames away to get free.
+Stepping on this renders the Radar useless for a while.
+A single-use drill to drill a hole in the wall for your Secret Base.

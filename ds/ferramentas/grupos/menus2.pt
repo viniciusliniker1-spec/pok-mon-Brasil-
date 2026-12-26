@@ -89,7 +89,7 @@
 88 DESAFIAR SALA ANTERIOR
 89 REGISTRAR AMIGO?
 90 EXPLICA DE NOVO
-91 ÂMBAR VELHO
+91 ÂMBAR ANTIGO
 92 FÓSSIL HÉLICE
 93 FÓSSIL DOMO
 94 FÓSSIL RAIZ
@@ -137,7 +137,7 @@
 136 ADUBO RÁPIDO{CURSOR_X 90}$200
 137 ADUBO ÚMIDO{CURSOR_X 90}$200
 138 ADUBO FIRME{CURSOR_X 90}$200
-139 ADUBO GRUDENTO{CURSOR_X 90}$200
+139 ADUBO PEGAJOSO{CURSOR_X 90}$200
 140 Nada, obrigado.
 141 O que você indica?
 142 {0} PB
@@ -170,13 +170,13 @@
 169 PARTE 1
 170 PARTE 2
 171 PARTE 3
-172 BOLA CREPÚSCULO
+172 BOLA BREU
 173 BOLA CURA
 174 BOLA RÁPIDA
 175 BOLA MERGULHO
 176 A CRIAÇÃO DO ESPAÇO
 177 POKéMON MÍTICOS
-178 CORRENTE VERMELHA
+178 CORRENTE RUBRA
 179 GRAVAR
 180 CACOS VERMELHOS
 181 CACOS AZUIS
@@ -288,7 +288,7 @@
 287 Surgiu uma escada brilhante!
 288 O som da Flauta Azul se perdeu no ar...¶Parece que não adianta tocar a Flauta Azul aqui...
 289 Veja no golpe que você quer ensinar quais Cacos são necessários.
-290 Sua Mochila está cheia.¶Não deu para tirar o Orbe Platinado, então você não pode entrar.
+290 Sua Mochila está cheia.¶Não deu para tirar o Orbe Platina, então você não pode entrar.
 291 Os dados do seu Salão da Fama estão corrompidos.¶Eles se consertam quando você entrar de novo no Salão da Fama.
 292 Parece que dá para cortar esta árvore! Quer cortar?
 293 {0} usou Cortar!

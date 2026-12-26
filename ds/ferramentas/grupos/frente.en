@@ -1,0 +1,577 @@
+# battle_arcade battle_arcade_scene battle_castle battle_castle_opponent_app battle_castle_scene battle_castle_self_app battle_factory battle_factory_app battle_factory_ot_name battle_factory_scene battle_frontier_gate_to_fight_area battle_frontier_records battle_hall battle_hall_scene battle_tower battle_tower_battle_room battle_tower_battle_salon battle_tower_multi_battle_room battle_tower_records_app battle_video wifi_plaza_entrance
+Welcome to the Battle Arcade!¶I am your guide to the Single and Double Battle challenges.¶Please be aware that these challenges are designed for a single Trainer.
+Which challenge would you like to take?
+At the Battle Arcade, you may take a Single or Double Battle challenge.¶Here, a game board is activated before every match.¶Depending on what comes up on the game board, an event takes place.¶Some events will be good for the challenger, while others won’t be.¶The objective is to keep a winning streak alive as long as possible.¶During your challenge, any items held by your Pokémon will be kept in storage.¶If you manage to win seven matches in a row, you will earn Battle Points (BP).¶If you want to interrupt your challenge, please save the game.¶If you don’t save, you will be disqualified from your challenge.¶Please be aware of that!
+Welcome to the Battle Arcade!¶I am your guide to the Multi Battle challenge.¶Please be aware that this challenge requires two Trainers.
+Would you like to take the Battle Arcade Multi Battle challenge?
+You may team up with a friend for a Multi Battle challenge.¶Here, a game board is activated before every match.¶Depending on what comes up on the game board, an event takes place.¶The events may have great impact on the match’s outcome, good or bad.¶The objective is to keep a winning streak alive as long as possible.¶During your challenge, any items held by your Pokémon will be kept in storage.¶If you manage to win seven matches in a row, you will earn Battle Points (BP).¶Please note: a Battle Arcade Multi Battle challenge can’t be interrupted.
+We hope to see you again!
+Please select the Pokémon you wish to enter.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {1} different Pokémon to enter.
+Also, Eggs are ineligible to enter.
+Eggs and {1} are not allowed to enter.
+Eggs, {1}, and {2} are not allowed to enter.
+Eggs, {1}, {2}, and {3} are not allowed to enter.
+Eggs, {1}, {2}, {3}, and {4} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, and {5} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, and {6} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, and {7} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, and {8} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, and {9} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, and {10} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, and {11} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, and {12} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, and {13} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, and {14} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, and {15} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15}, and {16} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15}, {16}, and {17} are not allowed to enter.
+Eggs, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15}, {16}, {17}, and {18} are not allowed to enter.
+Please come see me when you are ready.
+Both Trainers have chosen the Pokémon {0}.¶Please confer with the other Trainer and choose different Pokémon.
+Both Trainers have chosen the Pokémon {0} and {1}.¶Please confer with the other Trainer and choose different Pokémon.
+Right this way, please!
+We’ve missed you!¶You must save the game before you resume your challenge. Please wait.
+Excuse me!¶You didn’t save before you quit your challenge last time.¶Because of that, you have been disqualified from your challenge!
+Congratulations!¶In honor of your victory, we present you with this commemorative print!
+The Gold Print was added to {0}’s Vs. Recorder!
+The Silver Print was added to {0}’s Vs. Recorder!
+SINGLE BATTLE
+DOUBLE BATTLE
+TAKE CHALLENGE
+INFO
+CANCEL
+One Trainer should select “BECOME LEADER.”¶The other Trainer must select “JOIN GROUP.”
+We need to launch DS Wireless Communications.
+You must save the game before I show you in. Please wait.
+Those who rule the game board reign at the Battle Arcade!¶It sounds sort of profound, but it’s actually no-kidding obvious!
+It all comes down to luck here...¶My cute Pokémon... They were helplessly frozen.
+There’s nothing you can do about luck. It’s just there or not.
+Don’t be awestruck watching the motion of the game board.¶If you don’t stop it in 30 seconds, it will stop by itself.
+The Brain has a peculiar fashion sense. She flits around oddly, too.¶Kind of like this. A little bump, a wiggle...¶...Please don’t look at me that way. It’s not nice.
+Yikes, they can even start battles with the move Trick Room in effect?¶A strategy built around Speed could backfire right in your face!
+Be thrilled by the unknown hand of luck!¶Leap into battles ruled by fickle fate!¶That’s how you enjoy the Battle Arcade!
+Blaming the game board for losing is pitiful. It’s poor form.¶The game board will show better choices the greater the wins you achieve.
+Did you figure this one out?¶Poisoning or freezing events can be made ineffective.¶...If the Pokémon’s type or ability protects it from such status problems.
+If the game board triggers a paralyzing event here, Ground types aren’t affected.
+First, I’ll need to hold on to any items held by your Pokémon.
+Please wait a moment.
+Good going! We’ll heal your Pokémon now.
+Next up, game no. {0}! Are you ready?
+Would you like to save the last battle as your Battle Video?
+{0}’s battle has been saved as a Battle Video.
+There was an error. The Battle Video couldn’t be saved.
+Delete your existing Battle Video and save the last battle?
+Saving... Don’t turn off the power.
+Would you like to save and take a break from playing?
+Would you like to retire from this challenge?
+{0} is choosing. Please wait.
+{0} chose to retire.
+Welcome to the Battle Arcade!
+Game no. {0}! Come on!
+Without further ado... Let’s activate the game board!
+This is our current event!
+The match will commence with {0}’s Pokémon without full HP!
+The match will commence with {0}’s and {1}’s Pokémon without full HP!
+The match will commence with {0}’s Pokémon leveled up!
+The match will commence with {0}’s and {1}’s Pokémon leveled up!
+The match will commence with {0}’s Pokémon poisoned!
+The match will commence with {0} and {1}’s Pokémon poisoned!
+The match will commence with {0}’s Pokémon paralyzed!
+The match will commence with {0} and {1}’s Pokémon paralyzed!
+The match will commence with {0}’s Pokémon burned!
+The match will commence with {0} and {1}’s Pokémon burned!
+The match will commence with {0}’s Pokémon asleep!
+The match will commence with {0} and {1}’s Pokémon asleep!
+The match will commence with {0}’s Pokémon frozen!
+The match will commence with {0} and {1}’s Pokémon frozen!
+{0}’s Pokémon will be loaned the {2}.
+{0} and {1}’s Pokémon will be loaned the {2}.
+Here you go!
+This match will be conducted under harsh sunlight.
+This match will be conducted under a steady rainfall.
+This match will be conducted under a raging sandstorm.
+This match will be conducted under pelting hail.
+This match will be conducted in a dense fog.
+This match will be conducted on a floor where time and space are distorted.
+Your Pokémon will be switched with the other Trainer’s for this match.
+From the next game on, the game board’s speed will be increased.
+From the next game on, the game board’s speed will be decreased.
+For the next game, the game board’s motion will become random.
+{0} received {2} BP!
+{0} and {1} received {2} BP!
+Are you ready?
+Oh! Lucky! You can skip the battle!
+Too bad! There is no event this time!
+OK! Let the battle commence!
+{0}’s Pokémon will enter the match poisoned...¶Oh! A lucky break!¶{0} has no Pokémon that can be poisoned!
+{0}’s and {1}’s Pokémon will begin poisoned...¶Oh! A lucky break!¶Neither of them has a Pokémon that can be poisoned!
+{0}’s Pokémon will enter the match paralyzed...¶Oh! A lucky break!¶{0} has no Pokémon that can be paralyzed!
+{0}’s and {1}’s Pokémon will begin paralyzed...¶Oh! A lucky break!¶Neither of them has a Pokémon that can be paralyzed!
+{0}’s Pokémon will enter the match burned...¶Oh! A lucky break!¶{0} has no Pokémon that can be burned!
+{0}’s and {1}’s Pokémon will begin burned...¶Oh! A lucky break!¶Neither of them has a Pokémon that can be burned!
+{0}’s Pokémon will enter the match asleep...¶Oh! A lucky break!¶{0} has no Pokémon that can be made to sleep!
+{0}’s and {1}’s Pokémon will begin asleep...¶Oh! A lucky break!¶Neither of them has a Pokémon that can be made to sleep!
+{0}’s Pokémon will enter the match frozen...¶Oh! A lucky break!¶{0} has no Pokémon that can be frozen!
+{0}’s and {1}’s Pokémon will begin frozen...¶Oh! A lucky break!¶Neither of them has a Pokémon that can be frozen!
+You have cleared your seventh battle! Congratulations!¶You have earned BP as your prize!
+{0} received {1} BP!
+We will return any items we were holding for you.
+CONTINUE
+RECORD
+REST
+RETIRE
+Congratulations, Trainer!¶In recognition of your outstanding skill, our Frontier Brain is demanding a match with you.¶So, your next match is against the Arcade Star; no ifs or buts!¶Are you ready?
+Dahlia: No need to worry. ♫ Let chance do what it does.¶Like surprises from the game board, life goes through twists and turns.¶No need to worry. ♫ Things will go as they will.¶But, enough of that. I know one thing for certain.¶You have arrived here not merely because you were lucky.¶Let us not waste any time. I wish to test your skills myself!
+Dahlia: No need to worry. ♫ Let chance do what it does.¶Like surprises from the game board, life goes through twists and turns.¶No need to worry. ♫ Things will go as they will.¶But, enough of that. You are proving yourself incredible.¶Are you incredible because you are so lucky you shrug off bad luck entirely?¶Or, are you so incredibly talented to not be swayed by luck, good or bad?¶I wish to see for myself what brought you to me today!
+Dahlia: How fabulous of you!¶Your love of Pokémon shone through, and, in turn, your Pokémon believed in you.¶That is why you handled everything thrown your way splendidly.¶A most wonderful victory it was!
+Dahlia: Truly, it was so very fabulous of all of you!¶Bad luck, you cast aside, and good luck, you netted.¶That you did so is evidence of your abilities.¶By defeating me, Dahlia, you have proven your mastery brilliantly!¶I am sincerely happy for having this battle against you!
+Welcome to the Battle Castle!¶I am your guide to the Single and Double Battle challenges.¶Please be aware that these challenges are designed for a single Trainer.
+At the Battle Castle, you may take a Single or Double Battle challenge.¶Here, you are provided with Castle Points (CP) that you must manage.¶The CP are used for healing Pokémon, renting items or Berries, and so on.¶CP are earned by winning matches. The amount varies by how you win.¶The objective is to keep a winning streak alive while managing your CP.¶If you manage to win seven matches in a row, you will earn Battle Points (BP).¶If you want to interrupt your challenge, please save the game.¶If you don’t save, you will be disqualified from your challenge.¶Please be aware of that!
+Welcome to the Battle Castle!¶I am your guide to the Multi Battle challenge.¶Please be aware that this challenge requires two Trainers.
+Would you like to take the Battle Castle Multi Battle challenge?
+You may team up with a friend for a Multi Battle challenge.¶Both Trainers are provided with Castle Points (CP) that must be managed.¶The CP is used for healing Pokémon, renting items or Berries, and so on.¶Trainers can use their CP on not only their own Pokémon, but also their partner’s.¶Both Trainers earn CP by winning matches.¶The objective is to keep a winning streak alive while managing your CP.¶If you manage to win seven matches in a row, you will earn Battle Points (BP).¶Please note: a Battle Castle Multi Battle challenge can’t be interrupted.
+If your Pokémon win without taking damage, you earn more CP.
+You can earn more CP by facing higher- level opponents.¶It’s meaningless if you don’t win, of course.
+Before every battle, you should check the opponent’s lineup.¶Don’t be cheap with your CP. It’s like that old saying goes about knowing your enemy.¶“If you know yourself but not your enemy, for every victory gained you will also suffer a defeat.”¶In other words, it all goes up in smoke if you lose!
+Mr. Darach... Oh, how I pine for thee...
+At first, you can only use CP for restoring HP.¶You can spend CP to rank up, though. Doing that, you can even restore PP.
+I have a matter of grave importance to share with you.¶I can’t stress just how important this is for me to say.¶If you lose, your entire stock of CP is cleaned out to zero! How tragic!
+Like every man’s dream, I want to live in a castle!
+{0} CP
+Which Pokémon would you like to check?
+EXIT
+{0} chose to exit.
+CHECK
+LEVEL
+SUMMARY
+Check the identity of a Pokémon.
+Change the level of a Pokémon.
+Examine the stats of a Pokémon.
+Return to previous selections.
+Would you like to identify this Pokémon? It will cost {0} CP.
+The Pokémon’s identity is {0}.
+You may change this Pokémon’s level. What would you like to do?
+LEVEL +5
+LEVEL -5
+It will cost {0} CP. Is that OK?
+YES
+NO
+You don’t have enough CP...
+This Pokémon’s level can’t be raised higher.
+This Pokémon’s level can’t be lowered any more.
+The Pokémon’s level was boosted by five.
+The Pokémon’s level was lowered by five.
+MOVES
+RANK UP
+Check the stats of the Pokémon.
+Check the move list of the Pokémon.
+You will be able to check moves using CP by going up in rank.
+Your rank cannot be raised any higher.
+You are too low in information rank to check the target’s move list.
+You may check this Pokémon’s stats. It will cost {0} CP. Is that OK?
+The Pokémon’s stat summary was bought.
+Item
+Nature
+Ability
+Attack
+Defense
+Sp. Atk
+Sp. Def
+Speed
+You may check this Pokémon’s move list. It will cost {0} CP. Is that OK?
+The Pokémon’s move-list data was bought.
+Would you like to up your rank for {0} CP?
+{5} gained the ability to buy the target’s move-list information.
+Welcome to the Battle Castle. My name is Darach.¶I will be your host on behalf of Lady Caitlin, the owner of the castle.¶First, I must ask you for any items your Pokémon are holding.¶They will be returned to you when you leave.¶Next, I have here 10 Castle Points, CP, that can be used only here.¶They are for you. Please accept them.
+Welcome.¶{0}, as per the rules, I must ask for your Pokémon’s held items.¶They will be returned to you when you leave.¶I also have for you 10 Castle Points, CP, that can only be used here.
+Very well. Please proceed.
+Your fainted Pokémon will be revived.
+Upcoming is battle no. {0}. I trust you are ready?
+Would you care to save the last battle as your Battle Video?
+Would you care to delete your existing Battle Video and save the last battle?
+Saving... Please do not turn the power off.
+Do you wish to retire from this Battle Castle challenge?
+Please choose what you wish to do.
+You may heal a Pokémon or rent an item for it.
+You may check on your opponent’s Pokémon.
+Battle against a Trainer.
+You may take a pass and avoid battling a Trainer.
+It will cost {0} CP. Is that acceptable?
+I’m terribly sorry. You have insufficient CP.
+From here on, you may choose “Pass” and avoid battling a Trainer.¶If you don’t wish to battle a certain Trainer, choose “Pass.”
+Caitlin: ... Darach! CP for this Trainer at once!
+Darach: {1}, bravo. A fantastic victory, to be sure.
+Darach: {1}, well done. A quite remarkable victory it was.
+Darach: {1}, good show. A hard-fought win, yes?
+Darach: {1}, good effort...
+Lady Caitlin has instructed me to award you {0} CP.
+Darach: Congratulations on clearing seven consecutive battles.¶For your valiant effort, {0}, please accept this BP.
+We’ll return any items that we were holding for you.
+Caitlin: ...Pass? ...How uncouth!
+SELF
+OPPONENT
+BATTLE
+PASS
+Darach: {0}, congratulations!¶You are to be commended on your mastery for keeping the streak alive.¶Our owner, recognizing your worth, demands you battle the Castle Valet.¶You are prepared, yes?
+Darach: Welcome.¶I am Darach, as you know, and I am the Castle Valet.¶Lady Caitlin, my employer, is not one to accept defeat willingly.¶However, for a reason I’m not at liberty to disclose, she cannot battle.¶Consequently, I will do battle in her ladyship’s place.¶...Let me assure you that you won’t be shortchanged by facing me.¶En garde!
+Darach: Your mastery of Pokémon is as breathtaking as ever.¶{0}, you certainly are to be commended.¶...However, if I may say so, I noticed something about the way you battle.¶After all, I have had the opportunity to watch you closely firsthand.¶So, what is it that I noticed?¶As a Trainer myself, it is but proper etiquette to show you in a battle.¶Let us begin! En garde!
+Darach: {0}, you are truly in possession of a superlative talent!¶I drew on every reserve of experience and etiquette handed down through our heritage of glorious servitude.¶But even then, I failed to fend off your inspired and inspiring challenge.¶I shall see to appeasing Lady Caitlin’s displeasure at my loss.¶{0}, please do return to our Battle Castle.¶We will be delighted and honored to have you back!
+Darach: I am humbled...¶What I’d perceived to be a weakness was only illusory...¶Or, perhaps you corrected it in the course of our battle.¶Regardless, your performance was stunning again.¶Though she cannot say it, Lady Caitlin appears quite taken by your style.¶For her sake at the very least, please do return to our Battle Castle!
+Please choose your Pokémon.
+HEAL
+RENTAL
+Restore HP and/or PP.
+You may rent a Berry or an item.
+Check stats, including ability and nature.
+Check moves and their PP.
+Go back to the Pokémon- selection page.
+RESTORE HP
+RESTORE PP
+RESTORE ALL
+Which would you like to use?
+You will be able to restore PP by going up in rank.
+You will be able to restore both HP and PP by going up in rank.
+You don’t have enough CP.
+You are too low in healing rank to use this menu item.
+{0}’s HP will be restored.
+{0}’s PP will be restored.
+{0}’s HP and PP will be restored.
+There is no benefit to using that command.
+{5} gained the ability to restore PP!
+{5} gained the ability to restore both HP and PP!
+BERRIES
+ITEMS
+You may rent a Berry for this Pokémon.
+You may rent an item for this Pokémon.
+You will be able to rent an item for your Pokémon by going up in rank.
+Your choices of items and Berries will be expanded by going up in rank.
+You are too low in rental rank to use CP.
+{0} was given the {1} to hold.
+{0} is already holding {1}.
+Would you like to switch the two items?
+{5} gained the ability to rent items!
+{5} expanded the variety of rentable Berries and items!
+Welcome to the Battle Factory!¶I am your guide to the Single and Double Battle challenges.¶Please be aware that these challenges are designed for a single Trainer.
+At the Battle Factory, you may take Single or Double Battle challenges using rental Pokémon.¶Once entered, your challenge lasts until you lose.¶After each win, you may trade a rented Pokémon for one of the opponent’s.¶The Level 50 option starts you off with Pokémon that only know weak moves.¶The Open Level option gives you access to Lv. 100 Pokémon with powerful moves from the start.¶If you manage to win seven matches in a row, you will earn Battle Points (BP).¶If you want to interrupt your challenge, please save the game.¶If you don’t save, you will be disqualified from your challenge.¶Please be aware of that!
+Welcome to the Battle Factory!¶I am your guide to the Multi Battle challenge.¶Please be aware that this challenge requires two Trainers.
+Would you like to take the Battle Factory Multi Battle challenge?
+You may team up with a friend for a Multi Battle challenge using rental Pokémon.¶Both partners will be provided with two rental Pokémon each.¶Once entered, you and your partner conduct Multi Battles until you lose.¶After each win, you or your partner may trade a single rented Pokémon.¶If you manage to win seven matches in a row, you will earn Battle Points (BP).¶The Level 50 option starts with rental Pokémon that only know weak moves.¶The Open Level option lets you rent Lv. 100 Pokémon with powerful moves from the start.¶Please note: a Battle Factory Multi Battle challenge can’t be interrupted.
+Which challenge level would you like to play? Level 50 or Open Level?
+You must save the game before I show you in. Is that OK?
+We look forward to your next visit.
+Congratulations!¶In honor of your victory, we present you this commemorative print!
+LEVEL 50
+OPEN LEVEL
+They’re very helpful here.¶The staff tell you about the next Trainer you’ll face.
+Want to hear my trick to choosing Pokémon?¶Get your opponent’s lineup and choose accordingly. That’s rock-solid basic!
+Memorize what moves the opponent’s Pokémon used.¶That way, you’ll know what to expect when you’re choosing one for trade.
+I’ll teach you my style. My way of doing things.¶Basically, I choose Pokémon that I’ve never raised before.¶Doing that, I get more knowledgeable. Better Pokémon intelligence.¶That knowledge is power. It makes me a better Trainer.
+Howdy-do! Do you raise Pokémon?¶You sure do. Of course you do.¶But do you raise every kind of Pokémon? No, no, no. Not likely you do.¶This is a wonderful place. You can challenge with nothing.¶Of course, all you can challenge with are rental Pokémon.¶Remember this, my favorite place to be. Its name: the Battle Factory!
+Oh, my goodness, what am I to do? I didn’t expect this to happen!¶The Pokémon I battled with became my favorites.¶But I already have six favorites!
+There were some Pokémon I hated because they were so tough to battle.¶But when I had them on my side, they won me over with their power.
+Please choose Pokémon no. {0}.
+Are you OK with the chosen {0} Pokémon?
+RENT
+REMOVE
+Choose the Pokémon to be exchanged.
+Cancel the Pokémon trade?
+Choose the Pokémon you want to receive.
+Will you accept this Pokémon?
+{0} traded away {1} and received {2}.
+EXCHANGE
+BACK
+First, we will hold your Pokémon in exchange for you renting our Pokémon.¶May I suggest choosing Pokémon after appropriate deliberation?
+Please go in.
+Well done! Your party Pokémon will be healed now.
+Next up, battle no. {0}! Are you ready?
+Would you like to trade Pokémon before your battle?
+Would you like to retire from this Battle Factory challenge?
+You have cleared your seventh Battle Factory match! Congratulations!¶In recognition of your deep knowledge in matters pertaining to Pokémon, we present you with BP!
+Let’s trade back your Pokémon that we’ve been holding for the rentals.
+I’ve done a bit of research into your next opponent.¶You can expect to see {1}, {3}, and {5}.
+I’ve done a bit of research into your next opponent.¶You can expect to see {1} and {3}.
+I’ve done a bit of research into your next opponent.¶First out will be a tough, {0}-using {1}.
+I’ve done a bit of research into your next opponent.¶First out will be a Pokémon that has the move {0}.
+I’ve done a bit of research into your next opponent.¶The opponent seems to be good with the {0} type.
+I’ve done a bit of research into your next opponent.¶The opponent doesn’t seem to be concerned about the types of Pokémon.
+I’ve done a bit of research into your next opponent.¶You can expect to see {1}, {2}, {3}, and {4}.
+I’ve done a bit of research into your next opponent.¶You can expect to see {1} and {2} first.
+I’ve done a bit of research into your next opponent.¶First out will be Pokémon with the moves {0} and {1}.
+Congratulations to you, Trainer!¶In recognition of your outstanding winning streak, our Frontier Brain is demanding a match with you.¶So, your next match is against the Factory Head with no right of refusal!¶Are you prepared?
+Thorton: Bzweeeeep!¶Sorry, don’t mind me.¶What I’m using is an invention of mine. It’s my data-analyzing machine.¶It’s telling me what you’ve rented for this match.¶I see! You’ve rented {0}, {1}, and {2}.¶I have to say, that’s a good setup. Like, say, {3} percent? Oh, don’t let that number concern you!¶All righty, let’s get going!
+Thorton: Bzweeeeep!¶Let’s see what I can see about you through my data-analyzing machine.¶So, what have you rented for this match...?¶I see! You’ve rented {0}, {1}, and {2}.¶I have to admit, that’s a good setup.¶It’s a combination of friendship with cooperation all around.¶I’d say it’s like {3} percent? Oh, don’t let that number concern you!¶All righty, let’s get going! No losing for me this time!
+Thorton: Hmm... I got handed the loss here.¶It’s not making me happy at all, losing. Even though I’m not happy, I did glean some useful data, I suppose.¶That makes me glad I battled you.¶So, did you get to like those Pokémon you rented?¶As the Factory Head, it would sure make me happy if you did.¶Next time, come back with different rental Pokémon.
+Thorton: Hmm... I got handed another loss.¶It’s not making me happy at all, this. In fact, I’m stewing here.¶I thought I learned a lot about Pokémon since I lost to you.¶But that’s all right. Some things you learn from winning. But some things you learn by losing.¶I hope you’ll keep renting our Pokémon and give me a chance to redeem myself!
+Welcome to the Battle Frontier!¶This is your first visit? Right this way, please!
+Oh! You have a Vs. Recorder! How nice!¶We upgrade Vs. Recorders for first-time visitors for Battle Frontier use.¶I’ll borrow yours for a moment.¶Let’s see... Slide open this part here, and ticka-tacka-kachunk there!¶All done! Here you go.
+{0}’s Vs. Recorder was upgraded.
+Our other staff will be pleased to explain how the individual facilities of the Battle Frontier operate.¶I can go over general topics. Do you have any questions?
+Which topic should I explain?
+The Battle Frontier has five facilities dedicated to battling.¶At the Battle Tower, the objective is to beat seven Trainers in a row.¶At the Battle Hall, you may keep battle records of individual Pokémon.¶At the Battle Factory, you must win consecutive battles with rentals.¶The Battle Castle forces Trainers to manage Castle Points to advance.¶And finally, the Battle Arcade is where random luck triggers events.
+The battles at the five Battle Frontier facilities are held under special rules.¶First and foremost, no Exp. Points can be earned.¶Consequently, the Pokémon battling here will not level up.¶If the Level 50 rule is chosen, Pokémon of higher levels will be temporarily reduced to Lv. 50.¶Pokémon under Lv. 50 will be entered without an upward level adjustment.
+Battle Points are usually referred to as BP.¶BP are points that are used only in the Battle Frontier.¶BP are awarded for meeting certain performance goals at the various Battle Frontier facilities.¶BP can be exchanged for prizes at the Exchange Service Corner.
+The Exchange Service Corner is the tent straight ahead past here.¶There, you may exchange your BP for a wide variety of prizes.¶Please do visit it!
+The Performance Monitor shows Trainer data, such as the previous record and the best record to date.¶You will find one near the reception counter in each facility.
+We hope you enjoy your visit!
+BATTLE FRONTIER
+BATTLE POINTS
+EXCHANGE SERVICE CORNER
+PERFORMANCE MONITOR
+BASIC RULES
+Welcome to the Battle Frontier!¶Should I explain how the Battle Tower works?
+The Battle Tower is the building at the back of the Battle Frontier.¶The object is to enter a team of different Pokémon and battle on until you lose.
+Welcome to the Battle Frontier!¶Should I explain how the Battle Factory works?
+The Battle Factory is at the upper- right corner of the Battle Frontier.¶There, you engage in a knockout tournament with rented Pokémon.¶The goal is to keep winning for as long as possible.¶Every time you win a match, you may trade one of your Pokémon for one of the opponent’s Pokémon.
+Welcome to the Battle Frontier!¶Should I explain how the Battle Hall works?
+The Battle Hall is at the upper-left corner of the Battle Frontier.¶Here, you enter one Pokémon of your choosing for one-on-one battles.¶The objective is to keep your winning streak going as long as possible.
+Welcome to the Battle Frontier!¶Should I explain how the Battle Castle works?
+The Battle Castle is at the lower-left corner of the Battle Frontier.¶Here, you are provided with Castle Points, CP, that you must manage.¶The CP are used for healing Pokémon, renting items or Berries, and so on.¶The objective is to keep a winning streak alive while managing your CP.
+Welcome to the Battle Frontier!¶Should I explain how the Battle Arcade works?
+The Battle Arcade is at the lower-right corner of the Battle Frontier.¶Here, a game board is activated before every match.¶Depending on what comes up on the game board, an event takes place.¶Some events will be good to the challenger, while others won’t be.¶The challenger may even avoid having to battle at all.¶The objective is to keep a winning streak alive as long as possible.
+The Battle Frontier is up ahead!¶What kinds of Trainers will I see? What battles will I experience?¶It’s a whole new adventure for me!
+The five facilities of the Battle Frontier are...¶Tower.¶Hall.¶Castle.¶Factory.¶And Arcade.¶How do you make an acronym out of that? THCFA?¶Rearrange those letters, maybe? FATCH! CHAFT!¶...Nope! Nothing works! Didn’t anyone think of this?!
+The Vs. Recorder is sure nifty!¶Touching the screen shows you how much BP you have.
+My dream is to battle Palmer of the Battle Tower.¶I want to record it for posterity on my Vs. Recorder.¶But I’m not good enough to battle my way to see Palmer... I’m heartbroken!
+Which record would you like to see?
+SINGLE
+DOUBLE
+MULTI
+Which Pokémon’s record would you like to see?
+{0} is on a challenge now!
+ABC
+DEF
+GHI
+JKL
+MNO
+PQR
+STU
+VWX
+YZ
+Battle Tower
+Battle Factory
+Battle Castle
+Battle Hall
+Battle Arcade
+Single Record
+Double Record
+Multi Record
+PREV
+CURRENT
+Multi w/Trainer
+Multi w/friend
+Level 50
+Open Level
+Rental/Trade
+Castle Points
+Win streak: {0}
+{0}’s record
+Games cleared: {0}
+Welcome to the Battle Hall!¶I am your guide to the Single and Double Battle challenges.¶Please be aware that these challenges are designed for a single Trainer.
+At the Battle Hall, you may take Single or Double Battle challenges alone.¶For the Single Battle challenge, you enter one Pokémon of at least Lv. 30.¶The Double Battle Challenge requires you to enter two of the same kind of Pokémon that are at least Lv. 30 each.¶Winning-streak records are kept for individual kinds of Pokémon.¶That makes it possible for any kind of Pokémon to aim for no. 1.¶When you enter the Hall, you will be asked to choose the type and rank of the Pokémon you want to battle.¶If you manage to win ten matches in a row, you will earn Battle Points (BP).¶If you want to interrupt your challenge, please save the game.¶If you don’t save, you will be disqualified from your challenge.¶Please be aware of that!
+Welcome to the Battle Hall!¶I am your guide to the Multi Battle challenge.¶Please be aware that this challenge requires two Trainers.
+Would you like to take the Battle Hall Multi Battle challenge?
+You may team up with a friend for a Multi Battle challenge using the¶same kind of Pokémon that are at least Lv. 30 each.¶When you enter the Hall, you will be asked to choose the type and rank of the Pokémon you want to battle.¶If you manage to win ten matches in a row, you will earn Battle Points (BP).¶Please note: a Battle Hall Multi Battle challenge can’t be interrupted.
+Please choose the Pokémon you wish to enter.
+There is an ongoing winning streak saved for {0}.¶Delete this record and start a new challenge with {1}?
+Excuse me!¶You don’t have a single eligible Pokémon of at least Lv. 30!
+Excuse me!¶For Double Battles, you must have two of the same kind of Pokémon that are at least Lv. 30 each.
+The Battle Hall Multi Battle challenge requires both partners to enter the same kind of Pokémon.¶Please confer with your friend and choose the same kind of Pokémon.
+When it comes to food, this Hiker chows down on the favorites first.¶But here, I start with types that my Pokémon doesn’t like. Why?¶Because the opposition goes up in level as you progress.
+That opulent stage! Every Pokémon can get up there.¶Yes! You can try for a record with your one favorite Pokémon.¶Even a Pokémon that’s not considered a good battler can make a challenge.
+Pachipachi...¶My PACHIRISU is a cutie, but he’s even battled the Brain here.¶The Brain will take your Pokémon on at the same level, to be fair.
+PACHIRISU: Pachipachi pacchipachii!
+You should try the Battle Hall with different kinds of Pokémon, too.¶Doing that, you’ll be building your overall record as well.
+There’s a key point to keep in mind here.¶If it’s the same kind of Pokémon, you can enter different ones.¶That means you can have different ones knowing different types of moves.¶That could make it easier to win against certain types.
+You know how CROAGUNK has two types: Poison and Fighting?¶That means it can appear as a Poison type and as a Fighting type.
+Ohoho! Ohohohoho! I’m the mysterious maid!¶And what is mysterious about me is the mysterious part!¶And now, a piece of advice.¶At the Battle Hall, the opposing Pokémon are matched in level to yours.¶That way, you can make challenges without worrying about levels.
+There’s this game that I’m totally into right now.¶My friend and I started challenges with identical conditions.¶We’re competing over who can stretch their win streak the longest. It’s fun!
+I keep track of the total number of wins from your longest Single Battle win streaks at the Battle Hall.¶To explain, I add only the longest win streaks of each kind of Pokémon.
+When your total win-streak record hits certain figures, you will earn BP as rewards.¶{0}, your total win-streak record is presently {1}.
+Your total win-streak record has reached {2}. Here is your BP reward.
+When your total win-streak record reaches {3}, you will earn BP.
+{0} received {4} BP!
+{0}, your total win-streak record stands at {1}.
+{0}, your total win-streak record stands at {1}.¶...My goodness! That’s a fantastic record!
+Winston: The Battle Hall’s been kind of boring lately.¶There haven’t been any dazzling challengers who can electrify crowds.¶The kind of challenger who can beat the Brain... Aren’t there any around?
+Winston: Let me take a wild guess. Are you getting into the Battle Hall? It’s addictively fun, huh?¶The more you win, the more kinds of Pokémon you get to see, too.
+Winston: ... ...Oh, sorry for staring!¶I saw you on stage the last time. You’ve got some star quality.¶I think I’m going to keep an eye on you. There’s real charisma there.
+Winston: I check you out every time you get up on stage.¶You’re fun to watch, let me tell you.¶Now I’m always looking forward to seeing the combo of you and your Pokémon on stage.
+Winston: Hey, there! What are you going to do this time?¶Which Pokémon are you going for a record with next?¶When I get to thinking about that, I get too wound up to sleep at night.¶That’s why I’ve been sleeping in lately!
+Winston: Awesome! Seriously awesome! You’re beyond awesome, even!¶The love you show so many Pokémon... It’s no easy feat, I can tell ya!
+Winston: I’ve never seen Pokémon battle as enjoyably as yours do.¶You’re the first of a kind for me as Trainers go.¶You know, I brag about you to everyone who’s willing to listen.¶I was saying that you’re going to be a star before you even got a record!
+Winston: Go, {0}, go! Go, {0}, go!¶I’m thinking up some dance steps and cheers I can do to support you.¶If you want to see them, you’ll need to keep working on your records!
+Winston: You’re phenomenal. All the battles you waged on stage... All those moments of glory...¶Your star burns so bright and huge! I can barely open my eyes around you!
+Winston: The love for Pokémon you exhibited at the Battle Hall is as infinitely deep as it is wide...¶You can count on me, Winston, to be your lifelong fan.¶Just as you love Pokémon, I love you as the Pokémon superstar!
+Serena: It’s about the Battle Hall... It hasn’t excited me lately.¶There’s been no gorgeous sort of challenger who can dazzle me.¶The kind of challenger who can make me a fan... Aren’t there any around?
+Serena: Um... Excuse me?¶If you don’t mind me asking, are you getting into the Battle Hall?¶It’s fun in an engrossing way, isn’t it? Did you know?¶The more you win, the more kinds of Pokémon appear.
+Serena: Um... Excuse me?¶I watched you when you were on stage. It made me feel all tingly seeing you.¶Um... You won’t mind if I cheer for you from now on, will you? Please, may I?
+Serena: Um... Excuse me?¶I cheer for you the best I can.¶I can’t get up on stage with you, but I want to lend my support to your Pokémon and you for trying so hard.
+Serena: Um... Excuse me?¶Can you tell me what kind of Pokémon you’re going for a record with next?¶When I start thinking about that, I get sort of all choked up.¶I have trouble sleeping at night when I get that way.
+Serena: Um... Excuse me?¶Fantastic! It’s fantastic! You’re fabulously fantastic!¶The love you show so many Pokémon... It must take extraordinary effort.
+Serena: I’ve never seen Pokémon battle as enjoyably as yours do.¶You’re the first Trainer ever who’s done that.¶I... I brag about you to all my friends. I hope you don’t mind.¶I tell them I wish I could be as wonderful a Trainer as you!
+Serena: Hurray, hurray, {0}! Go, Pokémon, go!¶...Oh! Um... Excuse me.¶I was working on cheers and a dance routine for you.¶B-but, I’m sorry for being so silly and giddy and...
+Serena: You’re so inspiring to me.¶All the glory you earned while battling so often on that shining stage...¶Just seeing you makes me feel all happy inside. ♫
+Serena: Your Pokémon love that you’ve shown at the Battle Hall is as infinitely deep as it is wide...¶It’s amazing, but you love every kind of Pokémon there is.¶I love you for being so amazing and dedicated!
+Dawn: Hi, {0}. Do you know what I’ve been doing?¶I go looking for the Pokémon that take the stage with you.¶I catch them, too! My Pokédex is filling up from it.¶I guess I can thank you for that, {0}. So, thank you!
+Lucas: These stage battles are lots of fun just to watch!¶You get to see so many different kinds of Pokémon. It’s cool.
+Mom: {0}!¶When I come here, I cheer for everyone on stage. I can’t help myself.¶But when I see you win, it does feel different.¶It’s not just about feeling happy. It evokes something in me.
+Oak: You keep amazing me over and over. What a Trainer you turned out to be!¶It’s not enough that you caught Pokémon in numbers beyond belief.¶That alone is fantastic enough, but you’ve battled with them as well.¶You’re what all Trainers should aspire to be!
+Jasmine: I love showy events like Battle Hall challenges and Contests.¶They show me aspects of Pokémon that I didn’t know about.
+{0} will be fully restored.
+Battle no. {0} is next! Are you ready?
+Would you like to retire from this Battle Hall challenge?
+You have cleared your tenth Battle Hall match! Congratulations!¶For your stupendous win streak, you and {0} are awarded BP!
+Please choose the type of Pokémon you will battle.
+Will you battle the {0}-type, Rank {1} Pokémon?
+Will you battle against the Hall Matron?
+Excuse me! Please hold on a moment.¶In recognition of your remarkable winning streak, our Frontier Brain is demanding a match with you.¶Actually, you have no choice. You must battle our Hall Matron!
+Argenta: My Battle Hall allows Trainers to mount challenges with their one favorite Pokémon.¶I imagine there were tense moments getting here with your chosen one.¶But understand that one shines the brightest when a challenge is overcome.¶I am Argenta, and I am your final and most daunting challenge.¶I dare you to overcome my challenge.
+Argenta: Well! My goodness, your Pokémon... It’s got star power beyond belief.¶Even from inside its Poké Ball, I can feel its charismatic brilliance.¶But I’m the Hall Matron. I’ll be the judge of that.¶I must battle it for myself and see if that brilliance is genuine.¶That is why we must battle now.
+Argenta: A good Trainer doesn’t force their favorite on anyone.¶A good one keeps with their favorite without drama or fanfare.¶That is how I see it, at least.¶And, by the way I see it, you’re an excellent Trainer!¶Be sure to visit the Battle Hall again with a favorite Pokémon.¶Until then, bye-bye!
+Argenta: You must never forget there is a place where everyone can shine.¶That goes for any and every kind of Pokémon, too.¶Spread that message in your own words. It’s one everyone should hear.¶And now, having lost, this lady has nothing left to say at all, but...¶Bye-bye!
+Welcome to the Battle Tower!¶I am your guide to the Single and Double Battle Rooms.
+Would you like to take the Battle Room challenge?
+The Battle Tower is a facility for Single or Double Battle challenges.¶Once entered, your challenge lasts until you lose.¶In Single Battle format, you enter with three Pokémon.¶In Double Battle format, you enter with four Pokémon.¶The battles are held in Battle Rooms, of which there are many in the Tower.¶In each of the Battle Rooms, seven Trainers await your challenge.¶If you manage to defeat all seven, you will earn Battle Points (BP).¶If you want to interrupt your challenge, please save the game.¶If you don’t save, you will be disqualified from your challenge.¶Please be aware of that!
+Which Battle Room would you like? Single or Double?
+Your Pokémon must all be different.
+Hold items must all be different.
+I will now show you to the Battle Room.
+Congratulations! You’ve beaten all seven Trainers!
+Congratulations! You’ve beaten the Tower Tycoon!¶We present you with these Battle Points in recognition of your talent!¶{0} received {1} BP!
+We hope to see you again.
+We’ve been waiting for you!¶Before entering a Battle Room, your progress will be saved. Please wait.
+Welcome to the Battle Tower!¶I am your guide to the Multi Battle Rooms.
+Would you like to take the Multi Battle Room challenge?
+The Battle Tower’s Multi Battle Rooms are for Multi Battles with a partner.¶To enter, join another Trainer and compete with two Pokémon each.¶Inside the tower is a room named the Battle Salon where you can meet other Trainers.¶There, you can find a Trainer to act as your partner in the Multi Battles.¶You can also partner up with a friend over wireless communications.¶Once you have partnered up, you will be shown to a Multi Battle Room.¶In the Multi Battle Room, seven tag teams await your challenge.¶If you manage to defeat all seven teams, you will earn Battle Points.¶If you want to interrupt your challenge, please save the game.¶If you don’t save, you will be disqualified from your challenge.¶Also, if you are on a tag team with a friend, you may not interrupt your challenge.
+Would you like to communicate with a friend and form a tag team?
+I’ll direct you to your Multi Battle Room now.
+I will now show you to the Battle Salon.
+Welcome to the Battle Tower!¶I am your guide to the Wi-Fi Battle Rooms.
+Would you like to take the Wi-Fi Battle Room challenge?
+The Battle Tower’s Wi-Fi Battle Rooms are places to conduct battles over Nintendo Wi-Fi Connection.¶As a result, you will be battling Trainers from around the world.¶Inside the Battle Tower, there are many Battle Rooms.¶In each of the Battle Rooms, seven Trainers await your challenge.¶If you manage to defeat all seven, you will earn Battle Points.¶Depending on how you do, you may even become the room’s leader!¶Also, the Wi-Fi Battle Rooms are operated on a ranking system.¶Trainers will go up in rank if they keep winning Wi-Fi Battles.¶Contrarily, their rankings could go down if they lose consistently.¶To raise your rank, keep winning, especially against tougher Trainers.¶If you want to interrupt your challenge, please save the game.¶If you don’t save, you will be disqualified from your challenge.
+OK. I’ll direct you to your Battle Room now.¶Are you ready?
+Would you like to save and interrupt your challenge?
+I’ve downloaded the Rank {0} Battle Room {1}’s past leader history.¶Please confirm it on the Performance Monitor next to me.
+Thank you for playing!
+{0}, you have also been promoted to Rank {1}!
+Would you like to send these results using Nintendo WFC?
+For your 7-win streak, we present you with the BP you have earned!¶{0} received {1} BP.
+Your results were sent out using Nintendo WFC!
+It’s good to see you back.¶Your previous results were not sent out using Nintendo WFC.¶Would you like to send them now?
+Unfortunately, you have been demoted to Rank {0}...
+Your record will be saved. Please wait.
+Congratulations on achieving Rank {0}.¶Your winning Pokémon team has won special Ribbons for this feat!
+Congratulations on achieving {0} consecutive wins!¶Your winning Pokémon team has been given a special award for this feat!
+{0} obtained {1}!
+Congratulations on achieving your 50-win streak.¶Your winning Pokémon team has won special Ribbons for this feat!
+Yeah, I used to live in a place called Hoenn.¶There was a place like this back there, too.
+The Wi-Fi Battle Rooms are full of surprises.¶Can you imagine running into an old rival who moved far away?¶Who knows what cool encounters you’ll have?
+They profile you on TV if you set a good record here.¶This is my only chance to regain my glory as an Idol!
+I trained my little guy till we couldn’t take any more.¶He’s going to do a 100-win streak for sure...¶Right, PIKACHU?
+PIKACHU: ...
+Ooh-la-la! You look tremendously powerful!¶Verily, I shall look forward to engaging you in a battle.
+There are so many tough Trainers around...¶It’s scary, but let’s do our best, PIKACHU!
+PIKACHU: Pichuu! Pichuu!
+Congratulations on achieving a 50-win streak!¶The Pokémon on your team will be provided with commemorative Ribbons.
+Congratulations on advancing to Rank {0}!¶The Pokémon on your team will be provided with commemorative Ribbons.
+Congratulations on defeating the Tower Tycoon!¶The Pokémon on your team will be provided with commemorative Ribbons.
+Congratulations on achieving your {0}-win streak!¶Please accept this trophy for your fantastic achievement!
+...Uh-oh... You’ve run out of room for decoration goods.¶Please make room, and come back for your prize.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs and {1} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, and {2} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, and {3} are not allowed.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, and {4} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4}, and {5} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, and {6} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, and {7} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, and {8} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8}, and {9} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, and {10} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, and {11} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, {11}, and {12} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, {11}, {12}, and {13} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, {11}, {12},¶{13}, and {14} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, {11}, {12},¶{13}, {14}, and {15} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, {11}, {12},¶{13}, {14}, {15}, and {16} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, {11}, {12},¶{13}, {14}, {15}, {16}, and {17} are not allowed to enter.¶Please come see me when you are ready.
+Excuse me!¶You don’t have {0} eligible Pokémon.¶You must have {0} different Pokémon to enter.¶They also must be holding different kinds of items.¶Eggs, {1}, {2}, {3}, {4},¶{5}, {6}, {7}, {8},¶{9}, {10}, {11}, {12},¶{13}, {14}, {15}, {16},¶{17}, and {18} are not allowed to enter.¶Please come see me when you are ready.
+Thank you so much for participating! Please come again!
+There doesn’t appear to be any data yet...
+DS Wireless Communications will be launched.
+You can call me the Judge.¶Heheh, it’s actually not my real name, but that’s what everyone calls me.¶It’s because of this weird power I have. It’s a gift, really.¶I can discern, judge you can say, the overall potential of individual Pokémon.¶If you’d like, I could judge the intriguing potential of your Pokémon.
+If you’d like, I could judge the intriguing potential of your Pokémon.
+...Oh. You don’t need me to judge. I get it.
+Judge an Egg?! That’s a tall order even for me.
+I see, I see...¶This Pokémon’s potential is decent all around.¶That’s my judgment, and it’s final.
+I see, I see...¶This Pokémon’s potential is above average overall.¶That’s my judgment, and it’s final.
+I see, I see...¶This Pokémon has relatively superior potential overall.¶That’s my judgment, and it’s final.
+I see, I see...¶This Pokémon has outstanding potential overall.¶That’s my judgment, and it’s final.
+Incidentally, I would say the best potential lies in its HP.
+Incidentally, I would say the best potential lies in its Attack stat.
+Incidentally, I would say the best potential lies in its Defense stat.
+Incidentally, I would say the best potential lies in its Sp. Atk stat.
+Incidentally, I would say the best potential lies in its Sp. Def stat.
+Incidentally, I would say the best potential lies in its Speed stat.
+It’s rather decent in that regard. That’s how I judged it.
+It’s very good in that regard. That’s how I judged it.
+It’s fantastic in that regard. That’s how I judged it.
+It can’t be better in that regard. That’s how I judged it.
+A Ribbon will be awarded to the participating Pokémon!
+Your Pokémon will be restored to full health.
+You will be facing opponent no. {0}. Are you ready?
+Would you like to save and quit the game?
+Would you like to cancel your Battle Room challenge?
+Congratulations on your winning streak, challenger!¶The Frontier Brain has sent word that he is impressed with you.¶He recognizes your skill, and he’d like to challenge you to a battle!¶Are you ready to battle the Tower Tycoon?
+Hi! My name’s Palmer.¶I remember you from when you were in Twinleaf, {0}.¶You were always playing with my son {1}, right?¶You’ve grown up since then, and most impressively, too!¶So, I’d like you to show me.¶Show me the bond you’ve built with your Pokémon.¶Show me the skill you’ve acquired as a Trainer!
+Palmer: So, you’ve come this far!¶As the Tower Tycoon, I’ll have to give you my best effort.¶That’s how the best Trainers show respect to each other.¶By battling all out as dedicated students of Pokémon!
+Bravo!¶I imagine many great Trainers will come to challenge me as you have just done.¶That’s something I look forward to a great deal.¶You will become even more skilled, the very same way your father did.¶Keep battling Trainers from around the world and keep growing greater in stature!
+Bravo! I feel inspired in my heart!¶It brings back a memory of that day long ago as a child...¶I went out to the lake with your father that day...¶We were attacked by a wild Pokémon.¶We fended it off, but I don’t recall how. It was that desperate.¶That was my first step as a Trainer.¶I wonder if the professor is doing well?¶...That’s enough reminiscing.¶My young friend, the world and your future hold infinite promise.¶Go on, you can be all that you desire! There is no limit to where you can go!
+You have cleared your seventh match! Congratulations!¶In honor of your talent, we present you BP!
+Congratulations!¶Your victory over the Tower Tycoon was an inspiration!¶In honor of your talent, we present you BP!
+Please find a partner from the Trainers that are gathered here.
+{0}, you have not found a partner for your tag team.¶Would you like to quit looking and return to the reception counter?
+Thank you for choosing a partner.¶I will now show you to your Multi Battle Room.
+Riley: The partners I have now?¶Well, my {0}’s nasty with its {1}.¶And there’s my {2}, which is a sure hand with {3}.¶Would you like to team up with me?
+Riley: ...Oh, is that so? That’s too bad.
+Riley: Ahaha, thanks. I’ll be waiting for you.
+Cheryl: I have {0} that is very good with {1},¶and {2} that likes to show off its {3}.¶Will you team up with me again?
+Cheryl: Oh... Too bad...
+Cheryl: I’ll go on ahead, then.
+Buck: Yo, are you looking to team up? Let me tell you what I’ve got.¶My {0}’s first-rate with {1}.¶And my {2} is the best when it comes to using {3}.¶You want to go with me, don’t you?
+Buck: Huh? What? That’s pretty cold of you!
+Buck: Hehehe! Good choice! There’s no problem when I’m around!
+Marley: ...My {0} uses {1} well...¶And my {2} likes to use {3}.¶...What do you want? Am I supposed to go with you?
+Marley: ...Whatever...
+Marley: ...I’ll go ahead...
+Mira: Hi, hi! I’m with my {0}! It’s really good with {1}!¶The other one is my {2}. Its {3} is awesome!¶{4}, do you want to go with me?
+Mira: Oh, OK. Let’s go another time!
+Mira: OK! I’ll wait for you! {0}, don’t be long!
+Thank you so much for participating!¶Please wait while I save the game. Don’t turn off the power.
+Up next, opponent pair no. {0}. Are you ready?
+You have chosen to retire from this Battle Room challenge.
+Awaiting response from a friend...
+Please wait.
+Battle Room Results
+Multi Battle Room Results
+Wi-Fi Battle Room Results
+{COLOR 1}Single{COLOR 3} {COLOR 2} {COLOR 1}Record{COLOR 0}
+{COLOR 1}Multi{COLOR 3} {COLOR 0} {COLOR 1}Record{COLOR 0}
+{COLOR 1}Current{COLOR 3} {COLOR 0} {COLOR 1}Rank{COLOR 0}
+{COLOR 1}Double{COLOR 3} {COLOR 0} {COLOR 1}Record{COLOR 0}
+{COLOR 1}Link{COLOR 3} {COLOR 0} {COLOR 1}Record{COLOR 0}
+{COLOR 1}Wi-Fi{COLOR 0} {COLOR 1}Record{COLOR 0}
+{COLOR 1}PREV{COLOR 0}
+{COLOR 1}CURRENT{COLOR 0}
+{COLOR 1}RECORD{COLOR 0}
+{COLOR 1}RANK{COLOR 0}
+Win streak: {COLOR 2}{0}{COLOR 0}
+Rank {0}, Battle Room {1}
+LIST OF LEADERS
+Home country unregistered
+Plato
+Press the A Button to save a Battle Video of this battle.
+The Battle Video has been saved.
+Awaiting your friend’s decision. Please wait.
+Have a good time!

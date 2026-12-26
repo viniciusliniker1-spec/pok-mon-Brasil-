@@ -1,0 +1,580 @@
+0 {COLOR 1}Pokémon Platinum{COLOR 0}
+1 Créditos
+2 {COLOR 2}Direção{COLOR 0}
+3 Takeshi Kawachimaru
+4 {COLOR 2}Direção de Arte{COLOR 0}
+5 Ken Sugimori
+6 {COLOR 2}Chefe de Design de Jogo{COLOR 0}
+7 Tetsuji Ohta
+8 {COLOR 2}Chefe de Gráficos{COLOR 0}
+9 Hironobu Yoshida
+10 {COLOR 2}Chefe de Programação{COLOR 0}
+11 Yoshinori Matsuda
+12 {COLOR 2}Programação{COLOR 0}
+13 Keita Kagaya
+14 Satoshi Nohara
+15 Daisuke Goto
+16 Tomoya Takahashi
+17 Hisashi Sogabe
+18 Katsumi Ohno
+19 Tetsuya Watanabe
+20 Sousuke Tamada
+21 Akito Mori
+22 Hiroyuki Nakamura
+23 Masao Taya
+24 Miyuki Iwasawa
+25 Nozomu Saito
+26 Tomomichi Ohta
+27 Satoshi Mitsuhara
+28 {COLOR 2}Design dos Pokémon{COLOR 0}
+29 {COLOR 2}{CURSOR_X 68}Design Gráfico{COLOR 0}
+30 Motofumi Fujiwara
+31 Hiroki Fuchino
+32 Emi Yoshida
+33 HyunJung Lee
+34 Satoshi Ohta
+35 Takao Unno
+36 Kanako Eo
+37 Kenkichi Toyama
+38 Yusuke Omura
+39 Hiroyuki Yagi
+40 Hiroyuki Goto
+41 Atsuko Nishida
+42 {COLOR 2}Design Gráfico{COLOR 0}
+43 Kei Hoshiba
+44 {COLOR 2}Trilha Sonora{COLOR 0}
+45 Hitomi Sato
+46 Junichi Masuda
+47 Go Ichinose
+48 {COLOR 2}Efeitos Sonoros{COLOR 0}
+49 {COLOR 2}Vozes dos Pokémon{COLOR 0}
+50 {COLOR 2}Design de Jogo{COLOR 0}
+51 Kouji Nishino
+52 Suguru Nakatsui
+53 Hiro Nakamura
+54 Toshinobu Matsumiya
+55 Shigeki Morimoto
+56 Kenji Matsushima
+57 Teruyuki Shimoyamada
+58 Tadashi Takahashi
+59 Shigeru Ohmori
+60 Akihito Tomisawa
+61 {COLOR 2}Enredo{COLOR 0}
+62 {COLOR 2}Roteiro{COLOR 0}
+63 {COLOR 2}Design dos Mapas{COLOR 0}
+64 {COLOR 2}Textos da Pokédex{COLOR 0}
+65 {COLOR 2}Design de Parâmetros{COLOR 0}
+66 {COLOR 2}Design de Scripts{COLOR 0}
+67 {COLOR 2}Programação de Ambiente{COLOR 0}
+68 Nagaaki Fukase
+69 {COLOR 2}Arte Conceitual{COLOR 0}
+70 Midori Harada
+71 {COLOR 2}Conexão Wi-Fi Nintendo{COLOR 0}
+72 {COLOR 2}Direção dos Servidores{COLOR 0}
+73 Mikihiro Ishikawa
+74 Daisuke Nakamura
+75 {COLOR 2}Programação dos Servidores{COLOR 0}
+76 Satoru Nakata
+77 Ryo Yamaguchi
+78 Haruhiko Imatake
+79 {COLOR 2}Gestão de Testes{COLOR 0}
+80 Yuuki Tanikawa
+81 Kiyoshi Ishibiki
+82 Toru Inage
+83 Yoshikazu Tanaka
+84 Tsuyoshi Komura
+85 {COLOR 2}Testes NCL{COLOR 0}
+86 Super Mario Club
+87 {COLOR 2}Versão em Inglês{COLOR 0}
+88 Yasuhiro Usui
+89 Eve Deitsch
+90 Mikiko Ryu
+91 {COLOR 2}Tradução para o Inglês{COLOR 0}
+92 Nob Ogasawara
+93 {COLOR 2}Edição em Inglês{COLOR 0}
+94 Kellyn Ballard
+95 Blaise Selby
+96 Michael G. Ryan
+97 {COLOR 2}Arte da Versão em Inglês{COLOR 0}
+98 Heather Luke
+99 Bridget O’Neill
+100 Eric Medalle
+101 {COLOR 2}Coordenação de Localização{COLOR 0}
+102 Rie Fujiwara
+103 Seth McMahill
+104 Joel Simon
+105 {COLOR 2}Testes NOA{COLOR 0}
+106 Masayasu Nakata
+107 Kyle Hudson
+108 Eric Bush
+109 Sean Egan
+110 Tomoko Mikami
+111 Thomas Hertzog
+112 Teresa Lillygren
+113 Makiko Szolas
+114 Joshua Newman
+115 Kathy Huguenard
+116 Roger Harrison
+117 Patrick Taylor
+118 Allen Perez
+119 Israel Cruz-Morales
+120 {COLOR 2}Localização{COLOR 0}
+121 Teruki Murakawa
+122 Kimiko Nakamichi
+123 Souichi Yamamoto
+124 Akira Kinashi
+125 Noriko Nakao
+126 Tomoko Nakayama
+127 Hironori Ichibayashi
+128 {COLOR 2}Agradecimentos Especiais{COLOR 0}
+129 Kenji Tominaga
+130 Yoshio Tajiri
+131 Teiko Sasaki
+132 Mana Ibe
+133 Keiko Moritsugu
+134 Kazumasa Iwao
+135 Reiko Tanoue
+136 Katsunori Suginaka
+137 Yuichiro Mori
+138 Sachiko Hamano
+139 Emi Endo
+140 Yoshimitsu Inoue
+141 Tsubasa Suzuki
+142 Hiroyuki Jinnai
+143 Kenjiro Ito
+144 Tomotaka Komura
+145 Susumu Fukunaga
+146 Mikiko Ohashi
+147 Gaku Susai
+148 Toshio Miyahara
+149 Masami Tanaka
+150 Kenichi Arai
+151 Koichi Kawase
+152 Michiko Takizawa
+153 Ayako Kajiwara
+154 Mitsuyo Matsunaga
+155 Ryosuke Hanawa
+156 Yuichiro Tsumita
+157 Shinya Iida
+158 Kenji Okubo
+159 Mike Fukuda
+160 Jeff Miller
+161 Nicola Wright
+162 Mindy Bannan
+163 Jan Riggs
+164 Andy Fey
+165 Michaël Hugot
+166 Alexander Meng
+167 Zakir Rahman
+168 Colin Farrell
+169 Anthony Howitt
+170 Atsushi Okada
+171 {COLOR 2}Supervisão de Informação{COLOR 0}
+172 Yuri Sakurai
+173 Naoko Yanase
+174 Yufuko Saito
+175 Hiromi Sagawa
+176 {COLOR 2}Ilustrações{COLOR 0}
+177 Sachiko Nakamichi
+178 Kiyomi Itani
+179 Keiko Uetani
+180 {COLOR 2}Coordenação{COLOR 0}
+181 Shunsuke Kohori
+182 Kazuki Yoshihara
+183 Hideaki Araki
+184 {COLOR 2}Produção{COLOR 0}
+185 Shusaku Egami
+186 Hitoshi Yamagami
+187 Hiroaki Tsuru
+188 {COLOR 2}Produção Executiva{COLOR 0}
+189 Satoshi Tajiri
+190 Satoru Iwata
+191 Tsunekaz Ishihara
+192 FIM
+193 Boas-vindas ao Hall da Fama!
+194 {0} ♂ Nv.{1}
+195 {0} ♀ Nv.{1}
+196 {0} Nv.{1}
+197 TO/{0}
+198 Encontro: {0}.
+199 Chocou: {0}.
+200 Veio de uma troca.
+201 Veio da região de Kanto.
+202 Veio da região de Hoenn.
+203 Veio de uma terra distante.
+204 Veio de um encontro do destino.
+205 Você venceu a Liga! Parabéns!
+206 {0} ID: {1} Tempo: {2}:{3}
+207 Saiu de {0}.
+208 Domingo
+209 Segunda
+210 Terça
+211 Quarta
+212 Quinta
+213 Sexta
+214 Sábado
+215 Descansou no conforto do lar.
+216 Saiu do Laboratório.
+217 Usou uma Caixa do PC.
+218 Comprou no PokéMart.
+219 Fez muitas compras no PokéMart.
+220 Vendeu umas coisas no PokéMart.
+221 Vendeu muita coisa no PokéMart.
+222 Fez negócios no PokéMart.
+223 {0} foi demais para você...
+224 Venceu {1}, de {0}!
+225 Venceu {0}, da Elite dos Quatro!
+226 Venceu {0}, o Campeão!
+227 Chegou a {0}.
+228 Atravessou {0}.
+229 Partiu de {0}.
+230 Saiu de {0}.
+231 Jogou na Torre de Batalha.
+232 Jogou na Fábrica de Batalha.
+233 Jogou no Castelo de Batalha.
+234 Jogou no Salão de Batalha.
+235 Jogou no Fliper de Batalha.
+236 Divertiu-se no Fliperama.
+237 Fez a festa no Jogo Safári.
+238 Cavou tesouros no Subterrâneo.
+239 Fez uma Base Secreta no Subterrâneo.
+240 Ganhou: {0}.
+241 Usou o Facão em {0}.
+242 Voou para {0}.
+243 Usou a Jangada em {0}.
+244 Usou a Alavanca em {0}.
+245 Usou Clarão em {0}.
+246 Usou a Marreta em {0}.
+247 Usou a Corda de Rapel em {0}.
+248 Usou a Bota de Trilha em {0}.
+249 Usou o Lampião em {0}.
+250 Usou Cavar em {0}.
+251 Atraiu Pokémon com um cheirinho doce.
+252 Foi parar em {0}.
+253 Dividiu os PS com Ovo Mole.
+254 Dividiu os PS com Beber Leite.
+255 Pegou {0} ({1}).
+256 {0} entrou na equipe ({1}).
+257 Pegou {0} macho.
+258 Pegou {0} fêmea.
+259 {0} foi vencido ({1}).
+260 Venceu {0} ({1}).
+261 Venceu {0} macho.
+262 Venceu {0} fêmea.
+263 Enfrentou {1} em {0}.
+264 Venceu {1} em {0}.
+265 Conheceu {1}, de {0}!
+266 Venceu {0} (Simples).
+267 Perdeu para {0} (Simples).
+268 Empatou com {0} (Simples).
+269 Venceu {0} (em Dupla).
+270 Perdeu para {0} (em Dupla).
+271 Empatou com {0} (em Dupla).
+272 Venceu {0} e {1} (a Quatro).
+273 Perdeu para {0} e {1} (a Quatro).
+274 Empatou com {0} e {1} (a Quatro).
+275 Venceu {0} (Mista).
+276 Perdeu para {0} (Mista).
+277 Empatou com {0} (Mista).
+278 Venceu {0} e {1} (Mista).
+279 Perdeu para {0} e {1} (Mista).
+280 Empatou com {0} e {1} (Mista).
+281 Falou com {0} na Sala União.
+282 Recebeu {1} de {0}.
+283 Desenhou com os amigos.
+284 Ganhou {0} numa troca de amigos.
+285 Bateu papo com a turma.
+286 Venceu {0} (União).
+287 Perdeu para {0} (União).
+288 Empatou com {0} (União).
+289 Misturou recordes com os amigos.
+290 Fez a Troca Giratória com os amigos.
+291 Ficou em {0}º lugar num Concurso.
+292 Fez Poffins em grupo.
+293 Recebeu {1} de {0} (GTS).
+294 Viu os Vídeos de Batalha da galera.
+295 Conferiu os rankings da galera.
+296 Viu as Fantasias da galera.
+297 Viu as Caixas da galera.
+298 Venceu na Sala de Batalha Wi-Fi!
+299 Conversou com {0} na Praça.
+300 Ganhou um Brinquedo de {0}.
+301 Jogou {STRVAR_6 0, 0, 0}.
+302 Brincou com o Carimbo de Pegada.
+303 Viu os Perfis da Praça.
+304 Leu as Notícias da Praça.
+305 Entrou num Desfile.
+306 Jogou no Clube Wi-Fi.
+307 Jacarandá: Ah, {0}!¶Veio me mostrar como anda a sua Pokédex?
+308 Hmm...¶Você já viu {0} Pokémon em Pindorama...
+309 O que foi?¶Não me diga que viu tão poucos que está com medo de mostrar?
+310 Vejam só!¶Você já viu todos os Pokémon de Pindorama!¶{0}, preciso falar com você no meu laboratório. Estarei esperando!
+311 Vejam só!¶Você já viu todos os Pokémon de Pindorama!
+312 Procure melhor os Pokémon selvagens.¶Não tenha medo de entrar no mato alto.
+313 Você está pegando o ritmo. Daqui para a frente, só melhora!
+314 Seja insistente ao procurar Pokémon que só aparecem em certos lugares.
+315 Está usando as varas de pescar?¶Pokémon que vivem debaixo d’água precisam ser pescados.
+316 Lembre: é importante fazer evoluir os Pokémon que você pegou.
+317 Nem todo Pokémon se esconde no mato alto.¶Há muitos outros em cavernas e no mar.
+318 Quem desafia você para uma batalha também tem Pokémon, é claro.¶Pode ter um raro, e isso ajuda a sua Pokédex.
+319 Uns Pokémon só aparecem de manhã, e outros, só à noite.¶Sei que é difícil, mas continue procurando.
+320 Fantástico! O seu esforço nos ajuda a entender a evolução.¶Falta pouco para a sua Pokédex.
+321 Estou pasmo com a variedade de Pokémon de Pindorama.¶Isto vai ajudar demais os meus estudos! De coração, obrigado!
+322 A sua Pokédex está quase cheia.¶Dá para dizer que ela é o diário da sua aventura.
+323 Falta pouquinho para você ver todos os Pokémon de Pindorama!
+324 Carvalho: Ah, {0}!¶Veio me mostrar como anda a sua Pokédex?
+325 Hmhm... Até agora, você pegou {0}...
+326 Entendi...¶Venha falar comigo se quiser que eu dê uma olhada na sua Pokédex.
+327 Dizem que há mais de 400 espécies de Pokémon pelo mundo.¶Quem quer pegar todas precisa de muita dedicação.
+328 Hm! Pouco a pouco, você enche a Pokédex com dados completos dos Pokémon que pegou.¶Continue assim!
+329 Uma dica para pegar Pokémon selvagens:¶Deixe os PS deles bem baixos antes de jogar a Poké Bola.
+330 Lembre: se não der para pegar, sempre dá para trocar.¶Assim que você troca, os dados do Pokémon entram na Pokédex.¶Por isso, faça o máximo de trocas que puder.
+331 Você já foi ao Grande Pantanal?¶Há Pokémon que só aparecem em lugares assim.
+332 Como você sabe, há Pokémon que evoluem.¶Pense nisso na hora de encher a Pokédex.
+333 Você já mostrou que é capaz. Não há com que se preocupar.¶Continue pegando Pokémon como fez até agora.
+334 Você sabia que há mais de um jeito de evoluir?¶Há Pokémon que evoluem quando ficam amigos de quem cuida deles.
+335 Parece que, de vez em quando, uns Pokémon aparecem em bando.¶Não perca essas aparições em massa!
+336 Incrível! Você já tem mais de 300 Pokémon!¶É uma grande conquista, mas eu sei que você pode mais!
+337 Há Pokémon selvagens que só aparecem em certas horas do dia.¶Você precisa procurar a qualquer hora.
+338 Tenho recebido notícias de Pokémon diferentes por aí.¶Quer dizer, Pokémon que não são nativos de Pindorama.¶Talvez valha a pena voltar aonde você já procurou.¶Pode haver Pokémon que não estavam lá antes.
+339 {0}, você tem ido ao Parque Amizade?¶Ainda pode haver lá Pokémon raros em Pindorama.
+340 Hm! A sua Pokédex está ficando completa.¶Já pensou em seguir a carreira de professor Pokémon?
+341 Hmm... Que bela coleção de Pokémon você tem.¶Dá para ver que usou muitos métodos para achar todos.¶Se tiver um Poké Radar, fique de olho no mato balançando.
+342 Só me resta admirar a diversidade dos Pokémon.¶Até hoje eles me deixam de queixo caído.
+343 Bom, muito bom, falta pouco para completar a Pokédex.¶Mal posso esperar para ver.¶Quando acontecer, o seu jeito de ver os Pokémon vai ter mudado!
+344 Hmm... Falta muito, muito pouco para completar a Pokédex.¶Pense no que falta. Lembre do que deixou passar.¶Está tão perto... Por favor, termine a Pokédex!
+345 {0}! Finalmente você conseguiu!¶Completou a Pokédex Nacional!¶Isto é melhor do que ver um Pokémon exótico pela primeira vez!¶Que sorte a minha ter alguém como você entre os meus amigos!¶Do fundo do coração, muito obrigado!
+346 Conectado ao PC do Professor Jacarandá.
+347 Conectado ao PC do Professor Carvalho.
+348 Fita de Campeão
+349 Fita Estilo
+350 Fita Estilo Super
+351 Fita Estilo Hiper
+352 Fita Estilo Mestre
+353 Fita Beleza
+354 Fita Beleza Super
+355 Fita Beleza Hiper
+356 Fita Beleza Mestre
+357 Fita Fofura
+358 Fita Fofura Super
+359 Fita Fofura Hiper
+360 Fita Fofura Mestre
+361 Fita Esperteza
+362 Fita Esperteza Super
+363 Fita Esperteza Hiper
+364 Fita Esperteza Mestre
+365 Fita Dureza
+366 Fita Dureza Super
+367 Fita Dureza Hiper
+368 Fita Dureza Mestre
+369 Fita do Triunfo
+370 Fita da Vitória
+371 Fita do Artista
+372 Fita do Esforço
+373 Fita Marinha
+374 Fita da Terra
+375 Fita do Céu
+376 Fita do País
+377 Fita Nacional
+378 Fita do Planeta
+379 Fita do Mundo
+380 Fita da Liga de Pindorama
+381 Fita Estilo Grande
+382 Fita Estilo Ultra
+383 Fita Beleza Grande
+384 Fita Beleza Ultra
+385 Fita Fofura Grande
+386 Fita Fofura Ultra
+387 Fita Esperteza Grande
+388 Fita Esperteza Ultra
+389 Fita Dureza Grande
+390 Fita Dureza Ultra
+391 Fita da Habilidade
+392 Fita da Grande Habilidade
+393 Fita da Habilidade Dupla
+394 Fita da Habilidade a Quatro
+395 Fita da Habilidade em Par
+396 Fita da Habilidade Mundial
+397 Fita Alerta
+398 Fita do Susto
+399 Fita Tristonha
+400 Fita Distraída
+401 Fita Relaxada
+402 Fita da Soneca
+403 Fita do Sorriso
+404 Fita Deslumbrante
+405 Fita Real
+406 Fita Real Deslumbrante
+407 Fita da Pegada
+408 Fita do Recorde
+409 Fita da História
+410 Fita da Lenda
+411 Fita Vermelha
+412 Fita Verde
+413 Fita Azul
+414 Fita do Festival
+415 Fita do Carnaval
+416 Fita Clássica
+417 Fita Premier
+418 Fita de quem venceu a Liga Pokémon de outra região e entrou no Hall da Fama.
+419 Venceu o Concurso de Estilo de Hoenn, categoria Normal!
+420 Venceu o Concurso de Estilo de Hoenn, categoria Super!
+421 Venceu o Concurso de Estilo de Hoenn, categoria Hiper!
+422 Venceu o Concurso de Estilo de Hoenn, categoria Mestre!
+423 Venceu o Concurso de Beleza de Hoenn, categoria Normal!
+424 Venceu o Concurso de Beleza de Hoenn, categoria Super!
+425 Venceu o Concurso de Beleza de Hoenn, categoria Hiper!
+426 Venceu o Concurso de Beleza de Hoenn, categoria Mestre!
+427 Venceu o Concurso de Fofura de Hoenn, categoria Normal!
+428 Venceu o Concurso de Fofura de Hoenn, categoria Super!
+429 Venceu o Concurso de Fofura de Hoenn, categoria Hiper!
+430 Venceu o Concurso de Fofura de Hoenn, categoria Mestre!
+431 Venceu o Concurso de Esperteza de Hoenn, categoria Normal!
+432 Venceu o Concurso de Esperteza de Hoenn, categoria Super!
+433 Venceu o Concurso de Esperteza de Hoenn, categoria Hiper!
+434 Venceu o Concurso de Esperteza de Hoenn, categoria Mestre!
+435 Venceu o Concurso de Dureza de Hoenn, categoria Normal!
+436 Venceu o Concurso de Dureza de Hoenn, categoria Super!
+437 Venceu o Concurso de Dureza de Hoenn, categoria Hiper!
+438 Venceu o Concurso de Dureza de Hoenn, categoria Mestre!
+439 Fita de quem venceu o desafio Nv. 50 da Torre de Batalha de Hoenn.
+440 Fita de quem venceu o desafio Nv. 100 da Torre de Batalha de Hoenn.
+441 Fita de quem posou para um desenho espetacular em Hoenn.
+442 Fita de quem se esforça como ninguém.
+443 Fita de quem venceu o Campeão de Pindorama e entrou no Hall da Fama.
+444 Venceu o Super Concurso de Estilo, categoria Normal!
+445 Venceu o Super Concurso de Estilo, categoria Grande!
+446 Venceu o Super Concurso de Estilo, categoria Ultra!
+447 Venceu o Super Concurso de Estilo, categoria Mestre!
+448 Venceu o Super Concurso de Beleza, categoria Normal!
+449 Venceu o Super Concurso de Beleza, categoria Grande!
+450 Venceu o Super Concurso de Beleza, categoria Ultra!
+451 Venceu o Super Concurso de Beleza, categoria Mestre!
+452 Venceu o Super Concurso de Fofura, categoria Normal!
+453 Venceu o Super Concurso de Fofura, categoria Grande!
+454 Venceu o Super Concurso de Fofura, categoria Ultra!
+455 Venceu o Super Concurso de Fofura, categoria Mestre!
+456 Venceu o Super Concurso de Esperteza, categoria Normal!
+457 Venceu o Super Concurso de Esperteza, categoria Grande!
+458 Venceu o Super Concurso de Esperteza, categoria Ultra!
+459 Venceu o Super Concurso de Esperteza, categoria Mestre!
+460 Venceu o Super Concurso de Dureza, categoria Normal!
+461 Venceu o Super Concurso de Dureza, categoria Grande!
+462 Venceu o Super Concurso de Dureza, categoria Ultra!
+463 Venceu o Super Concurso de Dureza, categoria Mestre!
+464 Fita de quem venceu o Magnata da Torre na Torre de Batalha.
+465 Fita de quem completou o desafio em Dupla da Torre de Pindorama.
+466 Fita de quem completou o desafio a Quatro da Torre de Pindorama.
+467 Fita de quem completou o desafio a Quatro com amigo na Torre.
+468 Fita de quem completou o desafio Wi-Fi da Torre de Pindorama.
+469 Fita para lembrar algo animador, que encheu a vida de energia.
+470 Fita para lembrar algo emocionante, que deu mais graça à vida.
+471 Fita para lembrar uma tristeza, que também é tempero da vida.
+472 Fita para lembrar um descuido, que ajudou a achar o rumo.
+473 Fita para lembrar algo refrescante, que deu brilho à vida.
+474 Fita para lembrar um sono profundo, que acalmou a vida.
+475 Fita para lembrar que o sorriso deixa a vida melhor.
+476 Uma Fita deslumbrante e luxuosa como nenhuma outra.
+477 Uma Fita majestosa, com ares de nobreza.
+478 Uma Fita deslumbrante e majestosa, o auge do luxo.
+479 Fita de quem tem uma pegada de primeira qualidade.
+480 Fita de quem bateu um recorde incrível.
+481 Fita de quem bateu um recorde histórico.
+482 Fita de quem bateu um recorde lendário.
+483 Fita de lembrança achada numa Zona Misteriosa.
+484 Campeão do Torneio Regional de 2003
+485 Campeão do Torneio Nacional de 2003
+486 Campeão da Copa Global de 2003
+487 Vice do Torneio Regional de 2003
+488 Vice do Torneio Nacional de 2003
+489 Vice da Copa Global de 2003
+490 Semifinalista do Torneio Regional de 2003
+491 Semifinalista do Torneio Nacional de 2003
+492 Semifinalista da Copa Global de 2003
+493 Campeão do Torneio Regional de 2004
+494 Campeão do Torneio Nacional de 2004
+495 Campeão da Copa Global de 2004
+496 Vice do Torneio Regional de 2004
+497 Vice do Torneio Nacional de 2004
+498 Vice da Copa Global de 2004
+499 Semifinalista do Torneio Regional de 2004
+500 Semifinalista do Torneio Nacional de 2004
+501 Semifinalista da Copa Global de 2004
+502 Campeão do Torneio Regional de 2005
+503 Campeão do Torneio Nacional de 2005
+504 Campeão da Copa Global de 2005
+505 Vice do Torneio Regional de 2005
+506 Vice do Torneio Nacional de 2005
+507 Vice da Copa Global de 2005
+508 Semifinalista do Torneio Regional de 2005
+509 Semifinalista do Torneio Nacional de 2005
+510 Semifinalista da Copa Global de 2005
+511 Campeão da Copa de Batalha Pokémon
+512 Vice da Copa de Batalha Pokémon
+513 Semifinalista da Copa de Batalha Pokémon
+514 Participação na Copa de Batalha Pokémon
+515 Campeão da Liga Pokémon
+516 Vice da Liga Pokémon
+517 Semifinalista da Liga Pokémon
+518 Participação na Liga Pokémon
+519 Campeão da Copa Advance
+520 Vice da Copa Advance
+521 Semifinalista da Copa Advance
+522 Participação na Copa Advance
+523 Fita de Participação em Torneio Pokémon
+524 Fita de Participação em Evento Pokémon
+525 Fita de Participação em Festival Pokémon
+526 Fita de quem superou desafios difíceis.
+527 Fita de quem superou todos os desafios difíceis.
+528 Fita de quem venceu 100 partidas seguidas.
+529 Fita de quem venceu a Torre das Trevas.
+530 Fita de quem venceu a Torre Vermelha.
+531 Fita de quem venceu a Torre de Ferro Negro.
+532 Fita de quem venceu a Torre Final.
+533 Fita de quem criou uma nova lenda.
+534 Lembrança do Centro Pokémon de Tóquio
+535 Lembrança do Centro Pokémon de Osaka
+536 Lembrança do Centro Pokémon de Nagoya
+537 Fita de Lembrança da Nintendo World NY
+538 Fita das Férias de Verão
+539 Fita das Férias de Inverno
+540 Fita das Férias de Primavera
+541 Fita Sempre-Verde
+542 Fita do Feriado Especial
+543 Fita do Trabalhador
+544 Fita dos Muitos Amigos
+545 Fita Cheia de Energia
+546 Fita de lembrança para um Pokémon querido.
+547 Fita que declara o amor pelos Pokémon.
+548 Lembrança do Centro Pokémon de Sapporo
+549 Lembrança do Centro Pokémon de Yokohama
+550 Lembrança do Centro Pokémon de Fukuoka
+551 Fita Especial do Fã-Clube Pokémon
+552 Fita Wi-Fi do Fã-Clube Pokémon
+553 Fita de Lembrança do Evento Global Wi-Fi
+554 Fita do Presente Global Wi-Fi
+555 Fita Especial do Presente Mundial Simultâneo
+556 Fita da Inauguração do Centro Pokémon
+557 Fita da Inauguração do Poké Park
+558 Fita Especial do Poké Park
+559 Fita de Lembrança do Concerto Pokémon
+560 Fita de Campeão da Liga Pokémon 2006
+561 Fita de Vice da Liga Pokémon 2006
+562 Fita de Semifinalista da Liga Pokémon 2006
+563 Fita de Participação na Liga Pokémon 2006
+564 Fita de Campeão da Liga Pokémon 2007
+565 Fita de Vice da Liga Pokémon 2007
+566 Fita de Semifinalista da Liga Pokémon 2007
+567 Fita de Participação na Liga Pokémon 2007
+568 Fita de Campeão da Liga Pokémon 2008
+569 Fita de Vice da Liga Pokémon 2008
+570 Fita de Semifinalista da Liga Pokémon 2008
+571 Fita de Participação na Liga Pokémon 2008
+572 Fita de Campeão da Liga Pokémon 2009
+573 Fita de Vice da Liga Pokémon 2009
+574 Fita de Semifinalista da Liga Pokémon 2009
+575 Fita de Participação na Liga Pokémon 2009
+576 Fita de Campeão da Liga Pokémon 2010
+577 Fita de Vice da Liga Pokémon 2010
+578 Fita de Semifinalista da Liga Pokémon 2010
+579 Fita de Participação na Liga Pokémon 2010

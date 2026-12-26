@@ -1,0 +1,961 @@
+0 A Torre de Batalha... Essa altura toda é um desafio pra quem treina.
+1 Em todo canto do Parque de Batalha dá pra fazer dupla com um amigo!
+2 Acho que não basta uma cantora ser bonitinha, cantar e dançar.¶Preciso aprender mais sobre Pokémon, pra conquistar os fanáticos.
+3 Aqui eu batalho com os melhores do mundo, no tudo ou nada.
+4 A pessoa mais importante do Castelo de Batalha é uma dama.¶Dama assim, feito princesa.
+5 O que mais me alegra na vida de treinar?¶É que os Pokémon vão estar sempre comigo!
+6 Por trás de cada Pokémon há uma história. Não é, meu bem?
+7 Como Pokémon e Treinador, estamos juntos há muito tempo.¶Um dia vamos nos separar...¶Até lá, vou dar valor a cada momento, meu amor.
+8 Esperam tanta coisa de uma empregada. Cozinhar, limpar, lavar...¶E ainda tenho que treinar bem os meus Pokémon!
+9 Ser forte é ser fraco. Ser fraco é ser forte.¶Me disseram isso faz muito tempo. Não faço a menor ideia do que quer dizer.
+10 Tem gente que ama batalhar do fundo do coração.¶Quem se junta aqui? É esse povo aí.
+11 Quantos anos será que faz que conheci o meu primeiro Pokémon?¶E você e os seus, há quanto tempo estão juntos?
+12 Quem treina manda o Pokémon usar um golpe sem medo.¶Isso porque acredita nele.¶E o Pokémon retribui a confiança dando o melhor de si.¶Parece óbvio, mas é uma coisa incrível!
+13 Eu encaro cada batalha como se fosse a última.¶Entrar já aceitando perder? Imperdoável!¶Mas perder também acontece. Quem é bom aprende com isso.
+14 O tipo do Pokémon!¶Os golpes que ele aprende!¶O item que ele segura!¶Quem quer ser o nº 1 aqui não pode deixar passar nenhum detalhe.
+15 Sabe, quando eu perco, a primeira coisa que faço é procurar um culpado.¶O outro roubou, ou foi azar, ou a culpa é do meu Pokémon...¶Mas sei que não devia. Só vou melhorar se eu mudar.
+16 O Parque de Batalha tem cinco instalações.¶Em cada uma, quem vence bastante pode desafiar o chefe.¶Chamam eles de Ases, e são de outro mundo!
+17 Sei que não é novidade, mas... O caminho dos Pokémon é profundo.
+18 Na Fábrica de Batalha, tem que vencer com Pokémon emprestados.¶É um teste do que você sabe. Perfeito pra quem estuda, como eu!
+19 O meu lugar é o Salão de Batalha.¶Até o MAGIKARP que eu pesquei pode virar o nº 1!
+20 Com a minha boia, eu vou levando os altos e baixos da vida.
+21 Aqui é o Balcão de Trocas!¶Quer trocar os seus PB por prêmios?
+22 Torre de Batalha|Nunca perca! Vença sempre!
+23 Salão de Batalha|Cada Pokémon atrás do nº 1
+24 Castelo de Batalha|Vença com Pontos do Castelo
+25 Fliper de Batalha|A sorte muda tudo
+26 Fábrica de Batalha|Vença com Pokémon emprestados
+27 Alguém que acabou de pegar um Pokémon. É isso que a estátua mostra.
+28 “Orgulho da Captura”... Parece que esse é o título.
+29 Isto...! É uma maquete do Parque de Batalha.
+30 Boas-vindas ao Parque de Batalha!¶É a sua primeira visita? Por aqui, por favor!
+31 Ah! Você tem um Gravador VS! Que bom!¶Na primeira visita, nós atualizamos o Gravador VS para usar no Parque.¶Empreste o seu um instantinho.¶Vamos ver... Abro esta tampinha aqui, e tec, tec, clac!¶Pronto! Pode pegar.
+32 O Gravador VS de {0} foi atualizado.
+33 Os outros atendentes explicam como funciona cada instalação do Parque de Batalha.¶Eu explico as coisas gerais. Quer perguntar algo?
+34 O que devo explicar?
+35 O Parque de Batalha tem cinco instalações de batalha.¶Na Torre, a meta é vencer sete pessoas seguidas.¶No Salão, ficam guardados os recordes de cada Pokémon.¶Na Fábrica, você vence batalhas seguidas com Pokémon emprestados.¶No Castelo, é preciso saber usar os Pontos do Castelo.¶E no Fliper, a sorte decide o que vai acontecer.
+36 As batalhas do Parque têm regras especiais.¶Antes de tudo, não se ganha Exp.¶Ou seja, os Pokémon não sobem de nível aqui.¶Na regra de Nível 50, os Pokémon de nível maior baixam para o Nv. 50 por um tempo.¶Os que estão abaixo do Nv. 50 entram com o nível que têm.
+37 Os Pontos de Batalha são chamados de PB.¶Eles só valem no Parque de Batalha.¶Você ganha PB quando cumpre certas metas nas instalações.¶E pode trocar por prêmios no Balcão de Trocas.
+38 O Balcão de Trocas é a tenda logo ali na frente.¶Lá você troca os seus PB por vários prêmios.¶Não deixe de visitar!
+39 O Monitor de Resultados mostra os seus dados, como o último recorde e o melhor de todos.¶Há um perto do balcão de cada instalação.
+40 Aproveite a visita!
+41 PARQUE DE BATALHA
+42 PONTOS DE BATALHA
+43 BALCÃO DE TROCAS
+44 MONITOR DE RESULTADOS
+47 Boas-vindas ao Parque de Batalha!¶Quer que eu explique a Torre de Batalha?
+48 A Torre de Batalha é o prédio no fundo do Parque.¶Você entra com uma equipe de Pokémon diferentes e batalha até perder.
+49 Boas-vindas ao Parque de Batalha!¶Quer que eu explique a Fábrica de Batalha?
+50 A Fábrica de Batalha fica no canto de cima, à direita do Parque.¶Lá você disputa um torneio com Pokémon emprestados.¶A meta é vencer o máximo de vezes seguidas.¶A cada vitória, você pode trocar um dos seus Pokémon por um do adversário.
+51 Boas-vindas ao Parque de Batalha!¶Quer que eu explique o Salão de Batalha?
+52 O Salão de Batalha fica no canto de cima, à esquerda do Parque.¶Lá você entra com um só Pokémon, em batalhas um contra um.¶A meta é vencer o máximo de vezes seguidas.
+53 Boas-vindas ao Parque de Batalha!¶Quer que eu explique o Castelo de Batalha?
+54 O Castelo de Batalha fica no canto de baixo, à esquerda do Parque.¶Lá você recebe Pontos do Castelo, os PC, e precisa saber usar.¶Com os PC, dá para curar os Pokémon, alugar itens e Frutas e muito mais.¶A meta é vencer várias vezes seguidas sem gastar todos os PC.
+55 Boas-vindas ao Parque de Batalha!¶Quer que eu explique o Fliper de Batalha?
+56 O Fliper de Batalha fica no canto de baixo, à direita do Parque.¶Lá, antes de cada batalha, um painel é sorteado.¶E, conforme o que sair, alguma coisa acontece.¶Pode ser bom para você, ou pode ser ruim.¶Pode até acontecer de você nem precisar batalhar.¶A meta é vencer o máximo de vezes seguidas.
+57 O Parque de Batalha é logo ali!¶Que gente eu vou conhecer? Que batalhas eu vou viver?¶Pra mim, é uma aventura novinha!
+58 As cinco instalações do Parque de Batalha são...¶Torre.¶Salão.¶Castelo.¶Fábrica.¶E Fliper.¶Que sigla dá pra fazer com isso? TSCFF?¶E se eu mudar a ordem? FFTCS! CSTFF!¶...Nada! Não dá certo! Ninguém pensou nisso, não?!
+59 O Gravador VS é danado de bom!¶É só tocar na tela que ele mostra quantos PB você tem.
+60 O meu sonho é batalhar com o Januca, da Torre de Batalha.¶Quero gravar tudo no meu Gravador VS, pra posteridade.¶Mas não tenho força pra chegar até ele... Tô de coração partido!
+61 Oxe? Então é você?! O tal amigo do Breno!¶Já ouvi falar de você, pelo Breno e pelo Januário.¶Pois então, daqui pra frente a casa é sua!¶Isto aqui é um clube particular, só pros Líderes de Pindorama e pra quem eles indicarem.¶É aqui que os melhores ficam melhores ainda.¶Se achegue ao Campo de Batalha!
+62 Sobre o que a gente proseia hoje? ...Ah, já sei.¶Vou lhe contar do vulcão chamado Monte das Almas.¶Ele vem do tempo em que Pindorama nasceu, da mistura do tempo com o espaço.¶A lava escorreu, juntou numa poça e virou um Pokémon.¶Dizem que a Pedra de Magma foi usada pra segurar o bicho.¶É ela que não deixa o Pokémon se zangar nem o vulcão explodir.
+63 Se achegue ao Campo de Batalha! A casa é sua, como sempre.
+64 Breno: Aqui só entra quem é forte de verdade, tô falando sério.¶Precisava de um Líder pra indicar, mas o seu caso é especial.¶Bom, tô indo pro Parque de Batalha.¶Quero ver até onde eu subo naquela Torre.
+65 Aurora: Eu desci no Subterrâneo todo santo dia.¶Fortaleci os meus Pokémon desenterrando Fóssil sem parar.¶Posso te mostrar numa batalha como eles tão arretados?
+66 Aurora: Lá vou eu! Esses são os meus Pokémon de pedra, meu orgulho e minha alegria!
+67 Aurora: Mudando de assunto, sabe as Esferas que a gente desenterra?¶É, aquelas do Subterrâneo.¶Por que será que elas crescem quando ficam enterradas?¶Não é nada de mais, mas tu não acha esquisito, não?
+68 Aurora: Oxe, tu tem um tempinho?¶Que sorte te encontrar aqui! Posso te desafiar pra uma batalha?
+69 Aurora: ...A gente se atrapalhou nessa.¶Na próxima, te desafio pra uma corrida de cavar Fóssil no Subterrâneo.
+70 Aurora: Bora batalhar?¶Tu vai ver uma Aurora bem diferente da do Ginásio.
+71 Aurora: Hoje eu vou mandar um TYRANITAR.¶Ele é mais forte até que o AGGRON de painho!
+72 Aurora: Vixe... Essa resposta partiu meu coração.
+73 Aurora: Oxente, então tu quer batalhar?
+74 Aurora: Pokémon de antigamente...¶Fósseis que ninguém achou ainda...¶Será que, cavando Pindorama inteira, eu acho uns novos?
+75 Aurora: Só quando virei Líder é que entendi como painho é grande.¶Mas isso eu não digo pra ele nem amarrada.
+76 Iracema: Oi, tu tá bem?¶Vamos logo pra parte boa! Bora batalhar!
+77 Iracema: É isso mesmo!¶Uma batalha diz na hora se a pessoa tem passado bem!
+78 Iracema: Não vai batalhar? Tá sem vontade, é?¶Então vai lustrar as tuas insígnias. Quem sabe o teu dia brilha também.
+79 Iracema: Égua? Então tu quer batalhar?
+80 Iracema: Fora do Ginásio, uma Líder é só mais uma treinadora.¶Mas, aonde eu vou, tento ser forte do mesmo jeito.¶Não é justo com os meus Pokémon perder por minha causa.
+81 Iracema: Os meus Pokémon de Planta tão crescendo que só.¶Tô curiosa pra ver os teus também.¶Bora batalhar? Bem rapidinho?
+82 Iracema: Não nego que o tipo Planta tem um monte de fraqueza.¶Mas vou te mostrar que não é só isso que decide!
+83 Iracema: Ah, sério?¶Logo agora que as minhas plantinhas tão tão fortes...
+84 Iracema: Os meus Pokémon de Planta tão crescendo que só.¶Vem, bora batalhar! Rapidinho, tá?
+85 Iracema: Aliás... Tu já foi naquele Casarão Velho?¶Eu? Ah, sabe como é, tenho o trabalho de Líder e tal...¶Bom, na verdade, tô aqui treinando... ...Tô aqui passeando...¶Ahahaha! Nem liga pra mim!
+86 Cosme e Damião: Até que enfim, caraca!¶Tu vai desafiar a gente. E a gente vai ganhar.¶Tu vai levar um susto com a nossa força!
+87 {SIZE 200}Ahahaha!!{SIZE 100}
+88 Cosme e Damião: Poxa... Que decepção. Que tristeza.¶Mas ó: se tu não aceita, tu não ganhou da gente, já é?
+89 Cosme e Damião: Dessa vez tu desafia a gente, né?¶Mas quem ganha somos nós.¶Tu vai levar um susto com a nossa força!
+90 Cosme e Damião: Tu é sinistro demais!¶Que alegria! Agora a gente tem um objetivo!¶É ganhar de ti! Esse foi o teu presente pra nós!
+91 Cosme e Damião: Ué? É tu? Não tá nos Concursos, não?¶Quem gosta de Concurso tem que desafiar a gente.
+92 Cosme e Damião: Batalha de Pokémon é sempre maneira.¶Sabe por quê? Porque é a hora em que a gente fala mais sério.
+93 Cosme e Damião: Não? Ah, tudo bem, valeu.¶Só de ver a tua cara a gente já ficou feliz.
+94 Cosme e Damião: E aí, qual vai ser? Se tu desafiar, a gente aceita!
+95 Cosme e Damião: A gente quer batalhar como quem brinca de roda.
+96 Dendê: Não me incomodo de perder pra mesma pessoa, não.¶Assim eu vejo o quanto eu e meus Pokémon mudamos.¶Por isso quero uma revanche agora, {0}.
+97 Dendê: Axé! Primeiro, o cumprimento ao pé do berimbau.¶{0}, vou jogar com tudo que eu tenho!
+98 Dendê: Ah...¶Já tava na ginga pra batalhar. Murchei um pouco...
+99 Dendê: Diga, {0}. Será que quer jogar uma batalha?
+100 Dendê: Adoro vir aqui, camará.¶O avô do Breno cozinha pra gente, e é tudo gostoso.¶E ainda pode comer à vontade. Não é uma beleza, {0}?
+101 Dendê: Andar com os Pokémon me deu força pra seguir.¶Por favor, {0}, aceite o meu desafio!
+102 Dendê: Então lá vamos nós, {0}!
+103 Dendê: Certo! Entendi!¶Vamos treinar muito mais pra jogar com você, {0}.
+104 Dendê: {0}! Sei que tô insistindo, mas aceite o nosso desafio!
+105 Dendê: Oi, {0}!¶Dizem que andar descalço faz bem pra saúde.¶Pensando bem, todo Pokémon anda descalço.
+106 Januário: O que é que se faz aqui?¶Pelo que vejo, só resta batalhar!
+107 Januário: Os meus Pokémon aprenderam passos novos de Água!¶Vamos ver como tu te sais na correnteza!
+108 Januário: Então recebe a minha canção! Hã-ham!¶Meu palco é o mar revolto. ♫ As ondas altas me criaram.¶Gira! Gira! Januário! Gira! Gira! Januário!¶Sou a maré que chega e leva tudo embora!¶Apaga o fogo, Januário! Foge do raio, Januário!¶Ah, ah, aaaah! Meu palco é o mar. ♫
+109 Januário: Não precisamos de palavras.¶A gente se entende é na batalha!¶Quem treina é assim!
+110 Januário: Uma batalha em que os dois se alegram, sem ligar pra quem ganhou...¶É isso que eu busco.¶Um dia quero batalhar com o mundo inteiro...¶Não é mesmo, {0}?!
+111 Januário: Muito bem! Como tu tá?¶Os meus Pokémon treinaram na água braba da tempestade!¶Aguentam tudo que tu jogar e ainda te puxam pro fundo!¶A vitória é nossa! Vem, vamos dançar!
+112 Januário: Assim é que se fala! Pode vir!
+113 Januário: Opa!¶Tu escorregou feito peixe, {0}!
+114 Januário: E então? Vamos ou não vamos batalhar?
+115 Januário: Por mais que eu treine, sempre tem alguém mais forte.¶Quanto mais forte eu fico, mais longe parece a meta.¶O caminho é duro e comprido. Não acaba nunca.¶Mas do meu lado tão sempre os meus Pokémon. A cada passo!
+116 Bento: Já enfrentei muita gente no meu Ginásio.¶Passei dias na Ilha do Ferro, treinando e pensando na vida...¶Agora tenho certeza de que derrubo a sua defesa.¶Me dá uma revanche, meu rei?
+117 Bento: É batalhando com os fortes que a gente se tempera.¶Um brinde ao nosso duelo!
+118 Bento: Quando você foi no Ginásio, tinha um brilho no olho que agora sumiu.
+119 Bento: Agora tenho certeza de que derrubo a sua defesa.¶Me dá uma revanche, meu rei?
+120 Bento: Treinei na Ilha do Ferro, socando aço sem parar, junto com os Pokémon...¶Guahahahaha! Ainda dá pra endurecer mais!
+121 Bento: Desde que perdemos pra você, não paramos de treinar.¶Acho que consertamos as falhas.¶Me dá outra revanche?
+122 Bento: Obrigado, meu rei!¶Os meus Pokémon tavam doidos por outra chance, que nem eu!
+123 Bento: Guahahaha! É uma pena, mas tá certo!¶Batalhar com você ensina muito. A gente tava animado.
+124 Bento: Me dá outra revanche?
+125 Bento: Aff... Faltou pouco de novo...¶Será que eu chamo minha filha Aurora pra treinar comigo...?¶Não, que vergonha... Hum... Que dilema...
+126 Bento: ...Será que aquela Aurora acha que passa o próprio pai?¶Acho que ainda preciso melhorar...¶Ah, é você! Nem ligue pra mim. Fique à vontade.
+127 Jurema: Oi, piazada! Beleza?¶Aposto que não adivinha o que eu tô pensando!¶Já te conto: quero batalhar com você!
+128 Jurema: Dessa vez a Jurema vai vencer na raça!
+129 Jurema: Ué... A minha raça te assustou?
+130 Jurema: Escuta, escuta. Você vai batalhar com a Jurema, né?
+131 Jurema: Nossa, que cachecol mais lindo o teu.¶Queria ter um assim, daí.
+132 Jurema: A Jurema tá pegando fogo!¶Tô fervendo!¶Dá pra derreter até Pokémon de Gelo!¶Preciso de uma batalha pra esfriar!
+133 Jurema: Beleza! Vou mostrar como a Jurema é boa...¶Quer dizer, como os meus Pokémon são bons!
+134 Jurema: Ahhh!
+135 Jurema: Você quer mesmo batalhar comigo, né?
+136 Jurema: Ahhh! Chega!¶Vou treinar até eu mesma dar um Soco Focado!
+137 Seu Faísca: Os seus Pokémon... Dá pra sentir a força deles!¶E você também sente a dos meus, né, meu?¶Deixa a gente batalhar com você!
+138 Seu Faísca: É isso! Que sensação eletrizante!¶Bora! Vai voar faísca!
+139 Seu Faísca: Ah, qual é, meu. Não me decepciona...
+140 Seu Faísca: Hum? E aí? Quer batalhar, então?
+141 Seu Faísca: Ganhar me deixa feliz, perder me deixa bravo...¶Não é nenhuma novidade, mas é isso que me faz mais forte.
+142 Seu Faísca: O meu ELECTIVIRE quer adversário bom.¶Eu até imploro. Bora batalhar!
+143 Seu Faísca: Você! E eu! Vai voar faísca!
+144 Seu Faísca: É, meu, um ELECTIVIRE assusta mesmo. Eu entendo...
+145 Seu Faísca: Hum? E aí? Vai encarar o meu ELECTIVIRE? E ajudar os meus Pokémon a ficarem mais fortes?
+146 Seu Faísca: Tem Pokémon que a gente não tira da equipe nunca.¶O meu é o ELECTIVIRE...
+147 Clara: Ah, olá, {0}. É você que vai batalhar comigo hoje?
+148 Clara: Os meus Pokémon estavam loucos por uma batalha.
+149 Clara: Ah, mas os meus Pokémon estavam loucos por uma batalha...
+150 Clara: {0}, posso lhe pedir uma batalha?
+151 Clara: Obrigada, {0}!¶Graças a você, os meus Pokémon queridos ficaram um pouco mais fortes.
+152 Clara: Faz muito tempo... não faz?¶Gostaria de batalhar comigo?
+153 Clara: Já aviso que os meus Pokémon são bem bagunceiros.
+154 Clara: Hihi...¶Se a gente batalhasse o tempo todo, os Pokémon iam se cansar, não é?
+155 Clara: ...Sim? Quer batalhar, afinal?
+156 Clara: Treinar não é fácil.¶Quanto mais a gente batalha, mais descobre.¶Mas, sabe? Eu amo os Pokémon por isso também!
+157 Mirela: {0}! Ensina a Mirela sobre Pokémon, por favor!
+158 Mirela: {0}!¶A Mirela vai mostrar que não se perde mais, {0}!
+159 Mirela: A Mirela ficou tristinha... Os Pokémon da Mirela estão mais fortes agora.
+160 Mirela: {0}, por favor? Ensina a Mirela sobre Pokémon!
+161 Mirela: {0}, ensina a Mirela sobre Pokémon outra vez!¶A Mirela quer ficar muito, muito forte, que nem {0}!
+162 Mirela: {0}! A Mirela ficou forte! Por favor! Batalha com a Mirela!
+163 Mirela: {0} vai levar um susto com a Mirela!
+164 Mirela: A Mirela ficou forte de verdade. A Mirela queria mostrar pra {0}.
+165 Mirela: Vai batalhar com a Mirela?
+166 Mirela: {0}, você tá sempre com os seus Pokémon.¶É por isso que é tão forte. A Mirela tá começando a entender!
+167 Ramiro: Você e eu treinamos Pokémon.¶Deixemos a conversa de lado e vamos direto à batalha.¶É o meu estilo!
+168 Ramiro: Batalhar é o nosso jeito de dizer olá!
+169 Ramiro: Tudo bem. E então, quais as novidades?
+170 Ramiro: Viu? Sem batalha, parece que falta alguma coisa, não é?
+171 Ramiro: Conheça o adversário.¶Se você sabe quais Pokémon ele tem e que golpes eles usam...¶Com uma informação dessas, a chance de vencer é bem maior.
+172 Ramiro: Oi. Quanto tempo.¶Se não for incômodo, quero lhe desafiar para uma batalha agora mesmo.
+173 Ramiro: Vamos com tudo para derrubar os seus Pokémon.
+174 Ramiro: Ah, certo. Então esperamos você estar no ponto.
+175 Ramiro: Esse olhar... Quer dizer que agora vai?
+176 Ramiro: Se eu não estivesse na Ilha do Ferro naquele dia...¶Se você não tivesse chegado lá naquela hora...¶Talvez nunca nos conhecêssemos. Ou seria em outro lugar?
+177 Morgana: Eu... Posso batalhar?
+178 Morgana: ...Tá. Vou dar o meu melhor.
+179 Morgana: ...Ah? ...Você sabe ser cruel assim?
+180 Morgana: ...E então? Vamos batalhar?
+181 Morgana: ...Você é tão forte. Isso me deixa feliz.¶...Não sei por quê. Que sensação estranha...
+182 Morgana: ...Ah? Uma batalha? Comigo?
+183 Morgana: ...Tá. Eu...não vou perder...!
+184 Morgana: ...Ah, você. Tô começando a não gostar um pouco de você.
+185 Morgana: ...Se não quiser batalhar, talvez eu não volte...
+186 Morgana: ...Talvez eu goste de batalhar com você.¶...Um pouco. Só um pouquinho de nada.
+187 Breno: Ehehehe! Até que enfim! Sem perder tempo! Bora!
+188 Breno: ...Já vou avisando. Eu sou muito forte, sério. Pode fazer cara de espanto!
+189 Breno: Hã, o quê? Aí você me desanima.¶Bom, já que tá aqui, relaxa, fica à vontade e tal.
+190 Breno: O quê? O quê?! Então a gente vai batalhar?
+191 Breno: Ufa! Demais!¶Acho que vou melhorar o meu time na Torre de Batalha.
+192 Breno: Um: não tem atalho no caminho dos Pokémon!¶Dois... Ah, esquece, bora!
+193 Breno: Tô sentindo os meus Pokémon tremendo dentro das Poké Bolas!¶É de vontade, não é de medo!
+194 Breno: Ei! Este lugar! Não se chama Campo de Batalha à toa!
+195 Breno: E aí? Agora deu vontade de batalhar?
+196 Breno: Ufa! Demais!¶Acho que vou melhorar o meu time no Monte das Almas!
+197 Tá cheio de livro ilustrado de Pokémon.
+198 Será que esses livros são para os Pokémon lerem?
+199 Tá abarrotado de livros e álbuns de fotos de Pokémon.
+200 Revistas de Pokémon!¶Amigo Pokémon... Manual do Pokémon... Pokémon Fofinhos...
+201 A lixeira tá vazia.
+202 As prateleiras estão lotadas de produtos coloridos de Pokémon.
+203 Tem um monte de itens práticos. Todos parecem úteis.
+204 As prateleiras transbordam de tudo que é produto de Pokémon.
+205 Keila: Ah! É você, que me salvou!
+206 Mainha: Ô, oi, {0}.
+207 Keila: Peraí! Não! Sério?! A Joana é a sua mãe? Então você pode ser um talento dos Concursos?!
+208 Mainha: Ah, isso eu já num sei.¶Nunca falei de Concurso com {0}.¶Mas ói, que surpresa, ocês se conhecem.
+209 Keila: Ah, é mesmo!¶Preciso agradecer por aquela hora. Fica com este Acessório.
+210 Keila: Põe esse Acessório no seu Pokémon antes de um Concurso.¶Dá um toque de classe e de glamour.¶Eu sou jurada dos Concursos. Vem se divertir de um jeito diferente.¶Se bater a insegurança, a gente também tem treino.
+211 Então tá, Joana, até mais!
+212 Mainha: Levou um susto de me ver aqui, {0}?¶Bateu um tédio, aí eu vim passear uns dias em Baía Bela.¶Eu também num esperava te ver aqui, meu bem!¶Mas ocê vai entrar em Concurso? Com essa roupa, num pode!¶Se o Pokémon vai todo enfeitado, ocê num pode ir de roupa de todo dia.¶Põe isto aqui, pra ficar nos trinques.
+213 {0} recebeu um Terno!
+214 {0} recebeu um Vestido!
+215 Mainha: Vai ficar uma beleza. Fui eu que escolhi, uai.¶Aproveita os Concursos, meu bem!¶Neles, ocê vai ver os Pokémon de um jeito diferente.¶Vai abrir os seus olhos. Até logo!
+216 Oi? Falou com a gente?¶Ah, veio pros Concursos? Então se diverte à beça.¶Aliás, os Líderes do Ginásio de Baía Bela também participam.¶E são sinistros, caraca!¶Os Líderes somos nós, Cosme e Damião, é claro!¶Hmm, deixa a gente ver... Tu também parece forte pra caramba.¶Já é, então! A gente te espera no Ginásio!
+217 Tu vai entrar nos Concursos? Mas cadê o teu Pote de Poffin?¶Sem ele, vai ser difícil ganhar.¶Mas, se tu quer mesmo, vai fundo.¶E não custa dar uma treinada no balcão da direita.
+218 Tu vai entrar nos Concursos? E já tem o Pote de Poffin, valeu!¶Então toma este Poffin maravilhoso!
+219 {0} recebeu um Poffin Suave!
+220 O Poffin Suave foi guardado no Pote de Poffin.
+221 Dá esse Poffin pro Pokémon que tu vai levar pro Concurso.¶Ah, e um conselho: vai lá e encara!¶Mas o melhor jeito de se preparar é treinar primeiro.¶O treino é no balcão da direita.
+222 Dá esse Poffin pro Pokémon que tu vai levar pro Concurso.¶Ah, e um conselho pra ti: vai lá e encara!¶Só que o melhor jeito de se preparar é treinar primeiro.¶O treino é no balcão da direita.
+223 Que nem tudo na vida, o básico é importante.¶Pra ganhar Concurso, tem que treinar!
+224 Ih, o teu Pote de Poffin tá cheio.
+225 Ih, o teu Pote de Poffin tá cheio. Te dou outra hora.¶Ah, e um conselho: vai lá e encara os Concursos!¶...Isso não é bem uma tática. É melhor treinar antes.¶O treino é no balcão da direita.
+226 Pokémon que come Poffin vai melhor na prova de Visual.¶Preciso aprender a fazer uns Poffins gostosos na Casa do Poffin!
+227 O Concurso tem três partes: Visual! Dança! E Atuação!¶Quem participa ganha nota nas três, hohoho!
+228 Eles põem a foto de quem ganha!
+229 É uma moldura para retrato de Pokémon.
+230 No Visual, enfeita bem o teu Pokémon, com Acessórios que combinem com o tema.¶Quer dizer que quem tem muito Acessório sai na frente.
+231 Na Dança, o teu Pokémon tem que imitar direitinho os passos de quem puxa a dança.
+232 Na Atuação, o Pokémon precisa dos golpes certos.¶Mas mais importante ainda é escolher bem o jurado.¶Se todo mundo se apresenta pro mesmo, o teu Pokémon impressiona menos.
+233 No Concurso de Estilo, tem que mandar um golpe estiloso! O jurado fica doidão!¶Se a empolgação dele chega no máximo, tu ganha um bônus gigante! Sinistro!
+234 Iara: Ei, {0}? O professor me contou uma coisa.¶Pode ser que DIALGA ou PALKIA apareça no Altar das Nuvens!
+235 Iara: Oi, {0}!¶Cê conhece a Vó Sinhá, de Palafita, né?¶Ela falou que tem uma coisa importante pra te contar.
+236 Iara: Oi, {0}! Deixa eu ver a sua Pokédex?¶...¶Nossa Senhora! Cê já viu todos os Pokémon de Pindorama!¶Vamo mostrar a sua Pokédex pro Prof. Jacarandá!
+237 Iara: Ei, {0}, cê já conversou com a minha irmãzinha?
+238 Iara: Ô, {0}, cê conhece a Janete?¶Ela mora em Baía Bela.¶Todo mundo que treina devia ir lá conhecer.¶É ela que cuida do Sistema de Caixas Pokémon.¶Ela é bão demais!
+239 Iara: Uai! {0}, cê tem um Poké Radar?¶Eu também tenho!¶Vou te ensinar a usar. Vem comigo na Rota 202!
+240 Iara: Oi, {0}! E o Poké Radar?¶Quando cê usa, às vezes mexe mais de uma moita?¶Ouvi falar que as moitas mais longe dão mais chance de vir o mesmo Pokémon de novo.
+241 Iara: Às vezes uma moita brilha quando a gente usa o Poké Radar.¶Dizem que ali tem um Pokémon de outra cor!¶Será que é verdade?
+242 Iara: Então, {0}.¶Eu também tô ajudando o professor com a Pokédex Nacional.¶Pegar Pokémon é difícil às vezes, né?¶Mas é divertido demais da conta!
+243 Iara: {0}!¶{0}, {0}, {0}!¶Parabéns por completar a Pokédex Nacional!
+244 Iara: Hoje, por acaso... é o seu aniversário, {0}?
+245 Iara: Hihi... Parabéns, {0}! Muitos anos de vida!
+246 Iara: Uai, num é?¶Por que será que eu achei que era hoje?
+247 Iara: {0}! O professor me contou!¶Parabéns pela Liga!
+248 Caíque: Ei, {0}! O professor me contou um trem legal.¶Ele acha que DIALGA ou PALKIA vai aparecer no Altar das Nuvens!
+249 Caíque: Oi, {0}!¶Cê conhece a Vó Sinhá, de Palafita, né?¶Ela falou que tem um trem pra te contar.
+250 Caíque: Ei, {0}! Deixa eu ver a sua Pokédex.¶...¶Nossa! Cê já viu todos os Pokémon de Pindorama!¶Tem que mostrar essa Pokédex pro Prof. Jacarandá!
+251 Caíque: Ei, {0}, cê já viu a minha irmãzinha?
+252 Caíque: Ei, {0}, cê já conheceu a Janete?¶Ela mora lá em Baía Bela.¶Quem treina Pokémon tem que ir lá.¶Afinal, é ela que cuida do Sistema de Caixas Pokémon.
+253 Caíque: Uai! {0}, cê também tem um Poké Radar?¶Legal! Vou te ensinar a usar! Vem na Rota 202!
+254 Caíque: Oi, {0}! O Poké Radar tá funcionando?¶Quando cê usa, às vezes mexe mais de uma moita?¶Reparou que as moitas mais longe dão mais chance de vir o mesmo Pokémon¶de novo?
+255 Caíque: Às vezes uma moita brilha quando a gente usa o Poké Radar.¶Dizem que ali tem um Pokémon de outra cor!¶Será que é verdade?
+256 Caíque: Então, {0}.¶Eu também tô ajudando o professor com a Pokédex Nacional.¶Pegar Pokémon é difícil às vezes, né?¶Mas eu também me divirto demais!
+257 Caíque: {0}!¶Nossa! Nem sei o que dizer! É bão demais da conta...¶De coração, parabéns por completar a Pokédex Nacional!
+258 Caíque: Ei, {0}? Hoje num é o seu aniversário, não?
+259 Caíque: Eu sabia! Parabéns, {0}! Ó, eu gosto demais da nossa amizade!
+260 Caíque: Hã? Num é?¶Uai, por que eu achei que era? Que trem esquisito.
+261 Caíque: {0}! O professor me contou a novidade!¶Parabéns pela Liga!
+262 Iara: Então, eu tava pensando... Aqueles Pokémon que cê encontrou, {0}...¶Será que foram eles que criaram Pindorama?
+263 Caíque: Então, eu tava pensando... Aqueles Pokémon que cê encontrou, {0}...¶Será que foram eles que criaram Pindorama?
+264 {0}: Até que enfim, {1}! Que demora! A multa é de 100 milhões!¶Ah, esquece a multa. Vem comigo, vai!
+265 {0}: {1}, eu tentei entrar no Parque de Batalha, que é bem aqui.¶Aí esses caras vieram encher o meu saco.¶Falaram que querem testar se eu sou bom o bastante e tal.¶Como se eu precisasse provar alguma coisa! Então, vamos em dupla.¶Que nem no Altar das Nuvens. Vamos mostrar pra eles quem a gente é!
+266 {0}: Isso, é assim que se fala!¶Um da Elite dos Quatro e um Líder. A gente dá conta!
+267 {0}: Ei, sério, posso falar uma coisa?¶Que história é essa? Me ajuda aí!¶Vai, eu tô numa enrascada. Preciso de você!
+268 {0}: Vamos mostrar pra eles a nossa força!
+269 Jaú: E aí! Quanto tempo, hein!¶Não sei o que o seu amigo apressadinho andou falando...¶Mas a gente não tá aqui por maldade, não.¶O Parque de Batalha aí atrás junta os melhores Treinadores.¶A gente tá sendo legal de deixar vocês verem se dão conta!¶Deviam até agradecer!
+270 Seu Faísca: Você só quer entrar no Parque, né?¶Foi mal pelo meu amigo. Ele tá viajando, meu...
+271 Jaú: Que situação quente! Isso aqui tá fervendo!¶Jaú, o mestre do Fogo, vai testar vocês! Mostrem como a alma de vocês queima!
+272 Seu Faísca: Não sei como fui me meter nessa, mas...¶Mostra o talento que te fez vencer a Liga Pokémon!
+273 Jaú: ... ...¶... ...¶... ...
+274 Seu Faísca: Ei! Não vai apagar agora, meu! Aí você só atrapalha.
+275 Seu Faísca: Hahaha! Foi demais!¶A nossa dupla não deu conta, mas você também tá bem mais forte.¶Promete que a gente repete. Deixa que eu levo esse carvão apagado pra casa.
+276 {0}: Viu? Fiquei bem mais forte, né?¶Beleza, tô indo pro Parq...
+278 Que confusão é essa?!
+279 {0}: Mas o quê...¶{SIZE 200}...Pai?!{SIZE 100}
+280 Januca: Hã? Ah!¶Se não é {0}! Que grandão você ficou!¶E {1} também! Quanto tempo que a gente não se vê!
+281 {0}, a sua mãe falou que você tinha vindo pra Zona de Batalha.¶Aí eu vim correndo atrás de você.¶E então, vocês dois vão encarar o Parque de Batalha?¶O Parque tem cinco instalações só de batalha.¶Cada uma com as suas regras, uma bem diferente da outra.¶E só quem é bom vence nelas, claro.¶Bom, fico feliz de ver que vocês dois estão bem.¶Vou voltar pro meu lugar, na Torre de Batalha.¶Fico esperando o desafio de vocês.
+282 {0}: O meu pai é da hora, né? No fim das contas, é. Você também acha, né?¶Ele é um Ás do Parque. É o Magnata da Torre!¶Eu quero ser da hora que nem o meu pai!¶{1}, foi só por isso que eu resolvi treinar Pokémon!
+283 Ai, o que é que eu faço?¶Desafio agora? Ou treino mais um pouco?
+284 Beleza! Decidi! Vou ficar mais forte! Muito mais!¶Finalmente cheguei aqui! Agora não precisa de pressa.
+285 Oxe, quem são vocês?¶Por que um da Elite dos Quatro e um Líder iam querer batalhar com vocês, macho?
+286 Ei, ei. Vi a batalha de vocês agora.¶Você é diferente, hein? Ganhar da Elite dos Quatro assim.¶Ah, é, oi. O meu nome é Breno.¶Eu treino lá na Vila do Sertão ou no Monte das Almas.¶Aparece lá. Vai ficar mais forte, com certeza!
+287 Então, oi, eu sou o Breno. Aff, aquele moleque não ganha de mim.¶E aí, você conhece aquele ligeirinho?¶Vai atrás dele e fala pra não brincar com o vulcão.¶Ah, mas quer saber?¶É melhor você também dar uma treinada na Torre de Batalha antes.¶Senão, acho que nem chega no vulcão.¶Até mais!
+288 A gente aprende muito vendo batalha dos outros, macho.¶Não vejo a hora de assistir um da Elite dos Quatro com um Líder!
+289 Nem acredito que vou ver uma batalha com os melhores!¶É o que dá morar bem na frente do Parque.¶Eita, que sorte a minha!
+290 Numa batalha de dois contra dois, tem muita coisa pra pensar.¶É aí que se vê quem sabe das coisas.
+291 Será que o Seu Faísca e o Jaú são amigos mesmo?¶Dizem que eles só fazem é discutir.
+292 Um da Elite dos Quatro e um Líder... Eita, dupla arretada!
+293 Diga aí! Tu tem uma Pokédex, é?¶Quem te deu deve tá esperando tu completar todinha.
+294 Diga aí! Já foi no Parque de Batalha?¶É um lugar bom de aprender os segredos das batalhas.¶Tipo qual Pokémon luta com qual golpe e coisa e tal.
+295 Olha o tamanho dessa Torre de Batalha...¶É um paredão na frente de todo mundo que treina.
+296 Batalhei com muita gente nesses anos.¶Até peguei confiança no que eu sei fazer.¶Mas o mundo é grande demais. Vencer na vida não é fácil, não!
+297 Por causa do vulcão, a terra aqui é cheia de pedra.¶É tanto sobe e desce que dificulta a caminhada.
+298 Às vezes a Elite dos Quatro da Liga Pokémon aparece aqui!
+299 Os teus Pokémon são lá de Pindorama, né, bichim?¶São diferentes dos que a gente vê por aqui.
+300 Ficar forte é um negócio que não tem fim!¶Inventei agora, mas ficou bonito, não ficou?
+301 E aí? Quer navegar pra Serra Geada?
+302 Pois então, levantar âncora!
+303 Ah, é. Tu prefere voar pra todo canto na pressa.
+304 Quando chego num lugar novo, fico ansioso com o que vou descobrir.¶Mas os lugares onde eu já fui...¶Até eles me surpreendem com coisa nova!
+305 Hum! Uma Super Vara é boa demais!¶Tu não acha?
+307 Onde tiver água, tenta a sorte na pescaria.
+308 Tu não gosta de pescar, não?
+309 O quê? Um conselho de pescaria?¶Pois eu te digo. É tudo vara e jeito!
+310 Ilha da Jangada|Batalha que não acaba mais
+311 Parque de Batalha à frente|Busque a glória com os Pokémon!
+312 Rota 225 à frente|O caminho dos desafios
+313 {0}: Ei, {1}!¶Não é só você que tá ficando mais forte, não!¶Vou provar! Se prepara pra batalhar!
+314 {0}: ...! Mas tudo bem.¶{1}, quanto mais forte você fica, mais forte a gente pode ficar também.¶Com Pokémon não tem fim. É isso que eu tô dizendo, {1}.
+315 Que item um Pokémon deve segurar? É uma pergunta importante.¶E tem mais uma coisa pra pensar.
+316 É melhor aumentar o ponto forte do Pokémon?¶Ou proteger o ponto fraco?¶É o dilema de toda vez que dou um item pra um Pokémon segurar.
+317 Um item que garanta que tu nunca vai perder...¶Isso ninguém vende, não.
+318 Até daqui dava pra ver o topo do Pico da Neblina.¶Muita gente nem reparou no que aconteceu lá, mas eu reparei.¶Só que não sei dizer direito o que foi.
+319 Aqui todo mundo é doido por batalha.
+320 Cada um é cada um, e eu sou eu. Não gosto que me comparem.¶Mas às vezes, se comparando, a gente aprende sobre a gente mesmo.¶Por isso, dá uma olhada no Terminal Global, em Ouro Velho.
+321 O Parque de Batalha é mesmo brabo que nem dizem...¶Nenhuma das instalações é moleza, macho.
+322 Os melhores do país...¶Não, os melhores do mundo se juntam na Zona de Batalha.
+323 Pra me fortalecer! Pra fortalecer os meus Pokémon! Foi só por isso que eu vim!
+332 Antigamente, só os mais brabos vinham pra Zona de Batalha.¶Chamavam a gente de doido, de se juntar num lugar desses.¶Nem parece o mesmo lugar.¶A Ilha da Jangada e a Vila do Sertão surgiram da noite pro dia.
+333 Ele era um dos doidos lá dos primeiros tempos¶da Zona de Batalha. Bom, eu também era.
+334 TORCHIC: Tchiic tchic!
+335 Eu sou o Especialista em Itens! Domino a arte dos itens!¶Os seus Pokémon... seguram algum item?¶Quanto melhor o item, mais fortes eles ficam.¶Tenho uns itens dignos de recomendar. Quer saber?
+336 Qual item quer que eu explique?
+337 Tem muitos outros itens, é claro.¶O item certo também depende da sua tática.¶No fim, só digo uma coisa: só se sabe testando!
+338 Fruta Lum!¶Segurada por um Pokémon, cura na hora qualquer condição.¶Tipo sono, paralisia, confusão e por aí vai.¶Mas é uma fruta, então some quando é usada.
+339 Cinta de Foco!¶Com ela, um Pokémon de PS cheios não cai com um golpe só.¶Ele aguenta o ataque e fica com 1 PS.¶Pra quem pensa na tática, ganhar mais um turno faz toda a diferença!
+340 Faixa de Mestre!¶Aumenta para 120% a força dos golpes supereficazes.¶É boa para um Pokémon que sabe golpes de vários tipos.
+341 Esfera da Vida!¶Aumenta para 130% a força de todos os golpes do Pokémon!¶Porém! A cada golpe, ela gasta 10% dos PS de quem segura.
+342 Lenço da Escolha!¶Aumenta a Velocidade do Pokémon para 150%!¶Mas cuidado: ele só vai poder usar um golpe.
+343 Faixa da Escolha!¶Aumenta o Ataque do Pokémon para 150%.¶Cuidado: não muda nada no Ataque Especial. Não se engane.
+344 Óculos da Escolha!¶Aumenta o Ataque Especial do Pokémon para 150%.¶Cuidado: não muda nada no Ataque. Não se engane.
+345 Quentinha!¶No fim do turno, depois dos golpes dos dois lados, recupera uns 6% dos PS.¶Numa batalha apertada, esses PS podem decidir tudo.
+346 FRUTA LUM
+347 CINTA DE FOCO
+348 FAIXA DE MESTRE
+349 ESFERA DA VIDA
+350 LENÇO DA ESCOLHA
+351 FAIXA DA ESCOLHA
+352 ÓCULOS DA ESCOLHA
+353 QUENTINHA
+364 Alguém bateu o meu recorde de captura!¶Vou recuperar o recorde e o meu lugar no ranking!
+365 Deve ser bão demais ficar em primeiro aqui!¶Acho que vou entrar nuns Concursos com o meu parceiro.
+366 Eu quase num ganho batalha... Mas nem ligo.¶Tô atrás do recorde mundial de pesca Pokémon!
+367 Foi mal, ainda tô ajustando esse trem aqui.
+368 Aqui dá pra ver o ranking da turma do seu grupo.¶Aí eu me esforço mais, porque num aguento perder pros amigos!
+369 Esse ranking é bão!¶Vou fazer um grupo e competir com os meus melhores amigos!
+370 Olá, obrigada por tirar um tempinho para nos visitar.¶Para qual andar vamos?
+374 Desculpe, já estamos nesse andar.
+375 Chegamos!
+377 Ensinar o golpe {1}?
+378 Desistir de ensinar um golpe novo a {0}?
+381 1{PAUSE 20}, 2{PAUSE 20} e{PAUSE 20}... {PAUSE 20}... Puf!{WAIT 3}{WAIT 5}¶{0} esqueceu {1}.¶E...
+382 {0} aprendeu {1}.{WAIT 4}{WAIT 2}
+385 Quer que o golpe {0} seja esquecido?
+386 Qual golpe {0} deve relembrar?
+387 Relembrar o golpe {1}?
+388 Desistir de fazer {0} relembrar um golpe?
+389 {0} relembrou o golpe {1}!
+390 {0} quer relembrar o golpe {1}.¶Mas {0} não pode saber mais de quatro golpes.¶Apagar um golpe para dar lugar a {1}?
+391 {0} relembrou o golpe {1}.{WAIT 4}{WAIT 2}
+392 Desistir de relembrar {1}?
+393 {0} não relembrou o golpe {1}.
+394 {2} entregou uma Escama Coração em troca.
+395 Tudo bem fazer este Pokémon esquecer o golpe {0}?
+404 Vim de muito longe pra deixar o meu Pokémon ainda mais bonito.¶Assim ele vai me amar mais ainda. Hihi!
+405 Nada é bão demais pro meu Pokémon. Por ele, eu subo qualquer serra. Eu penso assim, uai.
+406 Ai, como eu queria ser do Clube das Fitas.¶O meu Pokémon querido ia viver um sonho!
+407 Do Clube das Fitas? Ocê? Sério?¶Como é que ocê juntou tanta Fita de Pokémon?
+408 Sabe que dá pra desenterrar umas coisas legais no Subterrâneo?¶Tão dizendo que agora tá saindo coisa nova e diferente.
+409 Ninguém me acredita, mas tem um bicho escondido em Águas Quentes.¶É o dono da região! Cê tem que acreditar!¶Se acredita, pega a Super Vara e vai pescar.¶Vai que ocê pega esse dono de cair o queixo!
+410 Psiu, ô viajante! É, ocê! Quero que fique com esse Chalé!¶Ah, não, peraí! Num é o que ocê tá pensando!¶Num é golpe, não, sô. Na verdade, ocê vai é me fazer um favor!¶É que me deram esse Chalé. Mas, sendo sincero, eu num preciso dele.¶Então num fala nada. É só balançar a cabeça que o Chalé é seu!
+411 Ufa, tirei um peso das costas.¶O dono antigo era de Hoenn, sabe?¶Juntou tudo que é pedra rara de Pindorama e voltou pra casa.¶Aí esse lugar sobrou pra mim, como se fosse presente.¶Vai entender cabeça de gente rica.¶Mas obrigado pela ajuda. Vem comigo, vem?
+412 Uai, ainda tá desconfiando de mim? Num posso nem reclamar.¶Ganhar um Chalé de graça... Dá pra desconfiar mesmo, concordo.
+413 Nada mal, né? Entra aí pra dar uma olhada.
+414 Jacarandá: Hum! Vim resolver uma coisinha aqui perto. Gostaria de descansar um pouco, se você deixar.
+415 Jacarandá: Hum! Agradeço a hospitalidade.
+416 Jacarandá: Hmm... Está escondendo alguma coisa?
+417 Aurora: Oi! Posso dar uma espiada no teu Chalé?
+418 Aurora: Valeu!
+419 Aurora: ...Oxe, desculpa. Tô atrapalhando alguma coisa?
+420 Iracema: Escuta, escuta! Vim te visitar! Posso entrar?
+421 Iracema: Oba! Bora logo!
+422 Iracema: Ah, é. Tu já deve ter compromisso.
+423 Dendê: ...Ô, camará, o seu Chalé... Posso dar uma olhada?
+424 Dendê: Opa, obrigado.
+425 Dendê: Ah... Bateu uma tristezinha...
+426 Bento: Guahahahaha!¶E o seu Chalé, meu rei? Me mostra tudo?
+427 Bento: Oba! Então bora ver!
+428 Bento: Eita! Que coração gelado!
+429 Águas Quentes|Descanso e diversão!
+430 Clube das Fitas|Só para sócios
+431 Um Chalé até que bonito
+432 Pra ser feliz, eu só preciso da minha TV. Mais nada.¶Sentado aqui, aprendo um tanto. Absorvo conhecimento!¶Aprendi do Mapa de Marcas do Pokétch, por exemplo.¶Dizem que ele mostra por onde andam os Pokémon viajantes.¶...Nunca vi nenhum, mas já ouvi falar.
+433 Deu ruim, sô! Tão dizendo que o vulcão vai explodir!¶Talvez eu tenha até que ir embora daqui!
+434 Os melhores de todo canto se juntam no Parque de Batalha.¶E num é só de Pindorama, não.¶Deve ser bão demais ganhar lá com o Pokémon preferido, que ocê mesmo pegou.
+435 Cê já viu todos os Pokémon de Pindorama! Que legal!¶Quando eu crescer, vou viajar com Pokémon!
+436 Sabia que tem um jeito certeiro de mudar o mundo?¶Planta bananeira, que o mundo vira de ponta-cabeça!
+437 Seja onde for no mundo!¶Seja quem for no mundo!¶Todo mundo conhece Pokémon! É maravilhoso demais da conta!
+441 ...Snif... Mil perdões.¶Este é um lugar exclusivo, só para poucos.¶Digamos que é um palco especial, para a nata da nata.¶Se quiser entrar, sugiro que comece juntando muitas Fitas.
+442 ...Snif... Mil perdões.¶Este é um lugar exclusivo, só para poucos.¶Digamos que é um palco especial, para a nata da nata.¶Se quiser entrar, sugiro que comece juntando muitas Fitas...¶...Espere! Minha nossa! Quantas Fitas!¶Perdoe a minha grosseria. Eu nunca sou assim!¶Se nos der a honra, gostaríamos de lhe convidar...¶Ah, não, não! Precisa entrar já para o clube de verdade!¶{0} entrou para o clube sem poder dizer nem sim nem não!
+443 Boas-vindas! Que alegria receber você, {0}.¶Espero que aproveite o ambiente e os serviços de luxo que só nós oferecemos.
+444 Boas-vindas.¶Posso lhe mostrar as nossas Fitas importadas, da melhor qualidade?¶Elas só existem aqui.¶{0}, que tal uma para o seu Pokémon?¶Agora mesmo, posso oferecer a Fita Deslumbrante.¶Por apenas $10.000, ela é sua.
+445 Boas-vindas.¶Posso lhe mostrar as nossas Fitas importadas, da melhor qualidade?¶Elas só existem aqui.¶{0}, que tal uma para o seu Pokémon?¶Agora mesmo, posso oferecer a Fita Real.¶Por apenas $100.000, ela é sua.
+446 Boas-vindas.¶Posso lhe mostrar as nossas Fitas importadas, da melhor qualidade?¶Elas só existem aqui.¶{0}, que tal uma para o seu Pokémon?¶Agora mesmo, posso oferecer a Fita Real Deslumbrante.¶Por apenas $999.999, ela é sua.
+447 Boas-vindas... Ooh! É uma Fita Real Deslumbrante!¶{0}, que realeza! {2} está mesmo de deslumbrar!
+448 {0} comprou uma Fita Deslumbrante.
+449 {0} colocou a Fita Deslumbrante em {2}.
+450 {0} comprou uma Fita Real.
+451 {0} colocou a Fita Real em {2}.
+452 {0} comprou uma Fita Real Deslumbrante.
+453 {0} colocou a Fita Real Deslumbrante em {2}.
+454 Ah, por favor, {0}.¶Não se brinca com essa história de não ter dinheiro.
+455 Entendo. Volte sempre.
+456 Só de estar aqui dentro já é chique, viu?
+457 Queria que os homens cuidassem mais do jeito de se vestir...
+458 Uma mulher digna de andar com Pokémon... É isso que eu quero ser.
+459 SKITTY: Skiii!
+460 PSYDUCK: Guiauguiau!
+461 Em que podemos servir hoje? Que tal um dia de spa?¶O nosso tratamento deixa {1} mais feliz com você.¶Quer fazer uma sessão, {0}?
+462 Esperamos ver você de novo.
+463 Pois não. Por aqui, por favor...
+464 Vamos começar. Por favor, relaxe todos os músculos.
+465 Este óleo tem diamante dissolvido, para dar mais efeito.
+466 Esta espuma tem extrato de pérola.
+467 As toxinas do corpo saem com uma técnica de massagem estrangeira.
+468 O ar do salão tem perfume de ervas, para relaxar.
+469 Prontinho.¶Com o nosso tratamento, o seu bebê mimado gosta muito mais de você.
+470 Ah, mil perdões.¶Só podemos fazer uma sessão por dia para cada sócio.
+471 Prontinho.¶Com o nosso tratamento, o seu bebê mimado gosta mais de você.
+472 Prontinho.¶Com o nosso tratamento, o seu bebê mimado gosta um pouquinho mais de você.
+473 Aqui, um cliente não vê o outro.¶Assim, todos podem relaxar com os seus Pokémon.
+474 O nosso serviço é muito exclusivo. Só atendemos cinco sócios por dia.
+475 Ficamos famosos por aproximar os sócios dos seus Pokémon.
+476 Olá, obrigada pela visita.¶Para qual andar vamos?
+477 Hã... Já estamos nesse andar?
+478 No nosso restaurante, você aproveita mais do que a comida fina.¶Também pode batalhar. Bom apetite!
+479 Sinto muito. Já fechamos. Volte quando estivermos abertos.
+480 Antes do brinde, eu queria uma batalha...¶Mas parece que lhe falta um Pokémon para isso.
+481 Se quiser batalhar com a gente, traga mais Pokémon.
+482 Com uma modelo tão linda, com certeza vou pintar uma obra-prima!
+483 O que foi? Deseja batalhar?
+484 Perdemos a batalha... Mas um brinde à sua beleza, que nenhum quadro jamais vai captar!
+485 Ele disse que me pagava o jantar se eu fosse a modelo dele.¶Aí eu vim, mas ainda não decidi.
+486 Quando não consigo decidir, eu batalho para resolver!
+487 Decidi ser a modelo dele. Até me abriu o apetite!
+488 Pela minha arte, nenhum preço é alto demais...¶Dito isso, nossa, como esses pratos são caros...
+489 O que foi? Também está com fome?¶Ah, entendi, não é isso! Você quer batalhar!
+490 As minhas entradas esfriaram...
+491 Preciso ir devagar com essas entradas deliciosas.¶Não quero já estar cheia quando chegar o prato principal.
+492 Quero uma batalhinha leve para abrir o apetite.¶Aceita?
+493 As entradas não esfriaram...¶É para servir frio mesmo!
+494 Uma refeição não vale só pelo sabor.¶A apresentação, ou seja, a cor e a arrumação, é essencial.¶Em outras palavras, um bom prato é como uma obra de arte...
+495 E, nas batalhas de Pokémon, também quero ver beleza.¶Concorda comigo, não?
+496 Os pratos daqui não são só gostosos, também fazem bem.¶Dá para comer sem medo de estragar a silhueta.
+497 O prato principal de hoje está de lamber os beiços!¶Se for para comer assim, sou modelo quando quiserem!
+498 Me sinto culpada de só comer essas delícias.¶Também vou entrar na batalha!
+499 As modelos dos grandes quadros costumavam ser gordinhas.¶Então posso comer sem me preocupar com a silhueta!
+500 Se quiser nos desafiar, traga mais Pokémon.
+501 Se quiser batalhar com a gente, precisa ter pelo menos dois Pokémon!
+502 Na verdade, o meu pai é o cozinheiro daqui.
+503 O que é? Uma batalha? Bahaha... Acha que me vence?
+504 Perdemos, mas vamos brindar ao nosso futuro juntos assim mesmo!
+505 Nossa! O seu pai é o cozinheiro daqui?¶Que maravilha!
+506 Não contei para ele, mas o meu pai é o dono do hotel e do restaurante...¶Ah, mas isso não vem ao caso. Quer batalhar?
+507 Vamos brindar ao sucesso do restaurante!
+508 Tiro o chapéu para o meu pai: que entradas deliciosas!
+509 ...Será que está me chamando para uma batalha?¶Mas é claro! Nunca fujo de um desafio!
+510 Até que enfim. Agora dá para comer em paz.
+511 Sim! Este prato está à altura do hotel.
+512 Por favor, não conte ao meu par que o meu pai é o dono daqui.¶Se guardar segredo, eu batalho com você.
+513 O meu par fez o que pôde, mas você foi melhor do que nós dois.
+514 Fufufu, ela está adorando a comida do meu pai.¶Faz cara de sonho a cada garfada!
+515 Estou de ótimo humor! Claro que batalho com você.¶Foi por isso que veio falar com a gente, não foi?
+516 Nas batalhas, o meu talento não é lá essas coisas...¶Bem diferente da comida deliciosa do meu pai...
+517 Que sabor! Me lembra uma viagem que fiz pelo mundo.¶Meu pai e eu só comíamos nos melhores restaurantes.
+518 Essa comida maravilhosa me animou de verdade.¶Quer batalhar com a gente?
+519 A comida do seu pai tem uma coisa mágica.¶Parece que enche a gente de energia.
+520 Se quer testar o seu talento com a gente, é melhor trazer pelo menos mais um Pokémon.
+521 Ah, está nos chamando para batalhar? Que gentileza.¶Infelizmente, não dá para enfrentar nós dois com um Pokémon só.
+522 Proponho um brinde a muitos outros anos felizes juntos.
+523 Desde que me aposentei, viajo com a minha esposa.¶Nós dois gostamos de descobrir bons restaurantes.¶Você parece gostar de batalhas de Pokémon. Acertei?
+524 Bom, paciência. Vamos aproveitar o resto do jantar.
+525 À nossa saúde, à felicidade e à boa mesa! Tim-tim!
+526 Um brinde antes de comer abre o apetite, eu acho.¶Mas isso não importa. Você queria batalhar, não é?
+527 Boa comida e batalhas emocionantes de Pokémon...¶Como a minha vida é boa!
+528 Hum! Isto, sim, é especial!¶Parece que mal passou pelo fogo, mas na verdade foi feito com todo o cuidado!
+529 Quem é bom de garfo, como eu, sabe só de olhar se o prato é gostoso.¶Quer mesmo batalhar com um paladar tão exigente?
+530 Bom, paciência.¶Vamos erguer a cabeça e esperar pelo prato principal.
+531 Estas entradas estão simplesmente divinas!¶Me disseram que o prato principal vai ser fantástico!
+532 Pensei que era o prato principal chegando...¶Você quer é batalhar?
+533 As entradas estavam excelentes!
+534 Hum! O cozinheiro flambou no ponto certo!¶Que aroma, que sabor! A minha boca está em festa!
+535 Está nos desafiando no meio do jantar?¶É muita dedicação, ainda mais para alguém tão jovem!
+536 Ah... O jantar e a batalha me deixaram satisfeita.
+537 ...! Este molho!¶É um molho picante à moda de Hoenn, com Fruta Cheri ralada!
+538 Quer provar um bocadinho?¶... Ah, sim. Pokémon?
+539 Batalhar é bom, claro.¶Mas eu prefiro sair para comer bem.
+540 Se quiser batalhar com a gente, precisa ter dois Pokémon.
+541 Não tem dois Pokémon? Então a batalha fica para outro dia!
+542 Alice, é, bom, eu... Obrigado por ter vindo hoje...¶V-vamos brindar?
+543 Ela é a moça da loja de produtos Pokémon onde eu sempre vou.¶A gente está feliz demais junto. Quer batalhar com a gente?
+544 Ai, não, desculpa a gente ter perdido. Alice, você não ficou chateada?
+545 Fufu... Eugênio, você é tão diferente lá na loja.¶Quem diria que era tímido.
+546 Trabalho numa loja de produtos Pokémon porque amo Pokémon.¶Assim eu fico com eles o dia inteiro.¶E acabei ficando boa de batalha. Quer ver?
+547 Não ligo muito para ganhar ou perder.¶Ando com os meus Pokémon porque amo eles!
+548 Se os meus amigos souberem que saí com você, Alice...¶Acho que vão me odiar...
+549 Você também é fã da Alice?
+550 Alice, vendo esse seu sorriso...¶eu nem sei dizer se a entrada está gostosa!
+551 Como? O quê? Encontro?¶É... Eugênio... Você é um cliente querido e tal...
+552 ...Falei isso, mas confesso que o convite me deixou lisonjeada.¶Por isso aceitei.¶Vou deixar os meus Pokémon decidirem por este coração indeciso. Vamos batalhar?
+553 Sabe, é verdade o que dizem. Não há gente má entre os fãs de Pokémon!¶E isso vale para você e para o Eugênio!
+554 O nosso prato principal chegou. Pode aproveitar.¶Hoje a conta é minha!
+555 Vou vencer você e ganhar o prêmio em dinheiro!
+556 A carteira ficou vazia depois de pagar o prêmio...¶Ah, não, tudo bem! Não se preocupe! Ainda tenho um dinheirinho escondido!
+557 Eugênio, acho você meio sem jeito, mas muito sincero.
+558 Se eu fizer dupla com o meu par, pode dar uma combinação interessante.¶Acho que a batalha ia ser curiosa. O que me diz?
+559 A comida estava ótima, e a batalha foi divertida demais.¶Faço questão de dividir a conta.
+560 Se tiver dois Pokémon, eu e a minha mãe batalhamos com você.
+561 Aceito batalhar com o meu filho, o meu orgulho.¶Mas você precisa trazer mais Pokémon.
+562 O que eu vou querer hoje? Suco, sorvete, bolo e, e...
+563 Oi!¶Quer batalhar com a gente antes da comida gostosa?
+564 Não entendo. Gente grande sempre faz um brinde antes de comer.¶Pra quê? E cadê o brinde do cereal?
+565 Meu amor, mamãe está tão orgulhosa da sua nota na prova.¶Pode pedir o que quiser. É o seu prêmio, querido!
+566 Sabia? O meu menino não é só um gênio na escola, é um prodígio dos Pokémon também!¶Quer desafiar a gente para ver?
+567 Quero propor um brinde.¶Que o meu querido Estêvão tire outro 10 na prova!
+568 Nossa, eles trazem um prato de cada vez!¶Lá em casa não é assim!
+569 Eu faço a lição enquanto como. Posso batalhar a qualquer hora!
+570 Agora a gente vai comer essa delícia. Tchau, tchau!
+571 Só se fala na comida deste restaurante.
+572 Como disse? Quer batalhar agora?¶Bom, tudo bem. Não é que eu não goste.
+573 Obrigada por dar ao meu filho querido uma lição tão valiosa.
+574 Será que pai e mãe saem para comer assim?¶Tipo, sem levar os filhos.
+575 Mas tudo bem.¶Pra mim, batalhar é muito mais legal do que jantar chique!
+576 Mãe, faz isso lá em casa!
+577 Hoje é um dia especial, Estêvão.¶É para comemorar as suas notas ótimas!
+578 Ah? Uma batalha? Mas é claro. Por que não?
+579 A sobremesa já vem?
+580 Minha filha e eu sempre batalhamos juntos. Nada de um contra um.
+581 Eu e o papai podemos enfrentar você. Traz mais Pokémon.
+582 Um brinde à mamãe. Que ela tenha sempre saúde!
+583 Minha esposa está no hospital, esperando o bebê nascer.¶Como não sei cozinhar, vim com a minha filha.¶Que tal uma batalha antes de comer?
+584 A casa vai ficar bem mais barulhenta quando o bebê chegar com a mamãe.
+585 O que será que a mamãe vai trazer? Um menino? Uma menina?
+586 Se for menino, é meu irmão. Se for menina, é minha irmã.¶Eu vou ser a irmã mais velha, então preciso ficar boa em Pokémon!
+587 Bebezinho chora que nem Pokémon! Piyaaaah!
+588 Uau... Olhe essas entradas. Quanto luxo.
+589 Não sei cozinhar, admito na boa.¶Mas batalha de Pokémon... Aí, sim, eu me garanto.
+590 Vamos esquecer a derrota com essa comida deliciosa!
+591 Uau! Que comida mais chique!
+592 O papai cozinha mal pra caramba, aí a gente sai pra comer coisa boa!¶Você veio aqui pra batalhar?
+593 Nunca comi nada assim na vida.
+594 Chegou o prato principal!
+595 O que foi? Quer batalhar com a gente?
+596 Jocelina, tomara que o bebê tenha um coração tão bom quanto o seu.
+597 Queria que a mamãe estivesse aqui comendo com a gente...
+598 Foi a mamãe que me deu os meus Pokémon. Quer ver como são fortes?
+599 Da próxima vez, vamos vir todo mundo. O bebê também!
+600 Diz aí! Também quer aparecer na TV?¶Ah, é, foi mal! Você quer batalhar!¶Somos dois. Precisa ter pelo menos dois Pokémon.
+601 Se quer um autógrafo, vai ter que esperar a gravação acabar.¶Ah, e, se quiser batalhar, traga dois Pokémon, tá?
+602 Vamos começar filmando as bebidas, para testar a câmera.
+603 Hã? Chamar a gente pra batalhar numa hora dessas?
+604 Ah, não... As nossas bebidas ficaram mornas.
+605 A bebida de hoje é um suco fresquinho de Fruta Pecha, colhida hoje de manhã!
+606 Como? Pokémon?¶Tá, uma rapidinha, antes de gravar o programa.
+607 Acha que devemos ensaiar mais uma vez?¶A bebida de hoje é um suco fresquinho...
+608 Ei, essas entradas estão com uma cara ótima.¶Alguém me traz um borrifador, pra elas parecerem mais fresquinhas?
+609 Valeu, que rapidez!¶...Ué, cadê o borrifador? Ah, quer batalhar?¶Então tá. Eu topo!
+610 Filmar comida não é fácil. É bem técnico, na verdade.
+611 Que lindas! A câmera precisa chegar mais perto!
+612 Por favor, não fale comigo durante a gravação!¶Ah, peraí.¶Alguém invade o nosso jantar chique querendo batalhar...¶Gostei! Dá um drama à história!
+613 Darci, querido, tudo certo?¶Quando eu morder, quero a câmera bem na minha boca, tá?
+614 Uau... Então esse é o prato principal? Caramba!¶Vamos gravar logo, que eu também quero comer!
+615 Você tá rondando a gente faz tempo... Quer atrapalhar a gravação?
+616 Ai, não... Esfriou tudo enquanto a gente batalhava...
+617 Nhac!¶Hmm... É... leve, mas de sabor intenso... Derrete na boca... Um gostinho que fica, mas crocante... Nem doce demais, nem amargo... Não há palavras que cheguem!
+618 Não é fácil descrever a comida enquanto se come.¶Mas batalhar eu consigo, até no meio da gravação!
+619 Sabe o que é mais importante numa reportagem de comida?¶É ter um vocabulário...de dicionário!
+620 Só vou falar uma vez, então escute bem. Vou até falar devagar.¶Para enfrentar duas pessoas, é preciso ter dois Pokémon ou mais.¶Se trouxer mais Pokémon, posso pensar numa batalha...
+621 Ah, vai ter que trazer mais Pokémon pra batalhar com a gente!
+622 Mais um dia brilhante na Bolsa! Um brinde ao meu amuleto!
+623 Desde que estou com ela, só acerto na Bolsa.¶Estou surfando numa onda de sorte! Quer mesmo batalhar com a gente?
+624 É só um tropeço. Recupero isso fácil!
+625 Ooh! As suas ações subiram de novo? Você ainda não errou uma!
+626 O meu namorado é um gênio da Bolsa!¶Sabia? Quem tem essa sorte toda também é fera nas batalhas.¶Quer arriscar a sua sorte contra a dele?
+627 Foi uma derrota só. Na próxima, a gente recupera com uma vitória das grandes!
+628 Não precisa de técnica nenhuma.¶É só ler o que há no coração do outro.
+629 Quando digo “coração”, não falo do que a pessoa pensa.¶É de como ela quer que os outros a vejam.¶Você... quer que eu ache você forte, não é?
+630 Tive um mau pressentimento com essa batalha...
+631 Sério? Uuuh! Que máximo! Como você sabe dessas coisas?
+632 O meu namorado percebeu que, no fundo, eu sou uma menina assustada e sozinha!¶Com ele, acho que nunca perco. Quer tentar?
+633 Que incrível, você previu que ia perder!
+634 Vamos saborear esse luxo e pensar no que ele representa.¶Assim a gente se anima a continuar vencendo na vida!
+635 Para mim, existem dois tipos de gente.¶Quem encara o desafio e quem se esconde.¶Você é de encarar, acertei?
+636 Se eu previsse o futuro, seria o terror da Bolsa.¶Mas você sabe que isso não existe.
+637 Como você acerta tudo, toda vez?¶Você prevê o futuro de verdade?
+638 Tenho certeza de que ele tem um poder extrassensorial.¶E eu faço dupla com um cara desses. Quer mesmo encarar?
+639 Se não é previsão, então... Será que você veio do futuro?
+640 Um Pokémon só não basta para batalhar com a gente.
+641 Se trouxer dois Pokémon ou mais, a gente pode batalhar.
+642 Hmm... A cor desta bebida parece quase tóxica...¶Mas a minha análise indica que ela só tem ingredientes naturais.
+643 O que é? Quem é você?¶... ...Ah, sim, veio batalhar.
+644 O resultado da batalha é insignificante. Vamos beber.
+645 Ai, querido! Pare com isso!¶Num restaurante chique, e você quer analisar a comida?
+646 Ah, você treina Pokémon?
+647 Tim-tim, querido!¶Por favor, não vá analisar o que a gente bebeu!
+648 Interessante... Estas entradas são fascinantes.¶Fibra vegetal 20%, ferro 5%, proteína 35%. Cada vez mais curioso...
+649 O que é agora? Quer que eu analise o seu nível de habilidade?
+650 Sinto necessidade de analisar o que não conheço.¶Sabendo do que é feito, eu fico mais tranquilo.
+651 Ai, querido, precisa mesmo disso? Tira toda a graça da comida.¶Queria que você esquecesse a pesquisa quando a gente sai para jantar!
+652 A dedicação do meu marido à pesquisa sempre me impressiona.¶Quer batalhar com a gente?
+653 Se quer saber, eu prefiro nem saber do que não entendo. É mais simples.
+654 Pelos meus cálculos, o prato principal já devia ter chegado.¶Será que o fogo está baixo demais para um preparo eficiente?
+655 Ei, você! Vamos batalhar para passar o tempo!
+656 Trouxeram o prato principal enquanto a gente batalhava...¶O teor de calorias parece alarmante.
+657 Não adianta ficar impaciente com a comida, querido.¶Não foi para isso que você trouxe os seus Pokémon?
+658 Ah, que hora boa!¶Quer fazer uma batalha rápida com a gente?
+659 Ai, querido, se a gente exagerar nas calorias, é só gastar batalhando!
+660 {0} entrou no motor.¶{0} quer aprender {1}.¶Mas {0} não pode saber mais de quatro golpes.¶Apagar um golpe para dar lugar a {1}?
+661 Desistir de aprender o golpe {1}?
+662 {0} não aprendeu {1}.¶{0} saiu do motor.
+663 O golpe {1} vai ser esquecido. Tudo bem?
+667 Qual ROTOM você escolhe?
+668 Um Ovo não pode entrar no motor.
+669 Esse Pokémon não pode entrar no motor.
+670 {0} entrou no motor.
+671 {0} saiu do motor.
+672 Hum? Parece que ROTOM quer voltar à forma original.¶Chamar ROTOM para fora do motor?
+673 CHAMAR
+676 Esse ROTOM não está em nenhum motor.
+677 Havia um aparelho aqui. Aquele do motor esquisito.
+678 É um micro-ondas. Tem um motor esquisito nele.
+679 É um micro-ondas. Tem um motor esquisito nele.¶Hum? Parece que ROTOM quer entrar no motor.¶Deixar ele entrar?
+680 ROTOM desistiu, a contragosto, de entrar no motor do micro-ondas...
+681 É uma geladeira. Tem um motor esquisito nela.
+682 É uma geladeira. Tem um motor esquisito nela.¶Hum? Parece que ROTOM quer entrar no motor.¶Deixar ele entrar?
+683 ROTOM desistiu, a contragosto, de entrar no motor da geladeira...
+684 É uma máquina de lavar. Tem um motor esquisito nela.
+685 É uma máquina de lavar. Tem um motor esquisito nela.¶Hum? Parece que ROTOM quer entrar no motor.¶Deixar ele entrar?
+686 ROTOM desistiu, a contragosto, de entrar no motor da máquina de lavar...
+687 É um ventilador. Tem um motor esquisito nele.
+688 É um ventilador. Tem um motor esquisito nele.¶Hum? Parece que ROTOM quer entrar no motor.¶Deixar ele entrar?
+689 ROTOM desistiu, a contragosto, de entrar no motor do ventilador...
+690 É um cortador de grama. Tem um motor esquisito nele.
+691 É um cortador de grama. Tem um motor esquisito nele.¶Hum? Parece que ROTOM quer entrar no motor.¶Deixar ele entrar?
+692 ROTOM desistiu, a contragosto, de entrar no motor do cortador de grama...
+693 Há um caderno misterioso aqui. Não dá para saber a idade dele.¶“Foi por puro acaso que descobri o Pokémon ROTOM.¶“Ele é capaz de entrar em motores especiais e se fundir a eles.¶“Já se sabe que ROTOM pode ficar num motor quase para sempre.¶“Mas ele sai se entrar numa Sala União ou num Clube Wi-Fi.¶“E também sai do motor se ficar na Creche.¶“Ao sair do motor, ROTOM pode esquecer certos golpes.¶“Este Pokémon exige muita observação e análise.¶“Para o mérito ser só meu, a pesquisa deve ficar em segredo.¶“Todos vão reconhecer o gênio da ciência, o Doctor Cham...”¶O resto do caderno está em branco.
+694 Jacarandá: Ah, você por aqui!¶Deve querer muito completar a Pokédex, para procurar até neste lugar.¶O que eu faço aqui?¶De vez em quando visito um professor amigo meu em Seringal.¶Ele me conta uns boatos intrigantes de Pokémon raros.
+695 Um Pokémon que entra em aparelhos elétricos, você diz...¶Hum...¶É um pouco diferente do que eu ouvi.¶Hmm... O que eu ouvi foi isto.¶Há muito tempo, um Pokémon se fundiu com um robô de brinquedo.¶Era ou não era uma espécie nova?¶O debate ia começar, mas perdeu o sentido.¶O próprio assunto, o robô com o Pokémon dentro, desapareceu...
+696 Seja como for, esse ROTOM... Que Pokémon interessante.¶Então ele entra num aparelho e, no fundo, se funde com ele.¶E, nisso, ainda pode aprender golpes novos.¶De certo modo, dá para pensar nele como um Pokémon mecânico.¶Hum...!¶É único, mas não deixa de ser um Pokémon.¶Pois bem, que seja!¶Não importa a idade: sempre há um Pokémon novo para descobrir!¶Cuide-se, {0}!
+697 É um caderno velho. Não dá para saber a idade dele.¶Quer ler?
+698 “O nosso encontro foi de repente.¶“Foi quando achei o meu robô de brinquedo, que eu tinha perdido.¶“Naquela hora, um Pokémon saltou do motor do cortador de grama!¶“Agarrado ao meu robô, fiquei olhando aquele Pokémon curioso.”¶...Continuar lendo?
+699 “O Pokémon flutuava no ar, erguido por uma força invisível.¶“Como se tivesse curiosidade e nenhum medo, veio até mim.¶“Estalava, como se o ar estivesse cheio de eletricidade.¶“E a fonte daquela energia era o próprio Pokémon!¶“Eu me encolhi, certo de que ia levar um choque na cara.¶“Mas, para minha surpresa, o Pokémon pareceu me dar um sorriso.”¶...Continuar lendo?
+700 “Enfim entendi que o Pokémon só queria um amigo.¶“Decidi chamar esse Pokémon maravilhoso de ’ROTOM’.¶“É simples, mas ele surgiu do motor de um cortador de grama.¶“Motor de trás para frente... Dá para ver a ligação, não dá?”¶...Continuar lendo?
+701 “ROTOM é um Pokémon simplesmente sensacional.¶“Ele fica invisível, e isso é só o começo.¶“O que faz dele único é entrar nas máquinas e fazer elas funcionarem!”¶...Aqui é mais ou menos a metade. Continuar lendo?
+702 “ROTOM e eu logo ficamos amigos. Não nos separávamos nunca.¶“Só que a eletricidade do corpo dele não deixava eu chegar perto.¶“Não podíamos nos abraçar nem dar as mãos, mas não importava.¶“O nosso laço era muito mais fundo, coisa de alma.”¶...Continuar lendo?
+703 “Um dia, me deu vontade de fazer uma travessura.¶“Vi ROTOM flutuando e resolvi dar um susto nele, coisa que eu nunca fazia.¶“Talvez de medo, ROTOM soltou mais energia do que de costume.¶“Caí atordoado, nos braços da inconsciência...”¶...Continuar lendo?
+704 “Quando acordei, vi com horror que ROTOM tinha sumido.¶“Procurei o meu amigo por toda parte, em desespero.¶“’Não se culpe.’¶“’A culpa é minha. Não foi nada.’¶“’Vamos brincar como sempre.’¶“As palavras saíam, mas o meu amigo não estava lá para ouvir...”¶...Continuar lendo?
+705 “A busca por ROTOM me levou para longe de casa.¶“Foi no lixão da cidade que reencontrei o meu velho robô de brinquedo.¶“Nossos olhos se cruzaram, e o robô me acenou com a mão.¶“Na hora eu soube que tinha achado o meu amigo.¶“Corri, abracei ROTOM bem forte e falei, falei sem parar.”¶...Continuar lendo?
+706 “No meu abraço, os olhos do robô se acenderam de alegria.¶“Lá dentro, ROTOM devia estar soltando muita eletricidade.¶“De algum jeito, eu entendia ROTOM melhor do que antes.¶“E soube também que seríamos amigos pela vida inteira...”¶...O caderno acaba nesta página...
+707 Rota 225|Ilha da Jangada
+708 Rota 225|Vila do Sertão
+709 Pro norte fica a Vila do Sertão e, depois, o Monte das Almas.¶Mas a estrada é braba demais pra mim.
+710 Tem bastante Poké Bola aí?¶No mato aqui da frente tem uns Pokémon diferentes.¶Uns que tu não acha em canto nenhum de Pindorama!
+711 Tá quente nessa Zona de Batalha, né? Dá isto aqui pro teu Pokémon beber!
+712 A água é a fonte da vida.¶Mas ninguém sabe de onde os Pokémon vieram.
+713 Rota 226|Vila do Sertão
+714 Rota 227|Rota 228
+715 Oi, konnichiwa! Muito prazer, guten tag!¶Eu ser o Meister.¶Na língua de vocês, seria algo como mestre artesão.¶Alguma coisa assim, n’est ce pas? Comprende?
+716 Então, snif, snif, sinto um cheiro! Um cheiro em você!¶Não há dúvida! Você ama Pokémon, igualzinho a mim!¶Isto ser wunderbar! Então, eu vou fazer assim.¶Vou turbinar a sua Pokédex, para ler a descrição dos Pokémon em outras línguas!¶Je suis désolé, mas não de todos os Pokémon.¶Só dos países que eu, o Meister, visitei.¶Agora, posso ver a sua Pokédex? Então, mexo aqui... Ajeito ali... E pronto!¶Agora pode ler a descrição dos Pokémon preferidos do Meister em outras línguas. Que über!
+717 Oi, konnichiwa! Bonjour e todo o resto!¶Você ter um Pokémon chamado FINNEON? C’est un Pokémon tipo peixe?¶Se fizer a gentileza, troca ele pelo meu precioso MAGIKARP?
+718 Danke schön, arigatô, gracias e tudo mais!¶Esse MAGIKARP veio comigo da minha terra natal.¶Cuide bem dele, eu imploro!
+719 Oh, non, non! Isso não ser FINNEON! Eu querer um FINNEON! Você deixou o Meister melancólico!
+720 Oh! Que tragédia! Uma tragédia, eu digo!¶Mas um dia você vai me trocar o Pokémon que eu quero!¶O Meister sabe, porque viajou o mundo!
+721 Porque existem os Pokémon, eu faço amigos no mundo inteiro.¶Saber disso me inspira tanto. É maravilhoso de um jeito maravilhoso!
+722 Há um rabisco neste aviso.¶“O viajante Meister já visitou mais de 150 países!¶“Mas o mundo continua do mesmo tamanhão!”
+723 Breno: Opa, se não é {0}! Já veio treinar, é?¶Então, já que tá treinando, me faz um favor?¶Quero que você faça uma ronda no Monte das Almas pra mim.
+724 Breno: Lá pra cima tem um vulcão. É o Monte das Almas.¶Bem no fundo dele tem uma pedra especial, a Pedra de Magma.¶Não sei explicar direito, mas é muito importante. É ela que faz um Pokémon dormir.¶Só que ando ouvindo que tem uns vândalos no Monte das Almas.¶Dizem que uns capangas de roupa espacial tão aprontando lá.
+725 Hã? O quê, eu?¶Eu tava indo pro Centro Pokémon, que o meu Pokémon tá com pouco PS.¶Então, se puder ir no Monte das Almas agora, ia ser ótimo. Valeu!
+726 Vou perguntar a mesma coisa sem parar até você dizer “Sim!”
+727 Breno: Beleza! Agora é com você! Faz a ronda no Monte das Almas pra mim!¶Não se preocupa comigo. Nem um pouquinho, tá?
+728 Januário: Ora, se não é {0}! Quanto tempo!¶Tua força cresceu tanto que já treina por estas bandas...¶Todo mundo vai ficando cada vez mais forte...¶E, assim, o laço com os Pokémon aperta também...
+729 {1}: Esse é o meu mestre! Que palavras sábias!
+730 Januário: O quê? Ainda não entendeste?¶Não me lembro de ter te aceitado como aprendiz nem por um segundo!¶Se for passo de dança, eu te mostro quantos quiser, mas...
+731 {1}: Ahhh, mestre, não faz assim!¶Me bota naquele clube da Vila do Sertão!
+732 Januário: ...Como é que fui me meter nisso...?¶Pois então, {0}. Vais ao Monte das Almas?¶Até os Pokémon selvagens de lá são muito, muito fortes...¶Se os teus não tiverem bom treino, vão sofrer...¶Mas um desafio desses também dá um arrepio bom...¶De todo jeito, vai bem preparado o teu time!¶Preciso me aprontar pra outro espetáculo. Adeus!
+733 {1}: Sabe, acho que fiquei um pouco mais forte de novo.¶Por isso vou pro Parque de Batalha, encarar uns desafios!
+734 Mestre! Me espera!
+735 Rota 227|Monte das Almas
+736 Vixe, os seus Pokémon tão cansados?¶Pois descanse. Isso, boa ideia! Descanse aqui!
+737 Isso, isso mesmo. Um descanso bem merecido.
+738 Vixe, ainda tá com cara de cansaço. Precisa descansar mais, é?¶Pois descanse de novo. Isso, boa ideia! Descanse aqui!
+739 É mesmo? Tem certeza?¶É que eu me preocupo com você. Não é incômodo nenhum, viu?
+740 Rota 228|Rota 226
+741 Rota 228|Rota 229
+742 Um só, forte e solitário... Ou os fracos que se juntam...¶Quem há de dizer o que é melhor?
+743 Tem uma coisa que me encuca, mas ninguém sabe me dizer.¶Por que ninguém estuda a muda dos Pokémon?¶Acho que dava pra descobrir muita coisa pela casca deles.
+744 A sua busca por força lhe trouxe até aqui...¶...Muito bem.¶Vou premiar essa paixão com uns golpes de cair o queixo.¶São os golpes supremos! Quer que eu ensine aos seus Pokémon?
+745 Os golpes supremos! Quer que eu ensine aos seus Pokémon?
+746 A qual Pokémon devo ensinar o golpe?
+747 Hum... Tudo bem também. Volte se mudar de ideia.
+748 Esse Pokémon não pode aprender! Leia o cartaz! Hunf!
+749 Ensinar golpe a um Ovo? Nem eu consigo! Hunf!
+750 O laço entre você e o seu Pokémon ainda é fraco! Hunf!
+751 Esse Pokémon já sabe o golpe que eu ensino! Hunf!
+752 Ensino Queima Explosiva a {0}?
+753 Ensino Hidrocanhão a {0}?
+754 Ensino Planta Furiosa a {0}?
+756 1, 2 e... ... ... Puf!¶{0} esqueceu {1}.¶E... {0} aprendeu {2}.
+757 Os golpes supremos podem ser ensinados a estes Pokémon!¶Os Pokémon do fogo ardente|{CURSOR_X 7}CHARIZARD TYPHLOSION|{CURSOR_X 7}BLAZIKEN INFERNAPE¶Os Pokémon da água inquieta|{CURSOR_X 7}BLASTOISE FERALIGATR|{CURSOR_X 7}SWAMPERT EMPOLEON¶Os Pokémon da planta serena|{CURSOR_X 7}VENUSAUR MEGANIUM|{CURSOR_X 7}SCEPTILE TORTERRA
+758 Essa insígnia... É do Ginásio de Nova Faísca?¶Então você já foi naquela cidade do porto...¶Será... que escutaria a história deste velho?
+759 Não... Não devia lhe incomodar com isto.¶Meu neto cresceu naquela cidade à beira-mar.¶Cansado de tentar agradar os pais, foi se refugiar nas máquinas.¶Até hoje penso se eu devia ter trazido o menino pra criar aqui.¶Mas também não sei se teria sido melhor...¶Acho que ninguém sabe dizer.¶Desculpe, eu não devia ter contado nada disso...
+760 Ah... Então não ligue pra mim.¶Eu só queria aliviar um pouco esta culpa...
+761 Há muitos livros velhos e difíceis aqui.¶“O Espaço e as Galáxias” “O Começo do Espaço”...
+762 Há muitos livros velhos e difíceis aqui.¶“Além do Tempo e do Espaço” “O Que É o Espaço-Tempo?”...
+763 Há muitos livros velhos e difíceis aqui.¶“Mente e Matéria” “A Presença do Espírito”...
+764 Há muitos livros velhos e difíceis aqui.¶“As Máquinas e a sua Construção” “O Mecanismo da Perfeição”...
+765 Tava me procurando? Sentiu a minha falta?¶Queria ter uma pérola nova de sabedoria pra lhe dar, mas não tenho!¶Então vou compensar com isto aqui!
+766 Ah, por que não? Leve outra! É pela sabedoria que me falta!
+767 São as minhas Pepitas! Gaste com juízo!¶Pepita de ouro há de valer mais que a minha sabedoria!
+768 Rota 229|Águas Quentes
+769 Rota 230|Ilha da Jangada
+770 Pode parar aí!¶Quem vem na Ilha da Jangada tem que ir no Parque de Batalha.¶Lá não se ganha Exp., e a Pokédex não muda.¶É um lugar só pra quem quer afiar o talento.
+771 Diga aí! Tu tem uma Pokédex, é?¶Pois o meu conselho é: desafia os outros!¶Eles têm Pokémon diferentes, e aí a tua Pokédex enche ligeiro!
+772 Capanga 1: ¡Es acá! ¡El Monte das Almas!¶Ahora hay que llegar bien al fondo. ¡Vamos!
+773 Capanga 2: Sí, pero... ¿Ese viejo puede con todo? ¿Puede reemplazar a Don Valerio?
+774 Capanga 1: Sí, te entiendo...¶El Doctor Chamuyo es Comandante, pero no reemplaza a Don Valerio.¶...Capaz es buena hora para dejar esto de El Progresso...
+775 Olheiro: Ufa! O ar aqui fora, que delícia!¶...Gueh! Gah! Geff! Argh!¶Inalei cinza de vulcão até encher os pulmões!
+776 Atentai, vós dois. Era isto que eles buscavam.¶A Pedra de Magma.¶Dizem que tirá-la do lugar desperta o Pokémon HEATRAN.¶E, segundo as histórias antigas, o Monte das Almas entra em erupção.¶...Mas eu a tirei. Está aqui. Será isto a erupção?!
+777 Breno: Ei, relaxa, moço.¶Me dá a Pedra de Magma. Eu ponho ela de volta.
+778 Olheiro: Que rapaz cheio de energia, não?¶{0}, devo dizer-te por que vim parar aqui.¶Depois do Pico da Neblina, investiguei o esconderijo deles.¶Descobri o plano do Doctor Chamuyo e fiquei de tocaia neste lugar.¶O Doctor Chamuyo já está sob a nossa custódia.¶O El Progresso não é mais uma ameaça.¶Dito isto, parece que o meu trabalho aqui, enfim, acabou.
+779 Breno: Ei, moço! Pus a Pedra de Magma no lugar.¶Agora tá tudo certo. O HEATRAN não vai acordar. Acho.¶Mas, ei, {0}! Você é fera demais!¶Passa lá em casa depois. É na Vila do Sertão.¶Até mais, moço, {0}! Tchau, tchau!
+780 Olheiro: Eu, também, me despeço.¶“Quanto mais belo o encontro, mais triste a despedida.”¶Ouvi essa frase há muitos anos, numa terra distante.¶O que ela quer dizer... agora entendo melhor.¶Adeus, {0}, minha boa companhia! Que ames os Pokémon por muito tempo!
+781 Monte das Almas|Zona de erupção!
+782 Lucrecia: ¡Eh! ¡Vos! Decinos a dónde se fue Don Valerio.¶¿Dónde estabas después que sumiste en el Altar das Nuvens?¶¿Eh? ¡¿El Mundo Distorcido?! ¿Donde estaba GIRATINA?¶¡No tiene sentido! ¡A mí no me vengas con ese cuento!¶¡Bien! ¿No querés hablar? ¡Te voy a hacer hablar a los golpes!
+783 Lucrecia: ¡Mis Pokémon me fallaron otra vez!¶¿Cómo voy a saber de Don Valerio así?
+784 La Milonga: ...Lucrecia. Sos débil de verdad. Das pena.¶Me da vergüenza ser Comandante como vos.¶Bueno. Ahora me toca a mí.¶Yo también quiero saber qué pasó con Don Valerio.
+785 La Milonga: ...¡Cómo te atrevés!
+786 Lucrecia: ¡Listo! ¡Para mí se acabó! Voy a buscar a Don Valerio.¶El Mundo Distorcido, ¿así se llamaba? Tengo que ir ahí, ¿no?¶Yo dejo El Progresso. ¡Milonga, arreglate vos!
+787 La Milonga: Me da rabia seguir a Lucrecia en algo, pero...¶Yo también me voy, a hacer lo mío.¶Sin Don Valerio, El Progresso no tiene gracia.¶Así que, viejo, dale. Hacé lo que quieras con El Progresso.
+788 Lucrecia: Ya lo ves. Volvemos a ser chicas comunes.¶Limpiá todo como quieras.
+789 La Milonga: ...Eso decís vos. De “chica común” no tenés nada.¶¿Y ahora qué hago? ¿Será buena idea salir de viaje?
+790 Dr. Chamuyo: Ay... Tan impulsivas, tan fáciles de impresionar.¶¿Qué le ven a Valerio? Un inmaduro que piensa demasiado.¶Hizo todo el trabajo de juntar El Progresso, ¿y para qué?¶Al final, destruyó su propia creación por una visión ridícula.¶Y ahora yo tengo que juntar los pedazos.
+791 ...Pero está bien. Los jóvenes viven de sueños.¶Yo prefiero la realidad. Y para eso, lo primero es la plata.¶Vos, criatura. Con vos no me meto.¶A todos los de El Progresso que se metieron les fue mal.¶Vamos a buscar la Pedra de Magma. ¡Todo por la plata!
+792 Breno: Ei, {0}, espera! E aí, o que tá rolando?¶...O quê?! O El Progresso tá aqui?¶Entendi! Vamos em dupla.
+793 {0} vai junto com Breno!
+794 Breno: Você não vai se arrepender! Eu cuido da saúde dos seus Pokémon!
+795 Breno: O El Progresso tá aqui, né? Vamos juntos!
+796 Breno: Opa! Peraí!¶Se você voltar, eu fico aqui sozinho!¶Bom, se tem que ir, tem que ir. Eu espero aqui.
+797 Breno: Chegamos! O El Progresso tá aí dentro, né? É agora. Sem brincadeira!
+798 Dr. Chamuyo: ...Valerio desapareció. Lucrecia y La Milonga se fueron.¶El Tanque dijo que iba a cuidar lo que queda de El Progresso.¶Pero no me quiere seguir. ¡Qué tonto!¶¡Y qué tontos todos los demás! ¡Tirar El Progresso a la basura!¶Con todo lo que hicimos para que creciera...¶Con ese poder podíamos ser ricos como nadie.¶Pero basta de eso. La Pedra de Magma va a ser mía.
+799 Breno: Ei, vocês! El Progresso! O que tão aprontando aqui?!
+800 Dr. Chamuyo: ¿Eh? ¿Y esto? ¿Me siguieron hasta acá?¶Me gusta ver chicos con ganas, pero qué pena: ¡llegaron tarde!¶¡Con esta Pedra de Magma voy a despertar al legendario HEATRAN!¶¡Voy a mandar en el vulcán y pedir millones y millones!¶¡Tiemblen! ¡Soy el Doctor Chamuyo! ¡El jefe del nuevo El Progresso!
+801 ???: Vai, vai, vai!
+802 Dr. Chamuyo: ¡No! ¡La Pedra de Magma!¶¡¿Qué?! ¡¿Qué está pasando?!
+803 ???: Excelente trabalho, CROAGUNK!
+804 Olheiro: Pfff!¶Disfarçar-me de pedra para a tocaia não foi nada fácil!
+805 Agora, velho senhor, a Polícia Internacional pede, com toda a cortesia, a tua cooperação.¶Decerto tens muito a contar do novo El Progresso.¶Com Don Valerio, Lucrecia e La Milonga ausentes, só restas tu.
+806 Capanga 1: ¡Eh! ¡Es la Policía Internacional!
+807 Capanga 2: ¡Sí! ¡Es la Policía Internacional, posta!¶¡Solo se puede hacer una cosa!
+808 Capanga 1: ¡Rajemos!|Capanga 2: ¡Rajemos!
+809 Dr. Chamuyo: Ay... Qué lío...¶...Eh, ¿Policía Internacional? ¿De qué me hablan? ¡Yo no sé nada!¶¿Un nuevo El Progresso? ¿Pedir plata con HEATRAN?¶¡Puro chamuyo de este viejito inofensivo! ¡Era todo un chiste!¶Además, de los Comandantes, yo era el más nuevo...
+810 Olheiro: Podes contar-nos tudo. Temos bastante tempo.¶Oh, não, não. Nada de resistir. Três contra um, não vences, não é?¶Muito bem, agentes, por aqui, por obséquio.
+811 Olheiro: Ele é idoso. Este calor não lhe deve fazer bem.¶Depressa, levai-o para um lugar fresco. Sim, a geladeira serve!
+812 Olheiro: {0}!¶E tu, rapaz que não conheço! Desejo dizer uma coisa.¶Primeiro: que calor! Saiamos deste recinto!
+813 Guogobo guobobobo!
+814 HEATRAN sumiu dentro do vulcão...
+815 Breno: Uff!
+816 Breno: Uau! Caramba!¶Hehehe! Que demais! Até o vulcão ficou chocado!¶Tão chocado que pode até explodir! Que nada, não tem como!¶Até mais, {1}! Manda um oi pro ligeirinho do seu amigo!
+817 Breno: Opa, se não é {0}!¶Ó! É a minha casa! Aparece aí, hein?
+818 A porta está bem trancada. Nela está escrito: “Só para sócios”.
+819 {0}: Ei, {1}! Não é só você que tá ficando mais forte, não!¶Vou provar! Bora!
+820 {0}: ...!¶Mas tudo bem. Continua ficando mais forte, {1}.¶Quanto mais você cresce, mais os meus Pokémon e eu crescemos também.¶Com Pokémon não tem fim. É isso que eu tô dizendo, {1}!
+821 {0}: Ei, {1}! Como você tá?¶Eu? Precisa perguntar? Só vitória na Torre de Batalha!¶Hã? A minha maior sequência? Quê, agora virou interrogatório?
+822 {0}: Ah, é você, {1}.¶Batalhou com todo mundo?¶Mas é da hora, né?¶Quando a gente fala de Pokémon, todo mundo começa a sorrir!
+823 {0}: ...! Ah, é você, {1}.¶Sabe, os melhores devem amar os Pokémon de coração.¶Tô falando dos Líderes de Ginásio, claro.¶E do Magnata da Torre e dos outros Ases do Parque também.¶Na batalha dá pra ver que eles amam Pokémon.¶Mas eu não perco pra eles, nem pra você!¶Porque ainda vou ser o melhor de todos os tempos!
+824 Ei, viajante. Essa Mochilona tá cheia de item? Ou tá cheia de sonho?
+825 Quem perde no Parque de Batalha vem pra cá treinar, visse?
+826 Tô encarando os desafios do Parque pra ganhar as Marcas de lembrança.
+827 Eu sou Cinegrafista, claro.¶Você viu o programa “Em Busca do GYARADOS Vermelho!”?¶Isso, aquele documentário arretado! Fui eu que filmei!
+828 Eu sou Cinegrafista, claro.¶“A erupção do Monte das Almas? O mistério do Pokémon de fogo que dorme no vulcão!”¶Tava tudo pronto pra esse documentário, mas não vai dar.¶Sem filmar o HEATRAN, não tem graça.¶Paciência. O mundo é grande. Mistério é o que não falta!
+829 Eu sou Cinegrafista, claro.¶“A erupção do Monte das Almas? O mistério do Pokémon de fogo que dorme no vulcão!”¶Faz tempo que esse documentário tá prontinho na minha cabeça...¶Mas ainda não filmei nada. Lá se foi o programa.¶Paciência. O mundo é grande. Mistério é o que não falta!
+830 Vila do Sertão|Ponto de partida
+831 Um conselho de um velho da serra, visse?¶O Monte das Almas é brabo demais, cheio de Pokémon de Fogo.¶Pokémon e golpe de Água vão lhe ajudar.¶É o meu conselho. Escute, que não é brincadeira!
+832 Eu tava com 54 vitórias seguidas... Se eu tivesse usado aquele golpe na hora...
+833 Se você dividir uns Cacos comigo, eu ensino uns golpes.¶Quer que eu ensine um golpe?
+840 Vim morar aqui porque sem Bota de Trilha ninguém me alcança.¶Eu tava farto de ver gente.¶Mas, quando parei de ver gente, comecei a esperar visita.¶O lugar onde se vive muda as pessoas e os Pokémon, é isso que eu digo.
+841 Caco Vermelho é pra força. Caco Azul é pra efeito especial. Caco Amarelo é pra condição.¶Eu gosto é do Caco Vermelho!
+842 A casa aqui do lado?¶Volta e meia vejo uns Líderes de Ginásio entrando e saindo.
+843 Na Fábrica de Batalha, dá pra desafiar sem os seus próprios Pokémon.¶Acho que eu devia tentar...
+844 Na Luta a Quatro, o entrosamento com o parceiro é tudo.¶Quando os dois se ajudam, um mais um pode dar dois, três ou até quatro.¶Mas um vezes um é sempre um. Entendeu?
+845 Dizem que quem moldou o universo nasceu de um Ovo...¶Foi um homem que me contou, faz muito tempo.
+846 Tem um golpe que dobra de força se o Pokémon tiver veneno, paralisia ou queimadura.¶A Máquina Técnica dele tá bem aqui. Você quer?
+847 Fachada é um golpe bom pro seu Pokémon.¶O outro vai pensar duas vezes antes de envenenar ou paralisar ele.
+848 {0} vai para {2}.
+849 Tchau, {0}!
+850 {2} mandou {1}.
+851 Cuide bem de {1}!
+852 {0} vai ser oferecido.
+853 {1} foi retirado.
+854 Os móveis do dono antigo já foram, e eu num comprei nenhum.¶Tá pelado, eu sei. Mas nada mal, né?¶Só que eu fico sem graça de te empurrar esse lugar assim, sem nada.¶Faz o seguinte: pede uma Mesa nesse formulário.¶Fica sendo o meu agradecimento!
+855 Vai, pede uma Mesa nesse formulário!
+856 Opa, opa! Num vai ainda, não!¶Só depois que pedir uma Mesa nesse formulário!
+857 Obrigado por esperar! Trouxe o seu pedido!¶Continue comprando os nossos móveis de qualidade!
+858 A loja de móveis atende bem demais. O povo é animado pra vender.¶Olha, deixaram outro formulário em cima da Mesa.¶Bom, graças a ocê, me livrei desse Chalé.¶Agora posso voltar a viajar, como sempre quis.
+859 Obrigado por esperar! Trouxe o seu pedido!
+860 Obrigado por esperar! Trouxe o seu pedido!¶E, sinto muito dizer, mas... Bom, a verdade é que...¶Não temos mais nenhum móvel para lhe vender...¶Muito, muito obrigado por comprar com a gente por tanto tempo!
+861 {0}: Ei, {1}! Agora você tem um Chalé?¶Uhuu, que da hora! Você deve tá nadando em dinheiro! Me dá alguma coisa!¶Beleza, já sei. Vou contar pra todo mundo que você tem um Chalé!
+862 Iara: Nossa, {1}, que sofá mais fofo!¶Acho que a gente tem o gosto parecido, {1}.
+863 Caíque: Cê gosta desse sofá, {1}?¶Eu num consigo relaxar num trem com cara de caro assim.
+864 Jacarandá: Hum, que bela Estante.¶As curvas formam linhas sublimes, de um charme que não sei explicar.¶Tome, fique com este livro que eu estava lendo, de presente.
+865 Iracema: Égua! Uma Planta!¶Que linda! Acho que vou botar umas no meu Ginásio...¶O verde, o cheirinho... Bom demais.
+866 Iberê: Oh...? Este piano é dos bons.¶Adoro o som do piano. Sinto cada nota no corpo inteiro.¶Não é só o ouvido; é a alma que escuta a música...¶Ehehe, até eu fiquei sem graça de dizer isso.
+867 {0}: Que demoooora!¶Você sempre me faz esperar! A multa é de...1 bilhão!
+868 {0}: E aí, como vão as coisas no Parque de Batalha?¶Eu? Você sabe que eu tô mandando ver. Às vezes perco na Torre, mas...
+869 {0}: Ah, é, outro dia, na Torre de Batalha...¶Ah, deixa pra lá! Não vou te contar que batalhei com o meu pai!
+870 {0}: Que lugar da hora você tem aqui.¶Tô começando a gostar, então vou aparecer sem motivo nenhum daqui pra frente!
+871 {0}: Sabe, andei pensando...¶Se a gente não tivesse conhecido o Prof. Jacarandá naquele dia, o que a gente ia tá fazendo agora?
+872 Iara: {1}, agora cê vai colecionar móvel?¶Cê é do tipo que fica com dó de usar Máquina Técnica?¶E que acaba com uma coleção delas?
+873 Iara: Eu num sabia que dava pra ganhar um Chalé de presente.¶Na vida, nunca se sabe, né?
+874 Iara: Que inveja de ocê ter um canto só seu.¶Eu divido o quarto com a minha irmãzinha!
+875 Iara: Ai, ai...¶Ficar com aquela pessoa especial num Chalé lindo assim...¶Acho um sonho bom de sonhar.
+876 Iara: Aparece Pokémon demais na Zona de Batalha. Cansa um tanto.¶Então, {1}, deixa eu descansar um cadinho.
+877 Caíque: {1}, agora cê também coleciona móvel?¶Cê é daqueles que num consegue usar Máquina Técnica?¶Daqueles que guardam tanto que acabam com uma coleção?
+878 Caíque: Dá pra ganhar um Chalé de presente? Num sabia.¶Queria que alguém me desse um.¶Aí eu ia poder ajudar o professor mais ainda!
+879 Caíque: A Zona de Batalha é puxada e divertida, né?¶Tanto Pokémon diferente, tanta gente de todo tipo...¶Quero conhecer mais lugares ainda.
+880 Caíque: Ter esse Chalé deve ser uma mão na roda.¶É bão pra ficar de olho nos Pokémon da Zona de Batalha.
+881 Caíque: Tem Pokémon demais da conta na Zona de Batalha.¶{1}, posso descansar um cadinho aqui?
+882 Jacarandá: Hum! Como vão as coisas?¶Mesmo que você veja todos os Pokémon, a história não acaba.¶Só de ver, não se aprende tudo sobre eles.¶Há muito que só se descobre viajando com eles.
+883 Jacarandá: Hum! Você parece bem.¶Aliás, sabia que certos Pokémon só evoluem em certos lugares?¶Por exemplo, alguns evoluem quando sobem de nível no Pico da Neblina.¶Os jeitos de evoluir... Quantos serão?
+884 Jacarandá: Hum! Você parece bem.¶Aliás, sabia que certos Pokémon precisam de itens especiais para evoluir?¶MAGMAR e ELECTABUZZ, por exemplo.¶Nunca imaginei que haveria novas formas de evoluir.¶Os jeitos de evoluir... Quantos serão?
+885 Jacarandá: Hum! Você está com boa cara.¶Costuma-se dizer que os Pokémon evoluem para ficar mais fortes.¶Deve haver outros motivos. Gostaria de descobrir ainda em vida.
+886 Jacarandá: Hmm...¶Este lugar lembra a casa que dividi com um amigo, há muito tempo.¶Tem o mesmo ar.
+887 Mainha: Ô, {1}! O {0} me contou, mas...¶Que Chalé mais chique! Fico feliz, meu bem! Agora tenho um lugar bão pra visitar!
+888 Mainha: {1}, se eu fosse dar uma nota pra esse Chalé...¶Era nota 10! Fico feliz só de tá aqui.
+889 Mainha: Se fosse eu, punha aquele móvel pra lá...¶Opa, desculpa. A casa é sua, {1}.
+890 Mainha: Deve ser bão colecionar móvel.¶Mas e Acessório, ocê coleciona?¶Mesmo sem entrar em Concurso, é divertido enfeitar os Pokémon.
+891 Mainha: Pra mim, Concurso e casa falam muito da pessoa.¶Quando o jeito dela aparece, todo mundo sente.
+892 Aurora: O Subterrâneo passa até embaixo de Águas Quentes.¶Será que, se eu me esforçar, consigo cavar até Kanto e Johto?
+893 Aurora: Se fosse eu, mostrava aqui as coisas que desenterro.¶Lá da mina, do Subterrâneo.¶Ia virar o meu museu particular.
+894 Aurora: Se fosse eu, botava um Fóssil ali.¶Tu não acha, não? Não? Pra mim, um Fóssil ia combinar.
+895 Aurora: Aqui é bem diferente de uma Base Secreta.¶E por falar nisso: de que cor tá a tua Bandeira do Subterrâneo?
+896 Aurora: Sabe no que eu penso quando tô cavando?¶O que os Pokémon viam antes de virar Fóssil?¶Queria tanto voltar lá pra ver eles vivos.
+897 Iracema: Ai, ai... Parece um sonho... Como Águas Quentes é bom.¶Mas Seringal também é, claro. Pra começar, a gente tem aquela mata enorme.
+898 Iracema: É meio de repente, mas tu não acha que Pokémon de Planta é cheiroso?¶Só de ficar perto eu já fico feliz.
+899 Iracema: Sei dizer dez coisas boas dos Pokémon de Planta.¶E tu, de qual tipo sabe falar bem?¶Uh, acho que dez não vai dar.
+900 Iracema: Lembra dos boatos do Casarão Velho?¶Dizem que antigamente tinha mesmo Pokémon Fantasma lá.¶...Que medo. E se eles voltam de repente?
+901 Iracema: ...Tô num dilema.¶É que eu não gosto muito de Pokémon Fantasma.¶Mas, e se...¶E se existisse um Pokémon Planta e Fantasma? E aí?
+902 Cosme e Damião: Caraca, que maneiro! É aqui que tu treina a dança, né?
+903 Cosme e Damião: Em qualquer hora, em qualquer lugar: dança, dança, dança!¶Quem dança o tempo todo nem sente a prova de Dança dos Concursos.
+904 Cosme e Damião: Uhu! Que irado!¶A gente também vem muito em Águas Quentes.¶É por causa do Clube das Fitas, que fica aqui.¶Então vamos visitar o teu Chalé direto!
+905 Cosme e Damião: Uhu! Deu uma ideia!¶Uma combinação de golpes pro Concurso, veio assim, num estalo!¶Já é! A gente se vê na Casa de Shows!
+906 Cosme e Damião: Ei!¶Tu já conhece a Dália? A do Fliper de Batalha?¶Que mulher! O jeito que ela dança! O molejo, então, sinistro! A gente é fã!
+907 Dendê: {1}, ouça como vai o meu treino.¶De tanto treinar, nem sinto mais o frio da neve funda!¶Bom, só um pouquinho...
+908 Dendê: {1}, ouça como vai o meu treino.¶De tanto treinar, a minha letra ficou dez vezes melhor!¶...É. Não tem nada a ver com a minha força de Líder.
+909 Dendê: {1}, ouça como vai o meu treino.¶De tanto treinar, já sei a força da pessoa antes do jogo.¶Ah, sim, {1}, a sua é um absurdo.
+910 Dendê: {1}, ouça como vai o meu treino.¶De tanto treinar, tô começando a entender o que os Pokémon sentem.¶Assim escolho os golpes com muito mais confiança!
+911 Dendê: {1}, ouça como vai o meu treino.¶Agora é o meu pai que acompanha os meus treinos!¶Bom, só quando ele ganha no Fliperama, mas...¶Mesmo assim, que alegria!
+912 Januário: Olá! Foi {0} quem me mandou vir.¶Que lugar tu tens! É espetacular!¶Como é que eu digo...?¶É, hã, espetacular! É isso e pronto!
+913 Januário: Hmmmm...! Escuta!¶Que tal enfeitar esta sala com os meus troféus?¶Não, esquece! Que tal um tablado de dança?
+914 Januário: Mas andei reparando.¶O teu amigo {0} e o Januca são mesmo pai e filho.¶Só de olhar, a semelhança é engraçada.¶O jeitão, os trejeitos, tudo...¶Eu me acabo de rir quando vejo os dois.
+915 Januário: ...Aqui... Não tem um microfone por aí?¶Como é que eu vou cantar a minha canção?¶Ah, ah, ah. Meu palco é o mar revolto. ♫
+916 Januário: Aliás, eu queria te perguntar...¶Tu assistes aos meus espetáculos na TV, não é?¶Na dança, a gente repara o tempo todo no par.¶Igualzinho numa batalha de Pokémon, não achas?¶Ou seja: se queres batalhar melhor, assiste à minha dança!
+917 Bento: Guahahahaha!¶Vivi muito tempo na Ilha do Ferro.¶Num lugar chique assim, fico meio sem jeito.¶Não me entenda mal, é uma beleza. Nem se compara com o da minha filha!
+918 Bento: Olhe...¶Confesso que não ligo muito pra móvel.¶Eu gosto é de ferramenta de cavar, claro.¶Garra e dente de Pokémon também têm uns formatos bem interessantes.
+919 Bento: Cavar embaixo da Ilha do Ferro foi um tempo bom.¶Trabalhando com os Pokémon, sempre atrás de minério...¶Mas isso já passou.¶A juventude de hoje que ache o seu próprio caminho.
+920 Bento: Aurora ainda é uma menina, mas já é dona do próprio nariz.¶Por isso a gente às vezes discorda e acaba batalhando.¶Guahahaha! Não era pra você ouvir isso! Esqueça!
+921 Bento: Você conhece um tal de Ramiro, não conhece?¶Aquele ali é um mistério.¶Pra falar a verdade, não faço ideia de quantos anos ele tem.
+922 Jurema: Te dar a Insígnia do Gelo me fez pensar.¶Percebi uma coisa.¶Não preciso bancar a durona. Só preciso ser eu mesma!
+923 Jurema: Numa batalha, quando cada lado só tem um Pokémon...¶No que você pensa?¶Eu confio tudo nele e torço.¶É só o que dá pra fazer!
+924 Jurema: Ufa... Águas Quentes é bem quente. Será que a Jurema veio agasalhada demais, daí?
+925 Jurema: Esse móvel... Ah, entendi... É assim, ó...¶Ah, nem liga pra mim.
+926 Jurema: Por que é que a Líder de Serra Geada tem que tomar conta daquele templo gelado?
+927 Seu Faísca: O Jaú falou pra gente se encontrar aqui.¶...Estranho, meu. Você não tá sabendo de nada?
+928 Seu Faísca: Todos os meus Pokémon têm um potencial de primeira.¶Qualquer um deles pode virar o jogo!
+929 Seu Faísca: Ah, é. Resolvi não entrar na Elite dos Quatro.¶Levei uma bronca, que era pra não reformar o prédio da Liga.¶Que nada. Prefiro ser Líder e conhecer gente comum, mano.
+930 Seu Faísca: O meu ELECTIVIRE é uma força da natureza.¶Não, nem me deixa começar. Outra hora eu conto.
+931 Seu Faísca: Hmm...¶Este lugar tá me dando ideia pra reformar o Ginásio.
+932 Iberê: Acho que posso me acostumar com este ambiente.¶Dá para imaginar que tipo de pessoa mora aqui.¶Sim... Uma pessoa sincera, que ama os Pokémon...
+933 Iberê: Aqui é tão tranquilo...¶Ai, ai... Não quero voltar para casa.¶Está uma bagunça, com a minha pesquisa espalhada por todo canto.¶Onde eu moro?¶Nem a região eu conto!
+934 Iberê: O que é preciso para ficar mais forte?¶Acho que o importante é nunca perder o amor pelos Pokémon.¶Só posso dizer isso, porque comigo foi assim...
+935 Iberê: O Altar das Nuvens... O Mundo Distorcido...¶Será que os antigos viram as mesmas coisas que nós?¶Será que foi por isso que deixaram as pinturas na caverna de Palafita?
+936 Iberê: Numa batalha, dá para aprender tudo sobre a outra pessoa.¶Que Pokémon ela tem. Que golpes ensinou. Que itens eles seguram.¶Aí não é preciso palavra nenhuma.¶Por isso, quero que venha me ver de novo na Liga Pokémon.
+937 Jaú: Ei, você!¶Comprou esses móveis com o meu dinheiro, né?¶Então eu tenho direito de ficar largado aqui, ou não tenho?
+938 Seu Faísca: Eu e o Jaú? A gente não se bica, isso é certo.
+939 Jaú: Ei, escuta!¶Se o Faísca quiser te empurrar Pokémon Elétrico, nem dá bola!¶Tem que ser de Fogo. É o futuro!
+940 Seu Faísca: Ganhei a minha primeira insígnia com o golpe Raio.¶Desde então, fiquei com o tipo Elétrico, mesmo melhorando.¶É que não quero esquecer nunca a alegria daquela vitória.¶Aliás, o Jaú só é doido por Fogo por causa de uma piada.¶Falaram que jaú, o peixe, só presta na brasa, e aí já era.
+941 Jaú: ...Faísca.¶Seu Faísca: O quê?¶Jaú: Imagina que eu tô numa batalha, tá? E se eu não usasse Poké Bola?¶Os meus Pokémon iam sair e entrar do meu black power.¶O outro ia ficar perdidinho, né? Não ia ser demais?¶Seu Faísca: ...Pode ser. Mas não atrapalha os outros, meu.
+942 Jaú: Hmm...¶Seu Faísca: O que foi? Você tá sério, pra variar.¶Jaú: É esse lugar. Sabe como a Liga é sem graça?¶Você não acha que lá devia ser mais, sei lá, animado?¶Com mais enfeite, uns troféus e tal?¶Seu Faísca: Nem começa! Aí o meu Ginásio ia chamar menos atenção.
+943 Jaú: Fala, Faísca. Que tal a gente batalhar aqui?¶Seu Faísca: ...Tá zoando, meu?¶É por isso que chamam vocês da Elite dos Quatro de irresponsáveis.¶Jaú: Quê, chamam?¶Seu Faísca: Bom, pelo menos você. Eu falo pra todo mundo que você é.
+944 Dendê: O que é que faz um bom Líder de Ginásio?¶Jurema: Ih, sei lá. Que pergunta difícil.¶...Quem sabe a gente pergunta pra Iracema um dia.
+945 Dendê: ...Sabe os Acessórios de Pokémon?¶Será que fica engraçado se uma pessoa usar?¶Jurema: O que foi, Dendê? Queria uns Acessórios? Te dou uns dos meus preferidos.¶Dendê: ...! M-muito obrigado!
+946 Dendê: ...Jurema?¶Jurema: Oi?¶Dendê: Ah, desculpe, não é nada! Não falei nada!¶Jurema: Hihi... Gosto de ficar à toa aqui.
+947 Dendê: Jurema, o que é ser forte?¶Jurema: Isso eu não sei responder!¶Vamos procurar a resposta juntos.¶Afinal, a gente tem os Pokémon e {1} do nosso lado.¶Dendê: Vamos, sim!
+948 Dendê: ...Que delícia!¶Jurema: Então come mais.¶Dendê: Quero, sim.¶Jurema: Tem bastante suco também. Come, que saco vazio não para em pé!
+949 As curvas suaves da mesa realçam a sua presença marcante.
+950 Um sofá grande, de presença maravilhosa.
+951 Um sofá pequeno, de presença maravilhosa.
+952 Uma cama com dossel, para um sono profundo e gostoso.
+953 Uma mesinha para o lado da cama.
+954 Uma TV com a tecnologia mais nova.
+955 Um aparelho de som que tira o melhor da música.
+956 As prateleiras estão cheias dos livros que o Prof. Jacarandá deixou.
+957 Um móvel bonito, que fica bem com ou sem coisas em cima.
+958 Toda planta tem o perfume da vida.
+959 Um PC fininho, para quem liga para o visual.
+960 Uma caixinha de música feita à mão, de melodia calma.
+961 Uma estátua de Pokémon quase viva. Seria bom ter um par.
+962 Basta tocar uma escala para saber que este piano é especial.
+963 Um conjunto de visitas que mostra o que é conforto.
+964 Um relógio que ensina a beleza de marcar bem o tempo.
+965 Uma obra-prima de tirar o fôlego, que palavra nenhuma descreve.
+966 Um jogo de chá primoroso, para momentos de luxo.
+967 A luz faz o vidro brilhar, e o vidro devolve a luz, ofuscante.
+968 {1} abriu o formulário de pedido.
+969 Qual móvel você quer pedir?
+970 Pedir este móvel?
+971 Você já comprou esse.
+972 Dinheiro insuficiente.
+973 Esta é a lista dos móveis comprados.
+974 Mesa{CURSOR_X 96}{0}
+975 Sofá Grande{CURSOR_X 96}{0}
+976 Sofá Pequeno{CURSOR_X 96}{0}
+977 Cama{CURSOR_X 96}{0}
+978 Criado-mudo{CURSOR_X 96}{0}
+979 TV{CURSOR_X 96}{0}
+980 Som{CURSOR_X 96}{0}
+981 Estante{CURSOR_X 96}{0}
+982 Aparador{CURSOR_X 96}{0}
+983 Planta{CURSOR_X 96}{0}
+984 Mesa de PC{CURSOR_X 96}{0}
+985 Caixa Musical{CURSOR_X 96}{0}
+986 Busto Pokémon{CURSOR_X 96}{0}
+987 Piano{CURSOR_X 96}{0}
+988 Sala de Visita{CURSOR_X 96}{0}
+989 Relógio{CURSOR_X 96}{0}
+990 Obra-prima{CURSOR_X 96}{0}
+991 Jogo de Chá{CURSOR_X 96}{0}
+992 Lustre{CURSOR_X 96}{0}
+993 Mesa{CURSOR_X 100}------
+994 Sofá Grande{CURSOR_X 100}------
+995 Sofá Pequeno{CURSOR_X 100}------
+996 Cama{CURSOR_X 100}------
+997 Criado-mudo{CURSOR_X 100}------
+998 TV{CURSOR_X 100}------
+999 Som{CURSOR_X 100}------
+1000 Estante{CURSOR_X 100}------
+1001 Aparador{CURSOR_X 100}------
+1002 Planta{CURSOR_X 100}------
+1003 Mesa de PC{CURSOR_X 100}------
+1004 Caixa Musical{CURSOR_X 100}------
+1005 Busto Pokémon{CURSOR_X 100}------
+1006 Piano{CURSOR_X 100}------
+1007 Sala de Visita{CURSOR_X 100}------
+1008 Relógio{CURSOR_X 100}------
+1009 Obra-prima{CURSOR_X 100}------
+1010 Jogo de Chá{CURSOR_X 100}------
+1011 Lustre{CURSOR_X 100}------
+1012 Mesa
+1013 Divirta-se!

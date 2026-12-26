@@ -1,0 +1,581 @@
+# end_credits hall_of_fame journal_entries pokedex_ratings ribbon_names
+{COLOR 1}Pokémon Platinum{COLOR 0}
+Credits
+{COLOR 2}Director{COLOR 0}
+Takeshi Kawachimaru
+{COLOR 2}Art Director{COLOR 0}
+Ken Sugimori
+{COLOR 2}Game Design Leader{COLOR 0}
+Tetsuji Ohta
+{COLOR 2}Graphic Leader{COLOR 0}
+Hironobu Yoshida
+{COLOR 2}Programming Leader{COLOR 0}
+Yoshinori Matsuda
+{COLOR 2}Programming{COLOR 0}
+Keita Kagaya
+Satoshi Nohara
+Daisuke Goto
+Tomoya Takahashi
+Hisashi Sogabe
+Katsumi Ohno
+Tetsuya Watanabe
+Sousuke Tamada
+Akito Mori
+Hiroyuki Nakamura
+Masao Taya
+Miyuki Iwasawa
+Nozomu Saito
+Tomomichi Ohta
+Satoshi Mitsuhara
+{COLOR 2}Pokémon Design{COLOR 0}
+{COLOR 2}{CURSOR_X 68}Graphic Design{COLOR 0}
+Motofumi Fujiwara
+Hiroki Fuchino
+Emi Yoshida
+HyunJung Lee
+Satoshi Ohta
+Takao Unno
+Kanako Eo
+Kenkichi Toyama
+Yusuke Omura
+Hiroyuki Yagi
+Hiroyuki Goto
+Atsuko Nishida
+{COLOR 2}Graphic Design{COLOR 0}
+Kei Hoshiba
+{COLOR 2}Music Composition{COLOR 0}
+Hitomi Sato
+Junichi Masuda
+Go Ichinose
+{COLOR 2}Sound Effects{COLOR 0}
+{COLOR 2}Pokémon Voices{COLOR 0}
+{COLOR 2}Game Design{COLOR 0}
+Kouji Nishino
+Suguru Nakatsui
+Hiro Nakamura
+Toshinobu Matsumiya
+Shigeki Morimoto
+Kenji Matsushima
+Teruyuki Shimoyamada
+Tadashi Takahashi
+Shigeru Ohmori
+Akihito Tomisawa
+{COLOR 2}Plot Scenario{COLOR 0}
+{COLOR 2}Game Scenario{COLOR 0}
+{COLOR 2}Map Design{COLOR 0}
+{COLOR 2}Pokédex Text{COLOR 0}
+{COLOR 2}Parametric Design{COLOR 0}
+{COLOR 2}Script Design{COLOR 0}
+{COLOR 2}Environment & Tool Programming{COLOR 0}
+Nagaaki Fukase
+{COLOR 2}Conceptual Art{COLOR 0}
+Midori Harada
+{COLOR 2}Nintendo Wi-Fi Connection{COLOR 0}
+{COLOR 2}Server System Directors{COLOR 0}
+Mikihiro Ishikawa
+Daisuke Nakamura
+{COLOR 2}Server System Programming{COLOR 0}
+Satoru Nakata
+Ryo Yamaguchi
+Haruhiko Imatake
+{COLOR 2}Debug Management{COLOR 0}
+Yuuki Tanikawa
+Kiyoshi Ishibiki
+Toru Inage
+Yoshikazu Tanaka
+Tsuyoshi Komura
+{COLOR 2}NCL Product Testing{COLOR 0}
+Super Mario Club
+{COLOR 2}English Localization{COLOR 0}
+Yasuhiro Usui
+Eve Deitsch
+Mikiko Ryu
+{COLOR 2}Translation{COLOR 0}
+Nob Ogasawara
+{COLOR 2}English-Version Editing{COLOR 0}
+Kellyn Ballard
+Blaise Selby
+Michael G. Ryan
+{COLOR 2}English-Version Artwork{COLOR 0}
+Heather Luke
+Bridget O’Neill
+Eric Medalle
+{COLOR 2}NOA Localization Coordinators{COLOR 0}
+Rie Fujiwara
+Seth McMahill
+Joel Simon
+{COLOR 2}NOA Product Testing{COLOR 0}
+Masayasu Nakata
+Kyle Hudson
+Eric Bush
+Sean Egan
+Tomoko Mikami
+Thomas Hertzog
+Teresa Lillygren
+Makiko Szolas
+Joshua Newman
+Kathy Huguenard
+Roger Harrison
+Patrick Taylor
+Allen Perez
+Israel Cruz-Morales
+{COLOR 2}Localization{COLOR 0}
+Teruki Murakawa
+Kimiko Nakamichi
+Souichi Yamamoto
+Akira Kinashi
+Noriko Nakao
+Tomoko Nakayama
+Hironori Ichibayashi
+{COLOR 2}Special Thanks{COLOR 0}
+Kenji Tominaga
+Yoshio Tajiri
+Teiko Sasaki
+Mana Ibe
+Keiko Moritsugu
+Kazumasa Iwao
+Reiko Tanoue
+Katsunori Suginaka
+Yuichiro Mori
+Sachiko Hamano
+Emi Endo
+Yoshimitsu Inoue
+Tsubasa Suzuki
+Hiroyuki Jinnai
+Kenjiro Ito
+Tomotaka Komura
+Susumu Fukunaga
+Mikiko Ohashi
+Gaku Susai
+Toshio Miyahara
+Masami Tanaka
+Kenichi Arai
+Koichi Kawase
+Michiko Takizawa
+Ayako Kajiwara
+Mitsuyo Matsunaga
+Ryosuke Hanawa
+Yuichiro Tsumita
+Shinya Iida
+Kenji Okubo
+Mike Fukuda
+Jeff Miller
+Nicola Wright
+Mindy Bannan
+Jan Riggs
+Andy Fey
+Michaël Hugot
+Alexander Meng
+Zakir Rahman
+Colin Farrell
+Anthony Howitt
+Atsushi Okada
+{COLOR 2}Information Supervisors{COLOR 0}
+Yuri Sakurai
+Naoko Yanase
+Yufuko Saito
+Hiromi Sagawa
+{COLOR 2}Artwork{COLOR 0}
+Sachiko Nakamichi
+Kiyomi Itani
+Keiko Uetani
+{COLOR 2}Coordinators{COLOR 0}
+Shunsuke Kohori
+Kazuki Yoshihara
+Hideaki Araki
+{COLOR 2}Producers{COLOR 0}
+Shusaku Egami
+Hitoshi Yamagami
+Hiroaki Tsuru
+{COLOR 2}Executive Producer{COLOR 0}
+Satoshi Tajiri
+Satoru Iwata
+Tsunekaz Ishihara
+FIN
+Welcome to the Hall of Fame!
+{0} ♂ Lv.{1}
+{0} ♀ Lv.{1}
+{0} Lv.{1}
+OT/{0}
+Met at {0}.
+Hatched at {0}.
+Obtained in a link trade.
+Arrived from the Kanto region.
+Arrived from the Hoenn region.
+Arrived from a distant land.
+Obtained in a fateful encounter.
+League Champion! Congratulations!
+{0} ID: {1} Time: {2}:{3}
+Started from {0}.
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Rested comfortably at home.
+Left the Research Lab.
+Used a PC Box.
+Shopped at a Poké Mart.
+Did lots of shopping at a Poké Mart.
+Sold a little at a Poké Mart.
+Sold a lot at a Poké Mart.
+Did some business at a Poké Mart.
+{0} was too tough...
+Beat {0}’s {1}!
+Beat Elite 4 {0}!
+Defeated the Champion, {0}!
+Arrived in {0}.
+Got through {0}.
+Departed from {0}.
+Exited from {0}.
+Played at the Battle Tower.
+Played at the Battle Factory.
+Played at the Battle Castle.
+Played at the Battle Hall.
+Played at the Battle Arcade.
+Had fun at the Game Corner.
+Went wild on the Safari Game.
+Dug for Treasure underground.
+Built a Secret Base underground.
+{0} was obtained.
+Used Cut at {0}.
+Flew to {0}.
+Used Surf at {0}.
+Used Strength at {0}.
+Used Flash at {0}.
+Used Rock Smash at {0}.
+Used Waterfall at {0}.
+Used Rock Climb at {0}.
+Used Defog at {0}.
+Used Dig at {0}.
+Lured Pokémon with a sweet aroma.
+Warped to {0}.
+Shared HP using Softboiled.
+Shared HP using Milk Drink.
+Caught {0} ({1}).
+{0} was caught ({1}).
+Caught a male {0}.
+Caught a female {0}.
+{0} was defeated ({1}).
+Defeated {0} ({1}).
+Defeated a male {0}.
+Defeated a female {0}.
+Battled {1} at {0}.
+Beat {1} at {0}.
+Met {0}’s {1}!
+Beat {0} (Single).
+Lost to {0} (Single).
+Tied {0} (Single).
+Beat {0} (Double).
+Lost to {0} (Double).
+Tied {0} (Double).
+Beat {0} & {1} (Multi).
+Lost to {0} & {1} (Multi).
+Tied {0} & {1} (Multi).
+Beat {0} (Mix).
+Lost to {0} (Mix).
+Tied {0} (Mix).
+Beat {0} & {1} (Mix).
+Lost to {0} & {1} (Mix).
+Tied {0} & {1} (Mix).
+Greeted {0} in Union Room.
+Got {1} from {0}.
+Drew pictures with others.
+Got {0} in a friend trade.
+Chatted with others.
+Beat {0} (Union).
+Lost to {0} (Union).
+Tied {0} (Union).
+Mixed records with friends.
+Had a friendly Spin Trade session.
+Placed no. {0} in a Contest.
+Made Poffins in a group.
+Got {0}’s {1} (GTS).
+Watched everyone’s Battle Videos.
+Checked everyone’s rankings.
+Checked everyone’s Dress-Up Data.
+Checked everyone’s Box Data.
+Won in the Wi-Fi Battle Room!
+Chatted with {0} in the Plaza.
+Got a Tap Toy from {0}.
+Played {STRVAR_6 0, 0, 0}.
+Played with the Footprint Stamp.
+Viewed the Plaza Visitor Profiles.
+Read the Plaza News.
+Joined a Parade.
+Played at the Wi-Fi Club.
+Rowan: Ah, {0}!¶You’ve come to show me the progress you’ve made on your Pokédex?
+Hmm...¶You’ve spotted {0} Pokémon in Sinnoh...
+What’s wrong?¶You’re not suggesting you’ve seen so few that you’re afraid to show me?
+I see!¶You’ve met all the Pokémon there are in Sinnoh!¶{0}, I need to see you at my lab. I’ll be waiting!
+I see!¶You’ve met all the Pokémon there are in Sinnoh!
+Look harder for wild Pokémon.¶Don’t be afraid of going into tall grass.
+Your pace is picking up. Things can only get better!
+Be persistent when you’re searching for Pokémon that appear only in certain places.
+Are you using fishing rods?¶Pokémon that live underwater need to be caught by fishing.
+Remember, it’s important to make the Pokémon you’ve caught evolve.
+Pokémon don’t just hide in tall grass.¶You can find many others in caves and seas.
+The Trainers that challenge you to battle have Pokémon, obviously.¶They may have rare ones with them, and that can add to your Pokédex.
+Some Pokémon appear only in the morning and some only at night.¶I know it’s a challenge, but I urge you to keep searching.
+Fantastic! Your effort is helping us understand what evolving involves.¶Your Pokédex doesn’t have long to go now.
+I’m simply astounded by the huge variety of Pokémon in Sinnoh.¶This will help my studies immensely! Sincerely, thank you!
+Your Pokédex is well on the way to being filled up.¶This Pokédex can be considered a journal of your adventure.
+You’re not far from seeing every Pokémon there is to see in Sinnoh!
+Oak: Ah, {0}!¶You’ve come to show me how your Pokédex is coming along?
+Hmhm... You’ve caught {0} so far...
+I see...¶Come see me if you’d like me to have a look at your Pokédex.
+They say there are at least 400 species of Pokémon nationwide.¶If you’re planning to catch them all, you’d better be a committed Trainer.
+Hm! Little by little, you’re filling the Pokédex with complete data on Pokémon you’ve gotten.¶Keep up the good work!
+Here’s a tip on catching Pokémon in the wild.¶Minimize their HP before you throw your Poké Ball to catch them.
+Remember: If you can’t catch them, you can always trade for them.¶As soon as you trade, the Pokémon’s data is added to the Pokédex.¶That’s why you should seek out as many trades as possible.
+Have you visited the Great Marsh?¶Some Pokémon only appear in places such as that.
+As you know, there are Pokémon that eventually evolve.¶That’s an important thing to consider when you’re filling your Pokédex.
+You’ve proven yourself capable. There’s nothing to worry about.¶Keep catching Pokémon the way you’ve been doing so far.
+Are you aware that there is more than one style of evolution?¶There are some Pokémon that evolve by becoming friends with the Trainer.
+Apparently, there are some Pokémon that appear in swarms on occasion.¶Don’t miss out on these massive outbreaks of Pokémon!
+Amazing! You’ve already gotten over 300 Pokémon!¶That’s already a major achievement, but I know you’re capable of more!
+Some wild Pokémon only appear during certain times of the day.¶You’ll need to look for Pokémon around the clock.
+I’ve been getting reports of different Pokémon sightings.¶By different, I mean Pokémon that aren’t native to the Sinnoh region.¶You should perhaps go back to areas you’ve already scoured.¶You may end up seeing Pokémon that weren’t there before.
+{0}, have you visited the Pal Park recently?¶There still may be Pokémon that are rarely seen in Sinnoh.
+Hm! Your Pokédex is getting closer to completion.¶Have you ever considered a career as a Pokémon professor?
+Hmm... You’ve caught quite the impressive collection of Pokémon.¶You’ve obviously had to employ many means to seek them all out.¶If you have a Poké Radar, keep an eye out for rustling tall grass.
+I can only marvel at the diversity of Pokémon.¶I’m still very much in awe of them.
+Good, good, you’re getting close to completing the Pokédex.¶I’m looking forward to seeing its completion.¶When that happens, your views about Pokémon will likely have changed!
+Hmm... You are so very close to completing your Pokédex.¶Think about what’s missing. Recall what you’ve overlooked.¶You’re so close--please finish the Pokédex!
+{0}! You’ve finally done it!¶You’ve finally completed the National Pokédex!¶This is better than meeting any exotic Pokémon for the first time!¶I feel blessed to have become friends with a Trainer like you!¶Sincerely, I thank you from the bottom of my heart!
+Accessed Professor Rowan’s PC.
+Accessed Professor Oak’s PC.
+Champion Ribbon
+Cool Ribbon
+Cool Ribbon Super
+Cool Ribbon Hyper
+Cool Ribbon Master
+Beauty Ribbon
+Beauty Ribbon Super
+Beauty Ribbon Hyper
+Beauty Ribbon Master
+Cute Ribbon
+Cute Ribbon Super
+Cute Ribbon Hyper
+Cute Ribbon Master
+Smart Ribbon
+Smart Ribbon Super
+Smart Ribbon Hyper
+Smart Ribbon Master
+Tough Ribbon
+Tough Ribbon Super
+Tough Ribbon Hyper
+Tough Ribbon Master
+Winning Ribbon
+Victory Ribbon
+Artist Ribbon
+Effort Ribbon
+Marine Ribbon
+Land Ribbon
+Sky Ribbon
+Country Ribbon
+National Ribbon
+Earth Ribbon
+World Ribbon
+Sinnoh Champ Ribbon
+Cool Ribbon Great
+Cool Ribbon Ultra
+Beauty Ribbon Great
+Beauty Ribbon Ultra
+Cute Ribbon Great
+Cute Ribbon Ultra
+Smart Ribbon Great
+Smart Ribbon Ultra
+Tough Ribbon Great
+Tough Ribbon Ultra
+Ability Ribbon
+Great Ability Ribbon
+Double Ability Ribbon
+Multi Ability Ribbon
+Pair Ability Ribbon
+World Ability Ribbon
+Alert Ribbon
+Shock Ribbon
+Downcast Ribbon
+Careless Ribbon
+Relax Ribbon
+Snooze Ribbon
+Smile Ribbon
+Gorgeous Ribbon
+Royal Ribbon
+Gorgeous Royal Ribbon
+Footprint Ribbon
+Record Ribbon
+History Ribbon
+Legend Ribbon
+Red Ribbon
+Green Ribbon
+Blue Ribbon
+Festival Ribbon
+Carnival Ribbon
+Classic Ribbon
+Premier Ribbon
+Ribbon for clearing the Pokémon League and entering the Hall of Fame in another region.
+Hoenn Cool Contest Normal Rank winner!
+Hoenn Cool Contest Super Rank winner!
+Hoenn Cool Contest Hyper Rank winner!
+Hoenn Cool Contest Master Rank winner!
+Hoenn Beauty Contest Normal Rank winner!
+Hoenn Beauty Contest Super Rank winner!
+Hoenn Beauty Contest Hyper Rank winner!
+Hoenn Beauty Contest Master Rank winner!
+Hoenn Cute Contest Normal Rank winner!
+Hoenn Cute Contest Super Rank winner!
+Hoenn Cute Contest Hyper Rank winner!
+Hoenn Cute Contest Master Rank winner!
+Hoenn Smart Contest Normal Rank winner!
+Hoenn Smart Contest Super Rank winner!
+Hoenn Smart Contest Hyper Rank winner!
+Hoenn Smart Contest Master Rank winner!
+Hoenn Tough Contest Normal Rank winner!
+Hoenn Tough Contest Super Rank winner!
+Hoenn Tough Contest Hyper Rank winner!
+Hoenn Tough Contest Master Rank winner!
+Ribbon awarded for clearing the Hoenn Battle Tower’s Lv. 50 challenge.
+Ribbon awarded for clearing the Hoenn Battle Tower’s Lv. 100 challenge.
+Ribbon awarded for being chosen as a super sketch model in Hoenn.
+Ribbon awarded for being an exceptionally hard worker.
+Ribbon awarded for beating the Sinnoh Champion and entering the Hall of Fame.
+Super Contest Cool Category Normal Rank winner!
+Super Contest Cool Category Great Rank winner!
+Super Contest Cool Category Ultra Rank winner!
+Super Contest Cool Category Master Rank winner!
+Super Contest Beauty Category Normal Rank winner!
+Super Contest Beauty Category Great Rank winner!
+Super Contest Beauty Category Ultra Rank winner!
+Super Contest Beauty Category Master Rank winner!
+Super Contest Cute Category Normal Rank winner!
+Super Contest Cute Category Great Rank winner!
+Super Contest Cute Category Ultra Rank winner!
+Super Contest Cute Category Master Rank winner!
+Super Contest Smart Category Normal Rank winner!
+Super Contest Smart Category Great Rank winner!
+Super Contest Smart Category Ultra Rank winner!
+Super Contest Smart Category Master Rank winner!
+Super Contest Tough Category Normal Rank winner!
+Super Contest Tough Category Great Rank winner!
+Super Contest Tough Category Ultra Rank winner!
+Super Contest Tough Category Master Rank winner!
+A Ribbon awarded for defeating the Tower Tycoon at the Battle Tower.
+A Ribbon awarded for completing the Sinnoh Battle Tower Double challenge.
+A Ribbon awarded for completing the Sinnoh Battle Tower Multi challenge.
+A Ribbon awarded for completing the Sinnoh Battle Tower Link Multi challenge.
+A Ribbon awarded for completing the Sinnoh Wi-Fi Battle Tower challenge.
+A Ribbon for recalling an invigorating event that created life energy.
+A Ribbon for recalling a thrilling event that made life more exciting.
+A Ribbon for recalling feelings of sadness that added spice to life.
+A Ribbon for recalling a careless error that helped steer life decisions.
+A Ribbon for recalling a refreshing event that added sparkle to life.
+A Ribbon for recalling a deep slumber that made life soothing.
+A Ribbon for recalling that smiles enrich the quality of life.
+An extraordinarily gorgeous and extravagant Ribbon.
+An incredibly regal Ribbon with an air of nobility.
+A gorgeous and regal Ribbon that is the peak of fabulous.
+A Ribbon awarded to a Pokémon deemed to have a top-quality footprint.
+A Ribbon awarded for setting an incredible record.
+A Ribbon awarded for setting a historical record.
+A Ribbon awarded for setting a legendary record.
+A commemorative Ribbon obtained in a Mystery Zone.
+2003 Regional Tournament Champion Ribbon
+2003 National Tournament Champion Ribbon
+2003 Global Cup Champion Ribbon
+2003 Regional Tournament Runner-up Ribbon
+2003 National Tournament Runner-up Ribbon
+2003 Global Cup Runner-up Ribbon
+2003 Regional Tournament Semifinalist Ribbon
+2003 National Tournament Semifinalist Ribbon
+2003 Global Cup Semifinalist Ribbon
+2004 Regional Tournament Champion Ribbon
+2004 National Tournament Champion Ribbon
+2004 Global Cup Champion Ribbon
+2004 Regional Tournament Runner-up Ribbon
+2004 National Tournament Runner-up Ribbon
+2004 Global Cup Runner-up Ribbon
+2004 Regional Tournament Semifinalist Ribbon
+2004 National Tournament Semifinalist Ribbon
+2004 Global Cup Semifinalist Ribbon
+2005 Regional Tournament Champion Ribbon
+2005 National Tournament Champion Ribbon
+2005 Global Cup Champion Ribbon
+2005 Regional Tournament Runner-up Ribbon
+2005 National Tournament Runner-up Ribbon
+2005 Global Cup Runner-up Ribbon
+2005 Regional Tournament Semifinalist Ribbon
+2005 National Tournament Semifinalist Ribbon
+2005 Global Cup Semifinalist Ribbon
+Pokémon Battle Cup Champion Ribbon
+Pokémon Battle Cup Runner-up Ribbon
+Pokémon Battle Cup Semifinalist Ribbon
+Pokémon Battle Cup Participation Ribbon
+Pokémon League Champion Ribbon
+Pokémon League Runner-up Ribbon
+Pokémon League Semifinalist Ribbon
+Pokémon League Participation Ribbon
+Advance Cup Champion Ribbon
+Advance Cup Runner-up Ribbon
+Advance Cup Semifinalist Ribbon
+Advance Cup Participation Ribbon
+Pokémon Tournament Participation Ribbon
+Pokémon Event Participation Ribbon
+Pokémon Festival Participation Ribbon
+A Ribbon awarded for overcoming difficult challenges.
+A Ribbon awarded for overcoming all difficult challenges.
+A Ribbon awarded for winning 100 matches in a row.
+A Ribbon awarded for clearing the Darkness Tower.
+A Ribbon awarded for clearing the Red Tower.
+A Ribbon awarded for clearing the Blackiron Tower.
+A Ribbon awarded for clearing the Final Tower.
+A Ribbon awarded for creating a new legend.
+Pokémon Center Tokyo Commemorative Ribbon
+Pokémon Center Osaka Commemorative Ribbon
+Pokémon Center Nagoya Commemorative Ribbon
+Nintendo World NY Commemorative Ribbon
+Summer Holidays Ribbon
+Winter Holidays Ribbon
+Spring Holidays Ribbon
+Evergreen Ribbon
+Special Holiday Ribbon
+Hard Worker Ribbon
+Lots of Friends Ribbon
+Full of Energy Ribbon
+A commemorative Ribbon for a beloved Pokémon.
+A Ribbon that proclaims love for Pokémon.
+Pokémon Center Sapporo Commemorative Ribbon
+Pokémon Center Yokohama Commemorative Ribbon
+Pokémon Center Fukuoka Commemorative Ribbon
+Pokémon Fan Club Special Ribbon
+Pokémon Fan Club Wi-Fi Ribbon
+Wi-Fi Global Event Commemorative Ribbon
+Wi-Fi Global Gift Special Ribbon
+Simultaneous Worldwide Gift Special Ribbon
+Pokémon Center Opening Commemorative Ribbon
+Poké Park Opening Commemorative Ribbon
+Poké Park Special Ribbon
+Pokémon Concert Commemorative Ribbon
+Pokémon League 2006 Champion Ribbon
+Pokémon League 2006 Runner-up Ribbon
+Pokémon League 2006 Semifinalist Ribbon
+Pokémon League 2006 Participation Ribbon
+Pokémon League 2007 Champion Ribbon
+Pokémon League 2007 Runner-up Ribbon
+Pokémon League 2007 Semifinalist Ribbon
+Pokémon League 2007 Participation Ribbon
+Pokémon League 2008 Champion Ribbon
+Pokémon League 2008 Runner-up Ribbon
+Pokémon League 2008 Semifinalist Ribbon
+Pokémon League 2008 Participation Ribbon
+Pokémon League 2009 Champion Ribbon
+Pokémon League 2009 Runner-up Ribbon
+Pokémon League 2009 Semifinalist Ribbon
+Pokémon League 2009 Participation Ribbon
+Pokémon League 2010 Champion Ribbon
+Pokémon League 2010 Runner-up Ribbon
+Pokémon League 2010 Semifinalist Ribbon
+Pokémon League 2010 Participation Ribbon

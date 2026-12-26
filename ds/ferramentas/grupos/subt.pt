@@ -1,0 +1,928 @@
+0 Vermelho
+1 Azul
+2 Amarelo
+3 Verde
+4 Vôlei
+5 Futebol
+6 Natação
+7 Corrida
+8 Praia
+9 Montanha
+10 Campo
+11 Cidade
+12 Português
+13 Matemática
+14 Ciências
+15 História
+16 Pegar Pokémon
+17 Batalhar
+18 Concursos
+19 Ir ao Subterrâneo
+20 Gente gentil
+21 Gente forte
+22 Gente engraçada
+23 Gente esperta
+24 Roupas
+25 Livros
+26 Comida
+27 Jogos
+28 Ser feliz
+29 Ficar rico
+30 Ter fama
+31 Ser o nº 1
+32 Doce
+33 Apimentada
+34 Salgada
+35 Azeda
+36 Pokémon fofo
+37 Pokémon forte
+38 Pokémon legal
+39 Pokémon fraco
+40 Brincar na rua
+41 Fazer compras
+42 Estudar
+43 Dormir
+44 Não sei
+45 ENFEITES
+46 ENFEITAR
+47 GUARDAR
+48 MUDAR
+50 Pega enfeites guardados no PC e põe na base.
+51 Tira enfeites da sua Base Secreta e guarda no PC.
+52 Muda de lugar os enfeites da sua Base Secreta.
+53 Para de enfeitar.
+54 Enfeites
+55 {0}: no lugar.
+56 Não dá para pôr aqui.
+57 {0}: de volta ao PC.
+58 A Pedra Grande foi retirada.
+59 Não dá para tirar uma Pedra Grande.
+60 Não dá para mudar uma Pedra Grande de lugar.
+61 Você ainda pode tirar {0} Pedra Grande.
+62 Não dá para tirar mais Pedras Grandes.
+63 Não há enfeites guardados no seu PC.
+64 Não dá para pôr mais enfeites.
+65 Esse enfeite já está na base.
+66 Não dá para guardar o PC.
+67 Não dá para mudar o PC de lugar.
+68 Para de enfeitar.
+69 Você ainda pode tirar {0} Pedras Grandes.
+70 Você está com uma Bandeira! Agora não dá para mexer com isso!¶Ou quer jogar fora a Bandeira?
+71 Jogou fora a Bandeira.
+72 Tem alguma coisa enterrada aí na frente. Mas você está com uma Bandeira!
+73 Não dá tempo de parar para conversar!
+74 A Bandeira foi registrada no PC!
+75 Você pegou a Bandeira da base de {0}!
+76 Você já tem uma Bandeira!
+77 {0} levou a sua Bandeira!
+78 {0} recuperou a Bandeira!
+79 Tomou uma Bandeira de {0}!
+80 Recuperou a Bandeira!
+81 ...¶Uma Bandeira foi registrada, e a sua virou Bandeira de Bronze!¶Agora você pode pôr até 12 enfeites.¶E pode tirar uma Pedra Grande.
+82 ...¶Três Bandeiras foram registradas, e a sua virou Bandeira de Prata!¶Agora você pode pôr até 15 enfeites.¶E pode tirar cinco Pedras Grandes.
+83 ...¶Dez Bandeiras foram registradas, e a sua virou Bandeira de Ouro!¶Agora você pode tirar dez Pedras Grandes.¶E pode usar o Radar do seu PC.
+84 ...¶Cinquenta Bandeiras foram registradas, e a sua virou Bandeira de Platina!¶Agora você pode tirar quantas Pedras Grandes quiser.
+85 Opa! E aí, beleza?
+86 ... Parece que essa pessoa está ocupada.
+88 PERGUNTA
+91 Vai me mostrar o seu Cartão de Treinador?¶Eu mostro o meu também!
+92 Ué? Não acho o meu Cartão de Treinador.¶Desculpa aí! Fica para a próxima.
+93 Obrigado! Apareça mais vezes!
+94 Quer fazer mais alguma coisa?
+95 Ah, tudo bem. Fica para a próxima.
+96 Hã? Quer me dar isto: {2}?
+97 Obrigado, mas não. Não posso aceitar.¶Quem sabe outra hora!
+98 Obrigado!¶{0} recebeu: {2}.
+99 Então tá, tchau!
+100 Desculpa! Tenho que ir!
+101 Você conseguiu: {2}.
+102 Achou no chão: {3}!¶{1} desarmou: {3}!
+103 A parede está um pouco estufada. Quer cavar?
+104 Que pena! A sua Mochila está cheia!
+105 Olá!
+106 Vou mostrar o meu Cartão de Treinador.¶Posso ver o seu?
+107 Ah, está ocupado? Desculpa incomodar! Fica para a próxima!
+108 Foi um prazer, {0}!
+109 Então...
+110 Ah, é! Pode ficar com isto: {2}!¶Faço questão.
+111 Ué? Você já tem?
+112 Ué? Não cabe na sua Mochila.¶Tá, fica para a próxima!
+113 Pronto, tome! Cuide bem!¶Você recebeu de {0}: {2}!
+114 Então tá, até mais!
+115 Usou: {3}!
+116 Descobriu uma gruta!
+117 Quer fazer aqui a sua Base Secreta?
+118 Quer se mudar para cá?
+119 Deixar a entrada aberta? Ou fechar para enfeitar?
+120 Deixar aberta
+121 Fechar e enfeitar
+122 É a sua Base Secreta. Quer entrar?
+123 Você entrou na sua Base Secreta.
+124 Descobriu uma gruta! Quer entrar?
+125 Abrir a porta e sair da Base Secreta?
+127 Sair da Base Secreta?
+128 É um tremor de terra!¶Você correu para o túnel para escapar do perigo!
+129 Quer voltar à superfície, no lugar por onde entrou?
+130 Não dá para usar aqui!
+131 Não dá para pôr aí.
+132 Tapou o buraco.
+133 Tem alguém na sua Base Secreta. Agora não dá para se mudar.
+134 Enterrou bem na sua frente: {0} {1}.
+135 Já tinha alguma coisa enterrada aí.
+136 Não dá para enterrar nada na parede.
+137 Alguma coisa apitou na parede! Confirmado: {0}!
+138 A parede desabou!
+139 Você desenterrou tudo!
+140 Não dá para subir de dentro de uma Base Secreta.
+141 Parece ser a Base Secreta de {0}.¶Pegar a Bandeira?
+142 Fechou a entrada para enfeitar a Base Secreta.
+143 Você conseguiu: {2}, tamanho {1}!
+144 Opa! {0}!
+145 Ajudou {0}!
+146 Estou cavando Tesouro. Quer cavar junto?¶Talvez tenha outro ponto bem aqui do lado...
+147 Não dá para armar Armadilha numa Base Secreta.
+148 Não dá para furar dentro de uma Base Secreta!
+149 Cresceu {0} desde que foi enterrada!
+150 Assopre a Armadilha para longe!
+151 Tire a Armadilha com o toque!
+152 Achou uma Armadilha, mas a Mochila está cheia. Ela ficou lá.
+153 {0} foi para o bolso {COLOR 2}♈{COLOR 0}ITENS da Mochila.
+154 A Mochila está cheia. Não coube: {0}.
+155 {0} foi para o bolso {COLOR 2}♌{COLOR 0}REMÉDIOS da Mochila.
+156 Achou uma Esfera, mas a Mochila está cheia. Ela ficou lá.
+157 Não dá para enterrar Esfera numa Base Secreta.
+158 ...¶Opa? Tem um bilhete dentro do Kit Explorador.¶“Cavando Tesouros e Esferas!”¶Botei uma marreta e uma picareta no seu Kit Explorador!¶Com elas, dá para tocar nas paredes e desenterrar um monte de coisa!¶Tenho certeza de que você consegue antes de a parede cair!¶Força! E boa sorte!
+159 Não posso aceitar uma coisa tão importante!
+160 Obrigado, mas passo. Até amanhã.
+161 ...¶A parede começou a desmoronar. É perigoso entrar.
+162 {0} desarmou a Armadilha!
+163 {1} entrou.
+164 Conseguiu: {2}!
+165 {0} escapou da Armadilha.
+166 {0} caiu numa Armadilha!
+167 {0} caiu na Armadilha de {1}!
+168 {0} entrou na Base Secreta de {1}.
+169 {0} está cavando Tesouro!
+170 {0} pegou a Bandeira de {1}!
+171 {0} tomou a Bandeira de {1}!
+172 {0} falou com {1}.
+173 {0} falou com alguém.
+174 {0} saiu do Subterrâneo.
+175 {0} ajudou {1}!
+176 Alerta de {0}! “Olá! Muito prazer!”
+177 Alerta de {0}! “Tchau! Vou subir!”
+178 Alerta de {0}! “Vamos para a Sala União!”
+179 Alerta de {0}! “Venham aqui!”
+184 SUBIR
+186 O que você quer fazer com isto: {2}?
+187 Jogou fora: {2}.
+188 {3} foi para baixo da terra.
+190 ENTERRAR
+191 GUARDAR
+192 Hã? Queria me perguntar alguma coisa?
+193 {5}? Deixa eu ver...
+194 É, acho que já sei.¶E a sua resposta?
+195 Hmm... Não consigo decidir.
+196 Ah, é? {5}?¶Bom, para mim... {6}!
+197 Ah, é? {5}?¶Bom, para mim... {6}!¶...Oh! Deu igual!
+198 Entendi...
+199 Oi, posso fazer uma pergunta?¶Vejamos...
+200 Que tal? {5}! O que você escolhe?
+201 Ah, não se preocupe! Não precisa responder se não quiser.
+202 Já escolheu?¶Bom, deixa eu ver... Se fosse eu...
+203 Acho que diria: {5}.¶E você, o que escolheu?¶... {6}! Legal!
+204 Acho que diria: {5}.¶E você, o que escolheu?¶... {6}! Legal!¶Ah, é. Igual a mim!
+205 Obrigado por responder!¶A gente se vê!
+206 Como? Quer me perguntar alguma coisa?
+207 {5}? Bem, deixe-me pensar...
+208 Pronto, já escolhi!¶E você, o que escolheria?
+209 Não sei... Não consigo decidir.
+210 É mesmo? {5}?¶A minha resposta seria... {6}!
+211 É mesmo? {5}?¶A minha resposta seria... {6}!¶...Oh! É a mesma resposta!
+212 Que tal? {5}! O que você escolhe destas?
+213 Não se preocupe! Não precisa responder se não quiser.
+214 Já escolheu?¶Bem, deixe-me pensar... Se fosse eu...
+215 {5}, talvez?¶E você, o que escolheu?¶... {6}! Certo!
+216 {5}, talvez?¶E você, o que escolheu?¶... {6}! Certo!¶Ah, sim. Igual a mim!
+217 PC
+218 Pedra Grande
+219 Almofada Amarela
+220 Almofada Azul
+221 Cadeira de Madeira
+222 Mesa Grande
+223 Mesa Simples
+224 Mesinha
+225 Mesa Comprida
+226 Mesa Larga
+227 Mesa Poké
+228 Estante Grande
+229 Estante Pequena
+230 Estante de Pesquisa
+231 Porta-Bike
+232 Gôndola
+233 Prateleira
+234 Cristaleira
+235 Cômoda de Madeira
+236 Cômoda Rosa
+237 TV
+238 Geladeira
+239 Pia Bonita
+240 Cama de Penas
+241 Lixeira
+242 Caixa de Papelão
+243 Caixote
+244 Contêiner
+245 Tambor
+246 Tambores
+247 Viga de Ferro
+248 Vaso de Planta
+249 Flor Poké
+250 Máq. de Cura
+251 Máq. Pesquisa
+252 Máq. de Teste
+253 Videogame
+254 Máq. de Bebida
+255 Bike Vermelha
+256 Bike Verde
+257 Binóculo
+258 Globo
+259 Estátua
+260 Tenda Vermelha
+261 Tenda Azul
+262 Tenda Clara
+263 Bloco Labirinto 1
+264 Bloco Labirinto 2
+265 Bloco Labirinto 3
+266 Bloco Labirinto 4
+267 Bloco Labirinto 5
+268 Peça Buraco
+269 Peça Buracão
+270 Peça Fumaça
+271 Peça Fumaceira
+272 Peça Pedra
+273 Peça Pedreira
+274 Peça Espuma
+275 Peça Bolha
+276 Peça Alerta 1
+277 Peça Alerta 2
+278 Peça Alerta 3
+279 Peça Alerta 4
+280 Peça Folha
+281 Peça Flor
+282 Peça Brasa
+283 Peça Fogo
+284 Taça Fofura
+285 Taça Estilo
+286 Taça Beleza
+287 Taça Dureza
+288 Taça Esperteza
+289 Cristal Azul
+290 Cristal Rosa
+291 Cristal Vermelho
+292 Cristal Amarelo
+293 Joia Bonita
+294 Joia Brilhante
+295 Joia Mística
+296 Joia Cintilante
+297 Troféu de Bronze
+298 Troféu de Prata
+299 Troféu de Ouro
+300 Grande Troféu
+301 Enfeite Bola
+302 Enfeite Redondo
+303 Enfeite Cristal
+304 Boneco CHARMANDER
+305 Boneco BULBASAUR
+306 Boneco SQUIRTLE
+307 Boneco CYNDAQUIL
+308 Boneco CHIKORITA
+309 Boneco TOTODILE
+310 Boneco TORCHIC
+311 Boneco TREECKO
+312 Boneco MUDKIP
+313 Boneco CHIMCHAR
+314 Boneco TURTWIG
+315 Boneco PIPLUP
+316 Boneco PIKACHU
+317 Boneco PLUSLE
+318 Boneco MINUN
+319 Boneco CLEFAIRY
+320 Boneco JIGGLYPUFF
+321 Boneco WOBBUFFET
+322 Boneco MEOWTH
+323 Boneco SKITTY
+324 Boneco GLAMEOW
+325 Boneco BUNEARY
+326 Boneco WEAVILE
+327 Boneco MUNCHLAX
+328 Boneco BONSLY
+329 Boneco MIME JR.
+330 Boneco LUCARIO
+331 Boneco MANTYKE
+332 Boneco BUIZEL
+333 Boneco CHATOT
+334 Boneco MANAPHY
+335 Boneco SNORLAX
+336 Boneco WAILORD
+337 Boneco MAGNEZONE
+338 Boneco DRIFLOON
+339 Boneco HAPPINY
+340 Boneco PACHIRISU
+341 Sofá Largo
+342 Bonsai
+343 Flores Delicadas
+344 Flores Lindas
+345 Flores Bonitas
+346 Flores Luxuosas
+347 Fechar a Mochila.
+348 dummy
+349 Almofada amarela para pôr na sua Base Secreta.
+350 Almofada azul para pôr na sua Base Secreta.
+351 Cadeirinha de madeira para pôr na sua Base Secreta.
+352 Mesa bem grande para pôr na sua Base Secreta.
+353 Mesa comum para pôr na sua Base Secreta.
+354 Mesa bem pequena para pôr na sua Base Secreta.
+355 Mesa comprida na vertical para pôr na sua Base Secreta.
+356 Mesa comprida na horizontal para pôr na sua Base Secreta.
+357 Mesa com tampo de vidro, igual à dos Centros Pokémon.
+358 Estante grande para pôr na sua Base Secreta.
+359 Estante pequena para pôr na sua Base Secreta.
+360 Estante perfeita para guardar documentos de pesquisa.
+361 Suporte de ferramentas, igual ao da loja do Zé Magrela.
+362 Gôndola cheia de mercadorias, igual à do PokéMart.
+363 Prateleira com mercadorias variadas, igual à do PokéMart.
+364 Cristaleira chique para guardar louça e panelas.
+365 Cômoda de madeira com um ar distinto.
+366 Cômoda da moda, num rosa bem bonito.
+367 TV grande de brinquedo. É muito bem-feita.
+368 Geladeira branca de brinquedo. É muito bem-feita.
+369 Pia de brinquedo. É muito bem-feita.
+370 Cama bem fofinha, para sonhar gostoso.
+371 Lixeira redonda e verde.
+372 Caixinha de papelão. Ótima para guardar coisas.
+373 Caixote de madeira cheio de tudo quanto é coisa.
+374 Contêiner grande cheio de coisas variadas.
+375 Tambor de óleo vermelho, igual aos das fábricas.
+376 Tambores de óleo juntos, iguais aos das fábricas.
+377 Viga de ferro vermelha, igual às das obras.
+378 Vaso de planta que dá um toque de natureza.
+379 Florzinha igual às dos Centros Pokémon.
+380 Máquina de curar Pokémon, igual às dos Centros Pokémon.
+381 Máquina iluminada, usada para pesquisar Pokémon.
+382 Máquina de luzes piscando, usada em experiências.
+383 Videogame novinho, igual ao de casa.
+384 Réplica de máquina de bebida. Não funciona de verdade.
+385 Réplica de Bicicleta vermelha, igual às da loja do Zé Magrela.
+386 Réplica de Bicicleta verde, igual às da loja do Zé Magrela.
+387 Réplica de um binóculo potente.
+388 Prova que você tem amigos por toda parte.
+389 Estátua de Pokémon em pedra, igual às dos Ginásios.
+390 Tenda vermelha grande. Dá para se esconder dentro.
+391 Tenda azul grande. Dá para se esconder dentro.
+392 Tenda transparente grande. Dá para entrar dentro.
+393 Bloco para montar labirinto. É fechado em cima.
+394 Bloco para montar labirinto. É fechado à direita.
+395 Bloco para montar labirinto. É fechado embaixo.
+396 Bloco para montar labirinto. É fechado à esquerda.
+397 Bloco para montar labirinto. Não é fechado em lado nenhum.
+398 Peça que abre um buraco grande e prende a vítima.
+399 Peça que abre um buraco enorme e prende a vítima.
+400 Peça que solta fumaça e tapa a visão. Esfregue para limpar.
+401 Peça que solta um fumacê danado. Esfregue para limpar.
+402 Peça que cria pedras no caminho. Quebre para se soltar.
+403 Peça que cria pedras enormes. Quebre para se soltar.
+404 Peça que solta bolhas. Estoure para se soltar.
+405 Peça que solta um monte de bolhas. Estoure para se soltar.
+406 Quem pisa nesta Peça dá um oi para todos por perto.
+407 Quem pisa nesta Peça dá tchau para todos por perto.
+408 Quem pisa nesta Peça avisa que vai para a Sala União.
+409 Quem pisa nesta Peça chama todo mundo para perto.
+410 Peça que solta folhas e prende a vítima. Assopre para se soltar.
+411 Peça que solta muitas flores. Assopre para se soltar.
+412 Peça que solta brasas e prende a vítima. Assopre para se soltar.
+413 Peça que solta labaredas. Assopre para se soltar.
+414 Taça dada só a um Pokémon realmente fofo.
+415 Taça dada só a um Pokémon de muito estilo.
+416 Taça dada só a um Pokémon realmente belo.
+417 Taça dada só a um Pokémon realmente durão.
+418 Taça dada só a um Pokémon realmente esperto.
+419 Cristal azul raro, dado a quem ajuda os outros.
+420 Cristal rosa raro, dado a quem tem bom coração.
+421 Cristal vermelho raro, dado a quem trabalha duro.
+422 Cristal amarelo raro, dado a quem é firme e decidido.
+423 Joia bonita, muito bem lapidada.
+424 Joia polida, que brilha como um espelho.
+425 Joia de luz mística. É difícil de conseguir.
+426 Joia valiosíssima, que brilha de ofuscar.
+427 Troféu de bronze dado só a Pokémon fortes.
+428 Troféu de prata dado só a Pokémon muito fortes.
+429 Troféu de ouro dado só a Pokémon fortes demais.
+430 Troféu imponente, dado só a Pokémon que não se cansam nunca.
+431 Objeto de lembrança em forma de Poké Bola.
+432 Objeto redondo e valioso, que brilha em sete cores.
+433 Objeto valiosíssimo, transparente como cristal.
+434 Um boneco fofo de CHARMANDER.
+435 Um boneco fofo de BULBASAUR.
+436 Um boneco fofo de SQUIRTLE.
+437 Um boneco fofo de CYNDAQUIL.
+438 Um boneco fofo de CHIKORITA.
+439 Um boneco fofo de TOTODILE.
+440 Um boneco fofo de TORCHIC.
+441 Um boneco fofo de TREECKO.
+442 Um boneco fofo de MUDKIP.
+443 Um boneco fofo de CHIMCHAR.
+444 Um boneco fofo de TURTWIG.
+445 Um boneco fofo de PIPLUP.
+446 Um boneco fofo de PIKACHU.
+447 Um boneco fofo de PLUSLE.
+448 Um boneco fofo de MINUN.
+449 Um boneco fofo de CLEFAIRY.
+450 Um boneco fofo de JIGGLYPUFF.
+451 Um boneco fofo de WOBBUFFET.
+452 Um boneco fofo de MEOWTH.
+453 Um boneco fofo de SKITTY.
+454 Um boneco fofo de GLAMEOW.
+455 Um boneco fofo de BUNEARY.
+456 Um boneco fofo de WEAVILE.
+457 Um boneco fofo de MUNCHLAX.
+458 Um boneco fofo de BONSLY.
+459 Um boneco fofo de MIME JR..
+460 Um boneco raro de LUCARIO.
+461 Um boneco fofo de MANTYKE.
+462 Um boneco fofo de BUIZEL.
+463 Um boneco fofo de CHATOT.
+464 Um boneco raro de MANAPHY.
+465 Um boneco grande de SNORLAX.
+466 Um boneco grande de WAILORD.
+467 Um boneco grande de MAGNEZONE.
+468 Um boneco fofo de DRIFLOON.
+469 Um boneco fofo de HAPPINY.
+470 Um boneco fofo de PACHIRISU.
+471 Sofá azul e largo. Cabem dois.
+472 Arvorezinha moldada por um mestre.
+473 Vaso de flores muito bonitas.
+474 Vaso de flores muito belas.
+475 Vaso de flores muito fofas.
+476 Floreira transbordando de flores deslumbrantes.
+477 Para de enfeitar.
+478 {COLOR 255}PC{COLOR 0}
+479 {COLOR 255}Pedra Grande{COLOR 0}
+480 {COLOR 255}Almofada Amarela{COLOR 0}
+481 {COLOR 255}Almofada Azul{COLOR 0}
+482 {COLOR 255}Cadeira de Madeira{COLOR 0}
+483 {COLOR 255}Mesa Grande{COLOR 0}
+484 {COLOR 255}Mesa Simples{COLOR 0}
+485 {COLOR 255}Mesinha{COLOR 0}
+486 {COLOR 255}Mesa Comprida{COLOR 0}
+487 {COLOR 255}Mesa Larga{COLOR 0}
+488 {COLOR 255}Mesa Poké{COLOR 0}
+489 {COLOR 255}Estante Grande{COLOR 0}
+490 {COLOR 255}Estante Pequena{COLOR 0}
+491 {COLOR 255}Estante de Pesquisa{COLOR 0}
+492 {COLOR 255}Porta-Bike{COLOR 0}
+493 {COLOR 255}Gôndola{COLOR 0}
+494 {COLOR 255}Prateleira{COLOR 0}
+495 {COLOR 255}Cristaleira{COLOR 0}
+496 {COLOR 255}Cômoda de Madeira{COLOR 0}
+497 {COLOR 255}Cômoda Rosa{COLOR 0}
+498 {COLOR 255}TV{COLOR 0}
+499 {COLOR 255}Geladeira{COLOR 0}
+500 {COLOR 255}Pia Bonita{COLOR 0}
+501 {COLOR 255}Cama de Penas{COLOR 0}
+502 {COLOR 255}Lixeira{COLOR 0}
+503 {COLOR 255}Caixa de Papelão{COLOR 0}
+504 {COLOR 255}Caixote{COLOR 0}
+505 {COLOR 255}Contêiner{COLOR 0}
+506 {COLOR 255}Tambor{COLOR 0}
+507 {COLOR 255}Tambores{COLOR 0}
+508 {COLOR 255}Viga de Ferro{COLOR 0}
+509 {COLOR 255}Vaso de Planta{COLOR 0}
+510 {COLOR 255}Flor Poké{COLOR 0}
+511 {COLOR 255}Máq. de Cura{COLOR 0}
+512 {COLOR 255}Máq. Pesquisa{COLOR 0}
+513 {COLOR 255}Máq. de Teste{COLOR 0}
+514 {COLOR 255}Videogame{COLOR 0}
+515 {COLOR 255}Máq. de Bebida{COLOR 0}
+516 {COLOR 255}Bike Vermelha{COLOR 0}
+517 {COLOR 255}Bike Verde{COLOR 0}
+518 {COLOR 255}Globo{COLOR 0}
+519 {COLOR 255}Estátua{COLOR 0}
+520 {COLOR 255}Tenda Vermelha{COLOR 0}
+521 {COLOR 255}Tenda Azul{COLOR 0}
+522 {COLOR 255}Tenda Clara{COLOR 0}
+523 {COLOR 255}Bloco Labirinto 1{COLOR 0}
+524 {COLOR 255}Bloco Labirinto 2{COLOR 0}
+525 {COLOR 255}Bloco Labirinto 3{COLOR 0}
+526 {COLOR 255}Bloco Labirinto 4{COLOR 0}
+527 {COLOR 255}Bloco Labirinto 5{COLOR 0}
+528 {COLOR 255}Peça Buraco{COLOR 0}
+529 {COLOR 255}Peça Buracão{COLOR 0}
+530 {COLOR 255}Peça Fumaça{COLOR 0}
+531 {COLOR 255}Peça Fumaceira{COLOR 0}
+532 {COLOR 255}Peça Pedra{COLOR 0}
+533 {COLOR 255}Peça Pedreira{COLOR 0}
+534 {COLOR 255}Peça Espuma{COLOR 0}
+535 {COLOR 255}Peça Bolha{COLOR 0}
+536 {COLOR 255}Peça Alerta 1{COLOR 0}
+537 {COLOR 255}Peça Alerta 2{COLOR 0}
+538 {COLOR 255}Peça Alerta 3{COLOR 0}
+539 {COLOR 255}Peça Alerta 4{COLOR 0}
+540 {COLOR 255}Peça Folha{COLOR 0}
+541 {COLOR 255}Peça Flor{COLOR 0}
+542 {COLOR 255}Peça Brasa{COLOR 0}
+543 {COLOR 255}Peça Fogo{COLOR 0}
+544 {COLOR 255}Taça Fofura{COLOR 0}
+545 {COLOR 255}Taça Estilo{COLOR 0}
+546 {COLOR 255}Taça Beleza{COLOR 0}
+547 {COLOR 255}Taça Dureza{COLOR 0}
+548 {COLOR 255}Taça Esperteza{COLOR 0}
+549 {COLOR 255}Cristal Azul{COLOR 0}
+550 {COLOR 255}Cristal Rosa{COLOR 0}
+551 {COLOR 255}Cristal Vermelho{COLOR 0}
+552 {COLOR 255}Cristal Amarelo{COLOR 0}
+553 {COLOR 255}Joia Bonita{COLOR 0}
+554 {COLOR 255}Joia Brilhante{COLOR 0}
+555 {COLOR 255}Joia Mística{COLOR 0}
+556 {COLOR 255}Joia Cintilante{COLOR 0}
+557 {COLOR 255}Troféu de Bronze{COLOR 0}
+558 {COLOR 255}Troféu de Prata{COLOR 0}
+559 {COLOR 255}Troféu de Ouro{COLOR 0}
+560 {COLOR 255}Grande Troféu{COLOR 0}
+561 {COLOR 255}Enfeite Bola{COLOR 0}
+562 {COLOR 255}Enfeite Redondo{COLOR 0}
+563 {COLOR 255}Enfeite Cristal{COLOR 0}
+564 {COLOR 255}Boneco CHARMANDER{COLOR 0}
+565 {COLOR 255}Boneco BULBASAUR{COLOR 0}
+566 {COLOR 255}Boneco SQUIRTLE{COLOR 0}
+567 {COLOR 255}Boneco CYNDAQUIL{COLOR 0}
+568 {COLOR 255}Boneco CHIKORITA{COLOR 0}
+569 {COLOR 255}Boneco TOTODILE{COLOR 0}
+570 {COLOR 255}Boneco TORCHIC{COLOR 0}
+571 {COLOR 255}Boneco TREECKO{COLOR 0}
+572 {COLOR 255}Boneco MUDKIP{COLOR 0}
+573 {COLOR 255}Boneco CHIMCHAR{COLOR 0}
+574 {COLOR 255}Boneco TURTWIG{COLOR 0}
+575 {COLOR 255}Boneco PIPLUP{COLOR 0}
+576 {COLOR 255}Boneco PIKACHU{COLOR 0}
+577 {COLOR 255}Boneco PLUSLE{COLOR 0}
+578 {COLOR 255}Boneco MINUN{COLOR 0}
+579 {COLOR 255}Boneco CLEFAIRY{COLOR 0}
+580 {COLOR 255}Boneco JIGGLYPUFF{COLOR 0}
+581 {COLOR 255}Boneco WOBBUFFET{COLOR 0}
+582 {COLOR 255}Boneco MEOWTH{COLOR 0}
+583 {COLOR 255}Boneco SKITTY{COLOR 0}
+584 {COLOR 255}Boneco GLAMEOW{COLOR 0}
+585 {COLOR 255}Boneco BUNEARY{COLOR 0}
+586 {COLOR 255}Boneco WEAVILE{COLOR 0}
+587 {COLOR 255}Boneco MUNCHLAX{COLOR 0}
+588 {COLOR 255}Boneco BONSLY{COLOR 0}
+589 {COLOR 255}Boneco MIME JR.{COLOR 0}
+590 {COLOR 255}Boneco LUCARIO{COLOR 0}
+591 {COLOR 255}Boneco MANTYKE{COLOR 0}
+592 {COLOR 255}Boneco BUIZEL{COLOR 0}
+593 {COLOR 255}Boneco CHATOT{COLOR 0}
+594 {COLOR 255}Boneco MANAPHY{COLOR 0}
+595 {COLOR 255}Boneco SNORLAX{COLOR 0}
+596 {COLOR 255}Boneco WAILORD{COLOR 0}
+597 {COLOR 255}Boneco MAGNEZONE{COLOR 0}
+598 {COLOR 255}Boneco DRIFLOON{COLOR 0}
+599 {COLOR 255}Boneco HAPPINY{COLOR 0}
+600 {COLOR 255}Boneco PACHIRISU{COLOR 0}
+601 {COLOR 255}Sofá Largo{COLOR 0}
+602 {COLOR 255}Bonsai{COLOR 0}
+603 {COLOR 255}Esfera Prisma{COLOR 0}
+604 {COLOR 4}Esfera Clara{COLOR 0}
+605 {COLOR 1}Esfera Vermelha{COLOR 0}
+606 {COLOR 2}Esfera Azul{COLOR 0}
+607 {COLOR 3}Esfera Verde{COLOR 0}
+608 {COLOR 255}Pedra Oval{COLOR 0}
+609 {COLOR 255}Pedra Esquisita{COLOR 0}
+610 {COLOR 255}Pedra do Sol{COLOR 0}
+611 {COLOR 255}Pedaço de Estrela{COLOR 0}
+612 {COLOR 255}Pedra da Lua{COLOR 0}
+613 {COLOR 255}Pedra Dura{COLOR 0}
+614 {COLOR 255}Pedra do Trovão{COLOR 0}
+615 {COLOR 255}Pedra Eterna{COLOR 0}
+616 {COLOR 255}Pedra do Fogo{COLOR 0}
+617 {COLOR 255}Pedra da Água{COLOR 0}
+618 {COLOR 255}Pedra da Folha{COLOR 0}
+619 {COLOR 255}Pepita{COLOR 0}
+620 {COLOR 255}Fóssil de Hélice{COLOR 0}
+621 {COLOR 255}Fóssil de Domo{COLOR 0}
+622 {COLOR 255}Fóssil de Garra{COLOR 0}
+623 {COLOR 255}Fóssil de Raiz{COLOR 0}
+624 {COLOR 255}Âmbar Antigo{COLOR 0}
+625 {COLOR 255}Osso Raro{COLOR 0}
+626 {COLOR 255}Reviver{COLOR 0}
+627 {COLOR 255}Reviver Máximo{COLOR 0}
+628 {COLOR 255}Caco Vermelho{COLOR 0}
+629 {COLOR 255}Caco Azul{COLOR 0}
+630 {COLOR 255}Caco Amarelo{COLOR 0}
+631 {COLOR 255}Caco Verde{COLOR 0}
+632 {COLOR 255}Escama Coração{COLOR 0}
+633 {COLOR 255}Fóssil de Escudo{COLOR 0}
+634 {COLOR 255}Fóssil de Crânio{COLOR 0}
+635 {COLOR 255}Barro Luminoso{COLOR 0}
+636 {COLOR 255}Bola de Ferro{COLOR 0}
+637 {COLOR 255}Pedra Gelada{COLOR 0}
+638 {COLOR 255}Pedra Lisa{COLOR 0}
+639 {COLOR 255}Pedra Quente{COLOR 0}
+640 {COLOR 255}Pedra Úmida{COLOR 0}
+641 {COLOR 255}Placa Chama{COLOR 0}
+642 {COLOR 255}Placa Maré{COLOR 0}
+643 {COLOR 255}Placa Raio{COLOR 0}
+644 {COLOR 255}Placa Relva{COLOR 0}
+645 {COLOR 255}Placa Gelo{COLOR 0}
+646 {COLOR 255}Placa Punho{COLOR 0}
+647 {COLOR 255}Placa Tóxica{COLOR 0}
+648 {COLOR 255}Placa Terra{COLOR 0}
+649 {COLOR 255}Placa Céu{COLOR 0}
+650 {COLOR 255}Placa Mente{COLOR 0}
+651 {COLOR 255}Placa Inseto{COLOR 0}
+652 {COLOR 255}Placa Rocha{COLOR 0}
+653 {COLOR 255}Placa Assombro{COLOR 0}
+654 {COLOR 255}Placa Draco{COLOR 0}
+655 {COLOR 255}Placa Trevas{COLOR 0}
+656 {COLOR 255}Placa Ferro{COLOR 0}
+657 Esfera Prisma
+658 {COLOR 4}Esfera Clara{COLOR 0}
+659 {COLOR 1}Esfera Vermelha{COLOR 0}
+660 {COLOR 2}Esfera Azul{COLOR 0}
+661 {COLOR 3}Esfera Verde{COLOR 0}
+662 Pedra Oval
+663 Pedra Esquisita
+664 Pedra do Sol
+665 Pedaço de Estrela
+666 Pedra da Lua
+667 Pedra Dura
+668 Pedra do Trovão
+669 Pedra Eterna
+670 Pedra do Fogo
+671 Pedra da Água
+672 Pedra da Folha
+673 Pepita
+674 Fóssil de Hélice
+675 Fóssil de Domo
+676 Fóssil de Garra
+677 Fóssil de Raiz
+678 Âmbar Antigo
+679 Osso Raro
+680 Reviver
+681 Reviver Máximo
+682 Caco Vermelho
+683 Caco Azul
+684 Caco Amarelo
+685 Caco Verde
+686 Escama Coração
+687 Fóssil de Escudo
+688 Fóssil de Crânio
+689 Barro Luminoso
+690 Bola de Ferro
+691 Pedra Gelada
+692 Pedra Lisa
+693 Pedra Quente
+694 Pedra Úmida
+695 Placa Chama
+696 Placa Maré
+697 Placa Raio
+698 Placa Relva
+699 Placa Gelo
+700 Placa Punho
+701 Placa Tóxica
+702 Placa Terra
+703 Placa Céu
+704 Placa Mente
+705 Placa Inseto
+706 Placa Rocha
+707 Placa Assombro
+708 Placa Draco
+709 Placa Trevas
+710 Placa Ferro
+711 Esfera dura e transparente. Cresce aos poucos se for enterrada.
+712 Esfera branca que brilha em sete cores. Cresce aos poucos se for enterrada.
+713 Esfera vermelha que brilha como fogo. Cresce aos poucos se for enterrada.
+714 Esfera azul que reluz como gelo. Cresce aos poucos se for enterrada.
+715 Esfera verde como o sol entre as folhas. Cresce aos poucos se for enterrada.
+716 Pedra branca e bonita, em forma de ovo.
+717 Item vital, que segura uma torre de pedra para ela não cair.
+718 Pedra estranha usada na evolução. É vermelha como o sol.
+719 Caco de uma joia brilhante. Dá para vender caro.
+720 Pedra estranha usada na evolução. É negra como a noite.
+721 Item para segurar. Aumenta o poder dos golpes de Pedra.
+722 Pedra estranha usada na evolução. Tem o desenho de um raio.
+723 Item para segurar. Não deixa o Pokémon evoluir.
+724 Pedra estranha usada na evolução. É laranja.
+725 Pedra estranha usada na evolução. É de um azul bem claro.
+726 Pedra estranha usada na evolução. Tem o desenho de uma folha.
+727 Pepita de ouro puro. Dá para vender caro.
+728 Fóssil da concha de um Pokémon antigo do fundo do mar.
+729 Fóssil da carapaça de um Pokémon antigo do fundo do mar.
+730 Fóssil da garra de um Pokémon antigo do fundo do mar.
+731 Fóssil da raiz de um Pokémon antigo do fundo do mar.
+732 Âmbar que guarda os genes de um Pokémon antigo.
+733 Osso importante para a arqueologia. Dá para vender caro.
+734 Remédio que reanima um Pokémon com metade dos PS.
+735 Remédio que reanima um Pokémon com todos os PS.
+736 Parece ser parte de uma ferramenta muito antiga.
+737 Escama bonita, em forma de coração. É raríssima.
+738 Fóssil de um Pokémon pré-histórico. Parece parte de uma gola.
+739 Fóssil de um Pokémon pré-histórico. Parece parte de um crânio.
+740 Item para segurar. Tela de Luz e Reflexo duram mais.
+741 Item pesado para segurar. Baixa a Velocidade e não deixa voar.
+742 Item para segurar. O golpe de granizo dura mais.
+743 Item para segurar. O golpe de areia dura mais.
+744 Item para segurar. O golpe de sol dura mais.
+745 Item para segurar. O golpe de chuva dura mais.
+746 Item para segurar. Aumenta o poder dos golpes de Fogo.
+747 Item para segurar. Aumenta o poder dos golpes de Água.
+748 Item para segurar. Aumenta o poder dos golpes de Elétrico.
+749 Item para segurar. Aumenta o poder dos golpes de Planta.
+750 Item para segurar. Aumenta o poder dos golpes de Gelo.
+751 Item para segurar. Aumenta o poder dos golpes de Lutador.
+752 Item para segurar. Aumenta o poder dos golpes de Veneno.
+753 Item para segurar. Aumenta o poder dos golpes de Terra.
+754 Item para segurar. Aumenta o poder dos golpes de Voador.
+755 Item para segurar. Aumenta o poder dos golpes de Psíquico.
+756 Item para segurar. Aumenta o poder dos golpes de Inseto.
+757 Item para segurar. Aumenta o poder dos golpes de Fantasma.
+758 Item para segurar. Aumenta o poder dos golpes de Dragão.
+759 Item para segurar. Aumenta o poder dos golpes de Sombrio.
+760 Item para segurar. Aumenta o poder dos golpes de Aço.
+787 GUARDAR
+788 RETIRAR
+789 VER BANDEIRAS
+790 USAR RADAR
+791 Pega enfeites guardados no PC e põe na base.
+792 Guarda enfeites no PC.
+793 Retira enfeites guardados no PC.
+794 Mostra a sua coleção de Bandeiras.
+795 Procura coisas escondidas nos túneis.
+796 Desliga o PC.
+797 Base de {1}
+798 Bandeiras:
+799 Mais recente:
+800 Bandeira de {0}
+801 ID: {5}
+802 Enfeites no PC
+803 Tesouros no PC
+804 Armadilhas no PC
+805 Esferas no PC
+806 Retirou do PC: {2}.
+807 Guardou no PC: {2}.
+808 O seu PC está cheio.
+809 Você não consegue carregar mais enfeites.
+810 ACHAR TESOURO
+811 ACHAR ESFERA
+812 ACHAR ARMADILHA
+813 Procura Tesouros escondidos nos túneis.
+814 Procura Esferas que você mesmo enterrou.
+815 Procura Armadilhas escondidas nos túneis.
+816 Desliga o Radar.
+817 O Radar de Tesouros foi ligado.¶Agora ele procura Tesouros e Esferas.
+818 O Radar de Esferas foi ligado.¶Agora ele procura Esferas que você mesmo enterrou.
+819 O Radar de Armadilhas foi ligado.¶Agora ele procura Armadilhas.
+820 ID:-------
+821 Não dá para retirar um enfeite que está na base.
+822 É perigoso receber visita enquanto enfeita.¶Deixe a entrada fechada.
+823 O Radar de Tesouros foi ligado.¶...¶Não apareceu nada no Radar, porque a entrada está fechada.
+824 O Radar de Esferas foi ligado.¶...¶Não apareceu nada no Radar, porque a entrada está fechada.
+825 O Radar de Armadilhas foi ligado.¶...¶Não apareceu nada no Radar, porque a entrada está fechada.
+826 Guarde enfeites no PC antes de enfeitar.
+827 Cor preferida
+828 Esporte preferido
+829 Lugar preferido
+830 Matéria preferida
+831 Matéria que mais odeia
+832 Coisa preferida
+833 Tipo de pessoa preferido
+834 O que mais quer
+835 Maior sonho
+836 O que quer comer agora
+837 Pokémon preferido
+838 O que faz na folga
+840 BANDEIRA
+841 ID
+843 Pessoas conhecidas:
+844 Presentes dados:
+845 Bandeiras pegas:
+846 Esferas cavadas:
+847 Fósseis cavados:
+848 Armadilhas certeiras:
+849 Bandeira Comum
+850 Bandeira de Bronze
+851 Bandeira de Prata
+852 Bandeira de Ouro
+853 Bandeira de Platina
+854 Tem uma coisa escrita aqui...¶Total de pontos até agora: {6}
+855 Tem uma coisa escrita aqui...¶Pessoas que conheceu no Subterrâneo: {6}
+856 Tem uma coisa escrita aqui...¶Presentes que deu: {6}
+857 Tem uma coisa escrita aqui...¶Bandeiras de Base Secreta que pegou: {6}
+858 Tem uma coisa escrita aqui...¶Esferas que cavou: {6}
+859 Tem uma coisa escrita aqui...¶Fósseis que cavou: {6}
+860 Tem uma coisa escrita aqui...¶Vezes que alguém caiu nas suas Armadilhas: {6}
+861 Tem uma coisa escrita aqui...¶Vezes que você caiu em Armadilhas: {6}
+862 Tem uma coisa escrita aqui...¶Vezes que ajudou alguém no Subterrâneo: {6}
+863 Tem uma coisa escrita aqui...¶Presentes que ganhou no Subterrâneo: {6}
+864 Tem uma coisa escrita aqui...¶Vezes que levaram a sua Bandeira: {6}
+865 Tem uma coisa escrita aqui...¶Bandeiras que recuperou: {6}
+866 Tem uma coisa escrita aqui...¶Vezes que mudou a Base Secreta de lugar: {6}
+867 Tem uma coisa escrita aqui...¶Bandeiras registradas no PC: {6}
+868 {COLOR 255}Arm. Empurrão ↑{COLOR 0}
+869 {COLOR 255}Arm. Empurrão →{COLOR 0}
+870 {COLOR 255}Arm. Empurrão ↓{COLOR 0}
+871 {COLOR 255}Arm. Empurrão ←{COLOR 0}
+872 {COLOR 255}Arm. Arremesso ↑{COLOR 0}
+873 {COLOR 255}Arm. Arremesso →{COLOR 0}
+874 {COLOR 255}Arm. Arremesso ↓{COLOR 0}
+875 {COLOR 255}Arm. Arremesso ←{COLOR 0}
+876 {COLOR 255}Arm. Teleporte{COLOR 0}
+877 {COLOR 255}Arm. Teleportão{COLOR 0}
+878 {COLOR 255}Arm. Buraco{COLOR 0}
+879 {COLOR 255}Arm. Buracão{COLOR 0}
+880 {COLOR 255}Arm. Inversa{COLOR 0}
+881 {COLOR 255}Arm. Confusa{COLOR 0}
+882 {COLOR 255}Arm. Corrida{COLOR 0}
+883 {COLOR 255}Arm. Sumiço{COLOR 0}
+884 {COLOR 255}Arm. Lenta{COLOR 0}
+885 {COLOR 255}Arm. Fumaça{COLOR 0}
+886 {COLOR 255}Arm. Fumaceira{COLOR 0}
+887 {COLOR 255}Arm. Pedra{COLOR 0}
+888 {COLOR 255}Arm. Pedreira{COLOR 0}
+889 {COLOR 255}Arm. Espuma{COLOR 0}
+890 {COLOR 255}Arm. Bolha{COLOR 0}
+891 {COLOR 255}Arm. Alerta 1{COLOR 0}
+892 {COLOR 255}Arm. Alerta 2{COLOR 0}
+893 {COLOR 255}Arm. Alerta 3{COLOR 0}
+894 {COLOR 255}Arm. Alerta 4{COLOR 0}
+895 {COLOR 255}Arm. Folha{COLOR 0}
+896 {COLOR 255}Arm. Flor{COLOR 0}
+897 {COLOR 255}Arm. Brasa{COLOR 0}
+898 {COLOR 255}Arm. Fogo{COLOR 0}
+899 {COLOR 255}Arm. Radar{COLOR 0}
+900 {COLOR 255}Broca{COLOR 0}
+901 Arm. Empurrão ↑
+902 Arm. Empurrão →
+903 Arm. Empurrão ↓
+904 Arm. Empurrão ←
+905 Arm. Arremesso ↑
+906 Arm. Arremesso →
+907 Arm. Arremesso ↓
+908 Arm. Arremesso ←
+909 Arm. Teleporte
+910 Arm. Teleportão
+911 Arm. Buraco
+912 Arm. Buracão
+913 Arm. Inversa
+914 Arm. Confusa
+915 Arm. Corrida
+916 Arm. Sumiço
+917 Arm. Lenta
+918 Arm. Fumaça
+919 Arm. Fumaceira
+920 Arm. Pedra
+921 Arm. Pedreira
+922 Arm. Espuma
+923 Arm. Bolha
+924 Arm. Alerta 1
+925 Arm. Alerta 2
+926 Arm. Alerta 3
+927 Arm. Alerta 4
+928 Arm. Folha
+929 Arm. Flor
+930 Arm. Brasa
+931 Arm. Fogo
+932 Arm. Radar
+933 Broca
+934 Quem pisa nesta Armadilha voa para cima.
+935 Quem pisa nesta Armadilha voa para a direita.
+936 Quem pisa nesta Armadilha voa para baixo.
+937 Quem pisa nesta Armadilha voa para a esquerda.
+938 Quem pisa nesta Armadilha voa bem longe para cima.
+939 Quem pisa nesta Armadilha voa bem longe para a direita.
+940 Quem pisa nesta Armadilha voa bem longe para baixo.
+941 Quem pisa nesta Armadilha voa bem longe para a esquerda.
+942 Quem pisa nesta Armadilha vai parar longe.
+943 Quem pisa nesta Armadilha vai parar muito, muito longe.
+944 Um buraco se abre embaixo da Armadilha e prende a vítima.
+945 Um buraco enorme se abre embaixo da Armadilha e prende a vítima.
+946 Quem pisa nesta Armadilha anda ao contrário.
+947 Quem pisa nesta Armadilha anda para qualquer lado.
+948 Quem pisa nesta Armadilha sai correndo.
+949 Quem pisa nesta Armadilha fica invisível.
+950 Quem pisa nesta Armadilha anda devagar.
+951 Armadilha que solta fumaça e tapa a visão. Esfregue para limpar.
+952 Armadilha que solta um fumacê danado. Esfregue para limpar.
+953 Armadilha que cria pedras no caminho. Quebre para se soltar.
+954 Armadilha que cria pedras enormes. Quebre para se soltar.
+955 Armadilha que solta bolhas. Estoure para se soltar.
+956 Armadilha que solta um monte de bolhas. Estoure para se soltar.
+957 Quem pisa nesta Armadilha dá um oi para todos por perto.
+958 Quem pisa nesta Armadilha dá tchau para todos por perto.
+959 Quem pisa nesta Armadilha avisa que vai para a Sala União.
+960 Quem pisa nesta Armadilha chama todo mundo para perto.
+961 Armadilha que solta folhas e prende a vítima. Assopre para se soltar.
+962 Armadilha que solta muitas flores. Assopre para se soltar.
+963 Armadilha que solta brasas e prende a vítima. Assopre para se soltar.
+964 Armadilha que solta labaredas. Assopre para se soltar.
+965 Quem pisa nela fica um tempo sem poder usar o Radar.
+966 Broca de um uso só, para abrir na parede a sua Base Secreta.

@@ -1,0 +1,236 @@
+0 Iara: Oi, {1}! Tá pegando muito Pokémon?
+1 Nó! Já tem {0} Pokémon com você!¶Nesse ritmo, a sua Pokédex enche num tiquim!
+2 ...Hum...¶Acho que você ia ficar bem mais em segurança se pegasse mais uns.¶Sabe, pra quando precisar ir pra longe demais da conta.
+3 Ah, já sei! Não é melhor aprender mais sobre os Pokémon?¶Claro que é! E eu sei o lugar certinho.¶Vem! Deixa de vergonha e vem comigo!
+4 Caíque: Opa, {1}! Quantos Pokémon você já pegou?
+5 Nó! Já tem {0} Pokémon com você!
+6 Hein? Acho que você devia pegar mais uns.¶Criar um tanto de Pokémon dá mais trabaio, uai...¶Mas compensa. Quanto mais Pokémon, mais alegria na estrada!
+7 Ah, é mesmo! Não é melhor aprender mais sobre os Pokémon?¶Claro que é! Tem um lugar bão demais pra isso.¶Vem, sô! Pode vir sem medo. Vem comigo.
+8 Iara: Aquele homem... Que trem ele tá fazendo?
+9 Iara: Hum...
+10 Caíque: Aquele cara... Que trem ele tá fazendo?
+11 Caíque: Ô, com licen...
+12 QUÊÊÊÊ?!
+13 Homem misterioso: ...Como você soube?¶Como descobriu que eu sou da Polícia Internacional?!
+14 Iara: Hein? Quê? Como é que é? Eu só ia puxar um dedo de prosa...
+15 Caíque: Hein? Quê? Tá de brincadeira? Eu só ia puxar um dedo de prosa...
+16 Homem suspeito: ...Heh. Então era só um dedo de prosa, é?¶Pois eu não caio nessa. Não, não e não.¶Você percebeu na hora que eu sou alguém fora do comum.¶Foi por isso que falou comigo, não foi? Que olhar de lince!¶Admirável! Admirável!
+17 Já que o meu disfarce foi para o brejo, eu me apresento.¶Sou da elite da Polícia Internacional e rodo o mundo inteiro.¶O meu nome é... Ah, não. Só posso dizer o meu codinome.¶O codinome é Olheiro. É assim que todos me chamam.¶Aliás, você conhece o ditado “Não pegarás o que é dos outros”?
+18 Olheiro: Isso mesmo! É errado pegar o que é dos outros.
+19 Olheiro: Não? Diz que não conhece? Mas como pode?¶Vai ver a sua mainha falou e você, como sempre, esqueceu.¶Pois ouçam bem, meus amigos: é errado pegar o que é dos outros.
+20 Infelizmente, tem gente que faz ouvido de mercador.¶Aqui em Pindorama há bandidos roubando os Pokémon dos outros.¶Por isso ando de olho em todo tipo suspeito.¶Aliás, vocês são Treinadores, certo? Talvez isto lhes sirva.
+21 O Gravador VS é uma maquininha danada de boa que grava as batalhas.¶Arranjei um porque está na moda.¶Mas eu mesmo quase não batalho.¶Ele fica melhor nas suas mãos.
+22 Olheiro: E tenho um pedido.¶Se me virem por aí, não falem comigo, porque estou em serviço.¶...Pensando bem, falem, sim. Falem, por favor.¶Não é que eu me sinta só, imagina! É para me avisarem dos bandidos! E de qualquer novidade!
+23 Iara: ...Deve ser difícil trabaiar na Polícia Internacional.
+24 {0}, é aqui, ó. A Escolinha de Treinadores. O nome já diz tudo!
+25 Eu vi {1} entrando aí mais cedo.¶Vai ver ainda tá lá estudando. Então tá, tchau!
+26 Caíque: ...Trabaiar na Polícia Internacional deve ser puxado, sô.
+27 {0}, chegamo! Essa é a Escolinha de Treinadores. O nome já diz tudo!
+28 O seu amigo {1} entrou aí mais cedo. Vai ver ainda tá estudando.¶Então tá, até mais!
+29 Ouro Velho foi feita em cima de um morro cortado no braço, sô.¶O povo e os Pokémon de Pedra Grande ajudaram demais da conta.
+30 Opa! Deixa eu te perguntar: já foi lá na TV?¶Se nunca foi, você tem que ir, uai. É obrigação!¶E se já foi, ir de novo não arranca pedaço.¶Vai que você vira artista! Ou, pelo menos, sonha com isso!
+31 Ah, é você! Pode ficar sem medo. Não há suspeitos por perto.¶Aliás, já visitou a Escolinha de Treinadores?¶A pessoa que estava com você não ia lhe mostrar o caminho?
+32 Olheiro: Olá, meu caro. Já visitou a Escolinha de Treinadores?¶A pessoa que estava com você não ia lhe mostrar o caminho?
+33 Ah, é você! Pode ficar sem medo. Não há suspeitos por perto.¶Aliás, ainda não conseguiu um Pokétch?¶Parece que agora trocam um de graça por uns Cupons.
+34 Olheiro: Diga lá, ainda não conseguiu um Pokétch?¶Parece que agora trocam um de graça por uns Cupons.
+35 Ah, é você! Pode ficar sem medo. Não há suspeitos por perto.¶Aliás, ainda não ganhou uma insígnia?¶Dizem que ela é de quem vence o Líder de um Ginásio Pokémon.
+36 Olheiro: Diga lá, ainda não pegou a sua Caderneta?¶Ela é de graça para quem desce ao subsolo do Centro Pokémon.
+37 Ah, sim. Vejo que já pegou a sua Caderneta.¶Eu, da Polícia Internacional, que combate o crime no mundo inteiro, também tenho a minha.¶Ela é indispensável para trocar Pokémon com gente do mundo todo.¶Leve a Caderneta ao Terminal Global e troque em nível internacional!
+38 Enfim, parece que não há ninguém suspeito em Ouro Velho.¶Então levo a minha investigação para outro canto.¶Mas fique de olho aberto com adultos suspeitos, hein!
+39 Uai, uai, uai!¶Diz que treina Pokémon e tá sem Pokétch?¶É o Relógio Pokémon! Pokétch, pros íntimos!¶Nossa Senhora, você é um caso raro!
+40 Fui eu que inventei o Pokétch, e sou eu que fabrico.¶E tem mais: tô fazendo a campanha do Pokétch!¶É só achar três paiaços aqui em Ouro Velho.¶Se achar os três... eu te dou um Pokétch!
+41 Cada paiaço vai te fazer uma pergunta.¶São todas sobre Pokémon.¶Afinal, o Pokétch é ferramenta de quem treina.¶Pega um Cupom com cada um e vem falar comigo, tá bão?
+42 Deixa eu contar esses Cupons! Aqui no Pokétch...¶Um, dois, três! Bão! Bão demais, sô!¶Em troca dos Cupons, toma o seu Relógio Pokémon, o famoso Pokétch!
+43 {0} recebeu um {COLOR 1}Pokétch{COLOR 0}!{YESNO 1}
+44 Dá pra botar mais programas no Pokétch e ele fica ainda mió!¶Toca na tela dele e acha os que são a sua cara!
+45 Opa! Sou um paiaço da campanha do Pokétch! Lá vai a pergunta!¶O Pokémon cresce quando vence os outros e ganha Pontos de Exp.?
+46 Plim-plim! Acertou na mosca!
+47 Fóóóm! Errou feio, errou rude...
+48 O Pokémon fica mais forte vencendo outros na batalha.¶Tem uns que até viram outro bicho: é a tal da evolução.
+49 Toma aqui o seu Cupom do Pokétch!
+50 O Pokémon fica mais forte batalhando.¶Tem uns que até viram outro bicho: é a tal da evolução.
+51 Opa! Sou um paiaço da campanha do Pokétch! Lá vai a pergunta!¶Os golpes têm tipo, igual os Pokémon?
+52 Quando o golpe é do mesmo tipo do Pokémon, a pancada é bem mais forte!
+53 Opa! Sou um paiaço da campanha do Pokétch! Lá vai a pergunta!¶Um Pokémon pode segurar item?
+54 O Pokémon pode segurar um item só.¶Tem item que já funciona só de estar na mão dele.¶E as Frutas ele come sozinho quando precisa, no meio da batalha.
+55 Opa! Fica por aqui. Daqui a pouco começa a campanha do Pokétch.¶Enquanto não começa, dá uma estudada lá na Escolinha.
+56 O Pokémon pode segurar um item só.¶Tem item que já funciona só de estar na mão dele.¶E as Frutas ele come sozinho quando precisa, no meio da batalha.
+57 Capanga: ¡Bueno, bueno, bueno! Professor Jacarandá, o senhor vai colaborar, ¿sí?¶Entregue toda la pesquisa. De gracia, claro.¶Se não entregar, quem vai sofrer es su ayudante.
+58 Jacarandá: Ah, {0}. E então, como vai a Pokédex?¶Hum! Estou vendo a insígnia de Pedra Grande.¶Mas não faz quase nada que eu lhe dei o primeiro Pokémon...¶Você nasceu mesmo para isso, hein?
+59 Capanga: Ay, profesor, ¿por qué tan difícil?¶Nosotros falamos de negocios. Es nuestro trabajo.¶Quer dizer: exigimos que o senhor cumpra nuestra exigencia.
+60 Jacarandá: Silêncio, cambada! Que gente mais inconveniente!¶Vou listar umas lições que faltaram em casa.¶Um: não fique zanzando à toa.¶Dois: não interrompa a conversa dos outros.¶Três: se não conseguiu o que queria, não adianta gritar.¶Quatro: não se ache forte só porque está em bando.¶E cinco: que fantasia de torcedor é essa?!
+61 Valha-me... E ainda se dizem adultos.¶Crianças, não cresçam para ficar iguais a esses dois.
+62 Capanga: ¡Eeeeh! ¡Ahora es personal!¶¡Con la camiseta no se juega!¶¡Vai se arrepender de insultar El Progresso!
+63 Jacarandá: Crianças, deem uma aula de educação a esses dois, por favor.
+64 Iara: {1}! Bora lutar em dupla!
+65 Caíque: {1}! Vem comigo, bora pra cima deles!
+66 Capanga 1: Bueno, não tem jeito. Por hoy nos vamos.¶Pero só porque El Progresso es muy generoso, ¿eh?
+67 Jacarandá: Esse bando... Eles se chamam El Progresso.¶Quando um Pokémon evolui, parece soltar um tipo de energia...¶Acho que é uma força misteriosa, muito além do nosso controle.¶Mas El Progresso está estudando o que dá para fazer com ela.¶Querem saber se serve de combustível para alguma coisa...
+68 Iara: {1}, você sabia?¶O professor também estuda a evolução dos Pokémon.¶Diz ele que 90% dos Pokémon têm alguma ligação com a evolução!¶Vai ver foi por isso que aquele povo quis tomar a pesquisa na marra.¶Isso não tem perdão, sô!
+69 Caíque: {1}, cê sabia disso?¶O professor também estuda a evolução dos Pokémon.¶Diz ele que 90% dos Pokémon têm alguma ligação com a evolução!¶Vai ver foi por isso que aqueles trastes quiseram tomar a pesquisa. Isso não se faz, sô!
+70 Jacarandá: Já passou, podem relaxar.¶Graças a vocês dois, não deu em nada. Fico agradecido.¶Aliás, {0}, parabéns pela batalha.¶Fiquei aqui pensando: por que não juntar todas as insígnias de Pindorama?¶No caminho, você vai topar com um monte de Pokémon.¶E aí a Pokédex vai se enchendo sozinha.¶Ou seja: a minha pesquisa sai ganhando.¶Dito isso, o Pokémon e a Pokédex são seus.¶Faça como achar melhor. E vá com Deus.
+71 Nó, que batalha! Bão demais! Bonito demais da conta!¶Ah, desculpa! Eu sou aqui da TV Pindorama!¶Toma um agrado por me deixar ver uma luta dessas!
+72 Dentro desse Estojo Fashion...¶tem Acessório de tudo quanto é cor e cada Cenário que é uma belezura!¶Enfeita os seus Pokémon e vê o charme deles crescer!¶E agora a TV abriu um camarim pra quem quiser arrumar os Pokémon!¶E tem brinde, viu? Passa lá na TV!
+73 Pelo jeito, você treina Pokémon, né?¶Me conta: de que tipo de Pokémon você gosta?
+74 Do tipo Fogo? Então o seu gênio é quente.¶Só cuidado pra água não apagar esse fogo.
+75 Quem gosta do tipo Água costuma ter a cabeça fresca.¶Mas cuidado com planta sedenta, que ela te bebe até secar.
+76 Do tipo Planta? Por isso essa calma toda.¶Só cuidado pra não se queimar com fogo.
+77 Me viu na TV? Eu dei entrevista, sô!
+78 Andando com os seus Pokémon, eles vão pegando amizade aos pouquim.
+79 Então, seis Poké Bolas no cinto...¶Pronto, é isso. No máximo, dá pra levar seis Pokémon.
+80 Opa, de onde você vem?¶...¶Vila Cafundó, é... Lugar bão, sossegado.¶Ouro Velho é cidade grande, pode assustar um tiquim.
+81 Opa! Você entende muito de Pokémon?
+82 Ah, então sabe das coisas!¶Aí nem precisa passar na Escolinha.¶Mas, se der tempo, vai lá. Sempre se aprende um trem novo!
+83 Ah, não entende... Mas esquenta não! Tem a Escolinha de Treinadores.¶Lá eles ensinam o básico dos Pokémon.
+84 Pra lá fica o Terminal Global, a sua porta pro mundo!¶Ih, desculpa. Você não tem insígnia nenhuma.¶Sem insígnia, ninguém entra no Terminal Global. Foi mal!
+85 Pra lá fica o Terminal Global. Dá pra trocar com o mundo inteiro!¶Trocar Pokémon é fazer amigo novo e rever amigo velho.¶Isso é bão demais!
+86 Tô trocando Pokémon com um amigo meu!
+87 Botei um item na mão do meu Pokémon antes de trocar.¶Assim quem recebe fica feliz em dobro!
+88 Ouro Velho|Cidade da Alegria
+89 Edifício Ouro Velho|Aluga-se!
+90 Pokétch S.A.|O Relógio Pokémon do mundo todo!
+91 Escolinha de Treinadores|O primeiro passo!
+92 TV Pindorama|Diversão o dia inteiro!
+93 Terminal Global|A sua porta pro mundo!
+94 Que tal enfeitar os seus Pokémon agora?¶Tem um camarim no segundo andar.¶Capricha nos Acessórios e deixa eles uma belezura!
+95 Aqui é a Loteria Pokémon. Eu sou a Felicidade, e vou te atender hoje.¶Se o número sorteado bater com o Nº ID de algum Pokémon seu, você ganha um prêmio.¶Quer ver o número da sorte de hoje?
+96 Você já pegou o seu bilhete de hoje. Volta amanhã, viu?
+97 Ah, entendi. Então volta outra hora, viu?
+98 Primeiro, vou ver o número da sorte de hoje da Loteria Pokémon.¶...
+99 O número do seu bilhete é {0}.¶Agora vamos ver se bate com o Nº ID de algum Pokémon seu.
+100 Parabéns!¶O Nº ID de {0}, da sua equipe, bate com o do seu bilhete!
+101 Parabéns!¶O Nº ID de {0}, lá do PC, bate com o do seu bilhete!
+102 Que pena. Dessa vez não bateu...
+103 Acertou o último número! É o quarto prêmio!
+104 Ganhou um Cenário novo para usar no camarim.
+105 Acertou os dois últimos números! É o terceiro prêmio!
+106 Acertou os três últimos números! É o segundo prêmio!
+107 Acertou os quatro últimos números! É o primeiro prêmio!
+108 Nossa Senhora! Os cinco números bateram!¶É a bolada! O prêmio máximo! Ai, que emoção, gente!¶...Ah, desculpa! O seu prêmio! Eu me empolguei.¶Toma aqui!
+109 ...Uai? Parece que não cabe.¶Abre um espaço na Mochila e fala comigo.
+110 {0}? Isso, eu tava te esperando.¶Guardei o seu prêmio. Toma aqui!
+111 Volta sempre! Um abraço da Felicidade!
+112 Aqui é a Loteria Pokémon.¶Quer ver o número da sorte de hoje de novo?
+113 Aqui eles guardam os recordes oficiais.¶Vitórias seguidas, quantos Pokémon cada um pegou, essas coisas.¶Dá pra ver o de todo mundo lá no terceiro andar.
+114 Vou botar uns comerciais na TV.¶Aí enche a nossa loja de freguês.
+115 A TV entrevista tudo quanto é Treinador pros programas.¶O povo quer saber quem são os bons e o que eles falam.¶Eu queria mesmo era saber mais dos Líderes de Ginásio.¶E daquela Elite dos Quatro da Liga Pokémon, que é osso duro.
+116 Ai, não sei o que eu faço.¶Que Acessório combina com o meu vestido de hoje?
+117 A estrela de amanhã é... você! O seu Pokémon tem um brilho!¶Então toma um presente, futura estrela!
+118 Esse é: {0}!¶Tomara que você tome gosto por juntar Acessórios!
+119 A sala do fundo é o nosso camarim dos sonhos.¶Quando terminar, pede uma foto dos sonhos pro nosso Montanhista dos sonhos!
+120 A sala pertinho da escada é a do Ranking de Grupos.
+121 A sala do outro lado é a do Ranking Mundial.
+122 Acabei de descobrir um trem bão! Eu devia é trocar mais Pokémon!¶Quanto mais troca, mais chance na Loteria Pokémon!¶Por quê? Porque o Nº ID do Pokémon muda de Treinador pra Treinador, uai!
+123 Recorde é um trem bonito. Conta a história das coisas.¶Dá pra sentir o drama por trás desse tanto de número!
+124 Opa! Beleza?¶Eu sou produtor aqui da TV. Cê assiste TV?¶Então me conta: o que cê acha da TV?
+125 Ah, é? Interessante.¶Continuando: que recado cê dá pra TV?
+126 Ah, é? Interessante.¶Valeu pelas respostas. Vou guardar aqui no meu caderninho.¶Continua ligado na TV Pindorama!
+127 Ah, tá bão.¶Eu sei como é correria.¶Quando der tempo, responde as minhas perguntas, tá?¶Até mais!
+128 ...Uai?¶Se cê sabe essa frase, é porque é gente de dentro.¶Cê treina Pokémon, né? Vou mexer uns pauzinhos.¶Acho que dá pra te arrumar um papel de parede novo pras Caixas do PC.¶Mas continua ligado na TV Pindorama.
+129 ...Uai?¶Se cê sabe essa frase, é porque é gente de dentro.¶Cê treina Pokémon, né? Vou mexer uns pauzinhos.¶Acho que dá pra liberar o Presente Misterioso pra você.¶Mas continua ligado na TV Pindorama.
+130 As suas façanhas são fantásticas!¶Aqui na TV, a gente conta de você pro mundo inteiro!¶E isso é só o começo! Rum!
+131 “Aqui cabe todo mundo” é o lema da nossa emissora.
+132 O nosso tema agora é “Sorriso é um sonho”.¶Por isso botamos programa de auditório na grade.¶Assiste lá!
+133 Ui, os seus Pokémon são um charme! Que encanto!¶São tão lindos que vou pendurar uma foto aqui do meu lado!¶E é só pra você, viu? Não é emocionante?¶Enfeita os seus Pokémon no meu camarim e faz eles brilharem!¶Quando terminar, eu tiro a foto. Topa, meu bem?
+134 Ah, deixa de bobagem... Cadê o seu espírito de aventura?
+135 Ui, ui, isso! Que chique! Vamos já!¶Quer que eu explique como enfeitar os Pokémon?
+136 Ui, qual Pokémon será que você vai enfeitar?
+137 Hihihi... Tomara que fique uma fofura!
+138 Tem o Estojo Fashion, não tem? Ah, maravilha!¶É só escolher os Acessórios e botar no seu Pokémon.¶Quando acabar, eu tiro a foto e penduro aqui do meu lado!¶Se misturar os seus recordes com os dos outros, você ganha as fotos deles também!¶Mas o melhor jeito de aprender é fazendo, meu bem!
+139 Ui, arrasou! Vamos já pendurar a foto! Ah, mas ela precisa de um título!
+140 {0}...¶Ui, sim, sim! Agora entendi! Que senso de beleza!
+141 Ah, não, não, não! Sem título, a foto fica triste, coitada.
+142 Ah... Saiu sem fazer nada... Que desfeita.
+143 Se enfeitar outro Pokémon, a foto daqui vai ser trocada.¶Quer enfeitar um Pokémon, meu bem?
+144 Ui, não, não, não! Isso é um Ovo! Ainda é novinho demais pra se enfeitar!
+145 Pendurei a sua foto bem aqui. Ficou um luxo!
+146 É uma moldura para retrato de Pokémon.
+147 Aqui eles penduram foto de quem misturou recorde com você, né?¶Tomara que ocê junte uns retrato bão de Pokémon enfeitado, sô!
+148 Ganhei um Cenário novo quando fui no Terminal Global.
+149 {0}: Ô, {1}! Fala que você ficou mais forte!¶Eu? Precisa perguntar? É claro que eu fiquei!¶Vem! Eu te mostro agora!
+150 {0}: Aaah! Como assim, eu perdi?!¶Então é isso! Essa foi a última vez que eu perdi na vida!¶Eu vou ser o maior Treinador do mundo, pode anotar!¶Primeiro, vou lá no Ginásio de Pedra Grande!¶E vou treinar pra caramba antes, tô te falando!
+151 Bota o seu Pokémon favorito em primeiro na equipe.¶Assim ele é o primeiro a entrar na batalha.
+152 Rota 203|Ouro Velho
+153 Rota 203|Pedra Grande
+154 Dica de Treinador!¶Dá para parar o Pokémon na hora em que ele vai evoluir.¶Aperte o Botão B durante a evolução: ele leva um susto e para.¶É assim que se cancela uma evolução.
+155 Dica de Treinador!¶Os golpes gastam uma energia chamada Pontos de Poder, ou PP.¶Se os PP estiverem acabando, corra para um Centro Pokémon.
+156 Tem umas pedras fechando o caminho lá dentro da caverna...¶Mas eu acho que uma boa Marreta dava conta delas, uai.
+157 Rota 204|Ouro Velho
+158 Trilha Rachada
+159 Tá criando Pokémon de tipos diferentes?¶Se for tudo do mesmo tipo, cê sofre contra os tipos que são fortes contra ele.
+160 Oi! Você é de paquerar muito? Pergunto só pra puxar assunto.¶Eu dou aula na Escolinha de Treinadores e queria te ensinar um trem.¶Mas, antes, toma esta MT.
+161 Sabia que os Pokémon têm sexo? Tem macho e tem fêmea.¶Pois o golpe Cativar só funciona no sexo oposto.¶Por exemplo: de um macho pra uma fêmea.¶Ele derruba bastante o Ataque Especial do alvo, o tal do Atq. Esp.¶E ó: a MT só serve uma vez.¶Escolhe bem o Pokémon antes de usar.
+162 Rota 204|Brejo Verde
+163 Ah, não... Gastei um dinheirão em Poké Bola à toa.¶Devia ter baixado mais os PS do bicho antes de jogar.
+164 A única coisa que você não pode esquecer é a Poção.¶Se todos os seus Pokémon desmaiarem, é apagão pra você também!
+165 Poção é importante, mas às vezes o mió é fugir da briga.¶Se quiser sossego dos Pokémon selvagens, usa um Repelente.¶Sem batalha, ninguém perde PS, uai.
+166 Sabe que os Pokémon têm tipo: Água, Fogo, Planta...?¶Então: cada tipo é forte contra uns e fraco contra outros.
+167 Lá em cima, na Sala União, dá pra prosear e trocar Pokémon.¶E não é só isso, não. Vai lá ver!
+168 Dá pra pegar mais Pokémon mesmo já levando seis.¶Ele vai sozinho pro PC, pela rede dos Centros Pokémon.¶Sabendo disso, eu pego cada vez mais!¶Aí é uma alegria olhar o PC em qualquer Centro Pokémon!
+169 Oi! A gente pode te botar numa reportagem?¶É só batalhar comigo. Topa?
+170 Entrevista ao vivo com a sua repórter favorita!
+171 Inacreditável! Me negaram a entrevista! Assim eu fico mais curiosa ainda...
+172 Pro povo se abrir, a gente chega de cara limpa, sem truque.¶Igual a relação do Pokémon com quem treina, né?
+173 Achei alguém com carisma! Posso ir atrás do furo?
+174 Como cinegrafista, eu sempre busco o melhor ângulo!
+175 Ah, que balde de água fria...¶Achei que tinha encontrado alguém que ia brilhar na câmera.
+176 A cara de vocês dois, você e o seu Pokémon, cheia de vida...¶Isso dá uma TV boa demais!
+177 Tá todo mundo animado? Eu tô! Cê não tá?! Bora se divertir! Bora?!
+178 E aí, como vai ser? Que tal um trem fantástico?
+179 Ah, como é que eu digo...? Assim eu fico numa solidão danada...
+180 A maquiagem do paiaço é um rosto que chora rindo. Uahahah!¶É a nossa marca!
+181 {1}: Ô, {0}! Veio estudar também?¶Eu já decorei tudo que tava escrito na lousa.¶Quem treina tem que cuidar pra não machucar os Pokémon na luta, né?¶Mas fala, {0}, o que te traz aqui? Hein? Tem um negócio pra mim?
+182 {0} entregou a Encomenda.
+183 {1}: Deixa eu ver o que é isso...¶Boa! É um Mapa!¶Hein?! Por que tem dois aqui?¶Gostei muito, mas não preciso de dois. Toma, {0}, fica com um!
+184 {1}: Hmm...¶Pelo Mapa, a próxima parada é Pedra Grande.¶Lá tem Ginásio, perfeito pra treinar o Pokémon que eu acabei de pegar.¶Bom, tô a caminho de ser o maior Treinador de todos os tempos!¶Falou! Até mais!
+185 Cada Treinador e cada Pokémon tem o seu tempo, viu?¶Se tiver dúvida de alguma coisa, pode procurar aqui.
+186 Hoje a gente aprendeu os tipos de Pokémon. Hum...¶Planta perde de Fogo,¶Fogo perde de Água¶e Água perde de Planta!
+187 O Pokémon é esperto e sabe usar o item que tá segurando.¶Mas coisa feita por gente, tipo Poção e Antídoto, ele não sabe usar.
+188 Escrevi no meu caderno uma redação sobre o que é treinar Pokémon de verdade.
+189 Aprender mesmo é fazendo! Bora batalhar com a gente?
+190 Vai! Meu Pokémon, vai!
+191 Aaah! Mas batalhar é o mió jeito de aprender sobre Pokémon!
+192 Sem ter uns Pokémon pra escolher, é difícil ganhar.
+193 Ufa! Cê é bão demais nisso!¶A gente estuda todo dia, mas não deu nem pro cheiro!¶Você vai saber usar esta Poção direitim. Toma!
+194 A Poção recupera os PS, que é a saúde do Pokémon.¶Treinar bem não é só dar ordem.¶Quem é bão mesmo sabe a hora certa de usar item!
+195 Acabei de fazer amizade com o meu Pokémon.¶Não sei se a gente vai fazer direito, mas vamo batalhar?
+196 Tenho que testar o que aprendi antes que eu esqueça!
+197 Buuu! Cadê o seu espírito de aventura?¶Deixa de vergonha! Conversa com o povo e batalha!
+198 Será que dava pra ter ido mió contra você?¶Tipo usar a Poção na hora certinha.
+199 A gente achava que ia se sair bem.¶Mas fiquei de queixo caído com a sua força.¶Fala com o meu amigo ali que ele te dá um item bão.
+200 A lousa fala dos problemas que o Pokémon pode pegar na batalha.
+201 Sobre qual quer ler?
+202 O Pokémon envenenado vai perdendo PS aos poucos.¶O veneno continua depois da batalha.¶E os PS caem enquanto ele anda pela estrada.¶Cure com um Antídoto.
+203 O Pokémon paralisado fica com a Velocidade mais baixa.¶E às vezes nem consegue se mexer na batalha.¶A paralisia continua depois. Cure com um Antiparalisia.
+204 O Pokémon que dorme não consegue atacar.¶Ele pode acordar sozinho. Mas, se a batalha acabar antes, continua dormindo.¶Acorde o bicho com um Despertar.
+205 A queimadura baixa o Ataque e vai tirando PS aos poucos.¶Ela continua depois da batalha. Cure com um Antiqueimadura.
+206 O Pokémon congelado não consegue fazer nada.¶Ele pode descongelar sozinho. Mas, se a batalha acabar antes, continua congelado.¶Descongele com um Antigelo.
+207 É um caderno todo escrito. Vamos ver...¶Os Pokémon são capturados com Poké Bolas.¶Dá para levar até seis Pokémon.¶Treinador é quem captura, cria e batalha com Pokémon.¶A missão é vencer os Treinadores fortes que esperam desafiantes nos Ginásios.
+208 Pokémon são criaturas maravilhosas e cheias de mistério.¶Mas, pra quem treina, o que importa é batalhar junto com eles.¶No fim das contas, é isso.
+209 Opa!¶Se empacar e não souber o que fazer...¶prosa! Conversa com todo mundo que aparecer!¶E anda! Vai em todo canto que der!¶É assim que a gente acha lugar novo, sô.
+210 PACHIRISU: Cuquiúúú!
+211 Cê sabia?¶Tem Pokémon que evolui quando fica forte de tanto batalhar!¶E aí ele pode mudar de cara todinha!
+212 A evolução deixa os Pokémon ainda mais fascinantes.¶O mistério da evolução... Será que aquele charmoso do Prof. Jacarandá desvenda?
+213 O Prof. Jacarandá não fez pesquisa junto com o Prof. Carvalho, lá de Kanto?
+214 Ganhei o meu PIKACHU numa troca com alguém lá do outro lado do mundo.¶Ele cresce rápido, sobe de nível num tiquim!¶Só que nem sempre ele me obedece...¶É que eu só tenho uma insígnia.¶A gente tem os nossos perrengues, mas ele é o meu parceirim do peito!
+215 PIKACHU: Picapicapicááá!
+216 Se todo mundo no mundo tivesse Pokémon...¶aí todo mundo no mundo ia conseguir se entender!
+217 Wi: Nós vem de país longe. Eu vem ver Pokémon que eu troca.¶Eu preocupa se ele cresce bem.
+218 Fi: Eu gosta olhar Pokémon que amigo troca com eu.¶Eu lembra de amigo!
+219 Trocar Pokémon com gente do mundo todo pela internet...¶Só de ouvir, o meu coração dispara. Que época pra se viver!
+220 Quando a gente fala com os outros pela internet, nem sabe mais se o mundo é grande ou pequeno.
+221 Olá, meus queridos! O meu Pokétch não é um arraso?¶É o modelo mais novo. Comprei na hora, é claro.¶Quem treina sem Pokétch fica sem rumo, não é mesmo?
+222 PIKACHU: Piica pi!
+223 PACHIRISU: Patipatií?
+224 Ai, que Pokémon mais fofo!¶Toma, bota ele pra segurar isto: {0}.
+225 Com essa Garra Rápida, às vezes o Pokémon ataca primeiro, mesmo sendo lerdinho.¶Tem outros itens que só servem na mão de um Pokémon.¶Vai procurando mais itens pra eles segurarem.¶...Nossa, tô falando que nem professora.
+226 Eu gosto que Pokémon ataca. É divertido, sempre muda.¶Às vezes, quando fica mais forte, ele aprende golpe novo.¶Aí a gente nunca enjoa.
+227 Comprou Bola Cura no PokéMart?¶Ela cura na hora o Pokémon que você pega.¶Quer dizer: já sai pronto pra batalha!¶Claro que, se já tiver seis na equipe, não adianta nada.
+228 Ginásio de Pedra Grande
+229 Ginásio do Seringal
+230 Ginásio de Lagoa Funda
+231 Ginásio de Lança Céu
+232 Ginásio de Baía Bela
+233 Ginásio de Serra Geada
+234 Ginásio de Porto Maré
+235 Ginásio de Nova Faísca

@@ -123,3 +123,4 @@ TeamGalacticEternaBuilding = Prédio Progresso
 IronRuins = Ruínas de Ferro
 IcebergRuins = Ruínas de Gelo
 RockPeakRuins = Ruínas de Pedra
+Villa = Chalé

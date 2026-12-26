@@ -1,0 +1,503 @@
+0 Boas-vindas ao Fliper de Batalha!¶Eu cuido das batalhas Simples e em Dupla.¶Estes desafios são para uma pessoa só.
+1 Qual desafio você quer encarar?
+2 No Fliper de Batalha, há desafios Simples e em Dupla.¶Aqui, antes de cada batalha, um painel é sorteado.¶E, conforme o que sair, alguma coisa acontece.¶Pode ser bom para você, ou pode ser ruim.¶A meta é vencer o máximo de vezes seguidas.¶Durante o desafio, nós guardamos os itens que os seus Pokémon seguram.¶Vencendo sete seguidas, você ganha Pontos de Batalha (PB).¶Se quiser interromper o desafio, salve o jogo.¶Se não salvar, o desafio será anulado.¶Fique de olho nisso!
+3 Boas-vindas ao Fliper de Batalha!¶Eu cuido da Luta a Quatro.¶Este desafio é para duas pessoas.
+4 Quer encarar a Luta a Quatro do Fliper de Batalha?
+5 Você pode fazer dupla com um amigo na Luta a Quatro.¶Aqui, antes de cada batalha, um painel é sorteado.¶E, conforme o que sair, alguma coisa acontece.¶Isso pode mudar tudo na batalha, para o bem ou para o mal.¶A meta é vencer o máximo de vezes seguidas.¶Durante o desafio, nós guardamos os itens que os seus Pokémon seguram.¶Vencendo sete seguidas, você ganha Pontos de Batalha (PB).¶Atenção: a Luta a Quatro do Fliper não pode ser interrompida.
+7 Escolha os Pokémon que vão participar.
+8 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {1} Pokémon diferentes.
+9 Ovos também não podem entrar.
+28 Volte quando estiver tudo certo.
+29 Os dois escolheram o Pokémon {0}.¶Combine com a outra pessoa e escolham Pokémon diferentes.
+30 Os dois escolheram os Pokémon {0} e {1}.¶Combine com a outra pessoa e escolham Pokémon diferentes.
+31 Por aqui, por favor!
+32 Sentimos a sua falta!¶Precisa salvar antes de continuar o desafio. Um momento.
+33 Desculpe!¶Da última vez, você saiu do desafio sem salvar.¶Por isso, o desafio foi anulado!
+34 Parabéns!¶Pela sua vitória, damos esta Marca de lembrança!
+35 A Marca de Ouro foi para o Gravador VS de {0}!
+36 A Marca de Prata foi para o Gravador VS de {0}!
+39 DESAFIAR
+42 Uma pessoa escolhe “SER LÍDER”.¶A outra escolhe “ENTRAR NO GRUPO”.
+43 Precisamos ligar a Conexão Sem Fio do DS.
+44 Precisa salvar antes de entrar. Um momento.
+45 Quem manda no painel manda no Fliper de Batalha!¶Parece profundo, mas é a coisa mais óbvia do mundo!
+46 Aqui tudo é sorte...¶Os meus Pokémon fofinhos... Congelaram, coitados.
+47 Contra a sorte, não há o que fazer. Ou tem, ou não tem.
+48 Não fique de boca aberta olhando o painel.¶Se não parar em 30 segundos, ele para sozinho.
+49 A Ás daqui se veste de um jeito diferente. E vive rebolando.¶Assim, ó. Um tranquinho, um molejo...¶...Não me olhe com essa cara. Que feio.
+50 Credo, a batalha já pode começar com o golpe Sala Truqueira?¶Quem apostou tudo na Velocidade pode se dar muito mal!
+51 Vibre com a mão invisível da sorte!¶Mergulhe em batalhas mandadas pelo destino!¶É assim que se curte o Fliper de Batalha!
+52 Botar a culpa no painel é coisa de mau perdedor.¶Quanto mais você vence, melhores são as opções do painel.
+53 Já descobriu esta?¶Dá para escapar do veneno e do gelo do painel.¶...Basta o tipo ou a habilidade do Pokémon proteger contra isso.
+54 Se o painel trouxer paralisia, os do tipo Terra nem sentem.
+55 Primeiro, vou guardar os itens que os seus Pokémon seguram.
+56 Um momento, por favor.
+57 Muito bem! Agora vamos curar os seus Pokémon.
+58 Agora vem a partida nº {0}! Vamos lá?
+59 Quer salvar a última batalha como o seu Vídeo de Batalha?
+60 A batalha de {0} foi salva como Vídeo de Batalha.
+61 Houve um erro. Não deu para salvar o Vídeo de Batalha.
+62 Apagar o seu Vídeo de Batalha e salvar a última batalha?
+64 Quer salvar e dar uma pausa?
+65 Quer desistir deste desafio?
+66 {0} está escolhendo. Um momento.
+67 {0} desistiu.
+68 Boas-vindas ao Fliper de Batalha!
+69 Partida nº {0}! Vamos nessa!
+70 Sem mais conversa... Liguem o painel!
+71 E deu isto!
+72 A partida começa com os Pokémon de {0} sem os PS cheios!
+73 A partida começa com os Pokémon de {0} e {1} sem os PS cheios!
+74 A partida começa com os Pokémon de {0} em nível maior!
+75 A partida começa com os Pokémon de {0} e {1} em nível maior!
+76 A partida começa com os Pokémon de {0} envenenados!
+77 A partida começa com os Pokémon de {0} e {1} envenenados!
+78 A partida começa com os Pokémon de {0} paralisados!
+79 A partida começa com os Pokémon de {0} e {1} paralisados!
+80 A partida começa com os Pokémon de {0} queimados!
+81 A partida começa com os Pokémon de {0} e {1} queimados!
+82 A partida começa com os Pokémon de {0} dormindo!
+83 A partida começa com os Pokémon de {0} e {1} dormindo!
+84 A partida começa com os Pokémon de {0} congelados!
+85 A partida começa com os Pokémon de {0} e {1} congelados!
+86 Emprestamos aos Pokémon de {0}: {2}.
+87 Emprestamos aos Pokémon de {0} e {1}: {2}.
+89 Esta partida vai ser debaixo de sol forte.
+90 Esta partida vai ser debaixo de chuva.
+91 Esta partida vai ser no meio de uma tempestade de areia.
+92 Esta partida vai ser debaixo de granizo.
+93 Esta partida vai ser no meio de neblina cerrada.
+94 Esta partida vai ser num chão em que tempo e espaço estão distorcidos.
+95 Nesta partida, você troca de Pokémon com o adversário.
+96 A partir da próxima partida, o painel anda mais rápido.
+97 A partir da próxima partida, o painel anda mais devagar.
+98 Na próxima partida, o painel anda sem ordem nenhuma.
+99 {0} recebeu {2} PB!
+100 {0} e {1} receberam {2} PB!
+101 Vamos lá?
+102 Oh! Que sorte! Pode pular a batalha!
+103 Que pena! Desta vez, não acontece nada!
+104 Muito bem! Que comece a batalha!
+105 Os Pokémon de {0} começam envenenados...¶Oh! Que sorte!¶Nenhum Pokémon de {0} pode ser envenenado!
+106 Os Pokémon de {0} e {1} começam envenenados...¶Oh! Que sorte!¶Nenhum dos Pokémon pode ser envenenado!
+107 Os Pokémon de {0} começam paralisados...¶Oh! Que sorte!¶Nenhum Pokémon de {0} pode ser paralisado!
+108 Os Pokémon de {0} e {1} começam paralisados...¶Oh! Que sorte!¶Nenhum dos Pokémon pode ser paralisado!
+109 Os Pokémon de {0} começam queimados...¶Oh! Que sorte!¶Nenhum Pokémon de {0} pode ser queimado!
+110 Os Pokémon de {0} e {1} começam queimados...¶Oh! Que sorte!¶Nenhum dos Pokémon pode ser queimado!
+111 Os Pokémon de {0} começam dormindo...¶Oh! Que sorte!¶Nenhum Pokémon de {0} pode cair no sono!
+112 Os Pokémon de {0} e {1} começam dormindo...¶Oh! Que sorte!¶Nenhum dos Pokémon pode cair no sono!
+113 Os Pokémon de {0} começam congelados...¶Oh! Que sorte!¶Nenhum Pokémon de {0} pode ser congelado!
+114 Os Pokémon de {0} e {1} começam congelados...¶Oh! Que sorte!¶Nenhum dos Pokémon pode ser congelado!
+115 Você venceu a sétima batalha! Parabéns!¶O seu prêmio são estes PB!
+116 {0} recebeu {1} PB!
+117 Vamos devolver os itens que guardamos.
+122 Parabéns!¶O seu talento é tão grande que a nossa Ás do Parque quer batalhar com você.¶A próxima partida é contra a Estrela do Fliper, sem mas nem meio mas!¶Vamos lá?
+123 Dália: Nada de preocupação. ♫ Deixa a sorte rolar.¶A vida dá voltas, que nem as surpresas do painel.¶Nada de preocupação. ♫ O que tiver de ser será.¶Mas chega. De uma coisa eu tenho certeza.¶Você não chegou até aqui só por sorte.¶Não vamos perder tempo. Quero testar o seu talento eu mesma!
+124 Dália: Nada de preocupação. ♫ Deixa a sorte rolar.¶A vida dá voltas, que nem as surpresas do painel.¶Nada de preocupação. ♫ O que tiver de ser será.¶Mas chega. Você tem se saído de um jeito incrível.¶Será que tem tanta sorte que o azar nem encosta?¶Ou será que o seu talento não liga nem pra sorte nem pra azar?¶Quero ver com os próprios olhos o que trouxe você até mim!
+125 Dália: Que maravilha!¶O seu amor pelos Pokémon brilhou, e eles acreditaram em você.¶É por isso que você tirou de letra tudo o que apareceu.¶Foi uma vitória linda!
+126 Dália: Vocês todos foram uma maravilha!¶O azar, vocês jogaram fora, e a sorte, pescaram na rede.¶Isso prova o quanto são bons.¶Vencendo a mim, Dália, você mostrou um domínio brilhante!¶Estou feliz de verdade por esta batalha!
+127 Boas-vindas ao Castelo de Batalha!¶Eu cuido das batalhas Simples e em Dupla.¶Estes desafios são para uma pessoa só.
+128 No Castelo de Batalha, há desafios Simples e em Dupla.¶Aqui você recebe Pontos do Castelo (PC) e precisa saber usar.¶Com os PC, dá para curar os Pokémon, alugar itens e Frutas e muito mais.¶Você ganha PC quando vence. A quantia depende de como venceu.¶A meta é vencer várias seguidas sem gastar todos os PC.¶Vencendo sete seguidas, você ganha Pontos de Batalha (PB).¶Se quiser interromper o desafio, salve o jogo.¶Se não salvar, o desafio será anulado.¶Fique de olho nisso!
+129 Boas-vindas ao Castelo de Batalha!¶Eu cuido da Luta a Quatro.¶Este desafio é para duas pessoas.
+130 Quer encarar a Luta a Quatro do Castelo de Batalha?
+131 Você pode fazer dupla com um amigo na Luta a Quatro.¶Os dois recebem Pontos do Castelo (PC) e precisam saber usar.¶Com os PC, dá para curar os Pokémon, alugar itens e Frutas e muito mais.¶Dá para gastar os PC com os seus Pokémon e com os do parceiro também.¶Os dois ganham PC quando vencem.¶A meta é vencer várias seguidas sem gastar todos os PC.¶Vencendo sete seguidas, você ganha Pontos de Batalha (PB).¶Atenção: a Luta a Quatro do Castelo não pode ser interrompida.
+132 Se os seus Pokémon vencem sem levar dano, você ganha mais PC.
+133 Dá para ganhar mais PC enfrentando adversários de nível maior.¶Claro que não adianta nada se você não vencer.
+134 Antes de cada batalha, veja a equipe do adversário.¶Não seja mão de vaca com os PC. É como diz o ditado sobre conhecer o inimigo.¶“Se você se conhece, mas não conhece o inimigo, para cada vitória sofrerá também uma derrota.”¶Ou seja: se perder, foi tudo por água abaixo!
+135 Seu Otávio... Ai, como eu suspiro por ele...
+136 No começo, os PC só servem para recuperar PS.¶Mas dá para gastar PC e subir de categoria. Aí dá até para recuperar PP.
+137 Preciso contar uma coisa muito séria.¶Não sei nem como dizer o quanto isso é importante.¶Se perder, os seus PC todos voltam a zero! Que tragédia!
+138 Como todo homem sonha, eu quero morar num castelo!
+139 {0} PC
+140 Qual Pokémon você quer ver?
+142 {0} quer sair.
+144 NÍVEL
+146 Descobrir qual é o Pokémon.
+147 Mudar o nível de um Pokémon.
+148 Examinar os dados de um Pokémon.
+149 Voltar às opções anteriores.
+150 Quer descobrir qual é este Pokémon? Custa {0} PC.
+151 O Pokémon é {0}.
+152 Você pode mudar o nível deste Pokémon. O que vai fazer?
+153 NÍVEL +5
+154 NÍVEL -5
+155 Custa {0} PC. Tudo bem?
+158 Faltam PC...
+159 O nível deste Pokémon não pode subir mais.
+160 O nível deste Pokémon não pode baixar mais.
+161 O nível do Pokémon subiu cinco.
+162 O nível do Pokémon baixou cinco.
+163 GOLPES
+164 SUBIR
+165 Ver os dados do Pokémon.
+166 Ver a lista de golpes do Pokémon.
+167 Subindo de categoria, você vai poder ver os golpes usando PC.
+168 A sua categoria não pode subir mais.
+169 A sua categoria de informação é baixa demais para ver os golpes.
+170 Você pode ver os dados deste Pokémon. Custa {0} PC. Tudo bem?
+171 Os dados do Pokémon foram comprados.
+173 Natureza
+180 Você pode ver os golpes deste Pokémon. Custa {0} PC. Tudo bem?
+181 A lista de golpes do Pokémon foi comprada.
+182 Quer subir de categoria por {0} PC?
+183 {5} agora pode comprar a lista de golpes do adversário.
+184 Boas-vindas ao Castelo de Batalha. O meu nome é Otávio.¶Recebo você em nome de Lady Celina, a dona do castelo.¶Primeiro, preciso guardar os itens que os seus Pokémon seguram.¶Eles serão devolvidos na saída.¶Depois, aqui estão 10 Pontos do Castelo, os PC, que só valem aqui.¶São para você. Por favor, aceite.
+185 Boas-vindas.¶{0}, conforme as regras, preciso guardar os itens dos seus Pokémon.¶Eles serão devolvidos na saída.¶Aqui estão também 10 Pontos do Castelo, os PC, que só valem aqui.
+186 Muito bem. Pode seguir.
+187 Os seus Pokémon desmaiados serão reanimados.
+188 A seguir, a batalha nº {0}. Podemos começar?
+189 Gostaria de salvar a última batalha como o seu Vídeo de Batalha?
+190 Gostaria de apagar o seu Vídeo de Batalha e salvar a última batalha?
+191 Salvando... Não desligue o aparelho.
+192 Deseja desistir deste desafio do Castelo de Batalha?
+193 Escolha o que deseja fazer.
+194 Você pode curar um Pokémon ou alugar um item para ele.
+195 Você pode examinar os Pokémon do adversário.
+196 Batalhar contra o adversário.
+197 Você pode passar a vez e fugir da batalha.
+198 Custa {0} PC. Está de acordo?
+199 Sinto muitíssimo. Faltam PC.
+200 De agora em diante, você pode escolher “Passar” e fugir de uma batalha.¶Se não quiser enfrentar alguém, escolha “Passar”.
+201 Celina: ... Otávio! PC para esta pessoa, já!
+202 Otávio: {1}, bravo. Uma vitória fantástica, sem dúvida.
+203 Otávio: {1}, muito bem. Foi uma vitória notável.
+204 Otávio: {1}, belo espetáculo. Uma vitória suada, não?
+205 Otávio: {1}, foi um bom esforço...
+206 Lady Celina mandou que eu lhe entregasse {0} PC.
+207 Otávio: Parabéns por vencer sete batalhas seguidas.¶Pela sua bravura, {0}, aceite estes PB.
+208 Vamos devolver os itens que guardamos.
+209 Celina: ...Passar? ...Que falta de modos!
+210 VOCÊ
+211 RIVAL
+213 PASSAR
+214 Otávio: {0}, parabéns!¶O seu domínio é digno de elogio.¶Nossa senhora reconhece o seu valor e exige que você batalhe com o Mordomo do Castelo.¶Podemos começar, sim?
+215 Otávio: Boas-vindas.¶Eu sou Otávio, como sabe, e sou o Mordomo do Castelo.¶Lady Celina, minha patroa, não é de aceitar uma derrota.¶Porém, por um motivo que não posso revelar, ela não pode batalhar.¶Por isso, batalharei no lugar de minha senhora.¶...Garanto que comigo você não sairá perdendo.¶Em guarda!
+216 Otávio: O seu domínio dos Pokémon continua de tirar o fôlego.¶{0}, aceite os meus elogios.¶...Porém, se me permite, reparei numa coisa no seu jeito de batalhar.¶Afinal, pude observar tudo bem de perto.¶E o que foi que eu reparei?¶A boa etiqueta manda que eu mostre numa batalha.¶Comecemos! Em guarda!
+217 Otávio: {0}, você tem mesmo um talento superlativo!¶Usei toda a experiência e a etiqueta que herdei de uma longa linhagem de mordomos.¶E, mesmo assim, não resisti ao seu desafio tão inspirado.¶Deixe comigo acalmar Lady Celina.¶{0}, volte sempre ao nosso Castelo de Batalha.¶Será uma alegria e uma honra!
+218 Otávio: Que lição de humildade...¶O que me parecia uma fraqueza era só ilusão...¶Ou talvez você a tenha corrigido durante a batalha.¶De todo modo, foi deslumbrante outra vez.¶Ela não pode dizer, mas Lady Celina parece encantada com o seu estilo.¶Ao menos por ela, volte ao nosso Castelo de Batalha!
+219 Escolha o seu Pokémon.
+220 CURAR
+221 ALUGAR
+222 Recuperar PS e/ou PP.
+223 Você pode alugar uma Fruta ou um item.
+224 Ver os dados, a habilidade e a natureza.
+225 Ver os golpes e os PP.
+226 Voltar à escolha de Pokémon.
+227 CURAR PS
+228 CURAR PP
+229 CURAR TUDO
+230 Qual você quer usar?
+231 Subindo de categoria, você vai poder recuperar PP.
+232 Subindo de categoria, você vai poder recuperar PS e PP.
+233 Faltam PC.
+234 A sua categoria de cura é baixa demais para usar isto.
+235 Os PS de {0} serão recuperados.
+236 Os PP de {0} serão recuperados.
+237 Os PS e os PP de {0} serão recuperados.
+238 Usar isso não vai adiantar nada.
+239 {5} agora pode recuperar PP!
+240 {5} agora pode recuperar PS e PP!
+243 Você pode alugar uma Fruta para este Pokémon.
+244 Você pode alugar um item para este Pokémon.
+245 Subindo de categoria, você vai poder alugar itens.
+246 Subindo de categoria, você terá mais itens e Frutas para escolher.
+247 A sua categoria de aluguel é baixa demais para usar PC.
+249 {0} já segura {1}.
+250 Quer trocar os dois itens?
+251 {5} agora pode alugar itens!
+252 {5} agora tem mais Frutas e itens para alugar!
+253 Boas-vindas à Fábrica de Batalha!¶Eu cuido das batalhas Simples e em Dupla.¶Estes desafios são para uma pessoa só.
+254 Na Fábrica de Batalha, há desafios Simples e em Dupla com Pokémon emprestados.¶O desafio só acaba quando você perde.¶A cada vitória, você pode trocar um Pokémon emprestado por um do adversário.¶No Nível 50, você começa com Pokémon que só sabem golpes fracos.¶No Nível Livre, você já começa com Pokémon de Nv. 100 e golpes poderosos.¶Vencendo sete seguidas, você ganha Pontos de Batalha (PB).¶Se quiser interromper o desafio, salve o jogo.¶Se não salvar, o desafio será anulado.¶Fique de olho nisso!
+255 Boas-vindas à Fábrica de Batalha!¶Eu cuido da Luta a Quatro.¶Este desafio é para duas pessoas.
+256 Quer encarar a Luta a Quatro da Fábrica de Batalha?
+257 Você pode fazer dupla com um amigo na Luta a Quatro, com Pokémon emprestados.¶Cada um recebe dois Pokémon emprestados.¶O desafio só acaba quando a dupla perde.¶A cada vitória, um de vocês pode trocar um Pokémon emprestado.¶Vencendo sete seguidas, você ganha Pontos de Batalha (PB).¶No Nível 50, os Pokémon emprestados só sabem golpes fracos no começo.¶No Nível Livre, vocês já começam com Pokémon de Nv. 100 e golpes poderosos.¶Atenção: a Luta a Quatro da Fábrica não pode ser interrompida.
+258 Qual nível você quer? Nível 50 ou Nível Livre?
+259 Precisa salvar antes de entrar. Tudo bem?
+261 Parabéns!¶Pela sua vitória, damos esta Marca de lembrança!
+262 NÍVEL 50
+263 NÍVEL LIVRE
+264 O pessoal daqui ajuda muito.¶Eles contam como é o próximo adversário.
+265 Quer saber o meu truque para escolher Pokémon?¶Descubra a equipe do outro e escolha de acordo. É o básico do básico!
+266 Decore os golpes que os Pokémon do outro usaram.¶Assim você sabe o que esperar na hora da troca.
+267 Vou ensinar o meu estilo. O meu jeito de fazer as coisas.¶Eu escolho Pokémon que nunca criei antes.¶Assim aprendo mais. Fico mais por dentro dos Pokémon.¶E conhecimento é poder. É o que me faz treinar melhor.
+268 Opa, tudo bom? Você cria Pokémon?¶Cria, sim. Claro que cria.¶Mas cria todos? Não, não, não. Duvido.¶Este lugar é uma maravilha. Dá para desafiar de mãos abanando.¶Claro que só com Pokémon emprestado.¶Guarde o nome do meu lugar preferido: a Fábrica de Batalha!
+269 Minha nossa, e agora? Por essa eu não esperava!¶Os Pokémon com que batalhei viraram os meus preferidos.¶Mas eu já tenho seis preferidos!
+270 Tinha uns Pokémon que eu odiava, de tão difíceis de enfrentar.¶Mas, do meu lado, eles me conquistaram com aquela força toda.
+271 Escolha o Pokémon nº {0}.
+272 Pode ser com esses {0} Pokémon?
+273 ALUGAR
+274 TIRAR
+275 Escolha o Pokémon que vai trocar.
+276 Cancelar a troca de Pokémon?
+277 Escolha o Pokémon que quer receber.
+278 Aceita este Pokémon?
+279 {0} trocou {1} por {2}.
+280 TROCAR
+282 Primeiro, vamos guardar os seus Pokémon e emprestar os nossos.¶Sugiro que pense bem antes de escolher.
+283 Pode entrar.
+284 Muito bem! Agora vamos curar os seus Pokémon.
+285 Agora vem a batalha nº {0}! Vamos lá?
+286 Quer trocar Pokémon antes da batalha?
+287 Quer desistir deste desafio da Fábrica de Batalha?
+288 Você venceu a sétima partida da Fábrica de Batalha! Parabéns!¶Por saber tanto sobre Pokémon, tome estes PB!
+289 Vamos devolver os seus Pokémon, que guardamos em troca dos emprestados.
+290 Pesquisei um pouco sobre o próximo adversário.¶Devem aparecer {1}, {3} e {5}.
+291 Pesquisei um pouco sobre o próximo adversário.¶Devem aparecer {1} e {3}.
+292 Pesquisei um pouco sobre o próximo adversário.¶O primeiro é forte e usa {0}: {1}.
+293 Pesquisei um pouco sobre o próximo adversário.¶O primeiro vai ser um Pokémon que sabe o golpe {0}.
+294 Pesquisei um pouco sobre o próximo adversário.¶Parece que é bom no tipo {0}.
+295 Pesquisei um pouco sobre o próximo adversário.¶Parece que não liga para o tipo dos Pokémon.
+296 Pesquisei um pouco sobre o próximo adversário.¶Devem aparecer {1}, {2}, {3} e {4}.
+297 Pesquisei um pouco sobre o próximo adversário.¶Primeiro, devem aparecer {1} e {2}.
+298 Pesquisei um pouco sobre o próximo adversário.¶Os primeiros vão ser Pokémon com os golpes {0} e {1}.
+299 Parabéns!¶A sua sequência é tão boa que o nosso Ás do Parque quer batalhar com você.¶A próxima partida é contra o Chefe da Fábrica, e não vale recusar!¶Tudo certo?
+300 Tobias: Bzuiiiiip!¶Opa, nem liga pra mim.¶Isto aqui é invenção minha. É a minha máquina de analisar dados.¶Ela me diz o que você alugou pra esta partida.¶Entendi! Você alugou {0}, {1} e {2}.¶Tenho que admitir, é uma boa equipe. Assim, uns {3} por cento? Ah, não liga pra esse número!¶Bom, vamos nessa!
+301 Tobias: Bzuiiiiip!¶Vamos ver o que a minha máquina de analisar dados diz de você.¶O que será que alugou desta vez...?¶Entendi! Você alugou {0}, {1} e {2}.¶Tenho que admitir, é uma boa equipe.¶Tem amizade e cooperação por todo lado.¶Eu diria uns {3} por cento? Ah, não liga pra esse número!¶Bom, vamos nessa! Desta vez eu não perco!
+302 Tobias: Hmm... Perdi essa.¶Perder não me deixa nem um pouco feliz. Mas pelo menos juntei uns dados úteis, eu acho.¶Então valeu a pena batalhar.¶E aí, gostou dos Pokémon que alugou?¶Como Chefe da Fábrica, eu ia ficar feliz se gostasse.¶Da próxima vez, venha com outros Pokémon emprestados.
+303 Tobias: Hmm... Perdi mais uma.¶Isso não me deixa nem um pouco feliz. Na verdade, tô fervendo de raiva.¶Achei que tinha aprendido muito sobre Pokémon desde a outra derrota.¶Mas tudo bem. Umas coisas a gente aprende ganhando. Outras, perdendo.¶Continue alugando os nossos Pokémon e me dê uma chance de virar o jogo!
+334 Qual recorde você quer ver?
+337 A QUATRO
+338 Você quer ver o recorde de qual Pokémon?
+339 {0} está no meio de um desafio!
+349 Torre de Batalha
+350 Fábrica de Batalha
+351 Castelo de Batalha
+352 Salão de Batalha
+353 Fliper de Batalha
+354 Recorde Simples
+355 Recorde em Dupla
+356 Recorde a Quatro
+357 ANTES
+358 AGORA
+359 A Quatro (parceiro)
+360 A Quatro (amigo)
+361 Nível 50
+362 Nível Livre
+363 Aluguel/Troca
+364 Pontos do Castelo
+365 Seguidas: {0}
+366 Recorde de {0}
+367 Partidas: {0}
+368 Boas-vindas ao Salão de Batalha!¶Eu cuido das batalhas Simples e em Dupla.¶Estes desafios são para uma pessoa só.
+369 No Salão de Batalha, há desafios Simples e em Dupla para uma pessoa.¶No Simples, você entra com um Pokémon de Nv. 30 ou mais.¶No em Dupla, entra com dois Pokémon da mesma espécie, cada um de Nv. 30 ou mais.¶Guardamos o recorde de vitórias de cada espécie.¶Assim, qualquer Pokémon pode sonhar em ser o nº 1.¶Lá dentro, você escolhe o tipo e a categoria do Pokémon que vai enfrentar.¶Vencendo dez seguidas, você ganha Pontos de Batalha (PB).¶Se quiser interromper o desafio, salve o jogo.¶Se não salvar, o desafio será anulado.¶Fique de olho nisso!
+370 Boas-vindas ao Salão de Batalha!¶Eu cuido da Luta a Quatro.¶Este desafio é para duas pessoas.
+371 Quer encarar a Luta a Quatro do Salão de Batalha?
+372 Você pode fazer dupla com um amigo na Luta a Quatro, usando¶Pokémon da mesma espécie, cada um de Nv. 30 ou mais.¶Lá dentro, vocês escolhem o tipo e a categoria do Pokémon que vão enfrentar.¶Vencendo dez seguidas, você ganha Pontos de Batalha (PB).¶Atenção: a Luta a Quatro do Salão não pode ser interrompida.
+373 Escolha o Pokémon que vai participar.
+374 Há uma sequência de vitórias salva com {0}.¶Apagar e começar um desafio novo com {1}?
+375 Desculpe!¶Você não tem nenhum Pokémon de Nv. 30 ou mais!
+376 Desculpe!¶Na batalha em Dupla, precisa de dois Pokémon da mesma espécie, cada um de Nv. 30 ou mais.
+377 Na Luta a Quatro do Salão, os dois entram com a mesma espécie de Pokémon.¶Combine com o seu amigo e escolham o mesmo Pokémon.
+378 Na comida, este Mochileiro começa pelo que mais gosta.¶Mas aqui eu começo pelos tipos ruins para o meu Pokémon. Por quê?¶Porque os adversários vão ficando mais fortes.
+379 Que palco luxuoso! Qualquer Pokémon pode subir ali.¶Isso mesmo! Dá para tentar um recorde com o seu preferido.¶Até um Pokémon que ninguém acha bom de batalha pode desafiar.
+380 Patchipatchi...¶O meu PACHIRISU é uma fofura, mas já enfrentou até a Ás daqui.¶Ela batalha com um Pokémon do mesmo nível, para ser justo.
+381 PACHIRISU: Patchipatchi patchipatchii!
+382 Experimente o Salão de Batalha com Pokémon diferentes também.¶Assim, o seu recorde geral vai crescendo.
+383 Tem um detalhe importante aqui.¶Se for da mesma espécie, não precisa ser o mesmo Pokémon.¶Ou seja, dá para ter vários, cada um com golpes de tipos diferentes.¶Aí fica mais fácil vencer certos tipos.
+384 Sabe que CROAGUNK tem dois tipos, Venenoso e Lutador?¶Quer dizer que ele pode aparecer tanto como um quanto como o outro.
+385 Ohoho! Ohohohoho! Eu sou a empregada misteriosa!¶E o que há de misterioso em mim é justamente o mistério!¶Agora, um conselho.¶No Salão de Batalha, os adversários têm o mesmo nível que o seu Pokémon.¶Assim, dá para desafiar sem se preocupar com o nível.
+386 Tô viciada numa brincadeira.¶Eu e um amigo começamos o desafio em condições iguais.¶Ganha quem ficar mais tempo sem perder. É divertido!
+387 Eu somo as suas maiores sequências de vitórias em batalhas Simples no Salão.¶Explicando: só conta a maior sequência de cada espécie de Pokémon.
+388 Quando a soma chega a certos números, você ganha PB de prêmio.¶{0}, a sua soma agora é {1}.
+389 A sua soma chegou a {2}. Aqui está o prêmio em PB.
+390 Quando a sua soma chegar a {3}, você ganha PB.
+391 {0} recebeu {4} PB!
+392 {0}, a sua soma de vitórias seguidas é {1}.
+393 {0}, a sua soma de vitórias seguidas é {1}.¶...Minha nossa! Que recorde fantástico!
+394 Valter: O Salão de Batalha anda meio sem graça.¶Não aparece ninguém que levante a plateia.¶Alguém capaz de vencer a Ás... Será que não tem por aí?
+395 Valter: Deixa eu adivinhar. Tá pegando gosto pelo Salão de Batalha? Vicia, né?¶Quanto mais você vence, mais Pokémon diferente aparece.
+396 Valter: ... ...Opa, desculpa ficar encarando!¶Vi você no palco da última vez. Tem brilho de estrela.¶Acho que vou ficar de olho. Isso é carisma de verdade.
+397 Valter: Eu vejo você toda vez que sobe no palco.¶Dá gosto de assistir, viu?¶Agora fico sempre esperando você e o seu Pokémon aparecerem.
+398 Valter: Opa! O que vai aprontar hoje?¶Qual Pokémon vai atrás do recorde agora?¶Quando penso nisso, fico tão animado que nem durmo de noite.¶É por isso que ando acordando tarde!
+399 Valter: Incrível! Incrível de verdade! Mais do que incrível!¶Esse amor por tantos Pokémon... Não é pra qualquer um, viu?
+400 Valter: Nunca vi Pokémon batalharem tão felizes quanto os seus.¶Nunca conheci ninguém igual a você.¶Sabe, eu me gabo de você pra todo mundo que quiser ouvir.¶Já dizia que ia virar estrela antes do primeiro recorde!
+401 Valter: Vai, {0}, vai! Vai, {0}, vai!¶Tô inventando uma dancinha e uns gritos de torcida pra você.¶Se quiser ver, vai ter que continuar batendo recorde!
+402 Valter: Você é um fenômeno. Todas as batalhas naquele palco... Todos aqueles momentos de glória...¶A sua estrela brilha tão forte! Mal consigo abrir os olhos perto de você!
+403 Valter: O amor pelos Pokémon que você mostrou aqui é tão fundo quanto é largo...¶Pode contar comigo, o Valter, seu fã pra vida toda.¶Como você ama os Pokémon, eu amo você, estrela dos Pokémon!
+404 Serena: O Salão de Batalha... Não me empolga ultimamente.¶Não aparece ninguém maravilhoso, de encher os olhos.¶Alguém que me faça virar fã... Será que não tem por aí?
+405 Serena: É... Com licença?¶Se não se importa que eu pergunte, está gostando do Salão de Batalha?¶É divertido, a gente nem vê o tempo passar, né? Sabia?¶Quanto mais você vence, mais Pokémon diferentes aparecem.
+406 Serena: É... Com licença?¶Eu vi você no palco. Fiquei toda arrepiada.¶É... Você se importa se eu torcer por você daqui pra frente? Posso, por favor?
+407 Serena: É... Com licença?¶Eu torço por você com toda a força.¶Não posso subir no palco junto, mas quero apoiar você e os seus Pokémon, que se esforçam tanto.
+408 Serena: É... Com licença?¶Pode me contar com qual Pokémon vai tentar o próximo recorde?¶Quando começo a pensar nisso, me dá um nó na garganta.¶Aí eu não consigo dormir de noite.
+409 Serena: É... Com licença?¶Fantástico! É fantástico! Fantasticamente fantástico!¶Esse amor por tantos Pokémon... Deve exigir um esforço enorme.
+410 Serena: Nunca vi Pokémon batalharem tão felizes quanto os seus.¶Você é a primeira pessoa que consegue isso.¶Eu... eu me gabo de você pra todas as minhas amigas. Espero que não ligue.¶Falo que queria treinar tão bem quanto você!
+411 Serena: Viva, viva, {0}! Vai, Pokémon, vai!¶...Ah! É... Com licença.¶Eu tava ensaiando uma torcida e uma dancinha pra você.¶M-mas desculpa, que bobeira a minha, toda animadinha...
+412 Serena: Você me inspira tanto.¶Toda a glória que ganhou naquele palco brilhante...¶Só de ver você eu fico feliz por dentro. ♫
+413 Serena: O amor pelos Pokémon que você mostrou aqui é tão fundo quanto é largo...¶É incrível, mas você ama todos os Pokémon que existem.¶Eu amo você por ser assim, incrível e com tanta dedicação!
+414 Iara: Oi, {0}. Sabe o que eu ando fazendo?¶Eu procuro os Pokémon que sobem no palco com ocê.¶E pego eles também! A minha Pokédex tá enchendo.¶Acho que é graças a ocê, {0}. Então, obrigada!
+415 Caíque: Essas batalhas de palco são bão demais só de assistir!¶A gente vê um tanto de Pokémon diferente. Legal demais.
+416 Mainha: {0}!¶Quando eu venho aqui, torço pra todo mundo. Num me aguento.¶Mas, quando é ocê que ganha, é diferente.¶Num é só alegria. Mexe com uma coisa aqui dentro.
+417 Carvalho: Você não para de me surpreender. Quem diria que ia chegar tão longe!¶Não bastava pegar uma quantidade inacreditável de Pokémon.¶Só isso já é fantástico, mas você ainda batalhou com eles.¶Todo mundo que treina devia se espelhar em você!
+418 Jasmine: Adoro coisas vistosas, como o Salão de Batalha e os Concursos.¶Eles me mostram lados dos Pokémon que eu não conhecia.
+419 Vamos curar {0} por completo.
+420 Agora vem a batalha nº {0}! Vamos lá?
+421 Quer desistir deste desafio do Salão de Batalha?
+422 Você venceu a décima partida do Salão de Batalha! Parabéns!¶Por essa sequência espetacular, você e {0} ganham PB!
+423 Escolha o tipo de Pokémon que vai enfrentar.
+424 Enfrentar o tipo {0}, Categoria {1}?
+425 Enfrentar a Madame do Salão?
+426 Com licença! Um momento.¶A sua sequência é tão notável que a nossa Ás do Parque quer batalhar com você.¶Na verdade, não há escolha. Você precisa enfrentar a Madame do Salão!
+427 Argentina: No meu Salão de Batalha, cada um desafia com o seu Pokémon preferido.¶Imagino que vocês dois tenham passado uns apertos até aqui.¶Mas saiba que brilha mais quem vence um desafio.¶Eu sou a Argentina, o seu último e maior desafio.¶Quero ver você me vencer.
+428 Argentina: Ora! Minha nossa, o seu Pokémon... Tem um brilho de estrela inacreditável.¶Mesmo dentro da Poké Bola, eu sinto o carisma dele.¶Mas a Madame do Salão sou eu. Quem julga sou eu.¶Preciso batalhar e ver se esse brilho é verdadeiro.¶É por isso que vamos batalhar agora.
+429 Argentina: Quem é bom não empurra o seu preferido para ninguém.¶Segue junto dele, sem drama e sem alarde.¶Pelo menos, é assim que eu vejo.¶E, do jeito que eu vejo, você é excelente!¶Volte ao Salão de Batalha com um Pokémon preferido.¶Até lá, tchauzinho!
+430 Argentina: Nunca se esqueça: existe um lugar em que cada um pode brilhar.¶E isso vale para todo e qualquer Pokémon também.¶Espalhe isso com as suas palavras. Todos deviam ouvir.¶E agora, tendo perdido, esta dama não tem mais nada a dizer, mas...¶Tchauzinho!
+431 Boas-vindas à Torre de Batalha!¶Eu cuido das Salas de batalha Simples e em Dupla.
+432 Quer encarar o desafio da Sala de Batalha?
+433 Na Torre de Batalha, há desafios Simples e em Dupla.¶O desafio só acaba quando você perde.¶No Simples, você entra com três Pokémon.¶No em Dupla, com quatro.¶As batalhas são nas Salas de Batalha, e a Torre tem muitas.¶Em cada sala, sete pessoas esperam por você.¶Vencendo as sete, você ganha Pontos de Batalha (PB).¶Se quiser interromper o desafio, salve o jogo.¶Se não salvar, o desafio será anulado.¶Fique de olho nisso!
+434 Qual Sala de Batalha você quer? Simples ou em Dupla?
+435 Todos os seus Pokémon precisam ser diferentes.
+436 Todos os itens segurados precisam ser diferentes.
+437 Vou levar você à Sala de Batalha.
+438 Parabéns! Você venceu as sete pessoas!
+439 Parabéns! Você venceu o Magnata da Torre!¶Pelo seu talento, damos estes Pontos de Batalha!¶{0} recebeu {1} PB!
+441 Estávamos esperando você!¶Antes de entrar na Sala de Batalha, vamos salvar o jogo. Um momento.
+442 Boas-vindas à Torre de Batalha!¶Eu cuido das Salas de Luta a Quatro.
+443 Quer encarar o desafio da Sala de Luta a Quatro?
+444 As Salas de Luta a Quatro da Torre são para batalhar em parceria.¶Junte-se a outra pessoa, cada um com dois Pokémon.¶Na Torre há uma sala chamada Salão de Encontro, onde você conhece gente.¶Lá dá para achar alguém para ser o seu par.¶Também dá para fazer par com um amigo pela Conexão Sem Fio.¶Com o par formado, vocês vão para a Sala de Luta a Quatro.¶Lá, sete duplas esperam por vocês.¶Vencendo as sete, você ganha Pontos de Batalha.¶Se quiser interromper o desafio, salve o jogo.¶Se não salvar, o desafio será anulado.¶E, se estiver em dupla com um amigo, não dá para interromper o desafio.
+445 Quer se conectar com um amigo e formar uma dupla?
+446 Vou levar você à Sala de Luta a Quatro.
+447 Vou levar você ao Salão de Encontro.
+448 Boas-vindas à Torre de Batalha!¶Eu cuido das Salas de Batalha Wi-Fi.
+449 Quer encarar o desafio da Sala de Batalha Wi-Fi?
+450 Nas Salas de Batalha Wi-Fi da Torre, você batalha pela internet.¶Ou seja, enfrenta gente do mundo inteiro.¶A Torre tem muitas Salas de Batalha.¶Em cada uma, sete pessoas esperam por você.¶Vencendo as sete, você ganha Pontos de Batalha.¶E, se for muito bem, pode até virar líder da sala!¶As Salas Wi-Fi têm um sistema de categorias.¶Quem continua vencendo sobe de categoria.¶Quem perde muito pode cair.¶Para subir, continue vencendo, ainda mais contra os mais fortes.¶Se quiser interromper o desafio, salve o jogo.¶Se não salvar, o desafio será anulado.
+451 Certo. Vou levar você à Sala de Batalha.¶Vamos lá?
+452 Quer salvar e interromper o desafio?
+453 Baixei a lista dos antigos líderes da Categoria {0}, Sala de Batalha {1}.¶Veja no Monitor de Resultados aqui do lado.
+454 Obrigado por jogar!
+455 {0}, você também subiu para a Categoria {1}!
+456 Quer enviar estes resultados pela internet?
+457 Pelas suas 7 vitórias seguidas, aqui estão os PB que você ganhou!¶{0} recebeu {1} PB.
+458 Os seus resultados foram enviados pela internet!
+459 Que bom ver você de volta.¶Os seus resultados anteriores não foram enviados.¶Quer enviar agora?
+460 Infelizmente, você caiu para a Categoria {0}...
+461 O seu recorde vai ser salvo. Um momento.
+462 Parabéns por chegar à Categoria {0}.¶Os Pokémon da sua equipe ganharam Fitas especiais por esse feito!
+463 Parabéns pelas {0} vitórias seguidas!¶Os Pokémon da sua equipe ganharam um prêmio especial por esse feito!
+464 {0} recebeu: {1}!
+465 Parabéns pelas 50 vitórias seguidas.¶Os Pokémon da sua equipe ganharam Fitas especiais por esse feito!
+466 É, eu morava num lugar chamado Hoenn.¶Lá também tinha um lugar que nem este.
+467 As Salas de Batalha Wi-Fi são cheias de surpresa.¶Já pensou encontrar um velho rival que se mudou pra longe?¶Quem sabe que encontros legais você vai ter?
+468 Quem faz um bom recorde aqui aparece na TV!¶É a minha única chance de voltar à fama!
+469 Treinei o meu pequeno até a gente não aguentar mais.¶Hoje ele faz 100 vitórias seguidas, com certeza...¶Né, PIKACHU?
+470 PIKACHU: ...
+471 Uh-lá-lá! Você parece forte que só!¶Deveras, aguardo ansiosa por uma batalha.
+472 Tem tanta gente forte por aqui...¶Dá medo, mas vamos dar o nosso melhor, PIKACHU!
+473 PIKACHU: Pitchuu! Pitchuu!
+474 Parabéns pelas 50 vitórias seguidas!¶Os Pokémon da sua equipe vão ganhar Fitas de lembrança.
+475 Parabéns por subir para a Categoria {0}!¶Os Pokémon da sua equipe vão ganhar Fitas de lembrança.
+476 Parabéns por vencer o Magnata da Torre!¶Os Pokémon da sua equipe vão ganhar Fitas de lembrança.
+477 Parabéns pelas {0} vitórias seguidas!¶Aceite este troféu por esse feito fantástico!
+478 ...Ih... Não cabe mais nenhum enfeite.¶Abra espaço e volte para buscar o prêmio.
+498 Muito obrigado por participar! Volte sempre!
+499 Parece que ainda não há dados...
+501 Pode me chamar de Juiz.¶Heheh, não é o meu nome de verdade, mas todo mundo me chama assim.¶É por causa de um poder esquisito que eu tenho. Um dom, na verdade.¶Eu consigo enxergar, ou julgar, o potencial de cada Pokémon.¶Se quiser, posso julgar o potencial do seu Pokémon.
+502 Se quiser, posso julgar o potencial do seu Pokémon.
+503 ...Ah. Não precisa do meu julgamento. Entendi.
+504 Julgar um Ovo?! Aí já é demais até pra mim.
+505 Entendi, entendi...¶O potencial deste Pokémon é razoável no geral.¶É o meu julgamento, e não volto atrás.
+506 Entendi, entendi...¶O potencial deste Pokémon está acima da média no geral.¶É o meu julgamento, e não volto atrás.
+507 Entendi, entendi...¶Este Pokémon tem um potencial bem superior no geral.¶É o meu julgamento, e não volto atrás.
+508 Entendi, entendi...¶Este Pokémon tem um potencial extraordinário no geral.¶É o meu julgamento, e não volto atrás.
+509 Aliás, eu diria que o melhor potencial dele está nos PS.
+510 Aliás, eu diria que o melhor potencial dele está no Ataque.
+511 Aliás, eu diria que o melhor potencial dele está na Defesa.
+512 Aliás, eu diria que o melhor potencial dele está no Ataque Especial.
+513 Aliás, eu diria que o melhor potencial dele está na Defesa Especial.
+514 Aliás, eu diria que o melhor potencial dele está na Velocidade.
+515 Nesse ponto, é bem razoável. É o meu julgamento.
+516 Nesse ponto, é muito bom. É o meu julgamento.
+517 Nesse ponto, é fantástico. É o meu julgamento.
+518 Nesse ponto, não dá para ser melhor. É o meu julgamento.
+519 Os Pokémon que participaram vão ganhar uma Fita!
+520 Os seus Pokémon vão ser curados por completo.
+521 Agora vem o adversário nº {0}. Vamos lá?
+522 Quer salvar e sair do jogo?
+523 Quer cancelar o seu desafio da Sala de Batalha?
+524 Parabéns pela sequência de vitórias!¶O Ás do Parque mandou dizer que está impressionado.¶Ele reconhece o seu talento e quer batalhar com você!¶Vamos enfrentar o Magnata da Torre?
+525 Oi! Eu sou o Januca.¶Eu me lembro de você lá em Vila Cafundó, {0}.¶Vivia brincando com o meu filho {1}, né?¶Você cresceu de lá pra cá, e cresceu bonito!¶Então, me mostre.¶Mostre o laço que tem com os seus Pokémon.¶Mostre o talento que ganhou na estrada!
+526 Januca: Então você chegou até aqui!¶Como Magnata da Torre, tenho que dar o meu melhor.¶É assim que os melhores mostram respeito.¶Batalhando com tudo, como quem estuda Pokémon de verdade!
+527 Bravo!¶Imagino que muita gente boa ainda venha me desafiar, como você fez.¶Mal posso esperar.¶Você vai ficar melhor ainda, do mesmo jeito que o seu pai ficou.¶Continue batalhando com o mundo inteiro e continue crescendo!
+528 Bravo! O meu coração se animou todo!¶Me lembrou um dia lá longe, quando eu era criança...¶Eu fui na lagoa com o seu pai naquele dia...¶Um Pokémon selvagem atacou a gente.¶Espantamos ele, mas nem lembro como. Foi um desespero.¶Aquele foi o meu primeiro passo nessa vida.¶Será que o professor anda bem?¶...Mas chega de saudade.¶O mundo e o seu futuro são uma promessa sem fim.¶Vá, você pode ser tudo o que quiser! Não há limite para aonde pode chegar!
+529 Você venceu a sétima partida! Parabéns!¶Pelo seu talento, tome estes PB!
+530 Parabéns!¶A sua vitória sobre o Magnata da Torre foi uma inspiração!¶Pelo seu talento, tome estes PB!
+531 Ache um par entre as pessoas reunidas aqui.
+532 {0}, você ainda não achou um par.¶Quer parar de procurar e voltar ao balcão?
+533 Obrigada por escolher o seu par.¶Vou levar vocês à Sala de Luta a Quatro.
+534 Ramiro: Os parceiros que tenho hoje?¶Bom, {0} é um perigo com {1}.¶E {2} não erra a mão com {3}.¶Quer fazer dupla comigo?
+535 Ramiro: ...Ah, é? Que pena.
+536 Ramiro: Ahaha, obrigado. Vou esperar você.
+537 Clara: Tenho {0}, que é muito bom com {1},¶e {2}, que adora exibir {3}.¶Quer fazer dupla comigo outra vez?
+538 Clara: Ah... Que pena...
+539 Clara: Então vou na frente.
+540 Breno: E aí, quer fazer dupla? Olha só o que eu tenho.¶{0} é de primeira com {1}.¶E {2} é o melhor que existe com {3}.¶Você quer ir comigo, né?
+541 Breno: Hã? O quê? Que frieza!
+542 Breno: Hehehe! Boa escolha! Comigo por perto, não tem problema!
+543 Morgana: ...{0} usa bem {1}...¶E {2} gosta de usar {3}.¶...O que você quer? Que eu vá com você?
+544 Morgana: ...Tanto faz...
+545 Morgana: ...Vou na frente...
+546 Mirela: Oi, oi! A Mirela tem {0}! É muito bom com {1}!¶E tem {2} também. {3} dele é incrível!¶{4}, quer ir com a Mirela?
+547 Mirela: Ah, tá. Fica pra outra vez!
+548 Mirela: Oba! A Mirela espera! {0}, não demora!
+549 Muito obrigado por participar!¶Espere enquanto salvo o jogo. Não desligue o aparelho.
+550 Agora vem a dupla nº {0}. Vamos lá?
+551 Você desistiu deste desafio da Sala de Batalha.
+552 Esperando a resposta do amigo...
+553 Um momento.
+554 Resultados da Sala de Batalha
+555 Resultados da Luta a Quatro
+556 Resultados da Sala Wi-Fi
+557 {COLOR 1}Simples:{COLOR 3} {COLOR 2} {COLOR 1}Recorde{COLOR 0}
+558 {COLOR 1}A Quatro:{COLOR 3} {COLOR 0} {COLOR 1}Recorde{COLOR 0}
+559 {COLOR 1}Categoria{COLOR 3} {COLOR 0} {COLOR 1}atual{COLOR 0}
+560 {COLOR 1}Em Dupla:{COLOR 3} {COLOR 0} {COLOR 1}Recorde{COLOR 0}
+561 {COLOR 1}Com amigo:{COLOR 3} {COLOR 0} {COLOR 1}Recorde{COLOR 0}
+562 {COLOR 1}Wi-Fi:{COLOR 0} {COLOR 1}Recorde{COLOR 0}
+563 {COLOR 1}ANTES{COLOR 0}
+564 {COLOR 1}AGORA{COLOR 0}
+565 {COLOR 1}RECORDE{COLOR 0}
+566 {COLOR 1}CATEG.{COLOR 0}
+567 Seguidas: {COLOR 2}{0}{COLOR 0}
+568 Categoria {0}, Sala {1}
+569 LISTA DE LÍDERES
+570 País não registrado
+571 Platão
+572 Aperte o Botão A para salvar o Vídeo de Batalha.
+573 O Vídeo de Batalha foi salvo.
+574 Esperando a decisão do seu amigo. Um momento.
+10 Ovos e {1} não podem entrar.
+11 Ovos, {1} e {2} não podem entrar.
+12 Ovos, {1}, {2} e {3} não podem entrar.
+13 Ovos, {1}, {2}, {3} e {4} não podem entrar.
+14 Ovos, {1}, {2}, {3}, {4} e {5} não podem entrar.
+15 Ovos, {1}, {2}, {3}, {4}, {5} e {6} não podem entrar.
+16 Ovos, {1}, {2}, {3}, {4}, {5}, {6} e {7} não podem entrar.
+17 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7} e {8} não podem entrar.
+18 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8} e {9} não podem entrar.
+19 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} e {10} não podem entrar.
+20 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10} e {11} não podem entrar.
+21 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11} e {12} não podem entrar.
+22 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12} e {13} não podem entrar.
+23 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13} e {14} não podem entrar.
+24 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14} e {15} não podem entrar.
+25 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15} e {16} não podem entrar.
+26 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15}, {16} e {17} não podem entrar.
+27 Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15}, {16}, {17} e {18} não podem entrar.
+479 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos não podem entrar.¶Volte quando estiver tudo certo.
+480 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos e {1} não podem entrar.¶Volte quando estiver tudo certo.
+481 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1} e {2} não podem entrar.¶Volte quando estiver tudo certo.
+482 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2} e {3} não podem entrar.¶Volte quando estiver tudo certo.
+483 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3} e {4} não podem entrar.¶Volte quando estiver tudo certo.
+484 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4} e {5} não podem entrar.¶Volte quando estiver tudo certo.
+485 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5} e {6} não podem entrar.¶Volte quando estiver tudo certo.
+486 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6} e {7} não podem entrar.¶Volte quando estiver tudo certo.
+487 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7} e {8} não podem entrar.¶Volte quando estiver tudo certo.
+488 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8} e {9} não podem entrar.¶Volte quando estiver tudo certo.
+489 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} e {10} não podem entrar.¶Volte quando estiver tudo certo.
+490 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10} e {11} não podem entrar.¶Volte quando estiver tudo certo.
+491 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11} e {12} não podem entrar.¶Volte quando estiver tudo certo.
+492 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12} e {13} não podem entrar.¶Volte quando estiver tudo certo.
+493 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13} e {14} não podem entrar.¶Volte quando estiver tudo certo.
+494 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14} e {15} não podem entrar.¶Volte quando estiver tudo certo.
+495 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15} e {16} não podem entrar.¶Volte quando estiver tudo certo.
+496 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15}, {16} e {17} não podem entrar.¶Volte quando estiver tudo certo.
+497 Desculpe!¶Você não tem {0} Pokémon que possam entrar.¶Precisa de {0} Pokémon diferentes.¶Eles também precisam segurar itens diferentes.¶Ovos, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14}, {15}, {16}, {17} e {18} não podem entrar.¶Volte quando estiver tudo certo.

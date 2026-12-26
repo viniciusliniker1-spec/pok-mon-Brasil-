@@ -92,7 +92,7 @@ def botoes():          # SIM e NÃO de toque
     for k in range(4): poe(8+40*k+8,48+40*k,6,28,'SIM',3,1)
     for x in (168,200):
         for y,h in ((0,16),(16,32)): poe(x,x+32,y,h,'NÃO',2,2)
-    png(p,a,q,4)
+    png(p,a,q,8)
 def mapa_icone():
     g=R+'res/graphics/town_map/'; pel={10:(82,49,33),11:(156,98,57),12:(205,148,98)}
     grava_pal(g+'player_male.pal',{2:(33,115,57),3:(82,180,90),1:(230,180,49),7:(255,222,90),**pel}); grava_pal(g+'cursor_player_female.pal',{4:(41,33,33),5:(74,57,49),2:(82,180,90),**pel})

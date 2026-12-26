@@ -1,0 +1,9 @@
+## ability_descriptions
+pl_msg_00000612_00012 = O Pokémon não cai em Atrair.
+pl_msg_00000612_00031 = Atrai todos os golpes|do tipo Elétrico.
+pl_msg_00000612_00035 = Atrai mais Pokémon|selvagens.
+pl_msg_00000612_00057 = Atq. Esp. sobe se houver|um aliado com Menos.
+pl_msg_00000612_00058 = Atq. Esp. sobe se houver|um aliado com Mais.
+pl_msg_00000612_00081 = Mais evasão no granizo.
+pl_msg_00000612_00114 = Atrai todos os golpes|do tipo Água.
+pl_msg_00000612_00115 = Recupera PS no granizo.

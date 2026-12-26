@@ -24,3 +24,24 @@ OAKS_LETTER = Carta do Carvalho = Carta do Prof. Carvalho. Ele pede que você v�
 SPRAYDUCK = Regador Pato = Regador em forma de Psyduck. Ajuda as Frutas a crescerem na terra fofa.
 LUNAR_WING = Asa Lunar = Pena que brilha como a lua. Dizem que espanta pesadelos.
 SECRETPOTION = Poção Secreta = Remédio feito em Porto Maré. Cura até a pior dor de cabeça.
+FLAME_PLATE = Placa Chama = Placa de pedra para segurar. Aumenta o poder dos golpes de Fogo.
+SPLASH_PLATE = Placa Maré = Placa de pedra para segurar. Aumenta o poder dos golpes de Água.
+ZAP_PLATE = Placa Raio = Placa de pedra para segurar. Aumenta o poder dos golpes de Elétrico.
+MEADOW_PLATE = Placa Relva = Placa de pedra para segurar. Aumenta o poder dos golpes de Planta.
+ICICLE_PLATE = Placa Gelo = Placa de pedra para segurar. Aumenta o poder dos golpes de Gelo.
+FIST_PLATE = Placa Punho = Placa de pedra para segurar. Aumenta o poder dos golpes de Lutador.
+TOXIC_PLATE = Placa Tóxica = Placa de pedra para segurar. Aumenta o poder dos golpes de Veneno.
+EARTH_PLATE = Placa Terra = Placa de pedra para segurar. Aumenta o poder dos golpes de Terra.
+SKY_PLATE = Placa Céu = Placa de pedra para segurar. Aumenta o poder dos golpes de Voador.
+MIND_PLATE = Placa Mente = Placa de pedra para segurar. Aumenta o poder dos golpes de Psíquico.
+INSECT_PLATE = Placa Inseto = Placa de pedra para segurar. Aumenta o poder dos golpes de Inseto.
+STONE_PLATE = Placa Rocha = Placa de pedra para segurar. Aumenta o poder dos golpes de Pedra.
+SPOOKY_PLATE = Placa Assombro = Placa de pedra para segurar. Aumenta o poder dos golpes de Fantasma.
+DRACO_PLATE = Placa Draco = Placa de pedra para segurar. Aumenta o poder dos golpes de Dragão.
+DREAD_PLATE = Placa Trevas = Placa de pedra para segurar. Aumenta o poder dos golpes de Sombrio.
+IRON_PLATE = Placa Ferro = Placa de pedra para segurar. Aumenta o poder dos golpes de Aço.
+ADAMANT_ORB = Orbe Diamante = Orbe brilhante para DIALGA segurar. Aumenta os golpes de Dragão e Aço.
+LUSTROUS_ORB = Orbe Pérola = Orbe reluzente para PALKIA segurar. Aumenta os golpes de Dragão e Água.
+GRISEOUS_ORB = Orbe Platina = Orbe cintilante para GIRATINA segurar. Aumenta os golpes de Dragão e Fantasma.
+GRACIDEA = Gracídea = Flor dada em buquê para agradecer a alguém especial.
+SECRET_KEY = Chave Secreta = Aparelho que abre uma sala secreta. Parece feito para um ROTOM.

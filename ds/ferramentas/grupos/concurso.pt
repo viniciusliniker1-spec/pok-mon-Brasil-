@@ -1,0 +1,647 @@
+0 Tufo Branco
+1 Tufo Amarelo
+2 Tufo Rosa
+3 Tufo Marrom
+4 Tufo Preto
+5 Tufo Laranja
+6 Pedrinha Redonda
+7 Pedra Brilhante
+8 Pedrinha Torta
+9 Pedra Pontuda
+10 Pedrinha Preta
+11 Pedrinha Mini
+12 Escama Rosa
+13 Escama Azul
+14 Escama Verde
+15 Escama Roxa
+16 Escama Grande
+17 Escama Fina
+18 Pena Azul
+19 Pena Vermelha
+20 Pena Amarela
+21 Pena Branca
+22 Bigode Preto
+23 Bigode Branco
+24 Barba Preta
+25 Barba Branca
+26 Folha Pequena
+27 Folha Grande
+28 Folha Fina
+29 Garra Caída
+30 Chifre Caído
+31 Cogumelo Fino
+32 Cogumelo Gordo
+33 Toco
+34 Gota de Orvalho
+35 Cristal de Neve
+36 Faíscas
+37 Fogo Cintilante
+38 Fogo Místico
+39 Determinação
+40 Colher Esquisita
+41 Fumaça Fofa
+42 Extrato de Veneno
+43 Moeda da Fortuna
+44 Coisa Sinistra
+45 Mola
+46 Concha
+47 Nota Musical
+48 Pó Brilhante
+49 Pó de Glitter
+50 Flor Vermelha
+51 Flor Rosa
+52 Flor Branca
+53 Flor Azul
+54 Flor Laranja
+55 Flor Amarela
+56 Óculos de Doido
+57 Óculos Escuros
+58 Óculos de Luxo
+59 Bala Doce
+60 Confete
+61 Sombrinha de Frevo
+62 Guarda-Chuva
+63 Holofote
+64 Capa
+65 Microfone de Pé
+66 Prancha
+67 Tapete
+68 Cachimbo Antigo
+69 Cama Fofinha
+70 Globo Espelhado
+71 Painel de Foto
+72 Presilha Rosa
+73 Presilha Vermelha
+74 Presilha Azul
+75 Presilha Amarela
+76 Presilha Verde
+77 Balão Rosa
+78 Balões Vermelhos
+79 Balões Azuis
+80 Balão Amarelo
+81 Balões Verdes
+82 Touca de Renda
+83 Cartola
+84 Véu de Seda
+85 Faixa de Herói
+86 Chapéu de Professor
+87 Palco de Flores
+88 Pedestal de Ouro
+89 Palco de Vidro
+90 Pódio
+91 Palco de Cubos
+92 Máscara de TURTWIG
+93 Máscara de CHIMCHAR
+94 Máscara de PIPLUP
+95 Árvore Grande
+96 Bandeirola
+97 Coroa
+98 Tiara
+99 Cometa
+100 {COLOR 255}Tufo Branco{COLOR 0}
+101 {COLOR 255}Tufo Amarelo{COLOR 0}
+102 {COLOR 255}Tufo Rosa{COLOR 0}
+103 {COLOR 255}Tufo Marrom{COLOR 0}
+104 {COLOR 255}Tufo Preto{COLOR 0}
+105 {COLOR 255}Tufo Laranja{COLOR 0}
+106 {COLOR 255}Pedrinha Redonda{COLOR 0}
+107 {COLOR 255}Pedra Brilhante{COLOR 0}
+108 {COLOR 255}Pedrinha Torta{COLOR 0}
+109 {COLOR 255}Pedra Pontuda{COLOR 0}
+110 {COLOR 255}Pedrinha Preta{COLOR 0}
+111 {COLOR 255}Pedrinha Mini{COLOR 0}
+112 {COLOR 255}Escama Rosa{COLOR 0}
+113 {COLOR 255}Escama Azul{COLOR 0}
+114 {COLOR 255}Escama Verde{COLOR 0}
+115 {COLOR 255}Escama Roxa{COLOR 0}
+116 {COLOR 255}Escama Grande{COLOR 0}
+117 {COLOR 255}Escama Fina{COLOR 0}
+118 {COLOR 255}Pena Azul{COLOR 0}
+119 {COLOR 255}Pena Vermelha{COLOR 0}
+120 {COLOR 255}Pena Amarela{COLOR 0}
+121 {COLOR 255}Pena Branca{COLOR 0}
+122 {COLOR 255}Bigode Preto{COLOR 0}
+123 {COLOR 255}Bigode Branco{COLOR 0}
+124 {COLOR 255}Barba Preta{COLOR 0}
+125 {COLOR 255}Barba Branca{COLOR 0}
+126 {COLOR 255}Folha Pequena{COLOR 0}
+127 {COLOR 255}Folha Grande{COLOR 0}
+128 {COLOR 255}Folha Fina{COLOR 0}
+129 {COLOR 255}Garra Caída{COLOR 0}
+130 {COLOR 255}Chifre Caído{COLOR 0}
+131 {COLOR 255}Cogumelo Fino{COLOR 0}
+132 {COLOR 255}Cogumelo Gordo{COLOR 0}
+133 {COLOR 255}Toco{COLOR 0}
+134 {COLOR 255}Gota de Orvalho{COLOR 0}
+135 {COLOR 255}Cristal de Neve{COLOR 0}
+136 {COLOR 255}Faíscas{COLOR 0}
+137 {COLOR 255}Fogo Cintilante{COLOR 0}
+138 {COLOR 255}Fogo Místico{COLOR 0}
+139 {COLOR 255}Determinação{COLOR 0}
+140 {COLOR 255}Colher Esquisita{COLOR 0}
+141 {COLOR 255}Fumaça Fofa{COLOR 0}
+142 {COLOR 255}Extrato de Veneno{COLOR 0}
+143 {COLOR 255}Moeda da Fortuna{COLOR 0}
+144 {COLOR 255}Coisa Sinistra{COLOR 0}
+145 {COLOR 255}Mola{COLOR 0}
+146 {COLOR 255}Concha{COLOR 0}
+147 {COLOR 255}Nota Musical{COLOR 0}
+148 {COLOR 255}Pó Brilhante{COLOR 0}
+149 {COLOR 255}Pó de Glitter{COLOR 0}
+150 {COLOR 255}Flor Vermelha{COLOR 0}
+151 {COLOR 255}Flor Rosa{COLOR 0}
+152 {COLOR 255}Flor Branca{COLOR 0}
+153 {COLOR 255}Flor Azul{COLOR 0}
+154 {COLOR 255}Flor Laranja{COLOR 0}
+155 {COLOR 255}Flor Amarela{COLOR 0}
+156 {COLOR 255}Óculos de Doido{COLOR 0}
+157 {COLOR 255}Óculos Escuros{COLOR 0}
+158 {COLOR 255}Óculos de Luxo{COLOR 0}
+159 {COLOR 255}Bala Doce{COLOR 0}
+160 {COLOR 255}Confete{COLOR 0}
+161 {COLOR 255}Sombrinha de Frevo{COLOR 0}
+162 {COLOR 255}Guarda-Chuva{COLOR 0}
+163 {COLOR 255}Holofote{COLOR 0}
+164 {COLOR 255}Capa{COLOR 0}
+165 {COLOR 255}Microfone de Pé{COLOR 0}
+166 {COLOR 255}Prancha{COLOR 0}
+167 {COLOR 255}Tapete{COLOR 0}
+168 {COLOR 255}Cachimbo Antigo{COLOR 0}
+169 {COLOR 255}Cama Fofinha{COLOR 0}
+170 {COLOR 255}Globo Espelhado{COLOR 0}
+171 {COLOR 255}Painel de Foto{COLOR 0}
+172 {COLOR 255}Presilha Rosa{COLOR 0}
+173 {COLOR 255}Presilha Vermelha{COLOR 0}
+174 {COLOR 255}Presilha Azul{COLOR 0}
+175 {COLOR 255}Presilha Amarela{COLOR 0}
+176 {COLOR 255}Presilha Verde{COLOR 0}
+177 {COLOR 255}Balão Rosa{COLOR 0}
+178 {COLOR 255}Balões Vermelhos{COLOR 0}
+179 {COLOR 255}Balões Azuis{COLOR 0}
+180 {COLOR 255}Balão Amarelo{COLOR 0}
+181 {COLOR 255}Balões Verdes{COLOR 0}
+182 {COLOR 255}Touca de Renda{COLOR 0}
+183 {COLOR 255}Cartola{COLOR 0}
+184 {COLOR 255}Véu de Seda{COLOR 0}
+185 {COLOR 255}Faixa de Herói{COLOR 0}
+186 {COLOR 255}Chapéu de Professor{COLOR 0}
+187 {COLOR 255}Palco de Flores{COLOR 0}
+188 {COLOR 255}Pedestal de Ouro{COLOR 0}
+189 {COLOR 255}Palco de Vidro{COLOR 0}
+190 {COLOR 255}Pódio{COLOR 0}
+191 {COLOR 255}Palco de Cubos{COLOR 0}
+192 {COLOR 255}Máscara de TURTWIG{COLOR 0}
+193 {COLOR 255}Máscara de CHIMCHAR{COLOR 0}
+194 {COLOR 255}Máscara de PIPLUP{COLOR 0}
+195 {COLOR 255}Árvore Grande{COLOR 0}
+196 {COLOR 255}Bandeirola{COLOR 0}
+197 {COLOR 255}Coroa{COLOR 0}
+198 {COLOR 255}Tiara{COLOR 0}
+199 {COLOR 255}Cometa{COLOR 0}
+200 {0} começa o outro turno.
+201 {0} vai atuar antes de {1}.
+202 {0} vai ser o último no outro turno.
+203 {0} vai atuar depois de {1}.
+204 Ninguém mais escolheu o jurado de {0}! {COLOR 1}+0{COLOR 0}!
+205 {0} e outro Pokémon escolheram o mesmo jurado! {COLOR 1}+2{COLOR 0}!
+206 {0} e mais dois Pokémon escolheram o mesmo jurado! {COLOR 1}+4{COLOR 0}!
+207 {0} e todos os outros escolheram o mesmo jurado! {COLOR 1}+6{COLOR 0}!
+208 {0} fez {1}!¶A plateia se animou! {COLOR 1}+2{COLOR 0}!
+209 Ninguém mais escolheu o jurado de {0}!¶A atuação chamou a atenção! {COLOR 1}+3{COLOR 0}!
+210 {0} e outro Pokémon escolheram o mesmo jurado!¶A atuação não chamou a atenção! {COLOR 1}+0{COLOR 0}!
+211 Se o golpe de {0} chamar a atenção, sem¶dividir o jurado com ninguém: {COLOR 1}+3{COLOR 0}!
+212 {0} pode repetir o mesmo golpe!
+213 Os pontos do Agito entram na conta! {COLOR 1}+{0}{COLOR 0}!
+214 Todos escolheram o jurado de {0}! {COLOR 1}+15{COLOR 0}!
+215 Nem todo mundo escolheu o jurado de {0}! {COLOR 1}+0{COLOR 0}!
+216 Se {0} e todos os outros escolherem o mesmo jurado: {COLOR 1}+15{COLOR 0}!
+217 O Agito de todos os jurados caiu!
+218 Do turno passado, {0} ganha {COLOR 1}+{1}{COLOR 0}!
+219 {0} teve a mesma nota de {1}, que veio antes!
+220 O Agito não pode subir!
+221 A ordem do próximo turno foi embaralhada!
+222 {0} foi o último! {COLOR 1}+{1}{COLOR 0}!
+223 Nota maior por causa do Agito baixo! {COLOR 1}+{0}{COLOR 0}!
+224 Primeira atuação! {COLOR 1}+2{COLOR 0}!
+225 Última atuação! {COLOR 1}+2{COLOR 0}!
+226 O Agito não pode cair!
+227 O Agito subiu duas vezes seguidas! {COLOR 1}+3{COLOR 0}!
+228 {0} é o primeiro a atuar! {COLOR 1}+1{COLOR 0}!
+229 {0} é o segundo a atuar! {COLOR 1}+2{COLOR 0}!
+230 {0} é o terceiro a atuar! {COLOR 1}+3{COLOR 0}!
+231 {0} é o último a atuar! {COLOR 1}+4{COLOR 0}!
+232 A atuação veio depois do auge do Agito! {COLOR 1}+3{COLOR 0}!
+233 {0} está com a menor nota! {COLOR 1}+3{COLOR 0}!
+234 Enfeitar
+235 Fazenda
+236 Cidade à Noite
+237 Vila com Neve
+238 Em Chamas
+239 Espaço Sideral
+240 Nuvem Fofa
+241 Deserto
+242 Canteiro de Flores
+243 Sala do Futuro
+244 Mar Aberto
+245 Escuridão Total
+246 Sala de Tatame
+247 Casa de Doce
+248 Fundo do Mar
+249 Subterrâneo
+250 Céu
+251 Teatro
+252 Boas-vindas à Casa de Shows.¶Aqui você se inscreve no Super Concurso.
+253 Quer inscrever um Pokémon num Concurso?
+254 O que você quer saber?
+255 Boas-vindas à Casa de Shows!¶Este é o balcão do Super Concurso com amigos.¶Dá para se conectar com os amigos e entrar no mesmo Super Concurso.
+259 Esperamos você numa próxima vez!
+260 Quer entrar num Concurso com amigos?
+261 De duas a quatro pessoas podem competir pela Conexão Sem Fio.¶Primeiro, escolha o Concurso.¶Depois, todo o grupo precisa escolher o mesmo.¶Aí cada um escolhe o seu Pokémon, e pronto, está inscrito!¶O Concurso começa como sempre.¶Experimente!
+262 O Super Concurso Pokémon é para quatro pessoas.¶Cada uma entra com um Pokémon, para competir com os outros.¶São três provas: Visual, Dança e Atuação.¶Vence o Pokémon com mais pontos nas três.¶Se for a sua primeira vez, recomendamos treinar um pouco antes de entrar num Concurso.¶O balcão do treino é o último à direita.
+263 Na Prova Visual, o que conta é a aparência do Pokémon.¶Quem vota é a plateia.¶Para saber mais, pergunte no balcão do treino, à direita.
+264 Na Prova de Dança, o Pokémon mostra o seu gingado.¶Tente dançar em sintonia com todo mundo!¶Para saber mais, pergunte no balcão do treino, à direita.
+265 Na Prova de Atuação, o Pokémon mostra os seus golpes aos jurados.¶Tente fazer uma atuação que se destaque das outras!¶Para saber mais, pergunte no balcão do treino, à direita.
+266 São cinco Concursos: Estilo, Beleza, Fofura, Esperteza e Dureza.¶Escolha o que mais combina com o seu Pokémon.
+267 O Super Concurso tem quatro categorias.¶São elas: Normal, Grande, Ultra e Mestre.¶A Normal é aberta a qualquer Pokémon.¶Quem vence na Normal pode subir para a Grande do mesmo Concurso.¶Da mesma forma, quem vence na Grande pode ir para a Ultra.¶E quem vence na Ultra pode ir para a Mestre.¶Quem vence na Mestre pode voltar a ela quantas vezes quiser.
+268 Qual Pokémon você quer inscrever?
+269 Escolha um Pokémon.
+270 Certo! O seu Pokémon está inscrito!¶O seu número é o {0}!
+271 Qual categoria você quer encarar?
+272 Qual Concurso você quer encarar?
+273 Quer cancelar a inscrição?
+280 O QUE É CONCURSO?
+281 PROVA VISUAL
+282 PROVA DE DANÇA
+283 PROVA DE ATUAÇÃO
+293 O Concurso já vai começar. Por aqui, por favor!
+294 {0} vestiu o traje de gala.
+295 {0} vestiu o vestido.
+296 Por aqui, por favor! Boa sorte!
+297 Apresentador: Já vai começar! Categoria {0}, {1}!¶Eu sou o Décio, o apresentador e também um dos jurados!¶O resultado sai no final, então segurem a emoção!
+298 Vamos aos participantes!¶Número 1! Com vocês, {0}!
+299 Agora, o número 2! {0}!
+300 Número 3! {0}!
+301 E, por último mas não menos importante, o número 4! {0}!
+302 Para começar, todo mundo precisa estar no capricho.¶Participantes, enfeitem os seus Pokémon para a Prova Visual!
+303 Décio: Parabéns!
+304 Palmas para quem venceu! O {1} de {0}!¶O prêmio é: {2}!
+305 Esperamos você no próximo Concurso!
+306 Esperamos grandes coisas da dupla {0} e {1}!
+307 Parabéns! Aqui está o seu prêmio!
+308 Obrigada por participar. Volte sempre!
+309 Oi! Este é o balcão do treino.¶Aqui você treina as provas Visual, de Dança e de Atuação.
+310 Quer participar de um treino?
+312 Volte sempre!
+316 Um Concurso tem três provas: Visual, Dança e Atuação.¶Aqui você pode treinar cada uma antes de entrar num Concurso de verdade.¶Só tem um detalhe. O seu Pokémon precisa saber pelo menos dois golpes.¶Senão, ele não pode entrar no Super Concurso.
+317 COMO FUNCIONA
+318 PONTOS DE FORMA
+319 PONTOS DE ENFEITE
+320 Aqui, o que conta é o visual do Pokémon.¶Quem vota é a plateia.¶Quanto mais popular o Pokémon, maior a nota!¶São dois tipos de pontos: de Forma e de Enfeite.
+321 Os Pontos de Forma vêm de uma destas cinco qualidades do Pokémon.¶São elas: Estilo, Beleza, Fofura, Esperteza e Dureza.¶Para melhorar a forma, dê Poffins ao seu Pokémon.¶Se a plateia gostar, aparecem marcas {COLOR 1}♡{COLOR 0}.¶É claro que, quanto mais {COLOR 1}♡{COLOR 0}, mais popular é o Pokémon.
+322 Os Pontos de Enfeite vêm de enfeitar bem o Pokémon com Acessórios.¶Antes de começar, você recebe um tema.¶A nota depende do quanto o visual combina com o tema.¶O aplauso da plateia aparece em marcas {COLOR 1}♡{COLOR 0} cor-de-rosa.¶Prenda bem os Acessórios no lugar certo. Senão, eles caem.¶O tempo é de 60 segundos.¶Termine de enfeitar antes de acabar.
+323 DANÇARINO DE APOIO
+324 DANÇARINO PRINCIPAL
+325 PAINEL
+326 Na Prova de Dança, os quatro participantes têm papéis diferentes.¶Um é o dançarino principal, e os outros três são os de apoio.¶O principal ganha pontos com passos criativos, que os outros não consigam copiar.¶Os de apoio ganham pontos copiando direitinho os passos do principal.
+327 O seu Pokémon começa como dançarino de apoio.¶Faça ele dançar no mesmo ritmo do principal.¶Use as castanholas para mostrar para que lado o principal virou.
+328 O principal troca de lugar com os de apoio, e todos têm a sua vez.¶Quando o seu Pokémon for o principal, mostre como se dança!
+329 A melodia passa pelos painéis vermelhos e azuis.¶A cor do painel mostra quem deve dançar.¶O principal dança enquanto a melodia está nos painéis azuis.¶Os de apoio só dançam nos painéis vermelhos.¶Cada um precisa dar o número certo de passos na sua vez.
+331 JURADOS
+332 AGITO
+333 Na Prova de Atuação, quatro Pokémon mostram os seus golpes aos jurados.¶Quanto mais o Pokémon se destaca, maior a nota.¶Cada Pokémon se apresenta quatro vezes.
+334 Todo golpe tem uma ou mais marcas {COLOR 1}♡{COLOR 0}, que mostram a nota da atuação.¶Quanto mais marcas {COLOR 1}♡{COLOR 0}, maior a nota do Pokémon.¶Mas não dá para fazer o mesmo golpe dois turnos seguidos.
+335 São três jurados.¶Você escolhe qual deles vai julgar o seu Pokémon.¶Tente não dividir o jurado com outros Pokémon, para se destacar mais.¶Se causar uma boa impressão, a nota sobe e você ganha mais marcas {COLOR 1}♡{COLOR 0}.
+336 O Agito mostra o quanto os jurados estão animados.¶Num Concurso de Estilo, um golpe de Estilo faz o Agito subir.¶Mas um golpe de Fofura ou Esperteza faz o Agito cair.¶Se o Agito chega a 5 pontos, o Pokémon ganha pontos extras.¶Se for o Jurado Especial, no centro, são 8 pontos extras no auge do Agito.¶Com os outros jurados, são 5 pontos extras.
+337 TREINO VISUAL
+338 TREINO DE DANÇA
+339 TREINO DE ATUAÇÃO
+345 Certo, o seu Pokémon está inscrito no treino.¶O número dele é o {0}. O treino já vai começar.
+346 Por aqui, por favor. Boa sorte!
+347 A plateia vai avaliar o seu Pokémon.¶Para melhorar a forma dele, dê Poffins.¶Você também precisa enfeitar o Pokémon com Acessórios.¶Quer participar do treino?
+348 Certo, vou mostrar o caminho. Por aqui, por favor.
+349 Obrigada por participar! O seu Pokémon fez sucesso! Já pode ir a um Concurso de verdade!¶Ou quer treinar mais uma vez?
+350 Obrigada por participar! Que pena que não deu certo...¶Que tal dar Poffins ao seu Pokémon para melhorar a forma dele?¶E use Acessórios que combinem com o tema, para ele chamar mais a atenção.¶Quer treinar mais uma vez?
+351 Obrigada por participar! O seu Pokémon dançou muito bem! Já pode ir a um Concurso de verdade!¶Ou quer treinar a dança mais uma vez?
+352 Obrigada por participar! Que pena que não deu certo...¶O segredo é lembrar para onde o principal virou e fazer igual, no mesmo ritmo.¶Quer treinar a dança mais uma vez?
+353 Obrigada por participar!¶O seu Pokémon chamou bastante a atenção!¶Lembre: são cinco Concursos: Estilo, Beleza, Fofura, Esperteza e Dureza.¶Escolha o que mais combina com o seu Pokémon.¶E faça ele se destacar!¶Quer treinar mais uma vez?
+354 Obrigada por participar! Que pena que não deu certo...¶O segredo é escolher bem o jurado do seu Pokémon.¶Se nenhum outro Pokémon tiver escolhido o mesmo, a nota é maior.¶Um jurado só para o seu Pokémon... Esse é o alvo!¶Quer treinar mais uma vez?
+355 Conectando. Um momento...
+357 Uma pessoa do grupo escolhe “SER LÍDER”.¶As outras escolhem “ENTRAR NO GRUPO”.
+358 PULAR
+359 CIMA
+360 FRENTE
+363 Perfeito!
+364 Boa!
+365 Errou!
+366 Vai começar a Prova de Dança!¶Será que os de apoio vão seguir direitinho os passos do principal?!¶Muito bem! Todo mundo dançando! Solta o som!
+367 {COLOR 2}Dê {0} passos como principal!{COLOR 0}
+368 {COLOR 1}Copie o Pokémon da frente!{COLOR 0}
+369 Acabou a Prova de Dança!¶Quem está na frente agora é {0}!¶Será que alguém vira o jogo na Prova de Atuação?
+370 Boas-vindas! Obrigado por vir ao nosso treino!¶Pode treinar à vontade, para arrasar no grande show!¶Eu também vim treinar, para ser apresentador!
+371 Parece que está todo mundo aqui, então vamos ao treino de dança!¶{0}, você precisa dançar igualzinho ao principal.¶Depois de duas danças, o principal troca com um de apoio.¶Você vai ser o principal no final. Faça uma dança que ninguém consiga imitar!¶Muito bem! Pode começar!
+372 Vem primeiro
+373 no outro turno.
+374 Vem por último
+375 Cada repetido
+376 no jurado: +2
+377 Se o Agito
+378 subir: +2
+379 Atuação básica.
+380 Se for só seu
+381 o jurado: +3
+382 Pode repetir
+383 o golpe.
+384 Soma os pontos
+385 do Agito.
+386 Todos no mesmo
+387 jurado: +15
+388 Baixa o Agito
+389 geral em 1.
+390 Nota dobrada
+391 Pega o Agito
+392 de quem veio.
+393 Agito não sobe
+394 neste turno.
+395 Ordem sorteada
+396 Nota dobrada na
+397 última atuação.
+398 Nota alta se
+399 há pouco Agito.
+400 Se for a 1ª
+401 atuação: +2
+402 Se a última
+403 Agito não cai
+404 Agito sobe duas
+405 seguidas: +3
+406 vier depois.
+407 Depois do Agito
+408 máximo: +3
+409 Se tiver a pior
+410 nota: +3
+411 Permite ser o primeiro no outro turno.
+412 Permite ser o último no outro turno.
+413 Ganha +2 para cada um com o mesmo jurado.
+414 Ganha +2 se o Agito do jurado subir.
+415 Uma atuação básica com um golpe do Pokémon.
+416 Ganha +3 se ninguém mais escolheu o mesmo jurado.
+417 Permite fazer o mesmo golpe duas vezes seguidas.
+418 O Agito que subiu entra na nota da atuação.
+419 Ganha +15 se todos escolherem o mesmo jurado.
+420 Baixa em um o Agito de todos os jurados.
+421 Ganha a nota em dobro no outro turno.
+422 Rouba o Agito do Pokémon que acabou de se apresentar.
+423 Não deixa o Agito subir neste turno.
+424 Embaralha a ordem dos participantes no outro turno.
+425 Ganha a nota em dobro na última atuação.
+426 A nota sobe se o Agito estiver baixo.
+427 Ganha +2 se o Pokémon for o primeiro do turno.
+428 Ganha +2 se o Pokémon for o último do turno.
+429 Não deixa o Agito cair neste turno.
+430 Ganha +3 se dois Pokémon seguidos subirem o Agito.
+431 Quanto mais tarde o Pokémon atuar, maior a nota.
+432 Ganha +3 se o Pokémon anterior chegou ao auge do Agito.
+433 Ganha +3 se o Pokémon tiver a menor nota.
+463 Décio
+464 Jordão
+465 Keila
+466 Faísca
+467 Luís
+468 Bigode
+469 Laís
+470 Asinha
+471 Caio
+472 Pintado
+473 Dáfne
+474 Joia
+475 Gabriel
+476 Piparote
+477 Tainá
+478 Tonto
+479 Wesley
+480 Brotinho
+481 Ana
+482 Corujão
+483 Cauê
+484 Morcego
+485 Sara
+486 Remexo
+487 Ian
+488 Caroço
+489 Hélida
+490 Alegria
+491 Marcos
+492 Doninha
+493 Érica
+494 Rodinha
+495 Xande
+496 Patada
+497 Marisa
+498 Rochedo
+499 Vítor
+500 Dourado
+501 Bruna
+502 Fortão
+503 Tales
+504 Dentuço
+505 Renata
+506 Mastiga
+507 Isaac
+508 Piador
+509 Alexia
+510 Pedrita
+511 Jorge
+512 Labareda
+513 Cora
+514 Voltinho
+515 Caíque
+516 Tapinha
+517 Kátia
+518 Barbudo
+519 Dimas
+520 Roedor
+521 Serena
+522 Listrado
+523 Quirino
+524 Lesminha
+525 Júlia
+526 Áureo
+527 Breno
+528 Fedido
+529 Amélia
+530 Pimenta
+531 Chico
+532 Mimi
+533 Celina
+534 Cerejinha
+535 Martim
+536 Muque
+537 Cátia
+538 Mocinha
+539 Rangel
+540 Feliz
+541 Sidnei
+542 Sininho
+543 Xavier
+544 Brilhante
+545 Mônica
+546 Piqui
+547 Franco
+548 Purpurina
+549 Léa
+550 Catita
+551 Juliano
+552 Relâmpago
+553 Bianca
+554 Assombro
+555 Mário
+556 Gema
+557 Lara
+558 Cabeção
+559 Alan
+560 Ébano
+561 Bia
+562 Malícia
+563 Cícero
+564 Pensativo
+565 Aline
+566 Parceiro
+567 André
+568 Piu-Piu
+569 Brígida
+570 Guizo
+571 Damião
+572 Bronze
+573 Carla
+574 Chocalho
+575 Ângelo
+576 Meia-Noite
+577 Kiara
+578 Docinho
+579 Jonas
+580 Molenga
+581 Heloísa
+582 Melzinho
+583 Alfredo
+584 Neném
+585 Belisa
+586 Zigue
+587 Josias
+588 Zumbido
+589 Carlota
+590 Facão
+591 Bráulio
+592 Assombra
+593 Nanci
+594 Ligeiro
+595 Zaqueu
+596 Mico
+597 Tânia
+598 Tostão
+599 Elias
+600 Doidão
+601 Maísa
+602 Zunido
+603 Kléber
+604 Batuque
+605 Cloé
+606 Graveto
+607 Rodnei
+608 Esfregão
+609 Helena
+610 Coruja
+611 Caleb
+612 Turvo
+613 Alice
+614 Macarrão
+615 Alberto
+616 Maluquete
+617 Cosme
+618 Saltitão
+619 Joana
+620 Choque
+621 Cris
+622 Rosinha
+623 Cássio
+624 Ferrugem
+625 Jasmine
+626 Chuchu
+627 Gael
+628 Apito
+629 Raíssa
+630 Igui
+631 Márcio
+632 Soquinho
+633 Joice
+634 Quá-Quá
+635 Carlos
+636 Suquinho
+637 Jade
+638 Cotoco
+639 Zeca
+640 Garoto
+641 Quica
+642 Sorriso
+643 Alan
+644 Fofinho
+645 Evelin
+646 Piadinho
+647 Celeste
+648 Zum
+649 Jacó
+650 Zapachu
+651 Renê
+652 Pisca
+653 Aninha
+654 Lasquinha
+655 Tadeu
+656 Tagarela
+657 Gina
+658 Décio: É isso aí, pessoal! As provas acabaram!¶Qual Pokémon vai levar o troféu?¶Vamos aos resultados!
+659 Primeiro, o resultado da Prova Visual!
+660 Agora, o resultado da Prova de Dança!
+661 E, por último, o resultado da Prova de Atuação!
+662 Décio: E quem venceu foi... O número {0}!¶{1} e {2}! Parabéns!
+663 E agora, o resultado de cada prova!
+664 Escolha o jurado que vai dar a nota.
+665 Atuação {COLOR 1}nº {0}{COLOR 0}! Qual golpe você escolhe?
+666 É a {COLOR 1}última {COLOR 0}atuação! Escolha o golpe!
+667 Para {1}, {0} fez {2}!
+668 Ah, não! Alguém já se apresentou para esse jurado!
+669 {0} se impressionou muito com a atuação de¶{1} e {2}! {COLOR 1}+2{COLOR 0}!
+670 {0} se impressionou com a atuação de¶{1}, {2} e {3}! {COLOR 1}+1{COLOR 0}!
+671 Todos se apresentaram para {0}...¶E ninguém causou tanta impressão.
+672 {0} se impressionou demais com {1}! {COLOR 1}+3{COLOR 0}!
+673 Com um golpe de Estilo, o Agito de {0} subiu!
+674 Com um golpe de Beleza, o Agito de {0} subiu!
+675 Com um golpe de Fofura, o Agito de {0} subiu!
+676 Com um golpe de Esperteza, o Agito de {0} subiu!
+677 Com um golpe de Dureza, o Agito de {0} subiu!
+678 Com um golpe de Estilo, o Agito de {0} caiu.
+679 Com um golpe de Beleza, o Agito de {0} caiu.
+680 Com um golpe de Fofura, o Agito de {0} caiu.
+681 Com um golpe de Esperteza, o Agito de {0} caiu.
+682 Com um golpe de Dureza, o Agito de {0} caiu.
+683 A plateia está ficando animada!
+684 A plateia foi à loucura! {COLOR 1}+{0}{COLOR 0}!
+685 {0} não se destacou muito...
+686 {0} chamou um pouco de atenção.
+687 {0} chamou uma boa atenção.
+688 {0} chamou muita atenção!
+689 {0} roubou a cena!
+690 Muito bem! Chegou a Prova de Atuação!¶Mostrem golpes que sejam a fofura em pessoa!¶Quatro atuações para cada um! Quero ver animação!
+691 Muito bem! Chegou a Prova de Atuação!¶Mostrem golpes que sejam a esperteza em pessoa!¶Quatro atuações para cada um! Quero ver animação!
+692 Muito bem! Chegou a Prova de Atuação!¶Mostrem golpes que sejam a dureza em pessoa!¶Quatro atuações para cada um! Quero ver animação!
+693 Muito bem! Chegou a Prova de Atuação!¶Mostrem golpes que sejam a beleza em pessoa!¶Quatro atuações para cada um! Quero ver animação!
+694 Muito bem! Chegou a Prova de Atuação!¶Mostrem golpes que sejam o estilo em pessoa!¶Quatro atuações para cada um! Quero ver animação!
+695 AMIGOS
+696 CONCURSO
+697 No outro turno, quem tem menos pontos se apresenta primeiro.
+698 É isso! Acabou a Prova de Atuação!
+699 Parece que está todo mundo aqui!¶Vamos ao treino da Prova de Atuação!¶Primeiro, escolha o golpe que o seu Pokémon vai fazer.¶Depois, escolha o jurado que vai dar a nota.¶Cada participante se apresenta quatro vezes.¶Faça o seu Pokémon causar mais impressão no¶jurado e ganhe mais corações que os outros!¶Então, uma ótima atuação para todos!
+700 Muito bem, obrigado pela paciência! Vai começar a Prova Visual!
+701 Décio: Número 1! {0}!¶{0} entra no Concurso com {1}!
+702 Décio: Número 2! {0}!¶{0} vem ao nosso Concurso com {1}!
+703 Décio: Número 3! {0}!¶{0} está no Concurso com {1}!
+704 Décio: Número 4! {0}!¶{0} aposta tudo em {1}!
+705 Agora vem a Prova de Dança! Todo mundo de pé?!
+706 Muito bem, vamos ver como a plateia reage aos Pokémon deste treino!¶Passo o microfone para o Décio, e vamos chamar de ensaio! Décio: Pode deixar! É comigo!
