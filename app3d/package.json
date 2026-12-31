@@ -1,0 +1,1 @@
+{"name":"pindorama3d","private":true,"version":"0.1.0","type":"module","scripts":{"build":"esbuild src/main.js src/emu.js --bundle --format=esm --minify --outdir=public/js --external:../nds.js"},"dependencies":{"esbuild":"^0.28.2","three":"^0.188.0"}}
