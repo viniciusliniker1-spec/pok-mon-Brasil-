@@ -5,7 +5,7 @@ export class Rom {
     const d = (i, p) => { let o = fo + v.getUint32(fo + 8 * (i & 0xfff), true), k = v.getUint16(fo + 8 * (i & 0xfff) + 4, true);
       while (u8[o]) { const t = u8[o], n = t & 127; let s = ''; for (let q = 1; q <= n; q++) s += String.fromCharCode(u8[o + q]); o += 1 + n;
         if (t & 128) { d(v.getUint16(o, true), p + s + '/'); o += 2; } else this.nome[p + s] = k++; } };
-    d(0xf000, ''); for (const n of ['fielddata/mapmatrix/map_matrix.narc', 'fielddata/land_data/land_data.narc', 'fielddata/build_model/build_model.narc', 'poketool/pokegra/pl_pokegra.narc', 'fielddata/areadata/area_map_tex/map_tex_set.narc', 'fielddata/areadata/area_build_model/areabm_texset.narc', 'fielddata/areadata/area_data.narc', 'data/mmodel/mmodel.narc']) { const c = this.arq(n).slice(); this.narc(n, c); } this.b = this.v = null; }
+    d(0xf000, ''); for (const n of ['fielddata/mapmatrix/map_matrix.narc', 'fielddata/land_data/land_data.narc', 'fielddata/build_model/build_model.narc', 'poketool/pokegra/pl_pokegra.narc', 'fielddata/areadata/area_map_tex/map_tex_set.narc', 'fielddata/areadata/area_build_model/areabm_texset.narc', 'fielddata/areadata/area_data.narc', 'data/mmodel/mmodel.narc', 'poketool/waza/pl_waza_tbl.narc']) { const c = this.arq(n).slice(); this.narc(n, c); } this.b = this.v = null; }
   arq(n) { const k = this.nome[n]; if (k === undefined) throw Error('A ROM não tem ' + n);
     return this.b.subarray(this.v.getUint32(this.fat + 8 * k, true), this.v.getUint32(this.fat + 8 * k + 4, true)); }
   narc(n, dado) { if (this.cache[n]) return this.cache[n]; const b = dado, v = dv(b); let p = v.getUint16(12, true); const N = v.getUint16(p + 8, true), e = [];
