@@ -33,7 +33,7 @@ for n in nomes:
         except Exception as e: print(n,'tentativa',ps,ds,esp,repr(e)[:70],'Error',flush=True); continue
         print(n,mod,len(v),'nota %.2f'%q,(ps,ds,esp),round(time.time()-t,1),'s',flush=True)
         if bom is None or q>bom[0]: bom=(q,v,F); novo=True
-        if bom[0]>=.8: break
+        if bom[0]>=(.8 if ds==0 else .74): break
     if bom is None or not novo: continue
     np.savez_compressed(S+f'bruto/{n}_tmp.npz',v=bom[1],f=bom[2]); os.replace(S+f'bruto/{n}_tmp.npz',alvo)
     for x in('.npz','.png'):

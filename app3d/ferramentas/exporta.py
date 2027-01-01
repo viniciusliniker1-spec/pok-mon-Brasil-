@@ -34,16 +34,22 @@ def um(nome):
     A=coo_matrix((np.ones(len(sf)*6),(np.r_[sf[:,0],sf[:,1],sf[:,2],sf[:,1],sf[:,2],sf[:,0]],np.r_[sf[:,1],sf[:,2],sf[:,0],sf[:,0],sf[:,1],sf[:,2]])),(n,n)).tocsr(); gr=np.asarray(A.sum(1)).ravel()+1e-9
     for _ in range(6): own=.5*own+.5*(A@own.T/gr[:,None]).T
     if len(own)<4: own=np.vstack([own,np.zeros((4-len(own),n))])
+    fc=z['f']
+    if 'pas' in z:   # pás: peça rígida que roda no eixo
+        hub=[float(x) for x in z['cubo']@R.T]; pa=z['pas']; own=np.vstack([own[:len(ossos)],np.zeros(n)]); own[:,pa]=0; own[-1,pa]=1; own[-1,~pa]=0; ossos.append(['helice','helice',0,hub,0,1])
+        if len(own)<4: own=np.vstack([own,np.zeros((4-len(own),n))])
+    from limite import limites
+    for o,l in zip(ossos,limites(sv,sf,own,ossos)): o.append([min(x,9 if o[1]=='helice' else aj.get('lim',.13 if 'onda' in aj else 9)) for x in l])
     top=np.argsort(-own,axis=0)[:4]; tw=np.take_along_axis(own,top,0); tw/=tw.sum(0,keepdims=True); wi=np.round(tw*255).astype(int); wi[0]+=255-wi.sum(0); top=np.where(wi>0,top,0)
     # escala: mesma presença que a criatura tinha na cena
     dia=np.linalg.norm([m['lx'],m['y1']-m['y0'],m['lz']]); esc=dia/np.linalg.norm(T)*aj.get('tam',1); esc=np.clip(esc,.0,2.9/T[1]); y0=max(0,m['y0'])*(aj.get('voa',1)); v=(z['v']@R.T); c=np.array([(lo[0]+hi[0])/2,lo[1],(lo[2]+hi[2])/2]); pz=np.median(sv[:,2]); c[2]=pz
     v=(v-c)*esc+[0,y0,0]; nn=z['n']@R.T; lim=np.abs(v).max(); q=np.round(v/lim*32767).astype('<i2')
     for o in ossos: o[3]=[round(float(x),4) for x in (np.array(o[3])-c)*esc+[0,y0,0]]; o[3]=o[3]
-    nv,nf=len(v),len(z['f']); H=dict(e=float(lim),nv=nv,nf=nf,o=ossos); h=json.dumps(H,separators=(',',':')).encode(); h+=b' '*(-len(h)%4)
+    nv,nf=len(v),len(fc); H=dict(e=float(lim),nv=nv,nf=nf,o=ossos); h=json.dumps(H,separators=(',',':')).encode(); h+=b' '*(-len(h)%4)
     pad=lambda a,t:np.hstack([a,np.zeros((len(a),1))]).astype(t); uv=np.clip(np.round(z['uv']*(1022/1024)*65535+65535/1024),0,65535).astype('<u2')
-    with open(OUT+f'{i}.bin','wb') as fo: fo.write(struct.pack('<I',len(h))+h+pad(q,'<i2').tobytes()+pad(np.round(nn*127),'i1').tobytes()+uv.tobytes()+top.T[vm].astype('u1').tobytes()+wi.T[vm].astype('u1').tobytes()+z['f'].astype('<u2').tobytes())
+    with open(OUT+f'{i}.bin','wb') as fo: fo.write(struct.pack('<I',len(h))+h+pad(q,'<i2').tobytes()+pad(np.round(nn*127),'i1').tobytes()+uv.tobytes()+top.T[vm].astype('u1').tobytes()+wi.T[vm].astype('u1').tobytes()+fc.astype('<u2').tobytes())
     Image.open(S+f'tri/pronto/{nome}.png').save(OUT+f'{i}.webp',quality=86,method=4)
-    print(nome,i,'%.2f'%min(z['iou']),L,flush=True); return i,dict(n=nome,a=round(float(v[:,1].max()),3),b=[round(float(x),3) for x in [*v.min(0),*v.max(0)]])
+    print(nome,i,'%.2f'%min(z['iou']),L,flush=True); return i,dict(**({'w':aj['onda']} if 'onda' in aj else {}),n=nome,a=round(float(v[:,1].max()),3),b=[round(float(x),3) for x in [*v.min(0),*v.max(0)]])
 if __name__=='__main__':
     F=S+'app3d/app/src/modelos.json'; J=json.load(open(F)) if os.path.exists(F) else {}
     for n in sys.argv[1:] or [x[:-4] for x in sorted(os.listdir(S+'tri/pronto')) if x.endswith('.npz')]:

@@ -42,7 +42,10 @@ class Vista:
         s.cam=cam; s.im=im; s.H,s.W=im.shape[:2]; p=V@rot(*cam).T; s.box=(p[:,:2].min(0),p[:,:2].max(0)); D=max(s.H,s.W); G=s.G=max(1.5,D/380.)
         T=V[F]; A=np.vstack([T.mean(1),T.reshape(-1,3),(T[:,0]+T[:,1])/2,(T[:,1]+T[:,2])/2]); x,y,z,k=proj(A,cam,s.box,s.W,s.H); h,w=int(s.H/G)+3,int(s.W/G)+3; Z=np.full((h,w),-9.,np.float32); np.maximum.at(Z,(np.clip(y/G,0,h-1).astype(int),np.clip(x/G,0,w-1).astype(int)),z); s.Z=nd.grey_closing(Z,3); s.Zd=nd.maximum_filter(s.Z,5)
         # tira o contorno escuro de fora: cor vem do miolo mais próximo
-        a=im[...,3]>200; d=nd.distance_transform_edt(np.pad(a,1))[1:-1,1:-1]; c=im[...,:3].astype(np.float32)/255; lum=c@[.3,.6,.1]; e=D*.011; ol=(d<e)&(lum<np.median(lum[a])*.62); mg=(np.minimum(c[...,0],c[...,2])-c[...,1]>.035)&(d<D*.022); mg&=(nd.uniform_filter((np.minimum(c[...,0],c[...,2])-c[...,1]>.035)*(d>D*.022)*1.,int(D*.06))/(nd.uniform_filter((d>D*.022)*1.,int(D*.06))+1e-6)<.35); bom=a&(d>2)&~ol&~nd.binary_dilation(mg,iterations=1); L,I=nd.distance_transform_edt(~bom,return_indices=True); s.cor=c[I[0],I[1]]; s.cor=np.where((L>0)[...,None],nd.uniform_filter(s.cor,(5,5,1)),s.cor); s.fora=nd.distance_transform_edt(~a)
+        a=im[...,3]>200; d=nd.distance_transform_edt(np.pad(a,1))[1:-1,1:-1]; c=im[...,:3].astype(np.float32)/255; lum=c@[.3,.6,.1]; e=D*(.011 if D>290 else .03); ol=(d<e)&(lum<np.median(lum[a])*.62); mg=(np.minimum(c[...,0],c[...,2])-c[...,1]>.035)&(d<D*.022); mg&=(nd.uniform_filter((np.minimum(c[...,0],c[...,2])-c[...,1]>.035)*(d>D*.022)*1.,int(D*.06))/(nd.uniform_filter((d>D*.022)*1.,int(D*.06))+1e-6)<.35); bom=a&(d>2)&~ol&~nd.binary_dilation(mg,iterations=1); j_=nd.distance_transform_edt(~a,return_indices=True)[1]; lf=lum[j_[0],j_[1]]; jan=int(D*0.0165)|1; hi_=nd.percentile_filter(lf,72,size=jan); esc=a&(d<D*0.0120)&(lum<hi_*.55)   # traço preto
+        j_=nd.distance_transform_edt(~(a&~esc),return_indices=True)[1]; lm=nd.median_filter(lum[j_[0],j_[1]],size=jan); halo=bom&(d<D*0.0090)&(lum>lm+.13); dens=lambda m:nd.uniform_filter(m*1.,jan); b1=bom&~esc; b2=b1&~halo; bom=np.where(dens(b2)>.05,b2,np.where(dens(b1)>.04,b1,bom))   # filete claro do realce
+        bd=nd.distance_transform_edt(bom); mi=bd>max(2.2,D*0.0026); L,I=nd.distance_transform_edt(~bom,return_indices=True); Lm,Im=nd.distance_transform_edt(~mi,return_indices=True); perto=Lm<L+D*0.0105   # cor de borda vem do miolo limpo, não do meio-tom do contorno
+        cm=nd.uniform_filter(c,(3,3,1)); s.cor=np.where(perto[...,None],cm[Im[0],Im[1]],c[I[0],I[1]]); s.cor=np.where((bom&(bd>1.2)&((d>e+2.5)|mi))[...,None],c,s.cor); s.cor=np.where((L>0)[...,None],nd.uniform_filter(s.cor,(5,5,1)),s.cor); s.fora=nd.distance_transform_edt(~a)
     def ve(s,P,N):
         x,y,z,k=proj(P,s.cam,s.box,s.W,s.H); G=s.G; h,w=s.Z.shape; i,j=np.clip(y/G,0,h-1).astype(int),np.clip(x/G,0,w-1).astype(int); nz=(N@rot(*s.cam).T)[:,2]
         v=(z>s.Z[i,j]-.022)&(nz>.06); borda=np.clip(1-(s.Zd[i,j]-z-.05)/.1,.04,1); X,Y=np.clip(x-.5,0,s.W-1),np.clip(y-.5,0,s.H-1); c=np.stack([nd.map_coordinates(s.cor[...,q],[Y,X],order=1) for q in range(3)],1); f=s.fora[Y.astype(int),X.astype(int)]; w=np.where(v&(f<.04*max(s.W,s.H)),np.clip(nz,0,1)**2*borda*np.exp(-f/(.012*max(s.W,s.H))),0); return c,w
@@ -90,6 +93,21 @@ def um(nome):
     for e in ex:
         m=e[2]; y=(v[m][:,1].mean()-v[:,1].min())/np.ptp(v[:,1])
         if len(m)>.07*len(v) and y>.45: reg[m]=len(dup); dup.append(plano(v[m],cKDTree(v[m]),(dup[0][0][0],0,0)))
+    import exporta_g as eg; CAB=None
+    if not eg.RO: eg.rostos()
+    if nome in eg.RO and len(eg.RO[nome])==1:   # cabeça tem plano de simetria próprio (o rosto manda, não o chapéu)
+        hy=(v[:,1]-v[:,1].min())/np.ptp(v[:,1]); x0_,x1_,c_,d_=eg.RO[nome][0]; Rc=rot(*cf); qf=v@Rc.T; l_,h_=qf[:,:2].min(0),qf[:,:2].max(0); Ha,Wa=A[0].shape[:2]; k_=max(Wa,Ha)/(h_-l_).max(); xc=((x0_+x1_)/2*Wa-Wa/2)/k_+(l_[0]+h_[0])/2; yq=1-d_; ra=(d_-c_)*Ha/k_*.62
+        pf=(np.abs(qf[:,0]-xc)<ra*.5)&(hy>yq)&(hy<1-c_); zf=qf[pf,2].max(); cen=np.array([xc,(qf[pf,1].max()+qf[pf,1].min())/2,zf-ra*.95])@Rc
+        cb=(hy>yq-.015)&(np.linalg.norm(v[:,[0,2]]-cen[[0,2]],axis=1)<ra*2.6); ro=np.where(cb&(hy<1-c_+.01)&(np.linalg.norm(v-cen,axis=1)<ra*1.35))[0]; kr=cKDTree(V); mel=None
+        for th in range(-52,53,4):   # normal do plano = (cos th,0,sin th); frente do rosto = (-sin th,0,cos th)
+            nn=np.array([np.cos(np.radians(th)),0,np.sin(np.radians(th))]); fr_=np.array([-nn[2],0,nn[0]]); pts=v[ro]; pts=pts[((pts-cen)@fr_)>-ra*.15]
+            if len(pts)<40: continue
+            pts=pts[::max(1,len(pts)//350)]
+            for of in np.linspace(-.3,.3,13)*ra:
+                t_=(pts-cen)@nn-of; dd_=np.sort(kr.query(pts-2*t_[:,None]*nn,workers=3)[0]); e_=dd_[:int(len(dd_)*.85)].mean()/ra+.0004*abs(th-cf[0]*-.0); 
+                if mel is None or e_<mel[0]: mel=(e_,th,of)
+        e_,th,of=mel; th_=np.radians(th); nn=np.array([np.cos(th_),0,np.sin(th_)]); cc=cen+nn*of; print(nome,'cabeça',th,'erro %.3f'%e_,flush=True)
+        if e_<.11: CF=np.array([-nn[2],0,nn[0]]); HC=(cc,nn,ra,cen); CAB=len(dup); reg[cb]=CAB; dup.append(((th_*1.0,0.,0.),cc,0.,lambda qs,x,nn=nn,cc=cc:x-2*((x-cc)@nn)[:,None]*nn))
     regV=cKDTree(v)
     # rasteriza o atlas
     U=uv*(TX-2)+1; pi=np.full((TX,TX),-1,np.int32); B=np.zeros((TX,TX,2),np.float32)
@@ -103,11 +121,26 @@ def um(nome):
     rx=reg[regV.query(X,workers=3)[1]]; me=np.zeros_like(X); NM=np.zeros_like(X); conf=np.zeros(len(X))
     for k,(qs,c,er,refl) in enumerate(dup):
         m=rx==k; me[m]=refl(qs,X[m]); nn=np.array([np.cos(qs[0])*np.cos(qs[1]),np.sin(qs[1]),np.sin(qs[0])*np.cos(qs[1])]); NM[m]=Nn[m]-2*(Nn[m]@nn)[:,None]*nn; conf[m]=er<.03
-    dm,im=arvF.query(me,workers=3); XM=V[::2][im]; fe=(NV[::2][im]*NM).sum(1); R2=[z.ve(XM,NM) for z in ve]; w2=np.stack([r[1] for r in R2],1)*(conf*(dm<.05)*np.exp(-(dm/.028)**2)*np.clip(fe*2,0,1))[:,None]; f2=w2.max(1); w2=w2**3; c2=sum(r[0]*w2[:,[i]] for i,r in enumerate(R2))/np.maximum(w2.sum(1,keepdims=True),1e-12)
-    a=np.clip((forte-.05)/.13,0,1); a*=np.clip(3.2-f2/(forte+.02),0,1); b=np.clip((f2-.05)/.13,0,1)*(1-a); tem=a+b>.35; C=(cor*a[:,None]+c2*b[:,None])/np.maximum(a+b,1e-6)[:,None]
+    dk,ik=arvF.query(me,k=6,workers=3); dm,im=dk[:,0],ik[:,0]; wk=np.exp(-(dk/(dk[:,[0]]+.004))**2); XM=(V[::2][ik]*wk[...,None]).sum(1)/wk.sum(1,keepdims=True); fe=(NV[::2][im]*NM).sum(1); R2=[z.ve(XM,NM) for z in ve]; w2=np.stack([r[1] for r in R2],1)*(conf*(dm<.05)*np.exp(-(dm/.028)**2)*np.clip(fe*2,0,1))[:,None]; f2=w2.max(1); w2=w2**3; c2=sum(r[0]*w2[:,[i]] for i,r in enumerate(R2))/np.maximum(w2.sum(1,keepdims=True),1e-12)
+    a=np.clip((forte-.05)/.13,0,1); a*=np.clip(3.2-f2/(forte+.02),0,1)
+    if CAB:   # no rosto, a arte manda em tudo o que ela mostra; o espelho só entra onde ela não vê
+        h_=rx==CAB; fr0=R[0][1]; a=np.where(h_,np.where(Nn@CF>0,np.clip((fr0-.05)/.07,0,1),a),a)
+    limpa_=np.zeros(len(X),bool)
+    if CAB:
+        cc_,nn_,ra_,cen_=HC; fc_=np.array([-nn_[2],0,nn_[0]]); olho=np.array([0,0,1.])@rot(*cf); sg=-np.sign(olho@nn_); lat=((X-cc_)@nn_)*sg/ra_; alt_=(X[:,1]-cen_[1])/ra_; gir=np.degrees(np.arcsin(abs(olho@nn_)/np.linalg.norm(olho[[0,2]])))
+        fr_=h_&(Nn@fc_>-.05)&(((X-cen_)@fc_)>0)
+        if gir>26:   # arte muito de lado: olho, orelha e cabelo do lado escondido vêm do lado bom; a boca fica a da arte
+            k_=np.clip((lat+.03)/.05,0,1)*np.clip((alt_+.10)/.05,0,1)*(f2>.1); a=np.where(h_,a*(1-k_),a); bo=fr_&(alt_<-.06)&(lat>-.1)&(lat<.8); pv=np.clip((fr0-.02)/.04,0,1)*np.clip((.30-lat)/.12,0,1)*np.clip((-.06-alt_)/.05,0,1); q_=fr_&(fr0>.45)&(alt_<.1)&(alt_>-.5); pel=np.median(cor[q_],0); bm=np.clip((.8-lat)/.2,0,1)*np.clip((-.06-alt_)/.05,0,1); mi_=np.clip((f2-.05)/.13,0,1)[:,None]*(1-bm[:,None]); fundo=pel*(1-mi_)+c2*mi_; cor=np.where(bo[:,None],cor*pv[:,None]+fundo*(1-pv[:,None]),cor); a=np.where(bo,1,a)
+        vd=fr_&(alt_<-.35)&(alt_>-1.5)&(cor[:,1]>cor[:,0]*.95); a[vd]=0; f2=np.where(vd,0,f2)
+    b=np.clip((f2-.05)/.13,0,1)*(1-a);
+    import exporta_g as eg
+    if not eg.RO: eg.rostos()
+    if nome in eg.RO:   # bochecha que a arte não mostra: pele lisa dos vizinhos, nunca um segundo rosto espelhado
+        hy=(X[:,1]-V[:,1].min())/np.ptp(V[:,1]); c_,d_=min(r[2] for r in eg.RO[nome]),max(r[3] for r in eg.RO[nome]); fr=Nn@rot(*(cf*np.array([.5,0,0])))[2]; z_=(hy>1-d_-.005)&(hy<1-c_-.01)&(fr>-.1)&(R[0][1]<.12); z_&=(f2<.1) if CAB else True; a[z_]=0; b[z_]=0
+    tem=a+b>.35; C=(cor*a[:,None]+c2*b[:,None])/np.maximum(a+b,1e-6)[:,None]
     # resto: vizinhança na superfície (várias amostras, sem riscos)
     if (~tem).any():
-        t=np.where((a+b>.7))[0]; t=t[np.linspace(0,len(t)-1,min(len(t),60000)).astype(int)]; X6=np.hstack([X,Nn*.1]); kd=cKDTree(X6[t]); _,ii=kd.query(X6[t],k=40,workers=3); base=np.median(C[t][ii],1); u=np.where(~tem)[0]; dd,ii=kd.query(X6[u],k=48,workers=3); s_=np.maximum(dd[:,[0]]*1.3,.02); ww=np.exp(-((dd-dd[:,[0]])/s_)**2); F_=(base[ii]*ww[...,None]).sum(1)/ww.sum(1,keepdims=True); k_=np.clip((a+b)[u]/.35,0,1)[:,None]; C[u]=F_*(1-k_)+np.where(k_>0,C[u],0)*k_
+        t=np.where((a+b>.7))[0]; t=t[np.linspace(0,len(t)-1,min(len(t),60000)).astype(int)]; X6=np.hstack([X,Nn*.1,((rx==CAB)*.3 if CAB else np.zeros(len(X)))[:,None]]); kd=cKDTree(X6[t]); _,ii=kd.query(X6[t],k=40,workers=3); base=np.median(C[t][ii],1); u=np.where(~tem)[0]; dd,ii=kd.query(X6[u],k=48,workers=3); s_=np.maximum(dd[:,[0]]*1.3,.02); ww=np.exp(-((dd-dd[:,[0]])/s_)**2); F_=(base[ii]*ww[...,None]).sum(1)/ww.sum(1,keepdims=True); k_=np.clip((a+b)[u]/.35,0,1)[:,None]; C[u]=F_*(1-k_)+np.where(k_>0,C[u],0)*k_
     im=np.zeros((TX,TX,3),np.float32); im[M]=C; I=nd.distance_transform_edt(~M,return_distances=False,return_indices=True); im=im[I[0],I[1]]; Image.fromarray((np.clip(im,0,1)*255).astype(np.uint8)).save(q+'.png')
     g=g_
     np.savez(q+'.npz',v=P,n=N,uv=uv,f=idx,vm=vm,sv=v,sf=f,geo=g,ponta=np.array([e[0] for e in ex],int),raiz=np.array([e[1] for e in ex],int),t=np.array([e[3] for e in ex]),memb=np.array([e[2] for e in ex]+[None],object),cf=cf,ck=ck,iou=[i1,i2],sim=np.degrees([d[0][0] for d in dup]),sime=[d[2] for d in dup])
