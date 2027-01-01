@@ -13,7 +13,7 @@ if mod=='mini':
 p.vae.enable_flashvdm_decoder(mc_algo='mc'); print('carregou',round(time.time()-t0,1),flush=True); os.makedirs(S+'bruto',exist_ok=True)
 from assa import melhor,limpa
 def nota(v,f,im):
-    V,F=limpa(v.astype(float),f); V=V-(V.min(0)+V.max(0))/2; V/=np.abs(V).max(); return float(melhor(V,im,range(-45,46,15),0)[1])
+    V,F=limpa(v.astype(float),f); V=V-(V.min(0)+V.max(0))/2; V/=np.abs(V).max(); e=np.ptp(V,0); return float(melhor(V,im,range(-45,46,15),0)[1])*(1 if e[2]>.1*max(e[0],e[1]) else .5) # chato como papel: reprova
 # tenta; mede a silhueta contra a arte; ruim -> outra semente, mais passos, arte espelhada. fica a melhor
 PL=[(pas,0,0),(pas,1,1),(10,2,0),(pas,3,0),(10,4,1)]
 for n in nomes:
@@ -33,7 +33,7 @@ for n in nomes:
         except Exception as e: print(n,'tentativa',ps,ds,esp,repr(e)[:70],'Error',flush=True); continue
         print(n,mod,len(v),'nota %.2f'%q,(ps,ds,esp),round(time.time()-t,1),'s',flush=True)
         if bom is None or q>bom[0]: bom=(q,v,F); novo=True
-        if bom[0]>=.8: break
+        if bom[0]>=(.77 if ds==0 else .72): break
     if bom is None or not novo: continue
     np.savez_compressed(S+f'bruto/{n}_tmp.npz',v=bom[1],f=bom[2]); os.replace(S+f'bruto/{n}_tmp.npz',alvo)
     for x in('.npz','.png'):

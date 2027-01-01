@@ -1,1 +1,1 @@
-{"gatonet": {"giro": 77}, "boitacha": {"onda": 0.035}, "aeroara": {"onda": 0.04}, "buiuna": {"onda": 0.035}, "sucuriaco": {"onda": 0.02}, "catassal": {"giro": 0}, "sanfolagarta": {"lim": 0.22}, "jaciluna": {"lim": 0.3}}
+{"gatonet": {"giro": 77}, "boitacha": {"onda": 0.035}, "aeroara": {"onda": 0.04}, "buiuna": {"onda": 0.035, "ramos": {"0": "nada"}}, "sucuriaco": {"onda": 0.02}, "catassal": {"giro": 0}, "sanfolagarta": {"lim": 0.3, "ramos": {"0": "cabeca"}}, "jaciluna": {"lim": 0.3}, "tacacao": {"ramos": {"2": "nada"}}}
