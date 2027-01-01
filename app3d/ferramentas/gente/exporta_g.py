@@ -26,7 +26,21 @@ def um(n):
     for c,_,r in C: cab=np.maximum(cab,su((sv[:,1]-(c[1]-r*1.05))/(r*.5))*(1-su((np.hypot(sv[:,0]-c[0],sv[:,2]-c[2])/r-aj.get('raio',2.3))/.7)))
     faixa=(np.abs(sv[:,1]-quad)<alto*.05); cx=float((np.percentile(sv[faixa][:,0],12)+np.percentile(sv[faixa][:,0],88))/2); cz=float(np.median(sv[faixa][:,2])); cc=np.mean([c for c,_,_ in C],0); r=C[0][2]
     larg=np.ptp(sv[faixa][:,0]); saia=n in SAIA; amp=aj.get('amp',.3 if saia else .15 if n in CABO else 1); baixo=su((quad-sv[:,1]+alto*.02)/(alto*(.3 if saia else .1)))
-    lado=su((sv[:,0]-cx)/(larg*(.9 if saia else .16))+.5); pE,pD=baixo*lado*(1-cab),baixo*(1-lado)*(1-cab); jo=pe+(quad-pe)*.5; canela=su((jo-sv[:,1])/(alto*.1)+.5)
+    lado=su((sv[:,0]-cx)/(larg*(.9 if saia else .16))+.5)
+    if not saia:   # do joelho para baixo cada altura acha o vão entre as pernas (pé não gruda no outro)
+        j_=pe+(quad-pe)*.62; ys=np.linspace(pe,j_,15); mx=[]
+        for i_,y_ in enumerate(ys):
+            m_=np.abs(sv[:,1]-y_)<(j_-pe)*.06+(alto*.02 if i_<2 else 0); xs=np.sort(sv[m_][:,0]); a_=cx
+            if len(xs)>20:
+                e_,d_=xs[int(len(xs)*.1)],xs[int(len(xs)*.9)]; w_=xs[(xs>=e_)&(xs<=d_)]; g_=np.diff(w_); k_=int(g_.argmax()) if len(g_) else 0
+                if len(g_) and g_[k_]>alto*.012: a_=(w_[k_]+w_[k_+1])/2
+                else:
+                    u_,v_=e_,d_
+                    for _ in range(12): q_=np.abs(xs-u_)<np.abs(xs-v_); u_,v_=(xs[q_].mean() if q_.any() else u_),(xs[~q_].mean() if (~q_).any() else v_)
+                    a_=(u_+v_)/2
+            mx.append(a_)
+        mx=np.array(mx); mx=np.convolve(np.r_[mx[0],mx,mx[-1]],[.25,.5,.25],'valid'); cy=np.interp(sv[:,1],ys,mx); l2=su((sv[:,0]-cy)/(larg*.07)+.5); mi_=su((j_-sv[:,1])/(alto*.08)); lado=lado*(1-mi_)+l2*mi_
+    pE,pD=baixo*lado*(1-cab),baixo*(1-lado)*(1-cab); jo=pe+(quad-pe)*.5; canela=su((jo-sv[:,1])/(alto*.1)+.5)
     tr=su((sv[:,1]-cint)/(alto*.2)+.5)*(1-cab); ossos=[['quadril','quadril',-1,[cx,quad,cz]],['tronco','tronco',0,[cx,cint,cz]],['cabeca','cabeca',1,[float(cc[0]),float(cc[1]-r*1.0),float(cc[2])]]]; own=[np.zeros(nn),tr,cab]
     for s,w in ((1,pE),(-1,pD)):
         m=w>.5; jx=float(np.median(sv[m&(np.abs(sv[:,1]-jo)<alto*.06)][:,0])) if (m&(np.abs(sv[:,1]-jo)<alto*.06)).any() else cx+s*larg*.2; jz=float(np.median(sv[m&(np.abs(sv[:,1]-jo)<alto*.06)][:,2])) if (m&(np.abs(sv[:,1]-jo)<alto*.06)).any() else cz
@@ -73,7 +87,7 @@ def um(n):
         if len(o)<5: o.append(0)
         o.append(l)
     top=np.argsort(-own,axis=0)[:4]; tw=np.take_along_axis(own,top,0); tw/=tw.sum(0,keepdims=True); wi=np.round(tw*255).astype(int); wi[0]+=255-wi.sum(0); top=np.where(wi>0,top,0)
-    fc=z['f']; vy=(z['v']@Rg.T)[:,1]; wE,wD=own[3][vm]+own[4][vm],own[5][vm]+own[6][vm]; chao=(vy[fc].max(1)<pe+(topo-pe)*.03)&(np.minimum(wE,wD)[fc].max(1)>.02)&(not saia); pu=lambda k:np.median(sv[(own[k]>.5)&(sv[:,1]<pe+(topo-pe)*.05)][:,0]) if ((own[k]>.5)&(sv[:,1]<pe+(topo-pe)*.05)).any() else cx; a,b=sorted([pu(4),pu(6)]); vx=(z['v']@Rg.T)[:,0][fc]; d=(b-a)*.3; fino=(vy[fc].max(1)<pe+(topo-pe)*.012)&(vx.min(1)>a+d)&(vx.max(1)<b-d)&(not saia); fc=fc[~(chao|fino)]
+    fc=z['f']; vy=(z['v']@Rg.T)[:,1]; wE,wD=own[3][vm]+own[4][vm],own[5][vm]+own[6][vm]; chao=(vy[fc].max(1)<pe+(topo-pe)*.03)&(np.minimum(wE,wD)[fc].max(1)>.02)&(not saia); pu=lambda k:np.median(sv[(own[k]>.5)&(sv[:,1]<pe+(topo-pe)*.05)][:,0]) if ((own[k]>.5)&(sv[:,1]<pe+(topo-pe)*.05)).any() else cx; a,b=sorted([pu(4),pu(6)]); vx=(z['v']@Rg.T)[:,0][fc]; d=(b-a)*.3; fino=(vy[fc].max(1)<pe+(topo-pe)*.012)&(vx.min(1)>a+d)&(vx.max(1)<b-d)&(not saia); pon=((wE[fc].max(1)>.75)&(wD[fc].max(1)>.75)&(vy[fc].max(1)<jo)) if not saia else chao; fc=fc[~(chao|fino|pon)]; print(n,'pontes cortadas',int(pon.sum()))
     for du,ba in CORTE: kk=du[vm][fc].sum(1); fc=fc[~((kk>0)&(kk<3)&ba[vm][fc].all(1))]
     TEX=Image.open(P+f'pronto/{n}.png').convert('RGB'); extra=[]
     if CORTE:   # tampa os dois lados do corte com a cor da borda e limpa o braço por trás

@@ -94,6 +94,8 @@ def um(nome):
         m=e[2]; y=(v[m][:,1].mean()-v[:,1].min())/np.ptp(v[:,1])
         if len(m)>.07*len(v) and y>.45: reg[m]=len(dup); dup.append(plano(v[m],cKDTree(v[m]),(dup[0][0][0],0,0)))
     import exporta_g as eg; CAB=None
+    try: OLHO=json.load(open(S+'ajustes.json')).get(nome,{}).get('olho',0)
+    except Exception: OLHO=0
     if not eg.RO: eg.rostos()
     if nome in eg.RO and len(eg.RO[nome])==1:   # cabeça tem plano de simetria próprio (o rosto manda, não o chapéu)
         hy=(v[:,1]-v[:,1].min())/np.ptp(v[:,1]); x0_,x1_,c_,d_=eg.RO[nome][0]; Rc=rot(*cf); qf=v@Rc.T; l_,h_=qf[:,:2].min(0),qf[:,:2].max(0); Ha,Wa=A[0].shape[:2]; k_=max(Wa,Ha)/(h_-l_).max(); xc=((x0_+x1_)/2*Wa-Wa/2)/k_+(l_[0]+h_[0])/2; yq=1-d_; ra=(d_-c_)*Ha/k_*.62
@@ -107,7 +109,7 @@ def um(nome):
                 t_=(pts-cen)@nn-of; dd_=np.sort(kr.query(pts-2*t_[:,None]*nn,workers=3)[0]); e_=dd_[:int(len(dd_)*.85)].mean()/ra+.0004*abs(th-cf[0]*-.0); 
                 if mel is None or e_<mel[0]: mel=(e_,th,of)
         e_,th,of=mel; th_=np.radians(th); nn=np.array([np.cos(th_),0,np.sin(th_)]); cc=cen+nn*of; print(nome,'cabeça',th,'erro %.3f'%e_,flush=True)
-        if e_<.11: CF=np.array([-nn[2],0,nn[0]]); HC=(cc,nn,ra,cen); CAB=len(dup); reg[cb]=CAB; dup.append(((th_*1.0,0.,0.),cc,0.,lambda qs,x,nn=nn,cc=cc:x-2*((x-cc)@nn)[:,None]*nn))
+        if e_<.11 or OLHO: CF=np.array([-nn[2],0,nn[0]]); HC=(cc,nn,ra,cen); CAB=len(dup); reg[cb]=CAB; dup.append(((th_*1.0,0.,0.),cc,0.,lambda qs,x,nn=nn,cc=cc:x-2*((x-cc)@nn)[:,None]*nn))
     regV=cKDTree(v)
     # rasteriza o atlas
     U=uv*(TX-2)+1; pi=np.full((TX,TX),-1,np.int32); B=np.zeros((TX,TX,2),np.float32)
@@ -127,10 +129,10 @@ def um(nome):
         h_=rx==CAB; fr0=R[0][1]; a=np.where(h_,np.where(Nn@CF>0,np.clip((fr0-.05)/.07,0,1),a),a)
     limpa_=np.zeros(len(X),bool)
     if CAB:
-        cc_,nn_,ra_,cen_=HC; fc_=np.array([-nn_[2],0,nn_[0]]); olho=np.array([0,0,1.])@rot(*cf); sg=-np.sign(olho@nn_); lat=((X-cc_)@nn_)*sg/ra_; alt_=(X[:,1]-cen_[1])/ra_; gir=np.degrees(np.arcsin(abs(olho@nn_)/np.linalg.norm(olho[[0,2]])))
+        cc_,nn_,ra_,cen_=HC; fc_=np.array([-nn_[2],0,nn_[0]]); olho=np.array([0,0,1.])@rot(*cf); sg=OLHO or -np.sign(olho@nn_); lat=((X-cc_)@nn_)*sg/ra_; alt_=(X[:,1]-cen_[1])/ra_; gir=np.degrees(np.arcsin(abs(olho@nn_)/np.linalg.norm(olho[[0,2]])))
         fr_=h_&(Nn@fc_>-.05)&(((X-cen_)@fc_)>0)
-        if gir>26:   # arte muito de lado: olho, orelha e cabelo do lado escondido vêm do lado bom; a boca fica a da arte
-            k_=np.clip((lat+.03)/.05,0,1)*np.clip((alt_+.10)/.05,0,1)*(f2>.1); a=np.where(h_,a*(1-k_),a); bo=fr_&(alt_<-.06)&(lat>-.1)&(lat<.8); pv=np.clip((fr0-.02)/.04,0,1)*np.clip((.30-lat)/.12,0,1)*np.clip((-.06-alt_)/.05,0,1); q_=fr_&(fr0>.45)&(alt_<.1)&(alt_>-.5); pel=np.median(cor[q_],0); bm=np.clip((.8-lat)/.2,0,1)*np.clip((-.06-alt_)/.05,0,1); mi_=np.clip((f2-.05)/.13,0,1)[:,None]*(1-bm[:,None]); fundo=pel*(1-mi_)+c2*mi_; cor=np.where(bo[:,None],cor*pv[:,None]+fundo*(1-pv[:,None]),cor); a=np.where(bo,1,a)
+        if gir>26 or OLHO:   # arte muito de lado: olho, orelha e cabelo do lado escondido vêm do lado bom; a boca fica a da arte
+            k_=np.clip((lat+.03)/.05,0,1)*np.clip((alt_+.10)/.05,0,1)*(f2>.1); a=np.where(h_,a*(1-k_),a); bo=fr_&(alt_<-.06)&(lat>-.1)&(lat<.8); pv=np.clip((fr0-.02)/.04,0,1)*np.clip((.30-lat)/.12,0,1)*np.clip((-.06-alt_)/.05,0,1); q_=fr_&(fr0>.45)&(alt_<.1)&(alt_>-.5); pel=cor[q_]; lq_=pel.sum(1); pel=np.median(pel[lq_>=np.percentile(lq_,45)],0) if len(pel) else np.array([.6,.4,.3]); bm=np.clip((.8-lat)/.2,0,1)*np.clip((-.06-alt_)/.05,0,1); mi_=np.clip((f2-.05)/.13,0,1)[:,None]*(1-bm[:,None]); fundo=pel*(1-mi_)+c2*mi_; cor=np.where(bo[:,None],cor*pv[:,None]+fundo*(1-pv[:,None]),cor); a=np.where(bo,1,a)
         vd=fr_&(alt_<-.35)&(alt_>-1.5)&(cor[:,1]>cor[:,0]*.95); a[vd]=0; f2=np.where(vd,0,f2)
     b=np.clip((f2-.05)/.13,0,1)*(1-a);
     t=np.where(a>.6)[0]   # corpo: o espelho só entra se combinar com o que a arte mostra ali perto (mochila não vira camisa)
@@ -150,7 +152,7 @@ def um(nome):
     Xn=(X-V.min(0))/np.ptp(V,0)   # retoque por região: [x0,x1,y0,y1,z0,z1,quem,cor] em frações da caixa
     for x0_,x1_,y0_,y1_,z0_,z1_,quem,hx in TI:
         m=(Xn[:,0]>=x0_)&(Xn[:,0]<=x1_)&(Xn[:,1]>=y0_)&(Xn[:,1]<=y1_)&(Xn[:,2]>=z0_)&(Xn[:,2]<=z1_); r_,g__,b_=C.T; h=np.array([int(hx[i:i+2],16)/255 for i in(0,2,4)]); lu=C@[.3,.59,.11]
-        m&={'claro':(lu>.5)&(np.ptp(C,1)<.25),'pele':(r_>g__*1.02)&(g__>=b_*.85)&(r_-b_>.03),'tudo':lu>-1}[quem]; C[m]=h*(.82+.36*np.clip(lu[m,None]/max(.05,np.median(lu[m]) if m.any() else 1),.5,1.5)-.0)*.98 if m.any() else h
+        m&={'claro':(lu>.5)&(np.ptp(C,1)<.25),'pele':(r_>g__*1.02)&(g__>=b_*.85)&(r_-b_>.03),'tudo':lu>-1,'azul':(b_>r_*1.15)&(b_>g__*1.02)}[quem]; C[m]=h*(.82+.36*np.clip(lu[m,None]/max(.05,np.median(lu[m]) if m.any() else 1),.5,1.5)-.0)*.98 if m.any() else h
     im=np.zeros((TX,TX,3),np.float32); im[M]=C; I=nd.distance_transform_edt(~M,return_distances=False,return_indices=True); im=im[I[0],I[1]]; Image.fromarray((np.clip(im,0,1)*255).astype(np.uint8)).save(q+'.png')
     g=g_
     np.savez(q+'.npz',v=P,n=N,uv=uv,f=idx,vm=vm,sv=v,sf=f,geo=g,ponta=np.array([e[0] for e in ex],int),raiz=np.array([e[1] for e in ex],int),t=np.array([e[3] for e in ex]),memb=np.array([e[2] for e in ex]+[None],object),cf=cf,ck=ck,iou=[i1,i2],sim=np.degrees([d[0][0] for d in dup]),sime=[d[2] for d in dup])

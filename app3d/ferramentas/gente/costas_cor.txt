@@ -16,3 +16,4 @@ vovo_f .15 .61 d8b890
 palace_maven_spenser .15 .62 7a4420
 professora .15 .44 f0e6cc
 school_kid_f .15 .46 f0f0f4
+elite_four_sidney .22 .69 5e2e1e
