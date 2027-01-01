@@ -48,7 +48,7 @@ def um(n):
     # braços livres: ramos do corpo que saem acima da cintura
     for kr,(p,t) in enumerate(zip(z['ponta'],z['t'])):
         M=z['memb'][kr]; cen=sv[M].mean(0); fr=len(M)/nn; comp=z['geo'][p]-t
-        if cen[1]<quad+alto*.08 or cab[M].mean()>.3 or fr>.16 or comp<.12*alto or abs(cen[0]-cx)<larg*.35: continue
+        if 'semramo' in aj or cen[1]<quad+alto*.08 or cab[M].mean()>.3 or fr>.16 or comp<.12*alto or abs(cen[0]-cx)<larg*.35: continue
         s=(z['geo'][M]-t)/max(comp,1e-6); w=np.zeros(nn); w[M]=su(s/.4)*(1-cab[M]); f=s<.18; c=sv[M][f].mean(0) if f.any() else sv[z['raiz'][kr]]; si=1 if cen[0]>cx else -1
         for o in range(len(own)): own[o]=own[o]*(1-w)
         ossos.append(['braco%d'%kr,'braco',1,c.tolist(),si]); own.append(w)

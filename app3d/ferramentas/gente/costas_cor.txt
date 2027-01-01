@@ -20,3 +20,4 @@ camper .15 .50 5d5a2c
 bug_catcher .15 .54 b06028
 magma_grunt_f .17 .42 5c1c24
 cooltrainer_m .16 .49 3e4656
+school_kid_m .17 .48 2c3c5c
