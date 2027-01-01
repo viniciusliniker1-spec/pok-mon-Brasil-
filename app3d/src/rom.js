@@ -5,7 +5,7 @@ export class Rom {
     const d = (i, p) => { let o = fo + v.getUint32(fo + 8 * (i & 0xfff), true), k = v.getUint16(fo + 8 * (i & 0xfff) + 4, true);
       while (u8[o]) { const t = u8[o], n = t & 127; let s = ''; for (let q = 1; q <= n; q++) s += String.fromCharCode(u8[o + q]); o += 1 + n;
         if (t & 128) { d(v.getUint16(o, true), p + s + '/'); o += 2; } else this.nome[p + s] = k++; } };
-    d(0xf000, ''); for (const n of ['fielddata/mapmatrix/map_matrix.narc', 'fielddata/land_data/land_data.narc', 'fielddata/build_model/build_model.narc']) { const c = this.arq(n).slice(); this.narc(n, c); } this.b = this.v = null; }
+    d(0xf000, ''); for (const n of ['fielddata/mapmatrix/map_matrix.narc', 'fielddata/land_data/land_data.narc', 'fielddata/build_model/build_model.narc', 'poketool/pokegra/pl_pokegra.narc', 'fielddata/areadata/area_map_tex/map_tex_set.narc', 'fielddata/areadata/area_build_model/areabm_texset.narc', 'fielddata/areadata/area_data.narc', 'data/mmodel/mmodel.narc']) { const c = this.arq(n).slice(); this.narc(n, c); } this.b = this.v = null; }
   arq(n) { const k = this.nome[n]; if (k === undefined) throw Error('A ROM não tem ' + n);
     return this.b.subarray(this.v.getUint32(this.fat + 8 * k, true), this.v.getUint32(this.fat + 8 * k + 4, true)); }
   narc(n, dado) { if (this.cache[n]) return this.cache[n]; const b = dado, v = dv(b); let p = v.getUint16(12, true); const N = v.getUint16(p + 8, true), e = [];
@@ -39,7 +39,7 @@ export function modelo(b) { const v = dv(b); let o = v.getUint16(12, true); for 
   for (let g = 0; g < 4000; g++) { const c = b[p], k = c & 31, f = c >> 5; if (k === 1) break; if (k === 4) mat = b[p + 1]; if (k === 5) R.push([tex[mat] || mats[mat]?.[0] || '', lista(v, shp[b[p + 1]][0], shp[b[p + 1]][1], esc)]);
     const ex = (f === 1 || f === 2 ? 1 : 0) + (f === 3 ? 2 : 0); p += 1 + [0, 0, 2, 1, 1, 1, 3 + ex, 1 + ex, 1 + ex, 2 + 3 * b[p + 2], 8, 0, 2, 2][k]; }
   return R; }
-export class Mapas { constructor(rom) { this.rom = rom; const m = rom.narc('fielddata/mapmatrix/map_matrix.narc')[0], v = dv(m); this.w = m[0]; this.h = m[1]; let p = 5 + m[4]; const q = this.w * this.h;
+export class Mapas { constructor(rom, id = 0) { this.rom = rom; this.id = id; const m = rom.narc('fielddata/mapmatrix/map_matrix.narc')[id], v = dv(m); this.w = m[0]; this.h = m[1]; let p = 5 + m[4]; const q = this.w * this.h;
     const u = () => { const r = []; for (let i = 0; i < q; i++) r.push(v.getUint16(p + 2 * i, true)); p += 2 * q; return r; };
     this.cab = m[2] ? u() : null; this.alt = m[3] ? m.slice(p, p += q) : new Uint8Array(q); this.terra = u(); this.pb = {}; }
   caixa(id) { if (this.pb[id] !== undefined) return this.pb[id]; let r = null; try { const B = [1e9, 1e9, 1e9, -1e9, -1e9, -1e9]; for (const [, T] of modelo(this.rom.narc('fielddata/build_model/build_model.narc')[id])) for (let i = 0; i < T.length; i++) { const k = i % 3; B[k] = Math.min(B[k], T[i]); B[k + 3] = Math.max(B[k + 3], T[i]); } r = B; } catch (e) { } return this.pb[id] = r; }
@@ -48,3 +48,7 @@ export class Mapas { constructor(rom) { this.rom = rom; const m = rom.narc('fiel
     let o = 16 + a; for (let k = 0; k < pr / 48; k++) { const f = j => v.getInt32(o + 48 * k + 4 * j, true) / 65536, n = v.getUint32(o + 48 * k, true); props.push({ id: n, x: f(1), y: f(2), z: f(3), cx: this.caixa(n) }); }
     o += pr; return { cx, cz, id, alt: this.alt[i] / 2, atr, props, malha: modelo(b.subarray(o, o + md)) }; }
 }
+
+// desenho de luta guardado na ROM: {w:160,h:80,px:Uint8 índices, cor:[r,g,b]...} com os dois quadros lado a lado
+export function desenho(rom, especie, costas, brilhante) { const A = rom.narc('poketool/pokegra/pl_pokegra.narc'), q = 6 * especie + (costas ? 0 : 2); let g = A[q + 1]; if (!g || g.length < 6400) g = A[q]; if (!g || g.length < 6400) return null; const pal = A[6 * especie + (brilhante ? 5 : 4)], v = dv(g), px = new Uint8Array(12800), o = g.length - 6400; const le = s0 => { let s = s0; for (let i = 0; i < 3200; i++) { let w = v.getUint16(o + 2 * i, true); if (s0) { w ^= s & 0xffff; s = (Math.imul(s, 0x41C64E6D) + 0x6073) >>> 0; } for (let k = 0; k < 4; k++) px[4 * i + k] = w >> 4 * k & 15; } }; le(v.getUint16(o, true));
+  const pv = dv(pal), po = pal.length - 32, cor = []; for (let i = 0; i < 16; i++) { const c = pv.getUint16(po + 2 * i, true); cor.push([(c & 31) * 255 / 31, (c >> 5 & 31) * 255 / 31, (c >> 10 & 31) * 255 / 31]); } return { px, cor }; }

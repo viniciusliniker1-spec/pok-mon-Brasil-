@@ -1,0 +1,6 @@
+import { T, tempo } from './util.js'; import { BICHOS } from './bichos.js';
+const R = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); R.setSize(innerWidth, innerHeight); document.body.append(R.domElement); R.shadowMap.enabled = true; R.toneMapping = T.ACESFilmicToneMapping;
+const t0 = performance.now(), c = new T.Scene(); c.background = new T.Color('#9db7a5'); const s = new T.DirectionalLight('#ffe6c0', 3.4); s.position.set(-4, 7, 5); s.castShadow = true; s.shadow.mapSize.set(2048, 2048); s.shadow.bias = -.0005; s.shadow.normalBias = .02; c.add(s, new T.HemisphereLight('#dcebff', '#a08a60', 1.7)); const ch = new T.Mesh(new T.PlaneGeometry(40, 40), new T.MeshLambertMaterial({ color: '#8fa06a' })); ch.rotation.x = -Math.PI / 2; ch.receiveShadow = true; c.add(ch);
+const cam = new T.PerspectiveCamera(26, innerWidth / innerHeight, .1, 60), B = {}; for (const k of [530, 539]) { B[k] = BICHOS[k].faz(); c.add(B[k].g); }
+const Z = { anda: 0, golpe: 0, urro: 0, dor: 0, queda: 0, agacha: 0, giro: 0 };
+globalThis.VE = (k, ang, alt, dist, e = {}, t = 1, y = .85) => { for (const q in B) B[q].g.visible = q == k; B[k].anima(t, .016, { ...Z, ...e }); B[k].g.rotation.y = ang; cam.position.set(0, y + alt, dist); cam.lookAt(0, y, 0); tempo.value = t; R.render(c, cam); return R.info.render.triangles; }; globalThis.MS = performance.now() - t0;
