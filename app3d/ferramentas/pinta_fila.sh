@@ -1,0 +1,1 @@
+cd /tmp/claude-0/s/032453793863/scratchpad/tri; while :; do fim=0; [ -f fila.fim ] && fim=1; F=""; for f in bruto/*_mini1.npz; do n=$(basename $f _mini1.npz); [ -f pronto/$n.npz ] || F="$F $n"; done; if [ -n "$F" ]; then timeout 900 ve/bin/python assa.py $F >> assa.log 2>&1; fi; [ $fim = 1 ] && break; sleep 15; done; ls pronto/*.npz | wc -l; grep ERRO assa.log | tail

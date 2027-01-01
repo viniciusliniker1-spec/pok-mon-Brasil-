@@ -1,0 +1,15 @@
+# mapa.py: boneco do jogo -> ilustração
+import json,re
+S='/tmp/claude-0/s/032453793863/scratchpad/'; G=json.load(open(S+'app3d/app/src/gfx.json'))
+M='''TWIN twin1;SCHOOL_KID_M school_kid_m;SCHOOL_KID_F school_kid_f;ACE_TRAINER_M cooltrainer_m;ACE_TRAINER_F cooltrainer_f;EXPERT_M expert_m;REPORTER reporter;CAMERAMAN cameraman;CASHIER_M velho_aqua_grunt_m;CASHIER_F professora;POKECENTER_NURSE velho_aqua_admin_f;TEALA reporter;UNUSED_RECEPTIONIST reporter;RECEPTIONIST reporter;SCIENTIST_M professor;SCIENTIST_F velho_aqua_admin_f;ROUGHNECK magma_grunt_m;SKIER_M cooltrainer_m;SKIER_F running_triathlete_f;POLICEMAN pokemon_ranger_m;IDOL salon_maiden_anabel;SOCIALITE lady;CYCLIST_M cycling_triathlete_m;CYCLIST_F cycling_triathlete_f;WORKER velho_aqua_admin_m;RANCHER pokemon_breeder_m;COWGIRL magma_grunt_f;CLOWN kindler;ARTIST palace_maven_spenser;JOGGER running_triathlete_m;WAITER steven;WAITRESS aroma_lady;SNOWPOINT_NPC_M magma_leader_maxie;SNOWPOINT_NPC_F professora;ACE_TRAINER_SNOW_M magma_leader_maxie;ACE_TRAINER_SNOW_F cooltrainer_f;PSYCHIC psychic_m;MIDDLE_AGED_MAN bird_keeper;MIDDLE_AGED_WOMAN irma;UNUSED_WOMAN_1 pokefan_f;UNUSED_WOMAN_2 professora;UNUSED_WOMAN_3 irma;PROF_ROWAN professor;CYRUS aqua_leader_archie;MARS aqua_admin_f;SATURN aqua_admin_m;JUPITER pike_queen_lucy;GRUNT_M aqua_grunt_m;GRUNT_F aqua_grunt_f;ROARK leader_roxanne;GARDENIA leader_winona;CRASHER_WAKE leader_juan;MAYLENE leader_brawly;FANTINA leader_tate_and_liza;CANDICE leader_flannery;BYRON leader_norman;VOLKNER leader_wattson;AARON elite_four_sidney;BERTHA elite_four_glacia;FLINT elite_four_drake;LUCIAN elite_four_phoebe;CYNTHIA champion_wallace;UNUSED_MAN sailor;MOM pokefan_f;CHERYL pokefan_f;RILEY pyramid_king_brandon;MARLEY velho_aqua_admin_f;BUCK magma_admin;MIRA megafone;BARRY brendan_rs;OLD_MAN vovo_m;OLD_WOMAN vovo_f;PROF_OAK vovo_m;JASMINE lady;GYM_GUIDE rich_boy;PALMER dome_ace_tucker;MAID aroma_lady;MYSTERY_GIFT_DELIVERYMAN cycling_triathlete_m;KID_WITH_NDS irmao;LOOKER velho_aqua_leader_archie;CHARON bug_maniac;THORTON factory_head_noland;ARGENTA pike_queen_lucy;DARACH steven;DAHLIA arena_tycoon_greta;CAITLIN salon_maiden_anabel;FRONTIER_SINGLE_ATTENDANT reporter;FRONTIER_MULTI_ATTENDANT professora;FRONTIER_BOOTH_ATTENDANT reporter;WIFI_PLAZA_ATTENDANT_M velho_aqua_grunt_m;WIFI_PLAZA_ATTENDANT_F reporter;GAME_DIRECTOR rich_boy'''
+M=dict(x.split() for x in M.replace('\n','').split(';'))
+def de(n):
+    if re.search('PLAYER_F',n): return 'menina'
+    if re.search('PLAYER_M',n): return 'menino'
+    if n in M: return M[n]
+    if 'BIG_MAN' in n: return 'pokefan_m'
+    if 'GRUNTS_GROUP' in n: return 'aqua_grunt_m'
+    import os; l=n.lower(); return l if os.path.exists(S+f'tri/pes/arte/{l}_f.png') else None
+R={i:de(n) for i,n in enumerate(G)}; R={i:v for i,v in R.items() if v}
+if __name__=='__main__':
+    U=sorted(set(R.values())); open(S+'tri/pes/usados.txt','w').write(' '.join(U)); print(len(U)); import glob,os; A={os.path.basename(f)[:-6] for f in glob.glob(S+'tri/pes/arte/*_f.png')}; print('sem arte',set(U)-A); print('sobram',sorted(A-set(U)))
