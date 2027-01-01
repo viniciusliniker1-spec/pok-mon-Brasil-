@@ -39,5 +39,17 @@
  },
  "frevolim": {
   "lim": 0.25
+ },
+ "noion": {
+  "ramos": {
+   "0": "cabeca"
+  },
+  "lim": 0.35
+ },
+ "lobiserio": {
+  "ramos": {
+   "4": "cabeca"
+  },
+  "lim": 0.4
  }
 }
