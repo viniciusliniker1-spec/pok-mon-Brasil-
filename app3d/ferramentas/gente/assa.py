@@ -1,5 +1,5 @@
 # assa.py nome... : forma bruta -> malha leve + pintura (frente, costas, espelho) + extremidades; salva pronto/<nome>.npz e .png
-import sys,os,time,json,numpy as np; from PIL import Image; from scipy import ndimage as nd; from scipy.spatial import cKDTree; from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import dijkstra,connected_components
+import json,sys,os,time,json,numpy as np; from PIL import Image; from scipy import ndimage as nd; from scipy.spatial import cKDTree; from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import dijkstra,connected_components
 from pinta import S,rot,camera,limpa
 import fast_simplification as fs, xatlas
 TX=1024; PRI=json.load(open(S+'angulos.json')) if os.path.exists(S+'angulos.json') else {}
@@ -133,6 +133,10 @@ def um(nome):
             k_=np.clip((lat+.03)/.05,0,1)*np.clip((alt_+.10)/.05,0,1)*(f2>.1); a=np.where(h_,a*(1-k_),a); bo=fr_&(alt_<-.06)&(lat>-.1)&(lat<.8); pv=np.clip((fr0-.02)/.04,0,1)*np.clip((.30-lat)/.12,0,1)*np.clip((-.06-alt_)/.05,0,1); q_=fr_&(fr0>.45)&(alt_<.1)&(alt_>-.5); pel=np.median(cor[q_],0); bm=np.clip((.8-lat)/.2,0,1)*np.clip((-.06-alt_)/.05,0,1); mi_=np.clip((f2-.05)/.13,0,1)[:,None]*(1-bm[:,None]); fundo=pel*(1-mi_)+c2*mi_; cor=np.where(bo[:,None],cor*pv[:,None]+fundo*(1-pv[:,None]),cor); a=np.where(bo,1,a)
         vd=fr_&(alt_<-.35)&(alt_>-1.5)&(cor[:,1]>cor[:,0]*.95); a[vd]=0; f2=np.where(vd,0,f2)
     b=np.clip((f2-.05)/.13,0,1)*(1-a);
+    t=np.where(a>.6)[0]   # corpo: o espelho só entra se combinar com o que a arte mostra ali perto (mochila não vira camisa)
+    if len(t)>200:
+        t=t[np.linspace(0,len(t)-1,min(len(t),50000)).astype(int)]; h0=(rx==CAB) if CAB else np.zeros(len(X),bool); u=np.where((b>.02)&~h0)[0]
+        if len(u): dd,ii=cKDTree(np.hstack([X[t],Nn[t]*.05])).query(np.hstack([X[u],Nn[u]*.05]),k=32,workers=3); ok=np.clip((.30-np.percentile(np.abs(cor[t][ii]-c2[u][:,None]).max(2),35,axis=1))/.08,0,1); b[u]*=ok; f2[u]*=ok
     import exporta_g as eg
     if not eg.RO: eg.rostos()
     if nome in eg.RO:   # bochecha que a arte não mostra: pele lisa dos vizinhos, nunca um segundo rosto espelhado
@@ -141,6 +145,12 @@ def um(nome):
     # resto: vizinhança na superfície (várias amostras, sem riscos)
     if (~tem).any():
         t=np.where((a+b>.7))[0]; t=t[np.linspace(0,len(t)-1,min(len(t),60000)).astype(int)]; X6=np.hstack([X,Nn*.1,((rx==CAB)*.3 if CAB else np.zeros(len(X)))[:,None]]); kd=cKDTree(X6[t]); _,ii=kd.query(X6[t],k=40,workers=3); base=np.median(C[t][ii],1); u=np.where(~tem)[0]; dd,ii=kd.query(X6[u],k=48,workers=3); s_=np.maximum(dd[:,[0]]*1.3,.02); ww=np.exp(-((dd-dd[:,[0]])/s_)**2); F_=(base[ii]*ww[...,None]).sum(1)/ww.sum(1,keepdims=True); k_=np.clip((a+b)[u]/.35,0,1)[:,None]; C[u]=F_*(1-k_)+np.where(k_>0,C[u],0)*k_
+    try: TI=json.load(open(S+'ajustes.json')).get(nome,{}).get('tinta',[])
+    except Exception: TI=[]
+    Xn=(X-V.min(0))/np.ptp(V,0)   # retoque por região: [x0,x1,y0,y1,z0,z1,quem,cor] em frações da caixa
+    for x0_,x1_,y0_,y1_,z0_,z1_,quem,hx in TI:
+        m=(Xn[:,0]>=x0_)&(Xn[:,0]<=x1_)&(Xn[:,1]>=y0_)&(Xn[:,1]<=y1_)&(Xn[:,2]>=z0_)&(Xn[:,2]<=z1_); r_,g__,b_=C.T; h=np.array([int(hx[i:i+2],16)/255 for i in(0,2,4)]); lu=C@[.3,.59,.11]
+        m&={'claro':(lu>.5)&(np.ptp(C,1)<.25),'pele':(r_>g__*1.02)&(g__>=b_*.85)&(r_-b_>.03),'tudo':lu>-1}[quem]; C[m]=h*(.82+.36*np.clip(lu[m,None]/max(.05,np.median(lu[m]) if m.any() else 1),.5,1.5)-.0)*.98 if m.any() else h
     im=np.zeros((TX,TX,3),np.float32); im[M]=C; I=nd.distance_transform_edt(~M,return_distances=False,return_indices=True); im=im[I[0],I[1]]; Image.fromarray((np.clip(im,0,1)*255).astype(np.uint8)).save(q+'.png')
     g=g_
     np.savez(q+'.npz',v=P,n=N,uv=uv,f=idx,vm=vm,sv=v,sf=f,geo=g,ponta=np.array([e[0] for e in ex],int),raiz=np.array([e[1] for e in ex],int),t=np.array([e[3] for e in ex]),memb=np.array([e[2] for e in ex]+[None],object),cf=cf,ck=ck,iou=[i1,i2],sim=np.degrees([d[0][0] for d in dup]),sime=[d[2] for d in dup])

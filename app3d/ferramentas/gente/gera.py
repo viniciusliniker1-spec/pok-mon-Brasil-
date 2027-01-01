@@ -21,7 +21,7 @@ for n in nomes:
     if os.path.exists(alvo):
         if not os.environ.get('REFAZ'): continue
         d=np.load(alvo); bom=(nota(d['v'],d['f'],np.asarray(Image.open(S+f'arte/{n}_f.png'))),d['v'],d['f'])
-    f=Image.open(S+f'arte/{n}_f.png'); A=np.asarray(f); novo=False
+    f=Image.open(S+f'arte/{n}_f.png'); A=np.asarray(f); novo=False; ch=0
     for ps,ds,esp in PL:
         t=time.time()
         try:
@@ -32,7 +32,9 @@ for n in nomes:
             q=nota(v,F,A)
         except Exception as e: print(n,'tentativa',ps,ds,esp,repr(e)[:70],'Error',flush=True); continue
         print(n,mod,len(v),'nota %.2f'%q,(ps,ds,esp),round(time.time()-t,1),'s',flush=True)
+        d_=np.ptp(v,0); ch=ch+(d_[2]<.1*max(d_[0],d_[1]))
         if bom is None or q>bom[0]: bom=(q,v,F); novo=True
+        if ch>=2 and bom[0]<.5: break
         if bom[0]>=(.77 if ds==0 else .72): break
     if bom is None or not novo: continue
     np.savez_compressed(S+f'bruto/{n}_tmp.npz',v=bom[1],f=bom[2]); os.replace(S+f'bruto/{n}_tmp.npz',alvo)
