@@ -3,9 +3,7 @@ leader_winona .28 .40 d9b48c
 leader_juan .50 .65 1c2a5a
 elite_four_phoebe .20 .43 6a3f22
 elite_four_phoebe .43 .58 5a2080
-camper .15 .50 1f6a2c
 collector .15 .51 e6dcc8
-bug_catcher .15 .54 c4c4cc
 magma_leader_maxie .15 .64 7a1c1c
 pokefan_f .15 .45 e8e8dc
 pokemon_breeder_f .15 .52 e9e2f0
@@ -17,3 +15,8 @@ palace_maven_spenser .15 .62 7a4420
 professora .15 .44 f0e6cc
 school_kid_f .15 .46 f0f0f4
 elite_four_sidney .22 .69 5e2e1e
+hiker .15 .55 5d5a2c
+camper .15 .50 5d5a2c
+bug_catcher .15 .54 b06028
+magma_grunt_f .17 .42 5c1c24
+cooltrainer_m .16 .49 3e4656

@@ -97,7 +97,7 @@ def um(nome):
     try: OLHO=json.load(open(S+'ajustes.json')).get(nome,{}).get('olho',0)
     except Exception: OLHO=0
     if not eg.RO: eg.rostos()
-    if nome in eg.RO and len(eg.RO[nome])==1:   # cabeça tem plano de simetria próprio (o rosto manda, não o chapéu)
+    if nome in eg.RO and len(eg.RO[nome])==1 and OLHO!=9:   # cabeça tem plano de simetria próprio (o rosto manda, não o chapéu)
         hy=(v[:,1]-v[:,1].min())/np.ptp(v[:,1]); x0_,x1_,c_,d_=eg.RO[nome][0]; Rc=rot(*cf); qf=v@Rc.T; l_,h_=qf[:,:2].min(0),qf[:,:2].max(0); Ha,Wa=A[0].shape[:2]; k_=max(Wa,Ha)/(h_-l_).max(); xc=((x0_+x1_)/2*Wa-Wa/2)/k_+(l_[0]+h_[0])/2; yq=1-d_; ra=(d_-c_)*Ha/k_*.62
         pf=(np.abs(qf[:,0]-xc)<ra*.5)&(hy>yq)&(hy<1-c_); zf=qf[pf,2].max(); cen=np.array([xc,(qf[pf,1].max()+qf[pf,1].min())/2,zf-ra*.95])@Rc
         cb=(hy>yq-.015)&(np.linalg.norm(v[:,[0,2]]-cen[[0,2]],axis=1)<ra*2.6); ro=np.where(cb&(hy<1-c_+.01)&(np.linalg.norm(v-cen,axis=1)<ra*1.35))[0]; kr=cKDTree(V); mel=None
